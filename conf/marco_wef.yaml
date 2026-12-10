@@ -1,0 +1,54 @@
+# Habilidades del Future of Jobs Report 2027 (Foro Económico Mundial,
+# diciembre de 2026; encuesta a más de 1.500 empleadores de 55 economías).
+#
+# SOLO PARA EL CONTRASTE FINAL. Este archivo no se usa en la codificación de
+# las vacantes ni lo leen los agentes: las categorías salen de los avisos.
+#
+# base_2027: % de empleadores que la considera habilidad base hoy (fig. 3.3)
+# neto_2032: % que espera que aumente menos % que espera que disminuya (fig. 3.6)
+# dificil:   % que la considera difícil de contratar (fig. 3.10)
+# El grupo de las tres marcadas con (*) se infiere del orden de la figura 3.7;
+# el informe no lo dice en el texto.
+grupos: [Tecnología, Centradas en lo humano, Negocio y gestión, Transición energética, Oficios y producción]
+habilidades:
+  - {nombre: Alfabetización en IA, original: AI literacy, grupo: Tecnología, base_2027: 53, neto_2032: 77, dificil: 33}
+  - {nombre: "Aplicación de IA, automatización y datos", original: "AI, automation and data application", grupo: Tecnología, base_2027: 52, neto_2032: 75, dificil: 33}
+  - {nombre: "Agilidad, flexibilidad y resiliencia", original: "Agility, flexibility and resilience", grupo: Centradas en lo humano, base_2027: 46, neto_2032: 57, dificil: 18}
+  - {nombre: Pensamiento analítico y sistémico, original: Analytical and systems thinking, grupo: Centradas en lo humano, base_2027: 45, neto_2032: 53, dificil: 21}
+  - {nombre: Pensamiento creativo, original: Creative thinking, grupo: Centradas en lo humano, base_2027: 42, neto_2032: 55, dificil: 23}
+  - {nombre: Liderazgo e influencia social, original: Leadership and social influence, grupo: Centradas en lo humano, base_2027: 39, neto_2032: 49, dificil: 21}
+  - {nombre: Curiosidad y aprendizaje permanente, original: Curiosity and lifelong learning, grupo: Centradas en lo humano, base_2027: 39, neto_2032: 50, dificil: 15}
+  - {nombre: Colaboración, original: Collaboration, grupo: Centradas en lo humano, base_2027: 39, neto_2032: 44, dificil: 8}
+  - {nombre: Alfabetización tecnológica (sin IA), original: Technological literacy (excluding AI), grupo: Tecnología, base_2027: 33, neto_2032: 58, dificil: 16}
+  - {nombre: Servicio al cliente, original: Customer service and service orientation, grupo: Negocio y gestión, base_2027: 31, neto_2032: 35, dificil: 6}
+  - {nombre: Motivación y autoconocimiento, original: Motivation and self-awareness, grupo: Centradas en lo humano, base_2027: 30, neto_2032: 40, dificil: 12}
+  - {nombre: Escucha activa y empatía, original: Active listening and empathy, grupo: Centradas en lo humano, base_2027: 30, neto_2032: 38, dificil: 11}
+  - {nombre: Gestión del talento, original: Talent management, grupo: Negocio y gestión, base_2027: 29, neto_2032: 42, dificil: 12}
+  - {nombre: Ética y gobierno empresarial, original: Business ethics and governance, grupo: Negocio y gestión, base_2027: 29, neto_2032: 38, dificil: 7}
+  - {nombre: Comunicación oral y escrita, original: Verbal and written communication, grupo: Centradas en lo humano, base_2027: 28, neto_2032: 20, dificil: 7}
+  - {nombre: Ciberseguridad y redes, original: Cybersecurity and networks, grupo: Tecnología, base_2027: 27, neto_2032: 63, dificil: 22}
+  - {nombre: Atención al detalle y confiabilidad, original: Attention to detail and dependability, grupo: Centradas en lo humano, base_2027: 26, neto_2032: 29, dificil: 8}
+  - {nombre: Gestión de calidad y riesgo, original: Quality and risk management, grupo: Negocio y gestión, base_2027: 26, neto_2032: 41, dificil: 10}
+  - {nombre: Gestión financiera y de operaciones, original: Financial and operations management, grupo: Negocio y gestión, base_2027: 20, neto_2032: 23, dificil: 5}
+  - {nombre: Alfabetización económica y financiera, original: Economic and financial literacy, grupo: Negocio y gestión, base_2027: 20, neto_2032: 27, dificil: 4}
+  - {nombre: Mentoría y enseñanza, original: Mentoring and teaching, grupo: Centradas en lo humano, base_2027: 18, neto_2032: 29, dificil: 6}
+  - {nombre: Gestión sostenible de recursos, original: Sustainable resource management, grupo: Transición energética, base_2027: 17, neto_2032: 38, dificil: 8}
+  - {nombre: Pensamiento matemático y estadístico, original: Mathematical and statistical thinking, grupo: Centradas en lo humano, base_2027: 16, neto_2032: 28, dificil: 11}
+  - {nombre: Multilingüismo, original: Multilingualism, grupo: Centradas en lo humano, base_2027: 15, neto_2032: 11, dificil: 11}
+  - {nombre: Diseño y experiencia de usuario, original: Design and user experience, grupo: Tecnología, base_2027: 14, neto_2032: 29, dificil: 6}
+  - {nombre: Programación, original: Programming, grupo: Tecnología, base_2027: 13, neto_2032: 12, dificil: 11}
+  - {nombre: Mercadeo y medios (*), original: Marketing and media, grupo: Negocio y gestión, base_2027: 12, neto_2032: 17, dificil: 4}
+  - {nombre: Operar equipos y maquinaria, original: Operating equipment and machinery, grupo: Oficios y producción, base_2027: 11, neto_2032: 3, dificil: 5}
+  - {nombre: Sistemas autónomos, original: Autonomous systems application and design, grupo: Tecnología, base_2027: 11, neto_2032: 39, dificil: 13}
+  - {nombre: Sistemas de energía y ambiente, original: Energy and environmental systems literacy, grupo: Transición energética, base_2027: 11, neto_2032: 28, dificil: 7}
+  - {nombre: Asistir y cuidar (*), original: Assisting and caring, grupo: Negocio y gestión, base_2027: 9, neto_2032: 11, dificil: 4}
+  - {nombre: Gestión de energía y servicios públicos, original: Energy and utilities management, grupo: Transición energética, base_2027: 7, neto_2032: 17, dificil: 6}
+  - {nombre: Manejar y procesar materiales, original: Handling and processing material resources, grupo: Oficios y producción, base_2027: 6, neto_2032: 0, dificil: 3}
+  - {nombre: Construir e instalar, original: Constructing and installing, grupo: Oficios y producción, base_2027: 6, neto_2032: 0, dificil: 4}
+colombia:
+  habilidades_que_cambian_2032_pct: 45
+  global_pct: 40
+  base_hoy: ["Aplicación de IA, automatización y datos (63% frente a 52% global)", Pensamiento analítico y sistémico, "Agilidad, flexibilidad y resiliencia", Liderazgo e influencia social, Servicio al cliente]
+  en_aumento: ["Aplicación de IA, automatización y datos", Alfabetización en IA, Ciberseguridad y redes, Pensamiento creativo, Alfabetización tecnológica (sin IA)]
+  roles_neto_pct: {Especialistas en IA y aprendizaje automático: 41, Abogados: -4, "Auxiliares de contabilidad y nómina": -16, Digitadores: -19, Asistentes administrativos: -20, Trabajadores de servicio al cliente: -24}
+  formacion_por_cada_100: {sin_necesidad: 36, se_actualiza_en_su_cargo: 33, se_actualiza_y_reubica: 19, improbable_que_se_forme: 12}

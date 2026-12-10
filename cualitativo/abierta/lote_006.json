@@ -1,0 +1,515 @@
+{
+  "lote": "lote_006",
+  "vacantes": [
+    {
+      "codigo_vacante": "67050041",
+      "microanalisis": {
+        "tareas": ["trabajar como operarios de producción, bodega y servicios generales", "empaque", "sellado", "bodega"],
+        "medios": [],
+        "requisitos": ["personal mixto", "experiencia 6 meses en el área", "si no cuenta con experiencia, opción de capacitación o vacantes sin experiencia en otras áreas", "presentarse en persona el 23 de noviembre a las 9 am o 11 am"],
+        "oferta": ["salario 1780.000 más recargos", "prestaciones de ley", "almuerzo", "incentivos de la compañía", "lunes a viernes 12 horas o lunes a sábado 8 horas"],
+        "interpelacion": "Habla a una masa indiferenciada de «personal» que llega por su cuenta a una dirección explicada con panadería, colegio y alimentador; imagina a alguien de barrio popular que necesita trabajo ya y acepta cualquiera de varias áreas."
+      },
+      "codigos_in_vivo": ["personal mixto", "empaque , sellado y bodega", "opción de capacitación", "vacantes sin experiencia en otras areas"],
+      "habilidades": [
+        {"codigo": "Empacar y sellar producto", "cita": "entre sus funciones empaque , sellado y bodega", "propiedades": "Labor manual repetitiva de fin de línea, nombrada con sustantivos sueltos y sin detalle de producto ni de máquina.", "exigencia": "implicita_en_tareas", "dimension": "manual a con máquina (no se precisa)", "subcategoria_sugerida": "Labores manuales de producción"},
+        {"codigo": "Moverse entre producción, bodega y aseo", "cita": "operarios de producción bodega y servicios generales", "propiedades": "Un mismo aviso junta tres oficios; la persona se asigna donde haga falta.", "exigencia": "implicita_en_tareas", "dimension": "un solo puesto a varios puestos intercambiables", "subcategoria_sugerida": "Polivalencia operativa"},
+        {"codigo": "Aguantar jornadas de doce horas", "cita": "se trabaja de LUNES A VIERNES 12 HORAS o de lunes a sábado de 8 horas", "propiedades": "La jornada larga aparece en mayúsculas como condición del puesto, compensada con recargos.", "exigencia": "requisito", "dimension": "8 horas a 12 horas diarias", "subcategoria_sugerida": "Resistencia y disponibilidad de tiempo"},
+        {"codigo": "Experiencia en el área, reemplazable por capacitación", "cita": "si no cuenta con experiencia opción de capacitación", "propiedades": "La experiencia se pide y en la misma frase se dispensa; el oficio se puede aprender dentro.", "exigencia": "se_forma_en_el_cargo", "dimension": "sin experiencia a seis meses de experiencia", "subcategoria_sugerida": "Experiencia previa en el oficio"}
+      ],
+      "memo_analitico": "Casi la mitad del aviso es la explicación de cómo llegar a la entrevista; las funciones caben en tres palabras. El requisito de experiencia se anula solo, lo que sugiere que lo que se compra es disponibilidad de tiempo y de cuerpo más que un saber. No se nombra ninguna herramienta ni producto. El aviso lo publica un tercero (dirección de un outsourcing) y no dice para qué empresa se trabaja.",
+      "preguntas_generativas": ["¿Qué se aprende en la «capacitación» que reemplaza los seis meses de experiencia?", "¿Quién decide a cuál de las tres áreas va cada persona y con qué criterio?", "¿Qué cambiaría en el perfil si la jornada fuera solo de ocho horas?"]
+    },
+    {
+      "codigo_vacante": "67114706",
+      "microanalisis": {
+        "tareas": ["manejo de máquinas en fabricación de estibas de madera", "gestión de residuos", "movimiento de carga", "saneamiento de áreas", "limpieza de áreas de producción", "cumplimiento de normas"],
+        "medios": ["máquinas (sin especificar)", "estibas de madera", "residuos o material recuperado"],
+        "requisitos": ["bachiller", "experiencia en flores o construcción", "disponibilidad sábados", "turnos rotativos o turnos de 12 horas"],
+        "oferta": ["SMLV", "auxilio de transporte (vacante 1)", "prestaciones de ley", "lugar en Madrid o Mosquera"],
+        "interpelacion": "Habla en formato de ficha a quien viene de un trabajo duro (flores, obra) y lo imagina como un cuerpo ya acostumbrado al esfuerzo, trasladable a otra industria."
+      },
+      "codigos_in_vivo": ["manejo de máquinas", "operarios de recuperados", "por el trabajo pesado", "personas que vengan del sector floricultor o construcción"],
+      "habilidades": [
+        {"codigo": "Manejar máquinas de fabricación de estibas", "cita": "solicita personal para manejo de máquinas", "propiedades": "Se nombra la máquina en genérico; no se pide experiencia con ella sino en otros sectores.", "exigencia": "implicita_en_tareas", "dimension": "máquina no especificada, de simple a compleja", "subcategoria_sugerida": "Operación de maquinaria"},
+        {"codigo": "Aguante para el trabajo pesado", "cita": "Pueden ser personas que vengan del sector floricultor o construcción, por el trabajo pesado", "propiedades": "La experiencia en flores u obra vale como prueba de resistencia física, no como saber técnico transferible.", "exigencia": "requisito", "dimension": "esfuerzo liviano a pesado", "subcategoria_sugerida": "Resistencia y disponibilidad de tiempo"},
+        {"codigo": "Gestionar residuos y recuperados", "cita": "operarios de recuperados los cuales realizan funciones: (GESTION DE RESIDUOS", "propiedades": "Separar y manejar material sobrante de la producción; se enuncia como función sin describir cómo.", "exigencia": "implicita_en_tareas", "dimension": "rutinario", "subcategoria_sugerida": "Manejo de residuos y aseo industrial"},
+        {"codigo": "Mover carga", "cita": "MOVIMIENTO DE CARGA, SANEAMIENTO DE AREAS", "propiedades": "Traslado físico de material; no se dice si a mano o con equipo.", "exigencia": "implicita_en_tareas", "dimension": "a mano o con equipo (no se precisa)", "subcategoria_sugerida": "Movimiento físico de mercancía"},
+        {"codigo": "Limpiar y sanear áreas de producción", "cita": "LIMPIEZA DE AREAS DE PRODUCCION", "propiedades": "Aseo dentro de planta, distinto del aseo doméstico o de oficina.", "exigencia": "implicita_en_tareas", "dimension": "rutinario", "subcategoria_sugerida": "Manejo de residuos y aseo industrial"},
+        {"codigo": "Cumplir normas de planta", "cita": "CUMPLIMIENTO DE NORMAS", "propiedades": "El acatamiento aparece listado como una función más, sin decir qué normas.", "exigencia": "implicita_en_tareas", "dimension": "normas genéricas a normas específicas", "subcategoria_sugerida": "Acatamiento de reglas"},
+        {"codigo": "Disponibilidad para turnos rotativos y sábados", "cita": "Turnos Rotativos (tener disponibilidad sábados)", "propiedades": "Condición de tiempo puesta entre las condiciones laborales, no entre los requisitos.", "exigencia": "requisito", "dimension": "turno fijo a rotativo; 8 a 12 horas", "subcategoria_sugerida": "Resistencia y disponibilidad de tiempo"}
+      ],
+      "memo_analitico": "Dos vacantes distintas en un solo aviso, unidas por el mismo criterio de entrada: venir de flores o de construcción. El empleador explica el porqué («por el trabajo pesado»), cosa rara: el sector de origen funciona como certificado de aguante. Para manejar máquinas no se pide haber manejado máquinas. Se exige bachillerato para un trabajo que se paga al mínimo y con turnos de 12 horas.",
+      "preguntas_generativas": ["¿Qué tienen en común flores y construcción a ojos de este empleador, además del esfuerzo físico?", "¿Cómo se aprende a manejar la máquina de estibas si no se pide experiencia en ella?", "¿Qué pasa con quien tiene el aguante pero no el bachillerato?"]
+    },
+    {
+      "codigo_vacante": "67221444",
+      "microanalisis": {
+        "tareas": ["manejo de trámites, licencias y procedimientos sancionatorios ante MinTIC y CRC", "redacción y negociación de acuerdos de interconexión, proveedores de red, outsourcing tecnológico, prestación de servicios, alianzas y licitaciones públicas"],
+        "medios": ["acuerdos y contratos", "licencias", "licitaciones públicas"],
+        "requisitos": ["abogado graduado", "posgrado en Derecho Administrativo, Regulación Económica, Derecho Comercial/Corporativo o Derecho de las TIC", "mínimo 3 años de experiencia en el sector de telecomunicaciones", "experiencia en firmas especializadas en TMT o como asesor interno en operadores, proveedores de infraestructura o integradores"],
+        "oferta": ["no se menciona (salario a convenir)"],
+        "interpelacion": "Habla en registro de perfil de cargo a un abogado ya formado dentro del sector; imagina a alguien que conoce a los reguladores por su sigla y entiende la jerga técnica del negocio."
+      },
+      "codigos_in_vivo": ["Asuntos Regulatorios", "procedimientos sancionatorios ante autoridades", "acuerdos de interconexión", "Traducción legal-técnica"],
+      "habilidades": [
+        {"codigo": "Llevar trámites y sancionatorios ante el regulador", "cita": "Manejo de trámites, licencias, y procedimientos sancionatorios ante autoridades", "propiedades": "Actuación ante dos autoridades nombradas (MinTIC y CRC); combina gestión rutinaria de licencias con defensa en procesos.", "exigencia": "implicita_en_tareas", "dimension": "trámite rutinario a defensa en proceso sancionatorio", "subcategoria_sugerida": "Trato con autoridades y entidades"},
+        {"codigo": "Redactar y negociar contratos del negocio de redes", "cita": "Redacción y negociación de acuerdos de interconexión, proveedores de red, outsourcing tecnológico", "propiedades": "Escritura jurídica más negociación con la contraparte; tipos de contrato propios del sector.", "exigencia": "implicita_en_tareas", "dimension": "redactar a negociar", "subcategoria_sugerida": "Redacción y negociación contractual"},
+        {"codigo": "Participar en licitaciones públicas", "cita": "alianzas y licitaciones públicas", "propiedades": "Aparece al final de la lista de contratos, como una clase más de documento que se redacta y negocia.", "exigencia": "implicita_en_tareas", "dimension": "contratación privada a contratación con el Estado", "subcategoria_sugerida": "Redacción y negociación contractual"},
+        {"codigo": "Conocer por dentro el sector de telecomunicaciones", "cita": "mínimo 3 anos de experiencia en el sector de telecomunicaciones", "propiedades": "El saber sectorial se acredita con años y con el tipo de empleador anterior (firma TMT u operador).", "exigencia": "requisito", "dimension": "asesor externo en firma a asesor interno en operador", "subcategoria_sugerida": "Conocimiento del sector"},
+        {"codigo": "Posgrado jurídico afín a regulación", "cita": "Título de abogado con posgrado (especialización o maestría) en Derecho Administrativo", "propiedades": "Se acepta un abanico de cuatro ramas; el posgrado es condición, no ventaja.", "exigencia": "requisito", "dimension": "especialización a maestría", "subcategoria_sugerida": "Título y formación exigida"},
+        {"codigo": "Traducir entre lo legal y lo técnico", "cita": "Traducción legal-técnica: Capac", "propiedades": "El aviso lo nombra como una capacidad con título propio; la frase queda trunca y no se sabe cómo la define.", "exigencia": "requisito", "dimension": "no observable (texto cortado)", "subcategoria_sugerida": "Mediación entre lenguajes especializados"}
+      ],
+      "memo_analitico": "Aviso muy denso en saber específico y mudo en oferta: no hay salario, horario ni contrato. El empleador inventa un nombre para una habilidad («traducción legal-técnica»), lo que sugiere que el abogado debe hacerse entender por ingenieros y viceversa; el corte del texto impide ver más. El término en inglés (TMT, OTT) funciona como contraseña de pertenencia al gremio.",
+      "preguntas_generativas": ["¿Qué entiende el empleador por «traducción legal-técnica» y a quién se traduce?", "¿Qué cambia en el perfil entre quien viene de una firma y quien viene de un operador?", "¿Aparece esa mediación entre lenguajes en otros cargos profesionales del lote?"]
+    },
+    {
+      "codigo_vacante": "66708865",
+      "microanalisis": {
+        "tareas": ["clasificar, codificar, organizar y custodiar expedientes", "escanear de forma masiva y clasificar soportes físicos", "asegurar la legibilidad del archivo y su carga en el sistema", "gestionar correspondencia interna y externa", "recibir encomiendas", "radicar documentos ante entidades externas", "coordinar envíos de paquetería crítica"],
+        "medios": ["expedientes", "tablas de retención documental", "escáner (implícito en escanear)", "sistema en la nube o servidor local", "correspondencia y paquetería"],
+        "requisitos": ["certificado de discapacidad (solo en el título)"],
+        "oferta": ["no se menciona en el texto"],
+        "interpelacion": "No le habla a nadie: es una lista numerada de funciones copiada de un manual; la única seña de la persona imaginada está en el título, que pide certificado de discapacidad."
+      },
+      "codigos_in_vivo": ["custodiar expedientes", "tablas de retención documental", "Escanear de forma masiva", "paquetería crítica"],
+      "habilidades": [
+        {"codigo": "Organizar archivo según tablas de retención", "cita": "Clasificar, codificar, organizar y custodiar expedientes de acuerdo con las tablas de retención documental", "propiedades": "Trabajo de archivo sujeto a una norma técnica y a políticas internas; incluye la custodia, es decir, responder por los papeles.", "exigencia": "implicita_en_tareas", "dimension": "ordenar a custodiar bajo norma", "subcategoria_sugerida": "Manejo de documentos y archivo"},
+        {"codigo": "Digitalizar documentos en volumen", "cita": "Escanear de forma masiva y clasificar los soportes físicos necesarios", "propiedades": "Tarea repetitiva con criterio de calidad explícito (legibilidad).", "exigencia": "implicita_en_tareas", "dimension": "unitario a masivo", "subcategoria_sugerida": "Manejo de documentos y archivo"},
+        {"codigo": "Subir archivos al sistema", "cita": "correcta carga en el sistema en la nube o servidor local", "propiedades": "Uso de un repositorio digital sin nombre propio; se pide que la carga quede «correcta».", "exigencia": "implicita_en_tareas", "dimension": "nube o servidor local", "subcategoria_sugerida": "Uso de sistemas de la empresa"},
+        {"codigo": "Radicar documentos ante entidades", "cita": "radicar documentos ante entidades externas", "propiedades": "Supone desplazarse y conocer las ventanillas; es la parte de «mensajero» del cargo.", "exigencia": "implicita_en_tareas", "dimension": "dentro de la oficina a en la calle", "subcategoria_sugerida": "Trato con autoridades y entidades"},
+        {"codigo": "Manejar correspondencia y envíos", "cita": "Gestionar la correspondencia interna y externa, recibir encomiendas", "propiedades": "Recepción, registro y despacho; algunos envíos se califican de críticos.", "exigencia": "implicita_en_tareas", "dimension": "envío corriente a paquetería crítica", "subcategoria_sugerida": "Mensajería y correspondencia"}
+      ],
+      "memo_analitico": "El aviso no trae requisitos ni oferta: solo funciones, redactadas con verbos de manual. El título junta dos oficios (auxiliar administrativo y mensajero) y añade «certificado de discapacidad» sin que el texto lo retome; no se sabe si es cuota, preferencia o condición. Tensión posible entre radicar en la calle y la condición de discapacidad, que el aviso no aborda. Compárese el peso del archivo físico aquí con otros cargos administrativos.",
+      "preguntas_generativas": ["¿Qué papel juega el certificado de discapacidad: abre la puerta o la restringe?", "¿Cuánto del cargo ocurre en la calle y cuánto frente al escáner?", "¿Qué pasaría con este puesto si los expedientes nacieran digitales?"]
+    },
+    {
+      "codigo_vacante": "66636093",
+      "microanalisis": {
+        "tareas": ["labores de cocina", "preparación de alimentos"],
+        "medios": [],
+        "requisitos": ["experiencia previa en cocina", "disponibilidad para trabajar en equipo", "buena actitud, compromiso y responsabilidad", "disponibilidad para laborar en Tocancipá"],
+        "oferta": ["SMLV", "prestaciones de ley", "auxilio de alimentación", "horario domingo a domingo, rotativos mañana, tarde y noche"],
+        "interpelacion": "Habla con tono de convocatoria animosa («no pierdas esta oportunidad») a alguien que ya ha cocinado y vive cerca; lo imagina disponible todos los días y a cualquier hora."
+      },
+      "codigos_in_vivo": ["labores de cocina y preparación de alimentos", "Domingo a domingo", "Buena actitud, compromiso y responsabilidad"],
+      "habilidades": [
+        {"codigo": "Preparar alimentos en cocina", "cita": "experiencia en labores de cocina y preparación de alimentos", "propiedades": "Único saber de oficio nombrado; sin detalle de tipo de cocina, volumen ni normas de higiene.", "exigencia": "requisito", "dimension": "cocina no especificada, de apoyo a preparación", "subcategoria_sugerida": "Experiencia previa en el oficio"},
+        {"codigo": "Disponerse a trabajar en equipo", "cita": "Disponibilidad para trabajar en equipo", "propiedades": "Se formula como disponibilidad, igual que el lugar y el horario, más que como capacidad.", "exigencia": "requisito", "dimension": "solo a en equipo", "subcategoria_sugerida": "Disposición y actitud"},
+        {"codigo": "Buena actitud y compromiso", "cita": "Buena actitud, compromiso y responsabilidad", "propiedades": "Tríada de rasgos personales sin referente concreto en las tareas.", "exigencia": "requisito", "dimension": "no se gradúa", "subcategoria_sugerida": "Disposición y actitud"},
+        {"codigo": "Disponibilidad para rotar los siete días", "cita": "Domingo a domingo, rotativos manana, tarde y noche", "propiedades": "Incluye noche y fines de semana; se presenta como horario, pero opera como filtro.", "exigencia": "requisito", "dimension": "diurno a nocturno; semana a todos los días", "subcategoria_sugerida": "Resistencia y disponibilidad de tiempo"}
+      ],
+      "memo_analitico": "Tres de los cuatro requisitos son de disposición y disponibilidad; el oficio ocupa una sola frase. La referencia «Bavaria» sugiere un casino de planta industrial, lo que explicaría los turnos de noche, pero el aviso no lo dice. No aparece nada sobre manipulación de alimentos ni carné, ausencia llamativa para una cocina. Se paga el mínimo por rotar los siete días.",
+      "preguntas_generativas": ["¿Por qué el trabajo en equipo se pide como «disponibilidad» y no como capacidad?", "¿Qué distingue a un auxiliar de cocina con experiencia de uno sin ella para este empleador?", "¿Qué se pierde al no nombrar la manipulación higiénica de alimentos?"]
+    },
+    {
+      "codigo_vacante": "67214033",
+      "microanalisis": {
+        "tareas": ["planificar, coordinar y supervisar las operaciones logísticas", "coordinar operaciones diarias de almacén: recepción, almacenamiento, picking, packing y despacho", "controlar y supervisar inventarios", "gestionar transporte y distribución de mercancía", "optimizar rutas y tiempos de entrega", "coordinar procesos logísticos con proveedores, transportistas y áreas internas", "resolver incidencias operativas"],
+        "medios": ["material POP", "inventarios", "rutas de transporte"],
+        "requisitos": ["no alcanzan a leerse (texto cortado)"],
+        "oferta": ["contrato obra o labor", "lunes a viernes, 8:30 a.m. a 5:30 p.m."],
+        "interpelacion": "Habla en formato corporativo bilingüe a un mando medio de bodega; imagina a alguien que responde por resultados medibles (exactitud, trazabilidad, entregas) y sirve de enlace entre muchas áreas."
+      },
+      "codigos_in_vivo": ["picking, packing y despacho", "exactitud y trazabilidad", "optimizando rutas y tiempos de entrega", "Resolver incidencias operativas"],
+      "habilidades": [
+        {"codigo": "Coordinar la operación diaria del almacén", "cita": "Coordinar operaciones diarias de almacén: recepción, almacenamiento, picking, packing y despacho", "propiedades": "Dirigir la cadena completa de la bodega; el vocabulario mezcla español e inglés del oficio.", "exigencia": "implicita_en_tareas", "dimension": "ejecutar a coordinar a otros", "subcategoria_sugerida": "Coordinación de operaciones"},
+        {"codigo": "Controlar inventarios con trazabilidad", "cita": "Controlar y supervisar inventarios asegurando exactitud y trazabilidad", "propiedades": "El control se mide por dos criterios: que las cifras cuadren y que se pueda seguir el rastro de cada cosa.", "exigencia": "implicita_en_tareas", "dimension": "contar a garantizar exactitud", "subcategoria_sugerida": "Control de inventarios"},
+        {"codigo": "Gestionar transporte optimizando rutas", "cita": "Gestionar transporte y distribución de mercancía, optimizando rutas y tiempos de entrega", "propiedades": "Programar despachos con criterio de eficiencia; supone cálculo de tiempos y recorridos.", "exigencia": "implicita_en_tareas", "dimension": "despachar a optimizar", "subcategoria_sugerida": "Coordinación de operaciones"},
+        {"codigo": "Servir de enlace entre proveedores, transportistas y áreas", "cita": "Coordinar procesos logísticos con proveedores, transportistas y áreas internas", "propiedades": "Interlocución con actores de fuera y con cuatro áreas internas nombradas.", "exigencia": "implicita_en_tareas", "dimension": "interno a externo", "subcategoria_sugerida": "Coordinación entre partes"},
+        {"codigo": "Resolver incidencias de la operación", "cita": "Resolver incidencias operativas relacionadas con inventarios", "propiedades": "Atender lo que se sale de la rutina; la frase queda cortada.", "exigencia": "implicita_en_tareas", "dimension": "rutinario a imprevisto", "subcategoria_sugerida": "Resolución de problemas de la operación"},
+        {"codigo": "Planificar y supervisar", "cita": "planificar, coordinar y supervisar las operaciones logísticas", "propiedades": "Tríada de verbos de mando que define el cargo en la descripción general.", "exigencia": "implicita_en_tareas", "dimension": "planear a vigilar la ejecución", "subcategoria_sugerida": "Coordinación de operaciones"}
+      ],
+      "memo_analitico": "Cargo de coordinación con muchas responsabilidades y contrato por obra o labor, salario de 2 a 3 millones y nivel técnico: la distancia entre el título bilingüe y las condiciones es notable. No se nombra ningún programa de inventarios ni hoja de cálculo en lo que alcanza a leerse, aunque «trazabilidad» y «optimizar rutas» los suponen; no se codifican por no estar en el texto. Lo que se mueve es material POP (publicidad), no mercancía de venta.",
+      "preguntas_generativas": ["¿Con qué instrumentos se asegura la «trazabilidad» que el aviso exige?", "¿A cuántas personas coordina este coordinador?", "¿Qué diferencia hay entre este cargo y el de un auxiliar logístico más allá de los verbos de mando?"]
+    },
+    {
+      "codigo_vacante": "66659940",
+      "microanalisis": {
+        "tareas": ["conducir vehículos pesados", "logística y transporte de valores", "aprovisionamiento y recolección de dinero en entidades financieras, cajeros automáticos, empresas y clientes"],
+        "medios": ["vehículos pesados (NPR, NQR, FTR, HINO, doble troque)", "dinero y valores", "cajeros automáticos"],
+        "requisitos": ["experiencia mínima de un año como conductor de vehículos pesados", "experiencia certificada por empresa", "ser bachiller (frase cortada)"],
+        "oferta": ["salario $1.990.200", "auxilio de transporte", "bono de productividad", "contrato a término fijo", "domingo a domingo con un día compensatorio entre semana"],
+        "interpelacion": "Habla desde el prestigio de una «multinacional» a un conductor de camión con hoja de vida comprobable; lo imagina activo, cumplidor y de confianza para andar con dinero ajeno."
+      },
+      "codigos_in_vivo": ["Conductor de vehículos pesados", "experiencia certificada por empresa", "aprovisionamiento y recolección de dinero", "personas activas, responsables, comprometidas"],
+      "habilidades": [
+        {"codigo": "Conducir vehículos pesados", "cita": "Conductor de vehículos pesados (NPR, NQR, FTR, HINO, DOPLE TROPE, ETC)", "propiedades": "El saber se define por referencias de camión; es el núcleo del requisito de experiencia.", "exigencia": "requisito", "dimension": "camión mediano a doble troque", "subcategoria_sugerida": "Conducción de vehículos"},
+        {"codigo": "Transportar y recoger dinero", "cita": "aprovisionamiento y recolección de dinero en entidades financieras, cajeros automáticos, empresas y diferentes clientes", "propiedades": "Recorrido por puntos donde se entrega y recoge efectivo; no se pide experiencia previa en valores.", "exigencia": "implicita_en_tareas", "dimension": "un tipo de punto a varios (bancos, cajeros, empresas)", "subcategoria_sugerida": "Custodia de bienes ajenos"},
+        {"codigo": "Disposición para cumplir", "cita": "personas activas, responsables, comprometidas y con excelente disposición para el cumplimiento de funciones", "propiedades": "Cuatro adjetivos de carácter que apuntan a obediencia y fiabilidad.", "exigencia": "requisito", "dimension": "no se gradúa", "subcategoria_sugerida": "Disposición y actitud"},
+        {"codigo": "Trayectoria comprobable", "cita": "con experiencia certificada por empresa", "propiedades": "No basta haber conducido: debe constar en certificados de un empleador formal.", "exigencia": "requisito", "dimension": "experiencia informal a certificada", "subcategoria_sugerida": "Acreditación y papeles en regla"},
+        {"codigo": "Disponibilidad de domingo a domingo", "cita": "Domingo a domingo, con un día compensatorio entre semana", "propiedades": "Semana corrida con descanso móvil.", "exigencia": "requisito", "dimension": "semana laboral a todos los días", "subcategoria_sugerida": "Resistencia y disponibilidad de tiempo"}
+      ],
+      "memo_analitico": "El título dice «conductor escolta» pero el texto visible no describe nada de escolta ni de armas: solo conducir pesados y mover dinero. La lista de requisitos se corta en «Ser bachill», de modo que licencias y cursos, que seguramente existen, no se pueden codificar. Lo que se compra parece ser confianza acreditada con papeles más que pericia nueva. Salario cercano al mínimo para un riesgo alto que el aviso no nombra.",
+      "preguntas_generativas": ["¿Qué de «escolta» tiene este cargo y dónde se aprende?", "¿Por qué la experiencia debe ser «certificada por empresa» y qué excluye eso?", "¿Cómo nombra el riesgo un aviso que no lo menciona?"]
+    },
+    {
+      "codigo_vacante": "1886785835",
+      "microanalisis": {
+        "tareas": ["liderar y supervisar la operación contable, financiera y fiscal", "garantizar el cumplimiento de la normativa legal", "optimizar la carga tributaria", "entregar información oportuna para la toma de decisiones", "coordinar equipos de trabajo", "firmar los estados financieros como responsable legal"],
+        "medios": ["NIIF", "World Office", "Excel", "estados financieros"],
+        "requisitos": ["profesional en Contaduría Pública con tarjeta profesional vigente", "deseable especialización en impuestos", "mínimo 5 años (frase cortada)", "deseables: manejo de diferidos, costos por proyectos, preventas, fiducias"],
+        "oferta": ["no se menciona en el texto (rango de 4 a 6 millones en los datos)"],
+        "interpelacion": "Habla en listas con guiones, casi como formulario, a un contador con firma; lo imagina como quien pone su nombre y su tarjeta a responder por las cuentas de una constructora."
+      },
+      "codigos_in_vivo": ["Optimizar la carga tributaria", "responsable legal de la firma de los estados financieros", "costos por proyectos- preventas- fiducias", "Habilidades blandas"],
+      "habilidades": [
+        {"codigo": "Aplicar NIIF", "cita": "Conocimientos técnicos- NIIF", "propiedades": "Norma contable nombrada por su sigla como primer conocimiento técnico.", "exigencia": "requisito", "dimension": "conocer a aplicar con responsabilidad de firma", "subcategoria_sugerida": "Norma contable y tributaria"},
+        {"codigo": "Manejar el programa contable World Office", "cita": "manejo de world office", "propiedades": "Se pide un programa con nombre propio, no «un software contable».", "exigencia": "requisito", "dimension": "un programa específico a cualquiera", "subcategoria_sugerida": "Programas de oficina y contables"},
+        {"codigo": "Excel avanzado", "cita": "Excel avanzado", "propiedades": "El nivel viene dado por el aviso; no se dice para qué se usa.", "exigencia": "requisito", "dimension": "básico a avanzado", "subcategoria_sugerida": "Programas de oficina y contables"},
+        {"codigo": "Optimizar la carga tributaria", "cita": "Optimizar la carga tributaria", "propiedades": "Ir más allá de declarar: buscar pagar menos dentro de la ley; se repite dos veces en el aviso.", "exigencia": "implicita_en_tareas", "dimension": "cumplir a optimizar", "subcategoria_sugerida": "Norma contable y tributaria"},
+        {"codigo": "Responder con su firma por los estados financieros", "cita": "responsable legal de la firma de los estados financieros", "propiedades": "Habilidad atada a una habilitación (tarjeta profesional) y a una responsabilidad personal.", "exigencia": "requisito", "dimension": "preparar a firmar y responder", "subcategoria_sugerida": "Responsabilidad legal del cargo"},
+        {"codigo": "Liderar y coordinar el equipo contable", "cita": "Liderar y supervisar la operación contable", "propiedades": "Mando sobre la operación y sobre personas; el aviso además lista «liderazgo» entre las blandas.", "exigencia": "implicita_en_tareas", "dimension": "hacer a hacer que otros hagan", "subcategoria_sugerida": "Mando y coordinación de equipos"},
+        {"codigo": "Informar a la gerencia para decidir", "cita": "Entregar información oportuna para la toma de decisiones", "propiedades": "La contabilidad como insumo para otros; el criterio es la oportunidad.", "exigencia": "implicita_en_tareas", "dimension": "registrar a informar a tiempo", "subcategoria_sugerida": "Producción de información para decidir"},
+        {"codigo": "Contabilidad propia de constructora", "cita": "manejo de diferidos- costos por proyectos- preventas- fiducias", "propiedades": "Figuras contables del negocio inmobiliario; van como deseables.", "exigencia": "deseable", "dimension": "contabilidad general a contabilidad del sector", "subcategoria_sugerida": "Conocimiento del sector"}
+      ],
+      "memo_analitico": "El aviso separa él mismo «conocimientos técnicos», «deseables», «responsabilidades» y «habilidades blandas»: trae su propia clasificación, que conviene registrar como dato y no adoptar. Lo específico del sector (fiducias, preventas) queda como deseable, mientras el programa contable concreto es requisito. La firma legal convierte la habilidad en riesgo personal. No hay una palabra sobre lo que se ofrece.",
+      "preguntas_generativas": ["¿Qué pone el empleador bajo «habilidades blandas» y qué deja por fuera?", "¿Por qué el programa (World Office) es obligatorio y el saber de constructora solo deseable?", "¿Qué consecuencias tiene para la persona ser «responsable legal» de la firma?"]
+    },
+    {
+      "codigo_vacante": "66687587",
+      "microanalisis": {
+        "tareas": ["venta y ofrecimiento de pólizas de seguros y planes complementarios en salud, vehículo y hogar", "cumplir indicadores"],
+        "medios": ["pólizas de seguros", "planes complementarios", "línea telefónica (se infiere de «hora conexión» y call center)"],
+        "requisitos": ["desde bachilleres graduados", "6 meses de experiencia continua en call center, líneas de ventas, retención o cobranza de intangibles", "experiencia certificada en empresas legalmente constituidas", "disponibilidad de 7:00 am a 7:00 pm de lunes a sábado"],
+        "oferta": ["contrato indefinido tras culminar capacitación", "capacitación 12 días presenciales", "salario $1.750.905", "bonificación hasta $350.000 por indicadores", "comisiones sin techo", "prestaciones de ley", "pagos quincenales"],
+        "interpelacion": "Tutea con signos de admiración y promete crecer; imagina a alguien joven con paso previo por call center, movido por la comisión."
+      },
+      "codigos_in_vivo": ["Bonificacion SIN Techo", "productos intangibles", "orientación a resultados", "hora conexión"],
+      "habilidades": [
+        {"codigo": "Vender seguros por teléfono", "cita": "venta y ofrecimiento de pólizas de seguros y planes complementarios en salud, vehículo y hogar", "propiedades": "Venta de algo que no se ve ni se toca; tres ramos distintos.", "exigencia": "implicita_en_tareas", "dimension": "ofrecer a cerrar la venta", "subcategoria_sugerida": "Venta y trato con clientes"},
+        {"codigo": "Comunicación y empatía", "cita": "excelentes habilidades de comunicación, empatía y orientación a resultados", "propiedades": "Rasgos de trato puestos junto al resultado: la empatía al servicio de la venta.", "exigencia": "requisito", "dimension": "no se gradúa («excelentes»)", "subcategoria_sugerida": "Habla y trato"},
+        {"codigo": "Haber trabajado en call center con intangibles", "cita": "líneas de ventas, retención o cobranza de productos intangibles", "propiedades": "Ventas, retención y cobranza se tratan como equivalentes: lo que cuenta es el oficio telefónico.", "exigencia": "requisito", "dimension": "ventas a cobranza; experiencia continua", "subcategoria_sugerida": "Experiencia previa en el oficio"},
+        {"codigo": "Rendir según indicadores", "cita": "Hasta $350.000 por cumplimiento de indicadores", "propiedades": "El desempeño se mide y se paga; parte del ingreso depende de ello.", "exigencia": "implicita_en_tareas", "dimension": "salario fijo a variable sin techo", "subcategoria_sugerida": "Trabajo medido por metas"},
+        {"codigo": "Aprender el producto en capacitación", "cita": "Firmas contrato una vez culmines capacitación", "propiedades": "Doce días presenciales previos al contrato: el saber del producto lo da la empresa, y la capacitación funciona como filtro.", "exigencia": "se_forma_en_el_cargo", "dimension": "antes del contrato a dentro del contrato", "subcategoria_sugerida": "Formación dada por la empresa"}
+      ],
+      "memo_analitico": "El título vende la comisión antes que el cargo, pero también anuncia el requisito de experiencia: aviso hecho para filtrar rápido. La capacitación ocurre antes de firmar, de modo que el aspirante aprende sin contrato. Se exige experiencia «certificada, en empresas legalmente constituidas», igual que en el conductor de valores: desconfianza hacia la experiencia informal. No se nombra ningún sistema ni programa pese a ser trabajo de línea.",
+      "preguntas_generativas": ["¿Qué vuelve equivalentes vender, retener y cobrar a ojos del empleador?", "¿Quién asume el costo de los 12 días de capacitación sin contrato?", "¿Qué cambia cuando la empatía se pide junto a la «orientación a resultados»?"]
+    },
+    {
+      "codigo_vacante": "1135781",
+      "microanalisis": {
+        "tareas": ["atención de pacientes crónicos en consulta externa", "ejecución de programas crónicos aplicando la Resolución 3280", "promoción, mantenimiento y seguimiento clínico"],
+        "medios": ["Resolución 3280", "programas crónicos"],
+        "requisitos": ["profesional en Medicina", "experiencia mínima de 1 año", "inscripción vigente en RETHUS", "esquema de vacunación completo"],
+        "oferta": ["jornada de 7:00 a.m. a 1:00 p.m.", "contrato por obra o labor", "remuneración total de $4.101.575, con básico prestacional y auxilio no prestacional"],
+        "interpelacion": "Habla en tercera persona impersonal y con «palabras clave» para buscadores; imagina a un médico general intercambiable que cumple un programa normado."
+      },
+      "codigos_in_vivo": ["Palabras clave", "continuidadasistencial", "aplicando la Resolucion 3280", "posicion asistencial"],
+      "habilidades": [
+        {"codigo": "Atender pacientes crónicos en consulta externa", "cita": "atencion de pacientes cronicos en consulta externa", "propiedades": "Consulta programada y de seguimiento, no de urgencia.", "exigencia": "implicita_en_tareas", "dimension": "consulta general a programa de crónicos", "subcategoria_sugerida": "Atención clínica de pacientes"},
+        {"codigo": "Aplicar la Resolución 3280", "cita": "aplicando la Resolucion 3280", "propiedades": "La práctica clínica se ciñe a una norma nombrada por su número; saberla es saber el trabajo.", "exigencia": "implicita_en_tareas", "dimension": "criterio clínico propio a protocolo normado", "subcategoria_sugerida": "Trabajo según norma o protocolo"},
+        {"codigo": "Hacer promoción y seguimiento de la salud", "cita": "enfocada en promocion, mantenimiento yseguimiento clinico", "propiedades": "Énfasis en prevenir y sostener más que en curar.", "exigencia": "implicita_en_tareas", "dimension": "curativo a preventivo", "subcategoria_sugerida": "Atención clínica de pacientes"},
+        {"codigo": "Estar habilitado para ejercer", "cita": "inscripcion vigente en RETHUS y esquema de vacunacion completo", "propiedades": "Registro profesional y condición sanitaria como puerta de entrada.", "exigencia": "requisito", "dimension": "vigente o no vigente", "subcategoria_sugerida": "Acreditación y papeles en regla"}
+      ],
+      "memo_analitico": "Aviso redactado para ser encontrado por un buscador: abre con una lista de palabras clave y repite la misma idea cuatro veces. «Supernumerario» solo aparece en el título y no se explica; sugiere cubrir ausencias, pero no se codifica. Un médico con contrato por obra o labor y casi 40 % del pago como auxilio no prestacional: tensión entre la exigencia profesional y la forma de pago. El dato de nivel de estudios dice especialización y el texto pide médico general.",
+      "preguntas_generativas": ["¿Qué queda del criterio clínico cuando el trabajo se define por una resolución?", "¿Qué supone ser «supernumerario» para lo que hay que saber hacer?", "¿Con qué consecuencias se paga parte del salario como auxilio no prestacional?"]
+    },
+    {
+      "codigo_vacante": "67101774",
+      "microanalisis": {
+        "tareas": ["laborar como guarda de seguridad en conjunto residencial (no se describen funciones)"],
+        "medios": ["hoja de vida", "cédula", "certificados laborales", "curso de vigilancia", "historial pensional"],
+        "requisitos": ["mínimo 1 año de experiencia reciente y certificada como guarda", "curso de vigilancia vigente", "situación militar definida", "preferiblemente residir en Madrid o aledaños", "deseable experiencia o conocimientos en seguridad para propiedad horizontal"],
+        "oferta": ["programación 2*2"],
+        "interpelacion": "Habla a un guarda que ya lo es y que trae su carpeta de papeles; lo imagina hombre (situación militar), vecino del municipio y listo para presentarse hoy."
+      },
+      "codigos_in_vivo": ["programación 2*2", "Curso de vigilancia vigente", "Situación militar definida", "seguridad para propiedad horizontal"],
+      "habilidades": [
+        {"codigo": "Vigilar un conjunto residencial", "cita": "Guardas de Seguridad para laborar en conjunto residencial", "propiedades": "El oficio se nombra por el cargo y el lugar; no se dice qué se hace.", "exigencia": "implicita_en_tareas", "dimension": "no observable (sin funciones)", "subcategoria_sugerida": "Vigilancia y cuidado de lugares"},
+        {"codigo": "Curso de vigilancia al día", "cita": "Curso de vigilancia vigente", "propiedades": "Certificado con vencimiento; aparece dos veces, como requisito y como documento.", "exigencia": "requisito", "dimension": "vigente o vencido", "subcategoria_sugerida": "Acreditación y papeles en regla"},
+        {"codigo": "Conocer la seguridad de propiedad horizontal", "cita": "Experiencia o conocimientos en seguridad para propiedad horizontal (deseable)", "propiedades": "Distingue vigilar conjuntos de vigilar otros lugares; se acepta experiencia o conocimiento.", "exigencia": "deseable", "dimension": "vigilancia general a residencial", "subcategoria_sugerida": "Conocimiento del sector"},
+        {"codigo": "Trayectoria comprobable como guarda", "cita": "Mínimo 1 ano de experiencia reciente y certificada como Guarda de Seguridad", "propiedades": "Reciente y con certificados; el historial pensional sirve de prueba cruzada.", "exigencia": "requisito", "dimension": "experiencia informal a certificada y reciente", "subcategoria_sugerida": "Acreditación y papeles en regla"}
+      ],
+      "memo_analitico": "El aviso no describe una sola tarea: todo son requisitos y documentos. La habilidad queda reducida a credenciales (curso, certificados, historial pensional), como si el oficio fuera idéntico en todas partes. No hay salario en el texto. «Situación militar definida» presupone un aspirante varón. «Programación 2*2» es jerga que solo entiende quien ya es del gremio.",
+      "preguntas_generativas": ["¿Qué sabe hacer un guarda de propiedad horizontal que otro no?", "¿Por qué se pide el historial pensional y qué se comprueba con él?", "¿Qué dice del oficio un aviso que no necesita describir sus tareas?"]
+    },
+    {
+      "codigo_vacante": "67207831",
+      "microanalisis": {
+        "tareas": ["manejo de herramientas manuales y eléctricas", "limpieza de vallados", "instalación de lonas y plásticos", "tensado de guayas", "labores de mantenimiento general", "apoyo en reparación de tuberías", "apoyo a cultivo"],
+        "medios": ["herramientas manuales y eléctricas", "lonas y plásticos", "guayas", "tuberías", "vallados"],
+        "requisitos": ["no se requiere bachiller", "mínimo 6 meses de experiencia en mantenimiento, labores operativas de cultivo o similares"],
+        "oferta": ["salario $1.750.905", "$249.095 de auxilio de transporte", "prestaciones de ley", "contrato obra o labor", "pagos quincenales"],
+        "interpelacion": "Tutea con entusiasmo («Es para ti») a un trabajador rural sin título; imagina a alguien de manos hábiles que hace de todo en un cultivo bajo invernadero."
+      },
+      "codigos_in_vivo": ["TODERO DE CULTIVOS", "No se requiere bachiller", "Tensado de guayas", "Apoyo a cultivo"],
+      "habilidades": [
+        {"codigo": "Manejar herramientas manuales y eléctricas", "cita": "Manejo de herramientas manuales y eléctricas", "propiedades": "Va listado como función, no como requisito; es la base de todo lo demás.", "exigencia": "implicita_en_tareas", "dimension": "manual a eléctrica", "subcategoria_sugerida": "Uso de herramientas"},
+        {"codigo": "Instalar lonas y plásticos de invernadero", "cita": "Limpieza de vallados e instalación de lonas y plásticos", "propiedades": "Mantenimiento de la cubierta y de los canales del cultivo; trabajo a la intemperie.", "exigencia": "implicita_en_tareas", "dimension": "limpiar a instalar", "subcategoria_sugerida": "Mantenimiento de instalaciones"},
+        {"codigo": "Tensar guayas", "cita": "Tensado de guayas y labores de mantenimiento general", "propiedades": "Tarea muy específica de la estructura del invernadero, nombrada con la palabra del oficio.", "exigencia": "implicita_en_tareas", "dimension": "tarea específica a mantenimiento general", "subcategoria_sugerida": "Mantenimiento de instalaciones"},
+        {"codigo": "Ayudar a reparar tuberías", "cita": "Apoyo en reparación de tuberías", "propiedades": "Se formula como apoyo: alguien más dirige la reparación.", "exigencia": "implicita_en_tareas", "dimension": "apoyar a reparar por cuenta propia", "subcategoria_sugerida": "Mantenimiento de instalaciones"},
+        {"codigo": "Apoyar las labores de cultivo", "cita": "Apoyo a cultivo", "propiedades": "Dos palabras sin detalle; el todero también es mano de obra agrícola cuando hace falta.", "exigencia": "implicita_en_tareas", "dimension": "mantenimiento a labor agrícola", "subcategoria_sugerida": "Polivalencia operativa"},
+        {"codigo": "Experiencia en mantenimiento o cultivo", "cita": "Mínimo 6 meses de experiencia en mantenimiento, labores operativas de cultivo o similares", "propiedades": "Abanico amplio («o similares»): vale casi cualquier experiencia manual cercana.", "exigencia": "requisito", "dimension": "mantenimiento, cultivo o similares", "subcategoria_sugerida": "Experiencia previa en el oficio"}
+      ],
+      "memo_analitico": "Caso inverso al de las estibas: aquí se dispensa expresamente el bachillerato y en cambio se detallan las tareas con vocabulario preciso (guayas, vallados, lonas). «Todero» es el nombre local de la polivalencia. Se paga igual que a quien no se le describe ninguna tarea. El saber es material y concreto, pero se enuncia como funciones, no como requisitos.",
+      "preguntas_generativas": ["¿Por qué este aviso renuncia al bachillerato y el de estibas no?", "¿Dónde se aprende a tensar guayas y quién lo certifica?", "¿Qué frontera hay entre «apoyo» y hacer la reparación uno mismo?"]
+    },
+    {
+      "codigo_vacante": "66892877",
+      "microanalisis": {
+        "tareas": ["realizar valoración, diagnóstico y tratamiento especializado de pacientes con patologías y lesiones del sistema musculoesquelético", "solicitar e interpretar ayudas diagnósticas", "establecer planes terapéuticos", "realizar procedimientos propios de la especialidad", "efectuar seguimiento a la evolución clínica"],
+        "medios": ["ayudas diagnósticas", "planes terapéuticos"],
+        "requisitos": ["profesional en Medicina", "especialización en Ortopedia y Traumatología", "experiencia mínima de 1 año en funciones de la especialidad"],
+        "oferta": ["salario $10.217.500 más prestaciones de ley", "lunes a viernes de 1:00 p.m. a 7:00 p.m. y un sábado cada 15 días", "contrato indefinido", "sede Calle 100"],
+        "interpelacion": "Habla con respeto profesional y cierto calor («vocación de servicio») a un especialista escaso; lo imagina autónomo en su criterio y se le ofrece medio tiempo bien pagado."
+      },
+      "codigos_in_vivo": ["atención integral de los pacientes", "vocación de servicio", "funciones propias de la especialidad", "Solicitar e interpretar ayudas diagnósticas"],
+      "habilidades": [
+        {"codigo": "Diagnosticar y tratar lesiones musculoesqueléticas", "cita": "valoración, diagnóstico y tratamiento especializado de pacientes con patologías y lesiones del sistema musculoesquelético", "propiedades": "Secuencia clínica completa; se enumeran fracturas, luxaciones y lesiones articulares y musculares.", "exigencia": "implicita_en_tareas", "dimension": "valorar a tratar", "subcategoria_sugerida": "Atención clínica de pacientes"},
+        {"codigo": "Interpretar ayudas diagnósticas", "cita": "Solicitar e interpretar ayudas diagnósticas, establecer planes terapéuticos", "propiedades": "Decidir qué examen pedir y leerlo; juicio propio del especialista.", "exigencia": "implicita_en_tareas", "dimension": "pedir a interpretar y decidir", "subcategoria_sugerida": "Juicio clínico"},
+        {"codigo": "Hacer procedimientos de la especialidad", "cita": "realizar procedimientos propios de la especialidad", "propiedades": "Se remite a lo que la especialidad ya define; no se enumeran.", "exigencia": "implicita_en_tareas", "dimension": "consulta a procedimiento", "subcategoria_sugerida": "Atención clínica de pacientes"},
+        {"codigo": "Seguir la evolución del paciente", "cita": "efectuar seguimiento a la evolución clínica de los paciente", "propiedades": "Continuidad en el tiempo, más allá del acto puntual.", "exigencia": "implicita_en_tareas", "dimension": "atención puntual a seguimiento", "subcategoria_sugerida": "Atención clínica de pacientes"},
+        {"codigo": "Vocación de servicio", "cita": "comprometido con la atención integral de los pacientes, con vocación de servicio", "propiedades": "Rasgo moral pedido antes que los títulos.", "exigencia": "requisito", "dimension": "no se gradúa", "subcategoria_sugerida": "Disposición y actitud"},
+        {"codigo": "Título de especialista", "cita": "Especialización en Ortopedia y Traumatología", "propiedades": "La especialización condensa el saber; el aviso no necesita detallar más.", "exigencia": "requisito", "dimension": "tiene o no tiene el título", "subcategoria_sugerida": "Título y formación exigida"}
+      ],
+      "memo_analitico": "Es el único aviso del lote donde la oferta supera con claridad lo que se pide en experiencia (un año, diez millones, medio tiempo). Las tareas se describen remitiendo a «lo propio de la especialidad»: el título hace el trabajo de nombrar la habilidad. No se mencionan historia clínica electrónica ni sistemas. El aviso lo firma una empresa de talento humano y el trabajo es en otra sede.",
+      "preguntas_generativas": ["¿Cuándo basta el título para nombrar la habilidad y cuándo el aviso tiene que detallarla?", "¿Qué añade «vocación de servicio» a un especialista ya titulado?", "¿Cómo cambia la relación entre exigencia y oferta cuando el perfil es escaso?"]
+    },
+    {
+      "codigo_vacante": "66673504",
+      "microanalisis": {
+        "tareas": ["atención al cliente, ventas, asesoramiento y acompañamiento de los clientes", "apoyar los procesos comerciales y el plan de mercadeo dispuestos por la compañía"],
+        "medios": ["plan de mercadeo"],
+        "requisitos": ["bachiller", "experiencia de 6 meses en atención al cliente y ventas", "habilidades de negociación y comunicación", "estudiantes de mercadeo o afines"],
+        "oferta": ["salario $1.750.905", "auxilio de transporte", "todo lo de ley"],
+        "interpelacion": "Habla de afán («Urgente», «postúlate!!») a un bachiller que estudia mercadeo; lo imagina joven, barato y con aspiración de carrera."
+      },
+      "codigos_in_vivo": ["asesoramiento y acompanamiento de los clientes", "Habilidades de negociación y comunicación", "Estudiantes de mercadeo o afines"],
+      "habilidades": [
+        {"codigo": "Atender, asesorar y acompañar al cliente", "cita": "atención al cliente, ventas, asesoramiento y acompanamiento de los clientes", "propiedades": "Cuatro nombres para el trato con el cliente; no se dice qué se vende ni dónde.", "exigencia": "requisito", "dimension": "atender a vender", "subcategoria_sugerida": "Venta y trato con clientes"},
+        {"codigo": "Negociar y comunicarse", "cita": "Habilidades de negociación y comunicación", "propiedades": "El aviso las llama «habilidades», con mayúscula, y las ata al apoyo comercial.", "exigencia": "requisito", "dimension": "no se gradúa", "subcategoria_sugerida": "Habla y trato"},
+        {"codigo": "Apoyar el plan de mercadeo", "cita": "Apoyar los procesos comerciales y el plan de mercadeo dispuestos por la companía", "propiedades": "Ejecutar lo que otros diseñan: el plan viene «dispuesto».", "exigencia": "implicita_en_tareas", "dimension": "ejecutar lo dispuesto a proponer", "subcategoria_sugerida": "Apoyo a procesos comerciales"},
+        {"codigo": "Estar estudiando mercadeo", "cita": "Estudiantes de mercadeo o afines", "propiedades": "Formación en curso, no terminada; aparece suelta, sin verbo, entre requisito y preferencia.", "exigencia": "deseable", "dimension": "bachiller a estudiante universitario", "subcategoria_sugerida": "Título y formación exigida"}
+      ],
+      "memo_analitico": "Aviso mínimo y vago: no se sabe qué producto, qué canal ni qué horario. El título ofrece tres identidades (vendedor, asesor, estudiante de mercadeo) para el mismo puesto al salario mínimo. Pide estudiante de mercadeo para «apoyar» un plan ya dispuesto: la formación superior como señal, no como uso. La palabra «negociación» aparece también en cargos mucho mejor pagados del lote.",
+      "preguntas_generativas": ["¿Qué negocia alguien que gana el mínimo y ejecuta un plan ajeno?", "¿Para qué quiere el empleador un estudiante de mercadeo y no solo un vendedor?", "¿Significa lo mismo «negociación» aquí que en el aviso del abogado o del asesor B2B?"]
+    },
+    {
+      "codigo_vacante": "67123073",
+      "microanalisis": {
+        "tareas": ["coordinar integralmente el ciclo contable, desde la causación y registro hasta los estados financieros", "realizar conciliaciones bancarias, análisis de cuentas, ajustes contables, provisiones y depuración de saldos", "preparar, liquidar y presentar declaraciones tributarias nacionales y distritales, retenciones e información exógena", "gestionar y controlar procesos de facturación (frase cortada)"],
+        "medios": ["estados financieros", "declaraciones tributarias", "información exógena", "cuentas bancarias"],
+        "requisitos": ["contador(a)", "experiencia en coordinación integral de procesos contables, financieros y tributarios", "experiencia en MIPYMES de entre 10 y 40 colaboradores"],
+        "oferta": ["no alcanza a leerse (salario a convenir)"],
+        "interpelacion": "Habla a un contador que trabaja solo o casi solo; imagina a alguien que no delega porque no tiene a quién, y que responde personalmente por todo el ciclo."
+      },
+      "codigos_in_vivo": ["de principio a fin", "asumir directamente la responsabilidad del área contable", "analítica, organizada, autónoma", "empresas MIPYMES"],
+      "habilidades": [
+        {"codigo": "Ejecutar el ciclo contable completo", "cita": "ejecutar el ciclo contable de principio a fin", "propiedades": "El coordinador también ejecuta: desde causar hasta presentar estados financieros.", "exigencia": "requisito", "dimension": "una parte del ciclo a todo el ciclo", "subcategoria_sugerida": "Operación contable"},
+        {"codigo": "Conciliar y depurar cuentas", "cita": "Realizar conciliaciones bancarias, análisis de cuentas, ajustes contables, provisiones y depuración de saldos", "propiedades": "Trabajo minucioso de cuadre y limpieza de saldos.", "exigencia": "implicita_en_tareas", "dimension": "registrar a analizar y corregir", "subcategoria_sugerida": "Operación contable"},
+        {"codigo": "Preparar y presentar declaraciones tributarias", "cita": "Preparar, liquidar y presentar declaraciones tributarias nacionales y distritales, retenciones e información exógena", "propiedades": "Cumplimiento ante dos niveles de autoridad; tres verbos que cubren del cálculo a la presentación.", "exigencia": "implicita_en_tareas", "dimension": "nacional a distrital; liquidar a presentar", "subcategoria_sugerida": "Norma contable y tributaria"},
+        {"codigo": "Elaborar estados financieros", "cita": "hasta la elaboración y presentación de estados financieros", "propiedades": "Producto final del ciclo.", "exigencia": "implicita_en_tareas", "dimension": "elaborar a presentar", "subcategoria_sugerida": "Producción de información para decidir"},
+        {"codigo": "Trabajar con autonomía y responder por el área", "cita": "capacidad para asumir directamente la responsabilidad del área contable", "propiedades": "Autonomía entendida como hacerse cargo sin respaldo; acompaña a «analítica, organizada».", "exigencia": "requisito", "dimension": "con supervisión a solo y responsable", "subcategoria_sugerida": "Autonomía y responsabilidad propia"},
+        {"codigo": "Saber moverse en empresa pequeña", "cita": "en empresas MIPYMES con estructuras organizacionales de entre 10 y 40 colaboradores", "propiedades": "El tamaño de la empresa anterior define el tipo de experiencia buscada.", "exigencia": "requisito", "dimension": "empresa pequeña a grande", "subcategoria_sugerida": "Conocimiento del sector"}
+      ],
+      "memo_analitico": "«Coordinador» aquí no coordina gente: coordina procesos que él mismo ejecuta. El aviso precisa el tamaño de empresa de donde debe venir el candidato, detalle inusual que apunta a un saber de contexto (hacer de todo con pocos recursos). A diferencia del contador de la constructora, no se nombra programa contable ni Excel en lo que alcanza a leerse. Sin oferta visible.",
+      "preguntas_generativas": ["¿Qué sabe un contador de empresa pequeña que no sabe uno de empresa grande?", "¿Qué significa «coordinar» cuando no hay equipo?", "¿Por qué un aviso nombra el programa contable y el otro no?"]
+    },
+    {
+      "codigo_vacante": "67179840",
+      "microanalisis": {
+        "tareas": ["ejecutar tareas de mantenimiento o soporte de instalaciones nuevas", "ejecutar los planes de mantenimiento de equipos electrónicos y tarjetas electrónicas", "ejecutar el mantenimiento preventivo y correctivo de equipos de soporte"],
+        "medios": ["tarjetas electrónicas", "equipos electrónicos", "equipos de soporte", "planes de mantenimiento"],
+        "requisitos": ["técnico o tecnólogo electrónico", "tarjeta COPNIA", "experiencia de 2 años en mantenimiento de tarjetas electrónicas", "preferiblemente en empresas de casinos"],
+        "oferta": ["básico $3.022.000", "auxilio de transporte $249.000", "beneficio fijo de $900.000", "lunes a sábado turnos rotativos", "lugar de trabajo Funza"],
+        "interpelacion": "Habla con redacción atropellada a un técnico con matrícula; imagina a alguien que repara a nivel de tarjeta y ojalá conozca las máquinas de casino."
+      },
+      "codigos_in_vivo": ["mantenimiento en tarjetas electronicas", "tarjeta copnia", "Prefiblemente en empresas de casinos", "mantenimiento preventivo y correctivo"],
+      "habilidades": [
+        {"codigo": "Reparar tarjetas electrónicas", "cita": "experiencia de 2 anos en mantenimiento en tarjetas electronicas", "propiedades": "Trabajo a nivel de componente; es el núcleo del perfil y está en el título.", "exigencia": "requisito", "dimension": "cambiar equipo a reparar la tarjeta", "subcategoria_sugerida": "Mantenimiento de equipos"},
+        {"codigo": "Hacer mantenimiento preventivo y correctivo", "cita": "Ejecutar el mantenimiento preventivo y correctivo de equipos de soporte", "propiedades": "Par preventivo y correctivo, siguiendo planes dados; el fin es que el servicio no pare.", "exigencia": "implicita_en_tareas", "dimension": "preventivo a correctivo", "subcategoria_sugerida": "Mantenimiento de equipos"},
+        {"codigo": "Dar soporte a instalaciones nuevas", "cita": "Ejecutar tareas de mantenimiento o soporte de instalaciones nuevas", "propiedades": "Además de mantener, acompañar la puesta en marcha.", "exigencia": "implicita_en_tareas", "dimension": "equipo en uso a instalación nueva", "subcategoria_sugerida": "Mantenimiento de equipos"},
+        {"codigo": "Matrícula profesional de técnico", "cita": "tecnico o tecnologos electronicos con tarjeta copnia", "propiedades": "Título más habilitación legal.", "exigencia": "requisito", "dimension": "técnico a tecnólogo", "subcategoria_sugerida": "Acreditación y papeles en regla"},
+        {"codigo": "Conocer equipos de casino", "cita": "Prefiblemente en empresas de casinos", "propiedades": "Saber de un tipo de máquina particular; preferencia, no condición.", "exigencia": "deseable", "dimension": "electrónica general a máquinas de casino", "subcategoria_sugerida": "Conocimiento del sector"}
+      ],
+      "memo_analitico": "Redacción con frases rotas («sistemas de optimización de planes de Ejecutando...»), pero el saber pedido es nítido y poco común: reparar tarjetas. Es el técnico mejor pagado del lote para su nivel, y además con un «beneficio fijo» alto fuera del básico. No se nombra ningún instrumento de medición ni de soldadura. Hay una frase confusa sobre «redes y equipos eléctricos» que no codifico por ilegible.",
+      "preguntas_generativas": ["¿Qué tienen de particular las tarjetas de casino para justificar la preferencia?", "¿Por qué este saber técnico se paga más que la coordinación logística del mismo lote?", "¿Qué parte del salario depende del «beneficio fijo» y con qué consecuencias?"]
+    },
+    {
+      "codigo_vacante": "67084250",
+      "microanalisis": {
+        "tareas": ["manejo de flujo de caja y programación de pagos", "pago y gestión de proveedores", "manejo de portales bancarios y portales de servicios públicos", "conciliaciones bancarias", "control de giros y movimientos financieros", "gestión, seguimiento y recaudo de cartera"],
+        "medios": ["portales bancarios", "portales de servicios públicos", "flujo de caja"],
+        "requisitos": ["experiencia comprobable en coordinación administrativa y manejo integral de procesos empresariales"],
+        "oferta": ["contrato de prestación de servicios por un mes, para cubrir vacaciones", "posibilidad posterior de contrato a término indefinido con prestaciones"],
+        "interpelacion": "Habla con mayúsculas y entusiasmo («buscamos talento») a alguien «integral» capaz de reemplazar de inmediato a quien sale de vacaciones; lo imagina ya hecho, sin tiempo de aprendizaje."
+      },
+      "codigos_in_vivo": ["persona integral, dinámica, organizada y con visión estratégica", "manejo integral de procesos empresariales", "Manejo de portales bancarios", "para cubrir periodo de vacaciones"],
+      "habilidades": [
+        {"codigo": "Manejar flujo de caja y programar pagos", "cita": "Manejo de flujo de caja y programación de pagos", "propiedades": "Decidir qué se paga y cuándo con el dinero disponible.", "exigencia": "implicita_en_tareas", "dimension": "registrar pagos a programarlos", "subcategoria_sugerida": "Tesorería y manejo de dinero"},
+        {"codigo": "Operar portales bancarios y de servicios", "cita": "Manejo de portales bancarios y portales de servicios públicos", "propiedades": "Uso de plataformas en línea de terceros para mover dinero; implica confianza sobre las cuentas.", "exigencia": "implicita_en_tareas", "dimension": "consultar a girar", "subcategoria_sugerida": "Tesorería y manejo de dinero"},
+        {"codigo": "Conciliar cuentas bancarias", "cita": "Conciliaciones bancarias", "propiedades": "Cuadre entre banco y registros; aparece también en los avisos contables.", "exigencia": "implicita_en_tareas", "dimension": "rutinario", "subcategoria_sugerida": "Operación contable"},
+        {"codigo": "Cobrar y recaudar cartera", "cita": "Gestión, seguimiento y recaudo de cartera", "propiedades": "Perseguir lo que deben los clientes hasta que paguen.", "exigencia": "implicita_en_tareas", "dimension": "seguimiento a recaudo efectivo", "subcategoria_sugerida": "Tesorería y manejo de dinero"},
+        {"codigo": "Pagar y gestionar proveedores", "cita": "Pago y gestión de proveedores", "propiedades": "Relación continua con quienes surten a la empresa.", "exigencia": "implicita_en_tareas", "dimension": "pagar a gestionar la relación", "subcategoria_sugerida": "Coordinación entre partes"},
+        {"codigo": "Ser «integral»: abarcar todos los procesos", "cita": "Experiencia comprobable en coordinación administrativa y manejo integral de procesos empresariales", "propiedades": "Amplitud antes que profundidad; el adjetivo «integral» se repite para la persona y para el manejo.", "exigencia": "requisito", "dimension": "un proceso a todos", "subcategoria_sugerida": "Polivalencia administrativa"},
+        {"codigo": "Visión estratégica", "cita": "persona integral, dinámica, organizada y con visión estratégica", "propiedades": "Rasgo de alto vuelo pedido para un reemplazo de un mes; no se refleja en las tareas listadas.", "exigencia": "requisito", "dimension": "no se gradúa", "subcategoria_sugerida": "Disposición y actitud"}
+      ],
+      "memo_analitico": "La tensión más fuerte del lote: se pide una persona «con visión estratégica», cuatro años de experiencia y dominio de tesorería, cartera y contabilidad, para un contrato de prestación de servicios de un mes cubriendo vacaciones. La promesa de indefinido es condicional. El texto se corta en la segunda de varias áreas numeradas; el cargo abarca más de lo codificado. Los «portales» son el único medio digital nombrado.",
+      "preguntas_generativas": ["¿Quién acepta un mes por prestación de servicios con este nivel de exigencia?", "¿Qué de «estratégico» hay en programar pagos y conciliar?", "¿Qué pasa con el reemplazo cuando vuelve el titular?"]
+    },
+    {
+      "codigo_vacante": "1626344862-33",
+      "microanalisis": {
+        "tareas": ["liderar procesos de facturación y recaudo en IPS", "conciliación, análisis y gestión de glosas con EPS", "manejo de procesos relacionados con RIPS, PGP y JSON", "atención y gestión de auditorías de facturación", "resolución de incidentes en los sistemas internos de facturación"],
+        "medios": ["RIPS", "PGP", "JSON", "facturación electrónica", "sistemas internos de facturación", "glosas"],
+        "requisitos": ["profesional en Administración de Empresas, Contaduría Pública, Administración en Salud o afines", "especialización obligatoria en Gerencia de Servicios de Salud o áreas administrativas o financieras", "mínimo 5 años en jefatura de facturación y recaudo en IPS", "haber liderado facturación superior a $150.000 millones mensuales y equipos de más de 20 personas"],
+        "oferta": ["salario entre $8.000.000 y $10.000.000", "contrato a término indefinido"],
+        "interpelacion": "Habla a un jefe ya probado en una IPS grande; lo imagina con cifras que mostrar y con el vocabulario del sistema de salud incorporado."
+      },
+      "codigos_in_vivo": ["gestion de glosas con EPS", "RIPS, PGP y JSON", "superiores a $150.000 millones mensuales", "especializacion obligatoria"],
+      "habilidades": [
+        {"codigo": "Liderar facturación de gran volumen", "cita": "Liderazgo de procesos de facturacion superiores a $150.000 millones mensuales y equipos de mas de 20 colaboradores", "propiedades": "El liderazgo se mide con dos cifras: dinero facturado y tamaño del equipo.", "exigencia": "requisito", "dimension": "escala pequeña a más de 150.000 millones y 20 personas", "subcategoria_sugerida": "Mando y coordinación de equipos"},
+        {"codigo": "Gestionar glosas con las EPS", "cita": "Conciliacion, analisis y gestion de glosas con EPS", "propiedades": "Disputar y conciliar las objeciones del pagador; saber exclusivo del sector salud.", "exigencia": "requisito", "dimension": "analizar a conciliar con la contraparte", "subcategoria_sugerida": "Facturación en salud"},
+        {"codigo": "Manejar RIPS, PGP y archivos JSON", "cita": "Manejo de procesos relacionados con RIPS, PGP y JSON", "propiedades": "Mezcla en una misma lista un registro obligatorio, una modalidad de pago y un formato de archivo.", "exigencia": "requisito", "dimension": "conocer la norma a manejar el formato", "subcategoria_sugerida": "Facturación en salud"},
+        {"codigo": "Atender auditorías de facturación", "cita": "Atencion y gestion de auditorias de facturacion", "propiedades": "Responder ante quien revisa las cuentas.", "exigencia": "requisito", "dimension": "ser auditado a gestionar la auditoría", "subcategoria_sugerida": "Rendición de cuentas y auditoría"},
+        {"codigo": "Conocer facturación electrónica y su norma", "cita": "Experiencia en facturacion electronica y conocimiento de la normativa contable y financiera aplicable", "propiedades": "Herramienta y marco legal pedidos juntos.", "exigencia": "requisito", "dimension": "usar a conocer la norma", "subcategoria_sugerida": "Norma contable y tributaria"},
+        {"codigo": "Resolver incidentes de los sistemas de facturación", "cita": "Resolucion de incidentes en los sistemas internos de facturacion", "propiedades": "Se espera que el jefe destrabe el sistema, no solo que lo use.", "exigencia": "requisito", "dimension": "usar el sistema a resolver sus fallas", "subcategoria_sugerida": "Uso de sistemas de la empresa"},
+        {"codigo": "Especialización en gerencia de salud", "cita": "con especializacion obligatoria en Gerencia de Servicios de Salud", "propiedades": "El aviso subraya «obligatoria».", "exigencia": "requisito", "dimension": "tiene o no tiene", "subcategoria_sugerida": "Título y formación exigida"}
+      ],
+      "memo_analitico": "Desajuste entre metadatos y texto: el campo cargo dice «Auxiliar cobranza y facturación» y el aviso busca un jefe de 8 a 10 millones; los meses de experiencia registrados (576) son un error evidente. Es el aviso que más cuantifica la habilidad: el liderazgo tiene umbral en pesos y en personas. «JSON» aparece junto a RIPS como si fuera un trámite más, señal de que un formato técnico ya es vocabulario del oficio administrativo en salud. Todo se pide como experiencia, nada se forma dentro.",
+      "preguntas_generativas": ["¿Qué significa «manejar JSON» para un jefe de facturación: leerlo, validarlo, corregirlo?", "¿Cuántas personas en la región cumplen el umbral de 150.000 millones?", "¿Qué cambia cuando la habilidad se expresa en cifras y no en adjetivos?"]
+    },
+    {
+      "codigo_vacante": "1886790592",
+      "microanalisis": {
+        "tareas": ["velar por la organización y el desarrollo de las actividades académicas, de investigación y proyección social (frase cortada)", "coordinar procesos de investigación, proyección social, educación continua, aseguramiento de la calidad e internacionalización en pregrados y posgrados"],
+        "medios": [],
+        "requisitos": ["título profesional universitario en mercadeo, marketing o afines", "posgrado, preferiblemente doctorado en mercadeo, administración, ciencias empresariales o afines", "mínimo 5 años como decano, director académico, secretario académico o docente universitario"],
+        "oferta": ["entorno laboral diverso e incluyente (declaración institucional)"],
+        "interpelacion": "Habla con voz institucional y de convocatoria pública; imagina a un académico de carrera, y abre con una declaración de diversidad antes de decir qué busca."
+      },
+      "codigos_in_vivo": ["creamos convocatoria para proveer el cargo", "preferiblemente doctorado", "aseguramiento de la calidad", "Velar por"],
+      "habilidades": [
+        {"codigo": "Dirigir la vida académica de una facultad", "cita": "Velar por la organización y el desarrollo de las actividades académicas", "propiedades": "Verbo de tutela («velar»): responder por que las cosas ocurran, más que hacerlas.", "exigencia": "implicita_en_tareas", "dimension": "ejecutar a velar por que se ejecute", "subcategoria_sugerida": "Mando y coordinación de equipos"},
+        {"codigo": "Coordinar investigación, calidad e internacionalización", "cita": "coordinando procesos relacionados con la investigación, proyección social, educación continua, aseguramiento de la calidad, internacionalización", "propiedades": "Cinco frentes universitarios nombrados con el léxico propio de la gestión académica.", "exigencia": "requisito", "dimension": "un frente a todos; pregrado a posgrado", "subcategoria_sugerida": "Gestión académica"},
+        {"codigo": "Trayectoria en cargos universitarios", "cita": "experiencia mínima de cinco (5) años como decano, director académico, secretario académico o docente universitario", "propiedades": "Se equiparan cargos de dirección con la docencia: basta haber sido profesor con funciones de coordinación.", "exigencia": "requisito", "dimension": "docente a decano", "subcategoria_sugerida": "Experiencia previa en el oficio"},
+        {"codigo": "Formación doctoral", "cita": "Con título de posgrado preferiblemente doctorado en mercadeo, administración, ciencias empresariales o áreas relacionadas", "propiedades": "El posgrado es obligatorio; el doctorado, preferencia.", "exigencia": "deseable", "dimension": "posgrado a doctorado", "subcategoria_sugerida": "Título y formación exigida"},
+        {"codigo": "Saber disciplinar en mercadeo", "cita": "titulo profesional Universitario en mercadeo, marketing y/o afines", "propiedades": "El conocimiento del campo se acredita por título de pregrado.", "exigencia": "requisito", "dimension": "mercadeo o afines", "subcategoria_sugerida": "Título y formación exigida"}
+      ],
+      "memo_analitico": "La habilidad se expresa casi toda en títulos y cargos anteriores; las funciones empiezan cuando el texto se corta. El aviso contiene un lapsus revelador («desarrollando estereotipos» por, se supone, derribarlos) que no codifico. No hay salario ni condiciones. El contraste con los avisos operativos es de registro: aquí se «provee un cargo» por «convocatoria».",
+      "preguntas_generativas": ["¿Qué sabe hacer un decano que no esté contenido en sus títulos?", "¿Por qué se acepta «docente universitario» como equivalente a decano?", "¿Qué función cumple la declaración de diversidad al inicio del aviso?"]
+    },
+    {
+      "codigo_vacante": "66685193",
+      "microanalisis": {
+        "tareas": ["mercadeo e impulso de productos", "aportar a la visibilidad de los productos", "recorrer la ruta y la zona asignada"],
+        "medios": ["moto propia", "productos alimenticios de consumo masivo"],
+        "requisitos": ["ser bachiller", "mínimo 6 meses de experiencia reciente en promoción, mercadeo o impulso de productos alimenticios de consumo masivo", "tener moto propia", "licencia de conducción (frase cortada)"],
+        "oferta": ["salario básico de $1.750.905", "incentivo por cumplimiento de $92.095", "auxilio de movilidad", "auxilio legal de transporte", "auxilio de conectividad", "prestaciones de ley", "lunes a sábado, 8 horas diarias"],
+        "interpelacion": "Tutea y pregunta («¿te apasionan los retos comerciales?»); imagina a alguien con moto y celular propios que pone sus medios al servicio de la ruta."
+      },
+      "codigos_in_vivo": ["visibilidad de los productos", "Tener moto propia", "según la ruta y la zona asignada", "Auxilio de conectividad"],
+      "habilidades": [
+        {"codigo": "Impulsar productos de consumo masivo", "cita": "promoción, mercadeo o impulso de productos alimenticios de consumo masivo", "propiedades": "Promover el producto en el punto de venta; experiencia reciente y en alimentos.", "exigencia": "requisito", "dimension": "promoción, mercadeo o impulso", "subcategoria_sugerida": "Venta y trato con clientes"},
+        {"codigo": "Dar visibilidad al producto en el punto", "cita": "aportar a la visibilidad de los productos", "propiedades": "Que el producto se vea: acomodo y exhibición, dicho en lenguaje de marca.", "exigencia": "implicita_en_tareas", "dimension": "surtir a exhibir", "subcategoria_sugerida": "Exhibición de mercancía"},
+        {"codigo": "Desplazarse en moto propia por la ruta", "cita": "Tener moto propia", "propiedades": "El trabajador aporta el vehículo; conducirlo es condición del puesto y va en el título.", "exigencia": "requisito", "dimension": "un punto fijo a varios puntos en ruta", "subcategoria_sugerida": "Conducción de vehículos"},
+        {"codigo": "Cumplir una ruta asignada", "cita": "8 horas diarias, según la ruta y la zona asignada", "propiedades": "Trabajo sin jefe a la vista, organizado por un recorrido que otro define.", "exigencia": "implicita_en_tareas", "dimension": "con o sin supervisión directa", "subcategoria_sugerida": "Autonomía y responsabilidad propia"},
+        {"codigo": "Iniciativa y orientación al servicio", "cita": "con iniciativa, compromiso y orientación al servicio", "propiedades": "Rasgos pedidos a quien trabaja solo en la calle.", "exigencia": "requisito", "dimension": "no se gradúa", "subcategoria_sugerida": "Disposición y actitud"}
+      ],
+      "memo_analitico": "El trabajador pone moto y, por el «auxilio de conectividad», probablemente también teléfono y datos: los medios de trabajo son suyos. El incentivo por cumplimiento es mínimo ($92.095) frente al tono de «retos comerciales». La palabra inventada «mercaimpulsador» funde dos oficios (mercaderista e impulsador). No se dice qué se hace con el teléfono; no se codifica.",
+      "preguntas_generativas": ["¿Qué se reporta con la «conectividad» que la empresa subsidia?", "¿Quién carga con el desgaste de la moto?", "¿En qué se diferencia impulsar de vender, y por qué aquí no hay comisión?"]
+    },
+    {
+      "codigo_vacante": "1886801059",
+      "microanalisis": {
+        "tareas": ["liderar la gestión administrativa, financiera y contable", "asegurar el control de recursos, compras, proveedores, activos y flota", "gestionar mantenimientos preventivos y correctivos de vehículos y equipos", "coordinar con talleres y proveedores", "realizar visitas a talleres cuando sea necesario"],
+        "medios": ["flota vehicular", "vehículos y equipos", "talleres"],
+        "requisitos": ["profesional en Administración de Empresas, Contaduría Pública, Ingeniería Administrativa, Economía o afines", "mínimo 5 años en gestión administrativa y financiera", "indispensable experiencia en manejo de flota vehicular", "persona autónoma, resolutiva y con disposición para involucrarse en la operación"],
+        "oferta": ["salario $5.600.000 mensuales", "contrato indefinido", "lunes a viernes de 7:45 a.m. a 4:45 p.m. (frase cortada)"],
+        "interpelacion": "Habla a un profesional de oficina al que le advierte que tendrá que ensuciarse las manos; imagina a alguien que sabe de balances y también de talleres."
+      },
+      "codigos_in_vivo": ["manejo de flota vehicular", "autónoma, resolutiva", "involucrarse directamente en la operación", "visitas a talleres"],
+      "habilidades": [
+        {"codigo": "Liderar lo administrativo, financiero y contable", "cita": "Liderar la gestión administrativa, financiera y contable", "propiedades": "Tres frentes en una sola persona; el control se extiende a compras, proveedores y activos.", "exigencia": "implicita_en_tareas", "dimension": "un frente a tres", "subcategoria_sugerida": "Polivalencia administrativa"},
+        {"codigo": "Manejar una flota de vehículos", "cita": "Indispensable experiencia en manejo de flota vehicular", "propiedades": "El aviso lo marca como indispensable y lo repite tres veces; es lo que distingue este cargo de otros administrativos.", "exigencia": "requisito", "dimension": "administrar papeles a administrar vehículos", "subcategoria_sugerida": "Administración de flota y activos"},
+        {"codigo": "Gestionar mantenimientos de vehículos", "cita": "gestión de mantenimientos preventivos y correctivos de vehículos y equipos", "propiedades": "No reparar sino programar y hacer seguir las reparaciones.", "exigencia": "requisito", "dimension": "preventivo a correctivo; gestionar, no ejecutar", "subcategoria_sugerida": "Administración de flota y activos"},
+        {"codigo": "Tratar con talleres y proveedores", "cita": "coordinación con talleres y proveedores", "propiedades": "Interlocución con mecánicos y vendedores; exige ir en persona.", "exigencia": "requisito", "dimension": "desde la oficina a en el taller", "subcategoria_sugerida": "Coordinación entre partes"},
+        {"codigo": "Autonomía resolutiva y meterse en la operación", "cita": "persona autónoma, resolutiva y con disposición para involucrarse directamente en la operación", "propiedades": "Se pide de forma expresa no quedarse en el escritorio.", "exigencia": "requisito", "dimension": "escritorio a terreno", "subcategoria_sugerida": "Autonomía y responsabilidad propia"}
+      ],
+      "memo_analitico": "El cargo combina dos mundos que rara vez van juntos en un aviso: finanzas y taller. El empleador anticipa la resistencia del profesional a «involucrarse en la operación» y la convierte en requisito. Dato de contexto inconsistente: el puesto es en Medellín y figura en Bogotá. No se nombra ningún programa ni herramienta financiera.",
+      "preguntas_generativas": ["¿Por qué hay que advertirle al profesional que debe ir a los talleres?", "¿Qué pesa más en la selección: los cinco años financieros o la flota?", "¿Aparece la exigencia de «involucrarse en la operación» en otros cargos de coordinación?"]
+    },
+    {
+      "codigo_vacante": "67026320",
+      "microanalisis": {
+        "tareas": ["recibo de mercancía", "alistamiento", "clasificación", "cargue y descargue"],
+        "medios": ["mercancía", "centro de distribución"],
+        "requisitos": ["bachiller académico", "mínimo 1 año de experiencia en operaciones logísticas, cargue, descargue, alistamiento o clasificación"],
+        "oferta": ["salario $1.751.000 más auxilio de transporte legal", "contrato a término indefinido", "beneficio de ruta", "refrigerio tipo onces", "lugar de trabajo Funza"],
+        "interpelacion": "Tutea con fórmula breve («esta oportunidad es para ti») a un operario con experiencia; lo imagina comprometido y con ganas de «logro» en un trabajo de fuerza."
+      },
+      "codigos_in_vivo": ["Operadores Logísticos", "recibo, alistamiento, clasificación, cargue y descargue", "orientación al logro"],
+      "habilidades": [
+        {"codigo": "Recibir, alistar y clasificar mercancía", "cita": "procesos de recibo, alistamiento, clasificación, cargue y descargue de mercancía", "propiedades": "Secuencia de bodega nombrada en español llano; se pide como experiencia ya tenida.", "exigencia": "requisito", "dimension": "una tarea a toda la secuencia", "subcategoria_sugerida": "Movimiento físico de mercancía"},
+        {"codigo": "Cargar y descargar", "cita": "operaciones logísticas, cargue, descargue, alistamiento o clasificación de mercancía", "propiedades": "Esfuerzo físico; no se dice si con equipo o a mano.", "exigencia": "requisito", "dimension": "a mano o con equipo (no se precisa)", "subcategoria_sugerida": "Movimiento físico de mercancía"},
+        {"codigo": "Compromiso y orientación al logro", "cita": "persona comprometida, responsable y con orientación al logro", "propiedades": "Vocabulario de gestión aplicado a un puesto de carga.", "exigencia": "requisito", "dimension": "no se gradúa", "subcategoria_sugerida": "Disposición y actitud"}
+      ],
+      "memo_analitico": "El mismo trabajo recibe tres nombres: «auxiliar logístico» en el título, «operadores logísticos» en el texto y, en los hechos, cargue y descargue. Compárese con el coordinador de almacén: allá «picking y packing», aquí «alistamiento». Único operativo del lote con contrato indefinido, ruta y refrigerio. No se nombra ningún equipo (estibadores, lectores) ni horario.",
+      "preguntas_generativas": ["¿Qué diferencia hay entre «alistamiento» y «picking» más allá del idioma?", "¿Qué logra quien tiene «orientación al logro» en una bodega?", "¿Por qué este empleador ofrece indefinido para un cargo que otros contratan por obra?"]
+    },
+    {
+      "codigo_vacante": "1886803852",
+      "microanalisis": {
+        "tareas": ["cuidado crítico de paciente adulto (servicio exclusivo)", "reanimación en urgencias adulto", "realizar turnos rotativos"],
+        "medios": [],
+        "requisitos": ["enfermero/a", "diplomado o especialización en unidad de cuidado intensivo adulto", "experiencia superior a 2 años en instituciones de III y IV nivel", "exclusividad y disponibilidad de tiempo completo", "trato humanizado, empático, orientación al detalle"],
+        "oferta": ["contrato indefinido", "todas las prestaciones de ley", "reconocimiento, crecimiento y estabilidad profesional"],
+        "interpelacion": "Habla desde el nombre del hospital, que es en sí la oferta («El Mejor Lugar Para Trabajar Los Mejores»); imagina a una enfermera ya curtida en alta complejidad a la que le pide dedicación exclusiva."
+      },
+      "codigos_in_vivo": ["portador del trato humanizado", "servicio exclusivo de cuidado crítico", "III y IV nivel de complejidad", "solicitamos exclusividad"],
+      "habilidades": [
+        {"codigo": "Cuidar al paciente crítico adulto", "cita": "servicio exclusivo de cuidado crítico con paciente adulto", "propiedades": "Experiencia «exclusiva» en UCI: no cuenta haber rotado por otros servicios.", "exigencia": "requisito", "dimension": "servicios generales a cuidado crítico exclusivo", "subcategoria_sugerida": "Atención clínica de pacientes"},
+        {"codigo": "Reanimar en urgencias", "cita": "Reanimación en el servicio de Urgencias Adulto", "propiedades": "Alternativa aceptada a la UCI: lo común es el paciente al borde.", "exigencia": "requisito", "dimension": "UCI o reanimación", "subcategoria_sugerida": "Atención clínica de pacientes"},
+        {"codigo": "Formación específica en cuidado intensivo", "cita": "diplomado o especialización en unidad de cuidado intensivo Adulto", "propiedades": "Se admite desde un diplomado hasta una especialización.", "exigencia": "requisito", "dimension": "diplomado a especialización", "subcategoria_sugerida": "Título y formación exigida"},
+        {"codigo": "Haber trabajado en alta complejidad", "cita": "instituciones de III y IV nivel de complejidad", "propiedades": "El nivel de la institución anterior certifica el nivel de la persona.", "exigencia": "requisito", "dimension": "baja a alta complejidad", "subcategoria_sugerida": "Conocimiento del sector"},
+        {"codigo": "Trato humanizado y atención al detalle", "cita": "portador del trato humanizado, empático, con orientación al detalle", "propiedades": "El trato se concibe como algo que la persona «porta»; se une a la minuciosidad.", "exigencia": "requisito", "dimension": "no se gradúa", "subcategoria_sugerida": "Habla y trato"},
+        {"codigo": "Dedicación exclusiva a turnos rotativos", "cita": "solicitamos exclusividad y disponibilidad de tiempo completo para realizar turnos rotativos", "propiedades": "Se pide no tener otro empleo, práctica común en enfermería.", "exigencia": "requisito", "dimension": "pluriempleo a exclusividad", "subcategoria_sugerida": "Resistencia y disponibilidad de tiempo"}
+      ],
+      "memo_analitico": "El aviso no describe tareas: el servicio (UCI adulto) las da por sabidas, como en el ortopedista. Pide exclusividad sin publicar salario, apoyado en el prestigio de la institución. «Portador del trato humanizado» es una fórmula singular: la humanidad como atributo que se lleva puesto. No se nombran equipos ni monitores pese a ser un entorno muy tecnificado.",
+      "preguntas_generativas": ["¿Qué se pide realmente con «exclusividad» y a qué renuncia la persona?", "¿Cómo se comprueba en selección el «trato humanizado»?", "¿Qué distingue la experiencia «exclusiva» en UCI de la experiencia general de enfermería?"]
+    },
+    {
+      "codigo_vacante": "66673205",
+      "microanalisis": {
+        "tareas": ["desarrollar y fortalecer relaciones comerciales con constructoras", "liderar el proceso comercial de principio a fin", "prospectar y desarrollar nuevos negocios B2B", "gestionar el ciclo comercial: prospección, especificación, cotización, negociación y cierre", "administrar estratégicamente cuentas y oportunidades", "fortalecer el posicionamiento de la marca"],
+        "medios": ["cotizaciones", "cuentas comerciales", "materiales de construcción (título)"],
+        "requisitos": ["profesional o tecnólogo en Arquitectura, Diseño, Ingeniería Civil, Ingeniería Industrial, Administración, Mercadeo, Negocios Internacionales, Comercio o afines", "3 a 5 años en desarrollo comercial (frase cortada)", "experiencia en ventas B2B para el sector constructor"],
+        "oferta": ["no alcanza a leerse (salario a convenir)"],
+        "interpelacion": "Habla a un vendedor consultivo con formación técnica; imagina a alguien que se sienta con constructoras, entiende planos y especificaciones y lleva solo todo el negocio."
+      },
+      "codigos_in_vivo": ["ventas B2B", "de principio a fin", "prospección, especificación, cotización, negociación y cierre", "relaciones comerciales de largo plazo"],
+      "habilidades": [
+        {"codigo": "Prospectar negocios con constructoras", "cita": "Prospectar y desarrollar nuevos negocios B2B con constructoras y proyectos de construcción", "propiedades": "Salir a buscar clientes empresa; el cliente es otra organización, no una persona.", "exigencia": "implicita_en_tareas", "dimension": "atender a quien llega a salir a buscar", "subcategoria_sugerida": "Venta y trato con clientes"},
+        {"codigo": "Llevar el ciclo comercial completo", "cita": "Gestionar el ciclo comercial completo: prospección, especificación, cotización, negociación y cierre", "propiedades": "Cinco etapas nombradas; incluye «especificación», lograr que el producto quede escrito en el proyecto.", "exigencia": "implicita_en_tareas", "dimension": "una etapa a todo el ciclo", "subcategoria_sugerida": "Venta y trato con clientes"},
+        {"codigo": "Negociar y cerrar ventas", "cita": "gestionando negociaciones y asegurando el cierre exitoso de ventas", "propiedades": "Negociación entre empresas, con resultado exigido.", "exigencia": "implicita_en_tareas", "dimension": "cotizar a cerrar", "subcategoria_sugerida": "Redacción y negociación contractual"},
+        {"codigo": "Administrar cuentas y oportunidades", "cita": "Administrar estratégicamente las cuentas y oportunidades comerciales", "propiedades": "Llevar una cartera de clientes con criterio de prioridad.", "exigencia": "implicita_en_tareas", "dimension": "venta puntual a cuenta sostenida", "subcategoria_sugerida": "Manejo de cartera de clientes"},
+        {"codigo": "Sostener relaciones de largo plazo", "cita": "generar relaciones comerciales de largo plazo", "propiedades": "La relación como activo; contrasta con la venta de mostrador.", "exigencia": "implicita_en_tareas", "dimension": "transacción a relación", "subcategoria_sugerida": "Manejo de cartera de clientes"},
+        {"codigo": "Formación afín a la construcción o al comercio", "cita": "Profesional o tecnólogo en carreras como Arquitectura, Diseno, Ingeniería Civil", "propiedades": "Lista muy amplia que va de arquitectura a comercio: el título importa menos que la experiencia con constructoras.", "exigencia": "requisito", "dimension": "tecnólogo a profesional; técnico a comercial", "subcategoria_sugerida": "Título y formación exigida"}
+      ],
+      "memo_analitico": "Tercer aviso del lote que usa «de principio a fin» (junto al coordinador contable): fórmula para decir que nadie más hará las otras partes. La venta aquí es un proceso largo con etapa técnica («especificación»), muy distinta de la venta telefónica o de tienda del mismo lote, aunque todos se llamen «asesor comercial». El título anuncia «experiencia con constructoras» como filtro principal. No se nombra herramienta de seguimiento de clientes.",
+      "preguntas_generativas": ["¿Qué tienen en común y qué no los tres «asesores comerciales» de este lote?", "¿Qué saber técnico exige la etapa de «especificación»?", "¿Por qué caben arquitectos y administradores en el mismo perfil?"]
+    },
+    {
+      "codigo_vacante": "66645280",
+      "microanalisis": {
+        "tareas": ["manejo de caja", "servicio al cliente", "cierre de ventas", "manejo de indicadores comerciales", "manejo de inventarios"],
+        "medios": ["caja", "inventarios", "prendas de vestir"],
+        "requisitos": ["con o sin experiencia en ventas", "bachiller académico culminado", "excelente presentación personal y muy buena actitud"],
+        "oferta": ["básico $1.750.905 más prestaciones de ley, sin comisiones", "lunes a sábado en turnos rotativos y 2 domingos al mes", "contrato obra o labor por temporada, con alta posibilidad de continuar según desempeño"],
+        "interpelacion": "Tutea e invita a «unirse», y se le escapa el femenino («Asesora»); imagina a una mujer joven, bien presentada, disponible para la temporada de diciembre."
+      },
+      "codigos_in_vivo": ["Con o sin experiencia", "Excelente presentación personal", "sin comisiones", "temporada de fin de ano"],
+      "habilidades": [
+        {"codigo": "Manejar caja", "cita": "Manejo de caja", "propiedades": "Cobrar y responder por el dinero; se asigna aun a quien no tiene experiencia.", "exigencia": "se_forma_en_el_cargo", "dimension": "sin experiencia a con experiencia", "subcategoria_sugerida": "Tesorería y manejo de dinero"},
+        {"codigo": "Atender al cliente y cerrar la venta", "cita": "Servicio al cliente Cierre de ventas", "propiedades": "Venta de mostrador en tienda de ropa.", "exigencia": "se_forma_en_el_cargo", "dimension": "atender a cerrar", "subcategoria_sugerida": "Venta y trato con clientes"},
+        {"codigo": "Manejar indicadores comerciales", "cita": "Manejo de indicadores comerciales", "propiedades": "Se espera que la vendedora conozca y siga cifras de la tienda, aunque no gane comisión por ellas.", "exigencia": "implicita_en_tareas", "dimension": "conocer el indicador a responder por él", "subcategoria_sugerida": "Trabajo medido por metas"},
+        {"codigo": "Manejar inventarios de tienda", "cita": "Manejo de inventarios", "propiedades": "Contar y ordenar prendas; función añadida a la venta.", "exigencia": "implicita_en_tareas", "dimension": "contar a controlar", "subcategoria_sugerida": "Control de inventarios"},
+        {"codigo": "Presentación personal y actitud", "cita": "Excelente presentación personal y muy buena actitud", "propiedades": "El aspecto es requisito expreso; es lo único que se exige además del bachillerato.", "exigencia": "requisito", "dimension": "no se gradúa («excelente»)", "subcategoria_sugerida": "Disposición y actitud"}
+      ],
+      "memo_analitico": "Se listan cinco funciones con la palabra «manejo» (caja, indicadores, inventarios) para un puesto que admite gente sin experiencia: lo que se sabe se aprende en la tienda, y lo que se filtra es apariencia y actitud. Se pide «manejo de indicadores comerciales» y a la vez se aclara «sin comisiones»: se mide sin premiar. El femenino del primer renglón delata a quién se imagina. Contrato atado a la temporada.",
+      "preguntas_generativas": ["¿Qué significa «manejo» cuando se aplica por igual a caja, indicadores e inventarios?", "¿Cómo se evalúa la «presentación personal» y a quién excluye?", "¿Qué cambia en el trabajo de venta cuando no hay comisión?"]
+    }
+  ],
+  "memo_de_lote": "PATRONES. (1) En los avisos operativos de salario mínimo (empaque, estibas, cocina, cargue, guarda) la habilidad casi no se describe: lo que se pide es disponibilidad de tiempo (12 horas, domingo a domingo, rotativos) y aguante, y la experiencia sirve como prueba de resistencia o de fiabilidad más que de saber. El aviso de estibas lo dice sin rodeos: flores o construcción «por el trabajo pesado». (2) La acreditación con papeles recorre todo el lote y cambia de forma según el nivel: «experiencia certificada por empresa», curso de vigilancia vigente e historial pensional abajo; tarjeta profesional, RETHUS, COPNIA y especialización «obligatoria» arriba. (3) En los cargos clínicos y académicos (ortopedista, enfermera de UCI, decano, médico de crónicos) el título o el servicio nombran la habilidad y el aviso no necesita detallar tareas; en cambio los cargos administrativos y contables las desmenuzan en listas largas. (4) Se repite la figura de la persona que lo hace todo sola: «de principio a fin» (coordinador contable, asesor B2B), «integral» (coordinador administrativo), «todero» (cultivo), «involucrarse directamente en la operación» (coordinador de Medellín). «Coordinar» y «liderar» no siempre implican gente a cargo. (5) Las palabras de carácter (compromiso, responsabilidad, actitud, orientación al logro o a resultados) aparecen en casi todos los avisos sin gradación ni referente en las tareas; las he agrupado en «Disposición y actitud», pero es un cajón demasiado ancho. (6) La misma palabra cubre trabajos muy distintos: «asesor comercial» es vender seguros por teléfono, atender una tienda de ropa o negociar con constructoras; «negociación» se pide a un estudiante con salario mínimo y a un abogado regulatorio; «manejo» sirve para caja, flota, inventarios, glosas y máquinas. CASOS QUE ROMPEN EL PATRÓN. El todero de cultivos dispensa el bachillerato y a cambio describe tareas con léxico preciso (guayas, vallados), al revés de los demás operativos, que exigen bachiller y no describen nada. El ortopedista es el único donde la oferta domina sobre la exigencia. El coordinador administrativo pide «visión estratégica» para un reemplazo de un mes por prestación de servicios. El jefe de facturación mide el liderazgo en pesos y personas en vez de adjetivos y mete un formato de archivo (JSON) entre trámites del sector. El técnico de tarjetas electrónicas gana más que los coordinadores de nivel técnico del lote. El abogado trae un código in vivo propio, «traducción legal-técnica», que queda trunco. HERRAMIENTAS. Son pocas las que se nombran: World Office y Excel (un solo aviso), portales bancarios, sistema en la nube o servidor local, sistemas internos de facturación, herramientas manuales y eléctricas, moto propia, camiones por referencia. En logística, ventas y salud no se nombra ninguna aunque el trabajo las suponga; no las he inferido. DUDAS DE CODIFICACIÓN. No estoy seguro de que disponibilidad horaria, aguante físico, títulos y certificados deban contar como habilidades; los codifiqué porque el aviso los pone en el lugar de la habilidad y a veces los usa en su reemplazo, pero convendría decidir si forman categorías aparte (condiciones de entrada, acreditación) en la codificación axial. Tampoco es firme la frontera entre «Trayectoria comprobable» y «Experiencia previa en el oficio», ni entre «Coordinación entre partes» y «Mando y coordinación de equipos». Varias descripciones están cortadas (abogado, conductor, coordinador de almacén, coordinadores contable y administrativo, decano, asesor B2B, mercaimpulsador), de modo que sus requisitos u ofertas están subregistrados. Hay metadatos que contradicen el texto (jefe de facturación registrado como auxiliar y con 576 meses de experiencia; cargo de Medellín ubicado en Bogotá; médico general con nivel especialización)."
+}

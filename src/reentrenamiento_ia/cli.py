@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse
 import sys
 
-from . import clasificar, config, correos, cursos, resumen, vacantes
+from . import clasificar, config, correos, cualitativo, cursos, descriptivo, resumen, tablero, vacantes
 
 
 def _insumos(_):
@@ -41,6 +41,29 @@ def _alinear(_):
     print(f"{len(r):,} cursos puntuados en {config.SALIDA / 'cursos_alineados.csv'}")
 
 
+def _descriptivo(_):
+    r = descriptivo.construir()
+    print(f"Corte {r['corte']}, ventana {r['ventana'][0]} a {r['ventana'][1]}")
+
+
+def _muestrear(a):
+    rutas = cualitativo.muestrear(a.lotes, a.por_lote, filtro=a.filtro)
+    print(f"{len(rutas)} lotes nuevos: {', '.join(r.name for r in rutas)}")
+
+
+def _axial(_):
+    print(cualitativo.preparar_axial())
+
+
+def _cualitativo(_):
+    r = cualitativo.exportar()
+    print(f"{r['n_vacantes']} vacantes, {r['n_codigos']} codigos, {len(r['categorias'])} categorias")
+
+
+def _tablero(_):
+    print(tablero.construir())
+
+
 def _todo(a):
     for paso in (_insumos, _vacantes, _clasificar, _resumen):
         paso(a)
@@ -56,6 +79,11 @@ PASOS = {
     "clasificar": (_clasificar, "marca herramientas y tematicas en cada vacante"),
     "resumen": (_resumen, "escribe las tablas de demanda en data/salida/"),
     "alinear": (_alinear, "puntua el catalogo de cursos contra la demanda"),
+    "descriptivo": (_descriptivo, "analisis descriptivo con lectura de fechas"),
+    "muestrear": (_muestrear, "saca lotes nuevos para la codificacion abierta"),
+    "axial": (_axial, "reune los codigos abiertos para la codificacion axial"),
+    "cualitativo": (_cualitativo, "exporta categorias, saturacion y libro de codigos"),
+    "tablero": (_tablero, "arma informes/tablero.html"),
     "todo": (_todo, "corre la cadena completa"),
 }
 
@@ -66,7 +94,11 @@ def main(argv=None) -> int:
     p = argparse.ArgumentParser(prog="reia", description=__doc__)
     sub = p.add_subparsers(dest="paso", required=True)
     for nombre, (_, ayuda) in PASOS.items():
-        sub.add_parser(nombre, help=ayuda)
+        sp = sub.add_parser(nombre, help=ayuda)
+        if nombre == "muestrear":
+            sp.add_argument("--lotes", type=int, default=8)
+            sp.add_argument("--por-lote", type=int, default=25, dest="por_lote")
+            sp.add_argument("--filtro", default=None, help="expresion de pandas.query para muestreo teorico")
     a = p.parse_args(argv)
     return PASOS[a.paso][0](a) or 0
 

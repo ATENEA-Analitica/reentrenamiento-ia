@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reentrenamiento IA · Vacantes de Bogotá y Cundinamarca</title>
+<script src="vendor/echarts.min.js"></script>
+<style>
+:root{
+  color-scheme:light;
+  --plano:#f6f7f9; --sup:#ffffff; --tinta:#191919; --tinta2:#666666; --linea:#e7e7e7; --eje:#c2c2c2;
+  --borde:rgba(11,11,11,.10); --acento:#257de0; --acento-suave:#e8f1fd;
+  --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --s5:#ee7fac; --s6:#008a17; --s7:#6a4ce2; --s8:#ec4647;
+  --o1:#84b9f3; --o2:#519ced; --o3:#257de0; --o4:#1757ac; --o5:#0e3d7e; --neutro:#b9bcc2;
+  --q0:#eef5fe; --q1:#0e3d7e;
+  --sombra:0 1px 2px rgba(15,30,60,.05), 0 8px 24px rgba(15,30,60,.06);
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --plano:#0b0b0b; --sup:#191919; --tinta:#efefef; --tinta2:#9c9c9c; --linea:#303030; --eje:#474747;
+  --borde:rgba(255,255,255,.10); --acento:#338ced; --acento-suave:#15263b;
+  --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#0aac23; --s7:#9887ef; --s8:#eb6263;
+  --o1:#1757ac; --o2:#2370cd; --o3:#338ced; --o4:#6aabf1; --o5:#b6d5f8; --neutro:#5a5d63;
+  --q0:#16212f; --q1:#9dc8f7;
+  --sombra:0 1px 2px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--plano);color:var(--tinta);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header.cab{background:linear-gradient(135deg,#0e3d7e 0%,#1b64be 55%,#00a888 130%);color:#fff;padding:36px 0 84px}
+.ancho{max-width:1240px;margin:0 auto;padding:0 28px}
+.cab .sobre{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.cab h1{font-size:34px;line-height:1.15;margin:8px 0 10px;font-weight:650;max-width:820px}
+.cab p{margin:0;max-width:760px;opacity:.92;font-size:16px}
+.cab .fila{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.tema{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
+nav.pest{margin-top:22px;position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--plano) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--borde)}
+nav.pest .ancho{display:flex;gap:4px;overflow-x:auto}
+nav.pest a{padding:13px 14px;color:var(--tinta2);text-decoration:none;font-size:14px;font-weight:550;border-bottom:2px solid transparent;white-space:nowrap}
+nav.pest a:hover{color:var(--tinta)} nav.pest a.activa{color:var(--acento);border-bottom-color:var(--acento)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-56px}
+.kpi{background:var(--sup);border:1px solid var(--borde);border-radius:14px;padding:18px 20px;box-shadow:var(--sombra)}
+.kpi .et{color:var(--tinta2);font-size:13px}
+.kpi .val{font-size:30px;font-weight:650;line-height:1.2;margin-top:2px}
+.kpi .nota{color:var(--tinta2);font-size:12.5px;margin-top:4px}
+section{padding:44px 0 8px;scroll-margin-top:48px}
+section>.ancho>h2{font-size:23px;margin:0 0 4px;font-weight:650}
+section>.ancho>.bajada{color:var(--tinta2);margin:0 0 20px;max-width:820px}
+.rej{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.tar{background:var(--sup);border:1px solid var(--borde);border-radius:14px;padding:18px 20px 12px;box-shadow:var(--sombra);min-width:0}
+.tar h3{margin:0;font-size:15.5px;font-weight:650}
+.tar .sub{color:var(--tinta2);font-size:13px;margin:2px 0 8px}
+.c12{grid-column:span 12}.c8{grid-column:span 8}.c7{grid-column:span 7}.c6{grid-column:span 6}.c5{grid-column:span 5}.c4{grid-column:span 4}
+.graf{width:100%;height:320px}.alto{height:420px}.bajo{height:250px}.muyalto{height:560px}
+.aviso{background:var(--acento-suave);border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:10px;padding:14px 18px;margin:0 0 18px}
+.aviso b{font-weight:650}
+.conm{display:inline-flex;border:1px solid var(--borde);border-radius:999px;overflow:hidden;margin-bottom:14px;background:var(--sup)}
+.conm button{border:0;background:transparent;color:var(--tinta2);font:inherit;font-size:13px;padding:6px 14px;cursor:pointer}
+.conm button.on{background:var(--acento);color:#fff}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;color:var(--tinta2);font-weight:550;font-size:12.5px;padding:8px 10px;border-bottom:1px solid var(--eje);position:sticky;top:0;background:var(--sup)}
+td{padding:8px 10px;border-bottom:1px solid var(--linea);vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.desl{max-height:430px;overflow:auto}
+.cat{border:1px solid var(--borde);border-radius:12px;padding:14px 16px;background:var(--sup);margin-bottom:12px}
+.cat summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.cat summary::-webkit-details-marker{display:none}
+.cat summary b{font-size:15px}.cat summary span{color:var(--tinta2);font-size:13px;white-space:nowrap}
+.cat p{margin:8px 0 0}.cat .cita{border-left:3px solid var(--acento);padding:2px 0 2px 12px;color:var(--tinta2);font-style:italic;margin-top:10px}
+.cat dl{display:grid;grid-template-columns:130px 1fr;gap:4px 12px;margin:10px 0 0;font-size:13.5px}.cat dt{color:var(--tinta2)}.cat dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chip{background:var(--acento-suave);border-radius:999px;padding:3px 10px;font-size:12.5px}
+.cat summary .marca{color:#fff}
+.marca{display:inline-block;background:var(--s2);color:#fff;border-radius:999px;font-size:11px;padding:1px 8px;margin-left:8px;vertical-align:middle}
+.memo{white-space:pre-wrap;color:var(--tinta);font-size:14px;max-width:900px}
+.fases{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:18px}
+.fase{border:1px solid var(--borde);background:var(--sup);border-radius:12px;padding:12px 14px}
+.fase .n{font-size:12px;color:var(--tinta2)}.fase b{display:block;margin:2px 0}.fase .e{font-size:12.5px;color:var(--tinta2)}
+.fase.hecha{border-color:var(--acento)} .fase.hecha .n::after{content:" · hecha";color:var(--acento)}
+footer{color:var(--tinta2);font-size:13px;padding:40px 0 60px}
+a{color:var(--acento)}
+@media(max-width:980px){.kpis{grid-template-columns:repeat(2,1fr)}.c8,.c7,.c6,.c5,.c4{grid-column:span 12}.fases{grid-template-columns:1fr 1fr}.cab h1{font-size:27px}}
+</style>
+</head>
+<body>
+<header class="cab"><div class="ancho">
+  <div class="fila"><div>
+    <div class="sobre">Agencia Atenea · Reentrenamiento IA</div>
+    <h1>Qué habilidades piden hoy las vacantes de Bogotá y Cundinamarca</h1>
+    <p id="bajada"></p>
+  </div><button class="tema" id="tema">Modo oscuro</button></div>
+</div></header>
+<div class="ancho"><div class="kpis" id="kpis"></div></div>
+<nav class="pest"><div class="ancho" id="nav"></div></nav>
+
+<section id="fechas"><div class="ancho">
+  <h2>Las fechas: qué ventana estamos mirando</h2>
+  <p class="bajada">Antes de leer cualquier cifra hay que saber de cuándo es. La descarga no es una serie histórica.</p>
+  <div class="aviso" id="aviso-fechas"></div>
+  <div class="rej">
+    <div class="tar c12"><h3>Vacantes publicadas por día</h3><div class="sub">Ofertas vigentes al corte, por fecha de publicación y territorio</div><div class="graf" id="g-diario"></div></div>
+    <div class="tar c4"><h3>Ritmo de la semana</h3><div class="sub">Promedio de ofertas publicadas por día</div><div class="graf bajo" id="g-dia"></div></div>
+    <div class="tar c4"><h3>Cuándo se vencen</h3><div class="sub">Ofertas que dejan de estar vigentes cada semana</div><div class="graf bajo" id="g-vence"></div></div>
+    <div class="tar c4"><h3>¿Cambia la mezcla entre semanas?</h3><div class="sub">Participación por nivel de estudios, semana de publicación</div><div class="graf bajo" id="g-semnivel"></div></div>
+  </div>
+</div></section>
+
+<section id="perfil"><div class="ancho">
+  <h2>A quién se busca</h2>
+  <p class="bajada">Dos medidas que cuentan historias distintas: ofertas (avisos publicados) y puestos (personas que esos avisos dicen necesitar).</p>
+  <div class="conm" id="medida"><button data-m="ofertas" class="on">Ofertas</button><button data-m="puestos">Puestos</button></div>
+  <div class="rej">
+    <div class="tar c6"><h3>Nivel de estudios exigido</h3><div class="sub" id="s-nivel"></div><div class="graf" id="g-nivel"></div></div>
+    <div class="tar c6"><h3>Salario ofrecido</h3><div class="sub" id="s-sal"></div><div class="graf" id="g-sal"></div></div>
+    <div class="tar c7"><h3>Salario según nivel de estudios</h3><div class="sub">Porcentaje de las ofertas de cada nivel en cada rango (cada fila suma 100)</div><div class="graf alto" id="g-nivsal"></div></div>
+    <div class="tar c5"><h3>Experiencia exigida según nivel</h3><div class="sub">Porcentaje de las ofertas de cada nivel</div><div class="graf alto" id="g-nivexp"></div></div>
+    <div class="tar c6"><h3>Tamaño de los avisos</h3><div class="sub">Pocos avisos masivos concentran buena parte de los puestos</div><div class="graf bajo" id="g-tam"></div></div>
+    <div class="tar c6"><h3>Tipo de contrato</h3><div class="sub" id="s-con"></div><div class="graf bajo" id="g-con"></div></div>
+  </div>
+</div></section>
+
+<section id="donde"><div class="ancho">
+  <h2>Dónde y quién publica</h2>
+  <p class="bajada">El sector es el que declara quien publica el aviso; muchas ofertas llegan a través de empresas de selección y por eso «RRHH / Personal» aparece primero.</p>
+  <div class="rej">
+    <div class="tar c6"><h3>Sector económico declarado</h3><div class="sub" id="s-sec"></div><div class="graf alto" id="g-sec"></div></div>
+    <div class="tar c6"><h3>Municipios de Cundinamarca</h3><div class="sub" id="s-mun"></div><div class="graf alto" id="g-mun"></div></div>
+    <div class="tar c12"><h3>Prestadores que reportan las vacantes</h3><div class="sub" id="s-pre"></div><div class="graf bajo" id="g-pre"></div></div>
+  </div>
+</div></section>
+
+<section id="cargos"><div class="ancho">
+  <h2>Qué cargos y con qué palabras</h2>
+  <p class="bajada">Lectura léxica de los títulos, sin clasificarlos: qué palabras y qué pares de palabras usan los empleadores para nombrar lo que buscan.</p>
+  <div class="rej">
+    <div class="tar c6"><h3>Palabras más frecuentes en los títulos</h3><div class="sub">Número de ofertas en que aparece cada palabra</div><div class="graf muyalto" id="g-lex"></div></div>
+    <div class="tar c6"><h3>Pares de palabras más frecuentes</h3><div class="sub">Número de ofertas en que aparece cada par</div><div class="graf muyalto" id="g-par"></div></div>
+    <div class="tar c12"><h3>Los 40 cargos más repetidos</h3><div class="sub">Nombre del cargo tal como lo escribe el empleador, unificando mayúsculas y tildes</div><div class="desl"><table id="t-cargos"></table></div></div>
+  </div>
+</div></section>
+
+<section id="habilidades"><div class="ancho">
+  <h2>Habilidades que emergen de los avisos</h2>
+  <p class="bajada">Análisis cualitativo con teoría fundamentada. Agentes lectores codifican cada aviso sin categorías previas; las categorías salen de comparar los códigos entre sí. Los informes externos no participan en esta parte.</p>
+  <div id="cuali"></div>
+</div></section>
+
+<section id="contraste"><div class="ancho">
+  <h2>Contraste con los informes</h2>
+  <p class="bajada">Solo después de que las categorías emergieron de los datos se ponen al lado de lo que dicen los informes. Sirve para ver coincidencias, vacíos y sorpresas, no para corregir la codificación.</p>
+  <div id="contr"></div>
+</div></section>
+
+<section id="fuentes"><div class="ancho">
+  <h2>Otras fuentes para Bogotá</h2>
+  <p class="bajada">Qué otros conjuntos de datos a nivel de vacante podrían dar historia más larga o actualización automática.</p>
+  <div id="fuent"></div>
+</div></section>
+
+<footer><div class="ancho" id="pie"></div></footer>
+
+<script>
+const D = /*DATOS*/null;
+const nf = new Intl.NumberFormat('es-CO'), n = v => nf.format(Math.round(v)), p1 = v => Number(v).toLocaleString('es-CO',{maximumFractionDigits:1});
+const rango = r => { const m = r.match(/\$([\d.]+) - \$([\d.]+)/); if(!m) return r.replace('Menos del Salario Mínimo','Menos del mínimo').replace('Mayor de $15.000.001','Más de 15 M'); const f = x => p1(Math.round(parseInt(x.replaceAll('.',''))/1e5)/10); return `${f(m[1])} a ${f(m[2])} M`; };
+const comp = v => v >= 1e6 ? (v/1e6).toLocaleString('es-CO',{maximumFractionDigits:2})+' M' : v >= 1e4 ? (v/1e3).toLocaleString('es-CO',{maximumFractionDigits:1})+' mil' : n(v);
+const fecha = s => new Date(s+'T00:00:00').toLocaleDateString('es-CO',{day:'numeric',month:'long',year:'numeric'});
+const fcorta = s => new Date(s+'T00:00:00').toLocaleDateString('es-CO',{day:'numeric',month:'short'});
+const $ = id => document.getElementById(id);
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let medida = 'ofertas'; const graficos = [];
+const d = D.descriptivo, k = d.kpi;
+
+/* cabecera y cifras */
+$('bajada').textContent = `${n(k.ofertas)} vacantes del Servicio Público de Empleo, vigentes el ${fecha(d.corte)}. Lectura descriptiva de los datos y análisis cualitativo de las habilidades que piden.`;
+const secciones = [['fechas','Fechas'],['perfil','A quién se busca'],['donde','Dónde y quién'],['cargos','Cargos y palabras'],['habilidades','Habilidades emergentes'],['contraste','Contraste con informes'],['fuentes','Otras fuentes']];
+$('nav').innerHTML = secciones.map(([i,t]) => `<a href="#${i}" data-s="${i}">${t}</a>`).join('');
+$('kpis').innerHTML = [
+  ['Vacantes vigentes', n(k.ofertas), `${n(k.ofertas_bogota)} en Bogotá, ${n(k.ofertas-k.ofertas_bogota)} en Cundinamarca`],
+  ['Puestos ofrecidos', comp(k.puestos), `${p1(k.puestos_en_avisos_de_100_o_mas_pct)}% sale del ${p1(k.avisos_de_100_o_mas_pct)}% de avisos con 100 puestos o más`],
+  ['No exigen educación superior', k.sin_educacion_superior_pct.toLocaleString('es-CO')+'%', 'Piden primaria, secundaria o media'],
+  ['Pagan hasta 2 millones', k.hasta_2_millones_pct.toLocaleString('es-CO')+'%', `De las que informan salario; ${p1(k.salario_a_convenir_pct)}% dice «a convenir»`],
+].map(([e,v,t]) => `<div class="kpi"><div class="et">${e}</div><div class="val">${v}</div><div class="nota">${t}</div></div>`).join('');
+$('aviso-fechas').innerHTML = `<b>Es una foto, no una película.</b> El archivo trae solo las vacantes que seguían abiertas el ${fecha(d.corte)}. El ${p1(k.vigencia_60_dias_pct)}% dura exactamente 60 días, así que casi todo lo que vemos se publicó entre el ${fecha(d.ventana[0])} y el ${fecha(d.ventana[1])}. Solo ${n(k.ofertas_antes_de_ventana)} vacantes son anteriores, con vigencias largas. Con estos datos se puede describir bien la demanda abierta en ese momento y comparar semanas dentro de la ventana; no se puede hablar de tendencias anuales ni de estacionalidad. A las vacantes les quedan en mediana ${k.mediana_dias_restantes} días de vigencia.`;
+$('pie').innerHTML = `Fuente: Servicio Público de Empleo, descarga del ${fecha(d.corte)}. Una fila por código de vacante. La descripción llega cortada a unos 1.000 caracteres en el ${p1(k.descripcion_cortada_pct)}% de los avisos y el ${p1(k.texto_repetido_pct)}% repite el texto de otro aviso. El ${p1(k.primer_prestador_pct)}% llega por un solo prestador (${esc(k.primer_prestador)}).`;
+
+/* utilidades de gráficos */
+function base(){ const t2 = css('--tinta2'), li = css('--linea'), ej = css('--eje');
+  return { textStyle:{fontFamily:'system-ui,-apple-system,"Segoe UI",sans-serif',color:t2},
+    tooltip:{backgroundColor:css('--sup'),borderColor:css('--eje'),textStyle:{color:css('--tinta'),fontSize:13},confine:true},
+    _x:{axisLine:{lineStyle:{color:ej}},axisTick:{show:false},axisLabel:{color:t2},splitLine:{show:false}},
+    _y:{axisLine:{show:false},axisTick:{show:false},axisLabel:{color:t2,formatter:v=>comp(v)},splitLine:{lineStyle:{color:li}}} }; }
+function barrasH(id, filas, campo, {color='--s1', etiq=comp, izq=170}={}){
+  const b = base(), f = [...filas].reverse();
+  return [id, { tooltip:{...b.tooltip,trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:n}, grid:{left:izq,right:64,top:6,bottom:8},
+    xAxis:{type:'value',...b._y,axisLabel:{show:false},splitLine:{show:false}},
+    yAxis:{type:'category',data:f.map(x=>x.categoria ?? x.termino),...b._x,axisLabel:{color:css('--tinta'),width:izq-14,overflow:'truncate'}},
+    series:[{type:'bar',data:f.map(x=>x[campo]),barMaxWidth:18,itemStyle:{color:css(color),borderRadius:[0,4,4,0]},
+      label:{show:true,position:'right',color:css('--tinta2'),formatter:p=>etiq(p.value)}}] }]; }
+function calor(id, filas, cols, valores, izq=130){
+  const b = base(), datos = [];
+  valores.forEach((fila,i)=>{ const s = fila.reduce((a,c)=>a+c,0)||1; fila.forEach((v,j)=>{ const p = +(100*v/s).toFixed(1); datos.push({value:[j,i,p],label:{color:p>=38?'#fff':css('--tinta')}}); }); });
+  return [id, { tooltip:{...b.tooltip,formatter:p=>`${esc(filas[p.value[1]])}<br>${esc(cols[p.value[0]])}: <b>${p.value[2].toLocaleString('es-CO')}%</b>`},
+    grid:{left:izq,right:16,top:8,bottom:70},
+    xAxis:{type:'category',data:cols,...b._x,axisLabel:{color:css('--tinta2'),rotate:35,fontSize:11,interval:0}},
+    yAxis:{type:'category',data:filas,inverse:true,...b._x,axisLabel:{color:css('--tinta')}},
+    visualMap:{min:0,max:70,show:false,inRange:{color:[css('--q0'),css('--s1'),css('--q1')]}},
+    series:[{type:'heatmap',data:datos,itemStyle:{borderColor:css('--sup'),borderWidth:2},
+      label:{show:true,fontSize:11,color:css('--tinta'),formatter:p=>p.value[2]>=8?Math.round(p.value[2]):''},
+      emphasis:{itemStyle:{borderColor:css('--tinta'),borderWidth:1}}}] }]; }
+const orden5 = () => ['--o1','--o2','--o3','--o4','--o5'].map(css);
+
+function opciones(){
+  const b = base(), o = [];
+  /* fechas */
+  const fechas = [...new Set(d.diario.map(x=>x.fecha))].sort();
+  const serie = t => fechas.map(f => (d.diario.find(x=>x.fecha===f && x.territorio===t)||{}).ofertas || 0);
+  o.push(['g-diario',{ tooltip:{...b.tooltip,trigger:'axis',valueFormatter:n}, legend:{top:0,right:0,textStyle:{color:css('--tinta2')},icon:'roundRect',itemWidth:12,itemHeight:12},
+    grid:{left:52,right:18,top:34,bottom:30},
+    xAxis:{type:'category',data:fechas,...b._x,axisLabel:{color:css('--tinta2'),formatter:fcorta,interval:6}},
+    yAxis:{type:'value',...b._y},
+    series:[['Bogotá','--s1'],['Cundinamarca','--s2']].map(([t,c])=>({name:t,type:'bar',stack:'t',data:serie(t),itemStyle:{color:css(c),borderColor:css('--sup'),borderWidth:.5},barCategoryGap:'18%'})) }]);
+  o.push(['g-dia',{ tooltip:{...b.tooltip,trigger:'axis',valueFormatter:n}, grid:{left:46,right:8,top:14,bottom:26},
+    xAxis:{type:'category',data:d.por_dia_semana.map(x=>x.dia.slice(0,3)),...b._x}, yAxis:{type:'value',...b._y},
+    series:[{type:'bar',data:d.por_dia_semana.map(x=>x.promedio_ofertas),barMaxWidth:24,itemStyle:{color:css('--s1'),borderRadius:[4,4,0,0]}}] }]);
+  const ve = d.vencimientos.filter(x=>x.ofertas>50);
+  o.push(['g-vence',{ tooltip:{...b.tooltip,trigger:'axis',valueFormatter:n,axisPointer:{type:'shadow'}}, grid:{left:46,right:8,top:14,bottom:26},
+    xAxis:{type:'category',data:ve.map(x=>fcorta(x.semana)),...b._x,axisLabel:{color:css('--tinta2'),fontSize:11}}, yAxis:{type:'value',...b._y},
+    series:[{type:'bar',data:ve.map(x=>x.ofertas),barMaxWidth:24,itemStyle:{color:css('--s3'),borderRadius:[4,4,0,0]}}] }]);
+  const sn = d.semana_nivel, grupos = {'Hasta secundaria':['Primaria','Básica Secundaria'],'Media':['Media'],'Técnico o tecnólogo':['Técnico','Tecnológico'],'Universitario':['Universitarios'],'Posgrado':['Especialización','Maestría','Doctorado']};
+  const tot = sn.valores.map(f=>f.reduce((a,c)=>a+c,0)), cols5 = orden5();
+  const semOk = sn.semanas.map((s,i)=>i).filter(i=>tot[i]>3000);
+  o.push(['g-semnivel',{ tooltip:{...b.tooltip,trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:v=>v.toLocaleString('es-CO')+'%'},
+    legend:{bottom:0,textStyle:{color:css('--tinta2'),fontSize:11},icon:'roundRect',itemWidth:10,itemHeight:10,itemGap:8}, grid:{left:40,right:8,top:10,bottom:74},
+    xAxis:{type:'category',data:semOk.map(i=>fcorta(sn.semanas[i])),...b._x,axisLabel:{color:css('--tinta2'),fontSize:11}},
+    yAxis:{type:'value',max:100,...b._y,axisLabel:{color:css('--tinta2'),formatter:'{value}%'}},
+    series:Object.entries(grupos).map(([g,ns],j)=>({name:g,type:'bar',stack:'t',barMaxWidth:26,itemStyle:{color:cols5[j],borderColor:css('--sup'),borderWidth:1},
+      data:semOk.map(i=>+(100*ns.reduce((a,nv)=>a+(sn.valores[i][sn.niveles.indexOf(nv)]||0),0)/tot[i]).toFixed(1))})) }]);
+  /* perfil */
+  o.push(barrasH('g-nivel', d.nivel, medida, {izq:140}));
+  o.push(barrasH('g-sal', d.salario.map(x=>({...x,categoria:rango(x.categoria)})), medida, {izq:140, color:'--s3'}));
+  o.push(calor('g-nivsal', d.nivel_salario.niveles, d.nivel_salario.rangos.map(rango), d.nivel_salario.valores));
+  const ne = d.nivel_experiencia, cexp = ['--neutro','--o1','--o2','--o3','--o4','--o5','--s7'].map(css);
+  o.push(['g-nivexp',{ tooltip:{...b.tooltip,trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:v=>v.toLocaleString('es-CO')+'%'},
+    legend:{bottom:0,textStyle:{color:css('--tinta2'),fontSize:11},icon:'roundRect',itemWidth:10,itemHeight:10,itemGap:8}, grid:{left:120,right:14,top:8,bottom:62},
+    xAxis:{type:'value',max:100,...b._y,axisLabel:{color:css('--tinta2'),formatter:'{value}%'}},
+    yAxis:{type:'category',inverse:true,data:ne.niveles,...b._x,axisLabel:{color:css('--tinta')}},
+    series:ne.tramos.map((t,j)=>({name:t,type:'bar',stack:'t',barMaxWidth:20,itemStyle:{color:cexp[j],borderColor:css('--sup'),borderWidth:1},
+      data:ne.valores.map(f=>+(100*f[j]/(f.reduce((a,c)=>a+c,0)||1)).toFixed(1))})) }]);
+  const tO = d.tamano_aviso.reduce((a,x)=>a+x.ofertas,0), tP = d.tamano_aviso.reduce((a,x)=>a+x.puestos,0);
+  o.push(['g-tam',{ tooltip:{...b.tooltip,trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:v=>v.toLocaleString('es-CO')+'%'},
+    legend:{top:0,right:0,textStyle:{color:css('--tinta2')},icon:'roundRect',itemWidth:12,itemHeight:12}, grid:{left:40,right:8,top:34,bottom:26},
+    xAxis:{type:'category',data:d.tamano_aviso.map(x=>x.categoria),...b._x}, yAxis:{type:'value',...b._y,axisLabel:{color:css('--tinta2'),formatter:'{value}%'}},
+    series:[{name:'% de las ofertas',type:'bar',barMaxWidth:22,barGap:'12%',itemStyle:{color:css('--s1'),borderRadius:[4,4,0,0]},data:d.tamano_aviso.map(x=>+(100*x.ofertas/tO).toFixed(1))},
+            {name:'% de los puestos',type:'bar',barMaxWidth:22,itemStyle:{color:css('--s2'),borderRadius:[4,4,0,0]},data:d.tamano_aviso.map(x=>+(100*x.puestos/tP).toFixed(1))}] }]);
+  o.push(barrasH('g-con', d.contrato, medida, {izq:170, color:'--s7'}));
+  /* donde */
+  o.push(barrasH('g-sec', d.sector, 'ofertas', {izq:190}));
+  o.push(barrasH('g-mun', d.municipios_cundinamarca, 'ofertas', {izq:150, color:'--s2'}));
+  o.push(barrasH('g-pre', d.prestadores.slice(0,7), 'ofertas', {izq:330, color:'--s3'}));
+  /* léxico */
+  o.push(barrasH('g-lex', d.lexico_titulos.slice(0,28), 'ofertas', {izq:120}));
+  o.push(barrasH('g-par', d.lexico_pares.slice(0,28), 'ofertas', {izq:170, color:'--s7'}));
+  /* cualitativo */
+  const q = D.cualitativo;
+  if (q){
+    const cs = [...q.categorias].sort((a,b)=>b.vacantes-a.vacantes);
+    o.push(barrasH('g-cat', cs.map(c=>({categoria:c.categoria,v:c.vacantes})), 'v', {izq:330, etiq:n}));
+    const ex = ['requisito','deseable','implicita_en_tareas','se_forma_en_el_cargo'], exN = ['Requisito','Deseable','Implícita en las tareas','Se forma en el cargo'], exC = ['--s1','--s4','--s3','--s5'].map(css);
+    o.push(['g-exig',{ tooltip:{...b.tooltip,trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:v=>v+' códigos'},
+      legend:{top:0,textStyle:{color:css('--tinta2')},icon:'roundRect',itemWidth:12,itemHeight:12}, grid:{left:330,right:20,top:34,bottom:8},
+      xAxis:{type:'value',...b._y,axisLabel:{show:false},splitLine:{show:false}},
+      yAxis:{type:'category',inverse:true,data:cs.map(c=>c.categoria),...b._x,axisLabel:{color:css('--tinta'),width:316,overflow:'truncate'}},
+      series:ex.map((e,j)=>({name:exN[j],type:'bar',stack:'t',barMaxWidth:16,itemStyle:{color:exC[j],borderColor:css('--sup'),borderWidth:1},data:cs.map(c=>c.exigencia[e]||0)})) }]);
+    const s = q.saturacion;
+    o.push(['g-sat',{ tooltip:{...b.tooltip,trigger:'axis',valueFormatter:n}, legend:{top:0,textStyle:{color:css('--tinta2')}}, grid:{left:40,right:16,top:34,bottom:28},
+      xAxis:{type:'category',data:s.map(x=>x.lote.replace('lote_','Lote ')),...b._x,axisLabel:{color:css('--tinta2'),fontSize:11}}, yAxis:{type:'value',...b._y},
+      series:[{name:'Categorías acumuladas',type:'line',data:s.map(x=>x.categorias_acumuladas),lineStyle:{width:2,color:css('--s1')},itemStyle:{color:css('--s1')},symbolSize:8,areaStyle:{color:css('--s1'),opacity:.1}},
+              {name:'Categorías nuevas en el lote',type:'bar',data:s.map(x=>x.categorias_nuevas),barMaxWidth:20,itemStyle:{color:css('--s2'),borderRadius:[4,4,0,0]}}] }]);
+    const niv = q.niveles, cal = cs.map(c=>niv.map(g=>c.por_nivel[g]||0));
+    o.push(calorAbs('g-catniv', cs.map(c=>c.categoria), niv, q.vacantes_por_nivel, cal));
+    if (q.relaciones?.length){ const tipos = {aparece_con:'--s1',es_condicion_de:'--s3',sustituye_a:'--s2',se_opone_a:'--s8'};
+      const nombres = new Set(cs.map(c=>c.categoria)), rel = q.relaciones.filter(r=>nombres.has(r.origen)&&nombres.has(r.destino)), mx = Math.max(...cs.map(c=>c.vacantes));
+      o.push(['g-red',{ tooltip:{...b.tooltip,formatter:p=>p.dataType==='edge'?`${esc(p.data.source)} → ${esc(p.data.target)}<br><b>${esc(p.data.tipo.replaceAll('_',' '))}</b><br>${esc(p.data.nota||'')}`:`<b>${esc(p.name)}</b><br>${p.value} vacantes`},
+        series:[{type:'graph',layout:'circular',circular:{rotateLabel:true},roam:false,left:240,right:240,top:200,bottom:200,label:{show:true,color:css('--tinta'),fontSize:11,formatter:p=>p.name.length>30?p.name.slice(0,29)+'…':p.name},
+          data:cs.map(c=>({name:c.categoria,value:c.vacantes,symbolSize:10+30*c.vacantes/mx,itemStyle:{color:css(c.incipiente?'--s2':'--s1'),borderColor:css('--sup'),borderWidth:2}})),
+          links:rel.map(r=>({source:r.origen,target:r.destino,tipo:r.tipo,nota:r.nota,lineStyle:{color:css(tipos[r.tipo]||'--neutro'),width:1.6,opacity:.65,curveness:.25}})),
+          edgeSymbol:['none','arrow'],edgeSymbolSize:6,emphasis:{focus:'adjacency'}}] }]); }
+  }
+  return o;
+}
+function calorAbs(id, filas, cols, totCols, valores){
+  const b = base(), datos = [];
+  valores.forEach((f,i)=>f.forEach((v,j)=>{ const p = +(100*v/(totCols[cols[j]]||1)).toFixed(0); datos.push({value:[j,i,p],label:{color:p>=36?'#fff':css('--tinta')}}); }));
+  return [id,{ tooltip:{...b.tooltip,formatter:p=>`${esc(filas[p.value[1]])}<br>${esc(cols[p.value[0]])}: aparece en <b>${p.value[2]}%</b> de sus vacantes`},
+    grid:{left:330,right:16,top:8,bottom:48}, xAxis:{type:'category',data:cols.map(c=>c[0].toUpperCase()+c.slice(1).replace(' o ',' o\n').replace('Hasta ','Hasta\n')),...b._x,axisLabel:{color:css('--tinta2'),fontSize:11,interval:0}},
+    yAxis:{type:'category',data:filas,inverse:true,...b._x,axisLabel:{color:css('--tinta'),width:316,overflow:'truncate'}},
+    visualMap:{min:0,max:60,show:false,inRange:{color:[css('--q0'),css('--s1'),css('--q1')]}},
+    series:[{type:'heatmap',data:datos,itemStyle:{borderColor:css('--sup'),borderWidth:2},label:{show:true,fontSize:11,color:css('--tinta'),formatter:p=>p.value[2]>=5?p.value[2]:''}}] }]; }
+
+/* textos dependientes de la medida y tablas */
+function textos(){
+  const m = medida, tot = m==='ofertas'?k.ofertas:k.puestos, pc = v => (100*v/tot).toLocaleString('es-CO',{maximumFractionDigits:1})+'%';
+  const mx = a => [...a].sort((x,y)=>y[m]-x[m])[0];
+  $('s-nivel').textContent = `${mx(d.nivel).categoria} concentra ${pc(mx(d.nivel)[m])} de ${m==='ofertas'?'las ofertas':'los puestos'}`;
+  $('s-sal').textContent = `El rango más común es ${mx(d.salario).categoria} (${pc(mx(d.salario)[m])})`.replace(mx(d.salario).categoria, rango(mx(d.salario).categoria));
+  $('s-con').textContent = `${mx(d.contrato).categoria}: ${pc(mx(d.contrato)[m])}`;
+  $('s-sec').textContent = `Número de ofertas; los 18 sectores con más avisos`;
+  $('s-mun').textContent = `Número de ofertas; ${n(k.ofertas-k.ofertas_bogota)} vacantes fuera de Bogotá`;
+  $('s-pre').textContent = `${esc(k.primer_prestador)} aporta el ${p1(k.primer_prestador_pct)}% de las ofertas`;
+}
+$('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><th class="n">Puestos</th><th>Nivel más pedido</th><th>Salario más frecuente</th></tr></thead><tbody>' +
+  d.cargos.map(c=>`<tr><td>${esc(c.cargo)}</td><td class="n">${n(c.ofertas)}</td><td class="n">${n(c.puestos)}</td><td>${esc(c.nivel)}</td><td>${esc(c.salario)}</td></tr>`).join('') + '</tbody>';
+
+/* sección cualitativa */
+(function(){ const q = D.cualitativo, c = $('cuali');
+  const fases = [['Fase 1','Microanálisis','Lectura frase por frase: tareas, medios, requisitos, oferta'],['Fase 2','Codificación abierta','Códigos emergentes e in vivo, con propiedades y dimensiones'],['Fase 3','Codificación axial','Categorías y relaciones: condiciones, acciones, consecuencias'],['Fase 4','Saturación y muestreo teórico','Nuevos lotes dirigidos hasta que no aparezcan categorías'],['Fase 5','Codificación selectiva','Categoría central y contraste con los informes']];
+  const hechas = q ? (q.fases_hechas||3) : 0;
+  let h = `<div class="fases">${fases.map((f,i)=>`<div class="fase ${i<hechas?'hecha':''}"><div class="n">${f[0]}</div><b>${f[1]}</b><div class="e">${f[2]}</div></div>`).join('')}</div>`;
+  if (!q){ c.innerHTML = h + '<div class="aviso">La codificación todavía no se ha corrido. Ejecute el muestreo y los agentes y vuelva a generar el tablero.</div>'; return; }
+  h += `<div class="aviso"><b>Primera iteración.</b> ${n(q.n_vacantes)} avisos leídos uno por uno, ${n(q.n_codigos)} códigos abiertos, ${q.categorias.length} categorías axiales. La muestra busca variedad (reparte por igual entre niveles de estudio y quita textos repetidos), así que los porcentajes describen la muestra y no el mercado. ${esc(q.nota_saturacion||'')}</div>
+  <div class="rej">
+   <div class="tar c12"><h3>Categorías de habilidades que emergen</h3><div class="sub">Número de avisos de la muestra en que aparece cada categoría</div><div class="graf" id="g-cat" style="height:${Math.max(320,q.categorias.length*26+30)}px"></div></div>
+   <div class="tar c12"><h3>Cómo pide el empleador cada habilidad</h3><div class="sub">Códigos por tipo de exigencia: lo que se pone como requisito, lo que se da por supuesto en las tareas y lo que se ofrece formar</div><div class="graf" id="g-exig" style="height:${Math.max(340,q.categorias.length*26+60)}px"></div></div>
+   <div class="tar c7"><h3>Dónde aparece cada categoría</h3><div class="sub">Porcentaje de los avisos de cada nivel de estudios en que aparece</div><div class="graf" id="g-catniv" style="height:${Math.max(340,q.categorias.length*26+60)}px"></div></div>
+   <div class="tar c5"><h3>Saturación</h3><div class="sub">Categorías que aparecen por primera vez en cada lote de 25 avisos</div><div class="graf bajo" id="g-sat"></div>${q.proximo?.length?`<h3 style="margin-top:18px">Qué salir a buscar en el siguiente muestreo</h3><div class="sub">Según el memo axial</div><ol style="margin:6px 0 10px;padding-left:20px;font-size:13.5px">${q.proximo.map(t=>`<li style="margin-bottom:6px">${esc(t)}</li>`).join('')}</ol>`:''}</div>
+   ${q.relaciones?.length?`<div class="tar c12"><h3>Relaciones entre categorías</h3><div class="sub">Azul: aparecen juntas. Verde: una es condición de otra. Naranja: una sustituye a otra. Rojo: se oponen. En naranja, las categorías incipientes.</div><div class="graf" id="g-red" style="height:820px"></div></div>`:''}
+  </div>
+  <h3 style="margin:28px 0 12px">Libro de categorías</h3>` +
+  [...q.categorias].sort((a,b)=>b.vacantes-a.vacantes).map(x=>`<details class="cat"><summary><b>${esc(x.categoria)}${x.incipiente?'<span class="marca">incipiente</span>':''}</b><span>${x.vacantes} avisos · ${x.codigos} códigos</span></summary>
+    <p>${esc(x.definicion)}</p>${x.cita_ejemplar?`<div class="cita">«${esc(x.cita_ejemplar)}»</div>`:''}
+    <dl>${x.paradigma?`<dt>Condiciones</dt><dd>${esc(x.paradigma.condiciones)}</dd><dt>Qué hace el empleador</dt><dd>${esc(x.paradigma.acciones)}</dd><dt>Consecuencias</dt><dd>${esc(x.paradigma.consecuencias)}</dd>`:''}
+    ${x.dimensiones?`<dt>Dimensiones</dt><dd>${esc([].concat(x.dimensiones).join('; '))}</dd>`:''}</dl>
+    <div class="chips">${(x.codigos_representativos||[]).map(t=>`<span class="chip">${esc(t)}</span>`).join('')}</div></details>`).join('') +
+  (q.in_vivo?.length?`<h3 style="margin:28px 0 12px">En palabras de los avisos</h3><div class="chips">${q.in_vivo.map(t=>`<span class="chip">«${esc(t)}»</span>`).join('')}</div>`:'') +
+  (q.memo_axial?`<h3 style="margin:28px 0 12px">Memo axial</h3><div class="tar"><div class="memo">${esc(q.memo_axial)}</div></div>`:'');
+  c.innerHTML = h; })();
+
+/* contraste y fuentes */
+(function(){ const x = D.contraste, c = $('contr');
+  if (!x){ c.innerHTML = '<div class="aviso">Pendiente. Se hace al cerrar la codificación selectiva, para no sesgar la lectura de los avisos.</div>'; return; }
+  c.innerHTML = (x.nota?`<div class="aviso">${esc(x.nota)}</div>`:'') + x.bloques.map(b=>`<div class="tar" style="margin-bottom:16px"><h3>${esc(b.titulo)}</h3><div class="sub">${esc(b.fuente||'')}</div><div class="desl"><table><thead><tr>${b.columnas.map(t=>`<th>${esc(t)}</th>`).join('')}</tr></thead><tbody>${b.filas.map(f=>`<tr>${f.map(v=>`<td>${esc(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`).join(''); })();
+(function(){ const x = D.fuentes, c = $('fuent');
+  if (!x){ c.innerHTML = '<div class="aviso">Averiguación en curso.</div>'; return; }
+  c.innerHTML = (x.nota?`<div class="aviso">${esc(x.nota)}</div>`:'') + `<div class="tar"><div class="desl" style="max-height:none"><table><thead><tr><th>Fuente</th><th>Qué trae</th><th>Historia</th><th>Acceso</th><th>Viabilidad</th></tr></thead><tbody>${x.filas.map(f=>`<tr><td><b>${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.fuente)}</a>`:esc(f.fuente)}</b></td><td>${esc(f.contenido)}</td><td>${esc(f.historia)}</td><td>${esc(f.acceso)}</td><td>${esc(f.viabilidad)}</td></tr>`).join('')}</tbody></table></div></div>`; })();
+
+/* render */
+function pintar(){ textos(); opciones().forEach(([id,op])=>{ const el = $(id); if(!el) return; let g = echarts.getInstanceByDom(el) || echarts.init(el,null,{renderer:'svg'}); g.setOption({animationDuration:400,...op,textStyle:op.textStyle||base().textStyle},true); if(!graficos.includes(g)) graficos.push(g); }); }
+pintar();
+addEventListener('resize',()=>graficos.forEach(g=>g.resize()));
+$('medida').addEventListener('click',e=>{ const b = e.target.closest('button'); if(!b) return; medida = b.dataset.m; [...$('medida').children].forEach(x=>x.classList.toggle('on',x===b)); pintar(); });
+$('tema').addEventListener('click',()=>{ const o = document.documentElement.dataset.theme==='dark'; document.documentElement.dataset.theme = o?'light':'dark'; $('tema').textContent = o?'Modo oscuro':'Modo claro'; pintar(); });
+const obs = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) document.querySelectorAll('nav.pest a').forEach(a=>a.classList.toggle('activa',a.dataset.s===e.target.id)); }),{rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('section').forEach(s=>obs.observe(s));
+</script>
+</body>
+</html>

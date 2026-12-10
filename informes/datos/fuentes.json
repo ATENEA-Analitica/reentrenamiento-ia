@@ -1,0 +1,77 @@
+{
+ "nota": "Averiguación del 10 de diciembre de 2026. No existe hoy una fuente pública descargable con historia de vacantes a nivel de registro y con texto para Bogotá. Hay dos rutas reales: pedir el histórico a la Unidad del SPE y empezar a acumular capturas propias del buscador. Los CSV actuales ya incluyen Bogotá (73.759 vacantes) y las vacantes de la Agencia Distrital de Empleo, que aparece como prestador «BOGOTÁ DISTRITO CAPITAL».",
+ "filas": [
+  {
+   "fuente": "Histórico del SISE, Unidad del SPE",
+   "url": "https://www.serviciodeempleo.gov.co",
+   "contenido": "La misma fuente de los CSV: una fila por vacante, con las 20 columnas y posiblemente la descripción completa. El Banco de la República lo ha usado con texto y salario.",
+   "historia": "Desde 2015 aproximadamente (sin verificar)",
+   "acceso": "Solicitud institucional entre entidades, probablemente con acuerdo de confidencialidad",
+   "viabilidad": "La mejor ruta para tener historia comparable. Requiere oficio."
+  },
+  {
+   "fuente": "Buscador de empleo del SPE, captura periódica",
+   "url": "https://www.buscadordeempleo.gov.co/",
+   "contenido": "Lo mismo que los CSV actuales. La página consulta un servicio propio que entrega los registros por departamento y desde una fecha de publicación; el texto llega cortado a 998 caracteres desde el origen.",
+   "historia": "Solo vacantes vigentes; no hay historia hacia atrás",
+   "acceso": "Descarga manual como hoy. La consulta automática es técnicamente posible, pero no es un servicio declarado y los términos reservan las bases de datos",
+   "viabilidad": "Construye el panel hacia adelante y permite ver cuándo desaparece cada vacante. Conviene pedir autorización expresa antes de automatizar."
+  },
+  {
+   "fuente": "DataEmpleo, Unidad del SPE",
+   "url": "https://dataempleo.serviciodeempleo.gov.co/dataempleo/#/home",
+   "contenido": "Agregados: boletines y anexos en Excel de ofertas y puestos por departamento, ocupación, nivel educativo, experiencia y salario. Sin registros ni texto.",
+   "historia": "Varios años",
+   "acceso": "Descarga directa",
+   "viabilidad": "Sirve para reconstruir la serie agregada de Bogotá mientras llega el histórico."
+  },
+  {
+   "fuente": "Datos abiertos de Bogotá y datos.gov.co",
+   "url": "https://datosabiertos.bogota.gov.co",
+   "contenido": "No hay conjuntos de vacantes. Solo indicadores agregados de mercado laboral.",
+   "historia": "No aplica",
+   "acceso": "Descarga directa",
+   "viabilidad": "No sirve para este fin."
+  },
+  {
+   "fuente": "Agencia Distrital de Empleo (SDDE)",
+   "url": "",
+   "contenido": "Publica conteos semanales en notas de prensa. Sus vacantes ya vienen en la descarga del SPE.",
+   "historia": "El histórico propio solo por solicitud a la SDDE (sin verificar)",
+   "acceso": "Solicitud institucional",
+   "viabilidad": "Complemento distrital; se puede aislar hoy por prestador."
+  },
+  {
+   "fuente": "Banco de la República, índices de vacantes",
+   "url": "https://www.banrep.gov.co/es/borrador-1174",
+   "contenido": "Índices agregados de vacantes para siete ciudades, incluida Bogotá.",
+   "historia": "Décadas",
+   "acceso": "Consulta pública",
+   "viabilidad": "Contexto y validación de tendencia; no es un conjunto de vacantes."
+  },
+  {
+   "fuente": "Base de la Universidad del Rosario (Cárdenas Rubio)",
+   "url": "https://library.oapen.org/handle/20.500.12657/59300",
+   "contenido": "Cerca de 2,25 millones de vacantes de portales colombianos, con texto (sin verificar: las páginas no cargaron).",
+   "historia": "2016 a 2018",
+   "acceso": "No está publicada; se pediría al autor",
+   "viabilidad": "Útil como línea de base histórica con texto, no comparable una a una con el SPE."
+  },
+  {
+   "fuente": "Proveedores comerciales (Techmap, Lightcast)",
+   "url": "",
+   "contenido": "Avisos de portales privados con texto.",
+   "historia": "Desde 2020 o 2024 según proveedor (sin verificar)",
+   "acceso": "Compra de licencia",
+   "viabilidad": "Solo si hay presupuesto; cobertura por ciudad sin confirmar."
+  },
+  {
+   "fuente": "Portales privados (Computrabajo, elempleo, LinkedIn)",
+   "url": "",
+   "contenido": "Avisos completos.",
+   "historia": "Solo vigentes",
+   "acceso": "Sus términos prohíben o bloquean la extracción automática",
+   "viabilidad": "Descartado sin autorización."
+  }
+ ]
+}

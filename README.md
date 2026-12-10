@@ -5,20 +5,19 @@ artificial. El proyecto estudia las vacantes del Servicio Público de Empleo y
 los informes disponibles para orientar a Academia Atenea sobre qué cursos se
 alinean mejor con la demanda laboral de Bogotá y Cundinamarca.
 
-## Qué responde
+## Tres lecturas, en este orden
 
-| Pregunta | Tabla de salida |
-|---|---|
-| ¿Cuánta demanda hay detrás de cada temática candidata? | `demanda_por_tematica.csv` |
-| ¿Qué herramientas piden las vacantes? | `herramientas.csv` |
-| ¿Qué herramientas pide cada oficio? | `herramientas_por_tematica.csv` |
-| ¿Qué vacantes ya mencionan IA? | `vacantes_que_mencionan_ia.csv` |
-| ¿Cómo son las vacantes (nivel, salario, sector)? | `perfil_vacantes.csv` |
-| ¿Qué cargos quedan por fuera de las temáticas? | `cargos_frecuentes.csv` |
-| ¿Qué cursos del catálogo responden mejor a esa demanda? | `cursos_alineados.csv` |
+| Lectura | Qué hace | Dónde |
+|---|---|---|
+| 1. Descriptiva | Describe las vacantes tal como vienen, empezando por las fechas | `reia descriptivo`, tablero |
+| 2. Cualitativa | Agentes lectores codifican avisos sin categorías previas (teoría fundamentada) para ver qué habilidades emergen | [docs/metodo_cualitativo.md](docs/metodo_cualitativo.md), `cualitativo/` |
+| 3. Contraste | Solo al final, lo que emergió se compara con los informes y con las temáticas del borrador | [docs/informes.md](docs/informes.md), `reia clasificar`, `reia resumen`, `reia alinear` |
 
-Todas las tablas traen dos medidas: **ofertas** (vacantes publicadas, una por
-código) y **puestos** (suma de los puestos que ofrece cada vacante).
+El orden importa: los informes no entran en la codificación, para que no
+decidan de antemano lo que se va a encontrar.
+
+El resultado se lee en [informes/tablero.html](informes/tablero.html), que se
+abre con doble clic y no necesita conexión.
 
 ## Cómo corre
 
@@ -27,16 +26,32 @@ pip install -e .[dev]
 
 reia insumos      # extrae los adjuntos de los correos a ref/
 reia vacantes     # une y depura las descargas del SPE
-reia clasificar   # marca herramientas y temáticas en cada vacante
-reia resumen      # escribe las tablas de demanda en data/salida/
-reia alinear      # puntúa el catálogo de cursos contra la demanda
-reia todo         # la cadena completa
+reia descriptivo  # análisis descriptivo con lectura de fechas
+
+reia muestrear    # saca lotes de 25 avisos para la codificación abierta
+                  # (un agente codificador-abierto por lote)
+reia axial        # reúne los códigos para el agente codificador-axial
+reia cualitativo  # categorías, saturación y libro de códigos
+
+reia clasificar   # contraste: herramientas y temáticas del borrador por palabras clave
+reia resumen      # contraste: tablas de demanda por temática
+reia alinear      # contraste: puntúa un catálogo de cursos
+reia tablero      # arma informes/tablero.html
 
 python -m pytest  # pruebas sobre vacantes sintéticas
 ```
 
-La cadena completa tarda cerca de un minuto con 113 mil filas. Es pandas puro,
-sin base de datos, para que pueda llevarse a Databricks sin reescribirla.
+Es pandas puro, sin base de datos, para que pueda llevarse a Databricks sin
+reescribirlo.
+
+## Sobre las fechas
+
+La descarga trae solo las vacantes vigentes el día del corte (10 de diciembre
+de 2026) y nueve de cada diez duran 60 días. La ventana real va del 12 de
+octubre al 8 de diciembre de 2026. Es el inventario abierto ese día, no una
+serie histórica: sirve para describir la demanda del momento, no tendencias.
+Las opciones para tener historia están en
+[docs/fuentes_bogota.md](docs/fuentes_bogota.md).
 
 ## Insumos
 
@@ -49,24 +64,15 @@ ahí. El detalle de cada uno está en [docs/insumos.md](docs/insumos.md).
 | `data/entrada/correos/` | Correos `.eml` con los informes y documentos de trabajo |
 | `data/entrada/cursos/` | Catálogo de cursos a evaluar (pendiente de recibir) |
 
-## Método
+## Método del contraste por palabras clave
 
-1. **Depurar.** Las descargas repiten filas; se deja una por `CODIGO_VACANTE`.
-2. **Herramientas.** Se buscan en título, cargo y descripción con los patrones
-   de [conf/herramientas.yaml](conf/herramientas.yaml): ofimática, gestión
-   empresarial, datos, desarrollo, inteligencia artificial y ciberseguridad.
-3. **Temáticas.** Cada vacante se asigna por su oficio (título y cargo) a las
-   temáticas de [conf/tematicas.yaml](conf/tematicas.yaml). Una vacante puede
-   contar en varias. La temática 1, alfabetización en IA, es transversal y se
-   mide por las vacantes que mencionan IA.
-4. **Alinear.** Cada curso del catálogo recibe un puntaje de 0 a 100: la mitad
-   por las temáticas que trata, según su peso en los puestos ofrecidos, y la
-   otra mitad por las herramientas que enseña, según su peso en las ofertas.
-
-Las ocho temáticas vienen del borrador del Programa Talento Capital Formación
-del 5 de diciembre de 2026. Son candidatas en revisión, no una decisión: si el
-borrador cambia, se ajusta el archivo de configuración y se vuelve a correr.
-El puntaje de alineación también es una primera versión por validar.
+Las herramientas de [conf/herramientas.yaml](conf/herramientas.yaml) se buscan
+en título, cargo y descripción. Cada vacante se asigna por su oficio a las
+temáticas de [conf/tematicas.yaml](conf/tematicas.yaml), que vienen del
+borrador del Programa Talento Capital Formación del 5 de diciembre de 2026 y
+son candidatas en revisión. El puntaje de alineación de cursos (mitad por
+temáticas, mitad por herramientas) es una primera versión por validar. Esta
+lectura es deductiva: mide lo que ya se decidió buscar.
 
 ## Límites conocidos
 
@@ -80,14 +86,17 @@ El puntaje de alineación también es una primera versión por validar.
 ## Estructura
 
 ```
-conf/                  temáticas, herramientas y plantilla del catálogo
+.claude/agents/        definición de los agentes codificadores
+conf/                  herramientas, temáticas del borrador, marco WEF (solo contraste)
+cualitativo/           lotes, codificación abierta y axial, libro de códigos
+docs/                  insumos, método cualitativo, informes, fuentes para Bogotá
+informes/              tablero.html, plantilla, datos y biblioteca de gráficos
 src/reentrenamiento_ia/
-  correos.py           adjuntos de los .eml
   vacantes.py          lectura y depuración
-  clasificar.py        herramientas y temáticas por vacante
-  resumen.py           tablas de demanda
-  cursos.py            alineación del catálogo
-  cli.py               comando reia
+  descriptivo.py       lectura descriptiva y de fechas
+  cualitativo.py       muestreo, reunión de códigos, saturación
+  clasificar.py, resumen.py, cursos.py    contraste por palabras clave
+  tablero.py, cli.py   tablero y comando reia
 tests/                 pruebas con datos sintéticos
 data/, ref/            insumos, intermedios y salidas (no versionados)
 ```

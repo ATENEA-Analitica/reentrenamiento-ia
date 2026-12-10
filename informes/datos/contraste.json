@@ -1,0 +1,145 @@
+{
+ "nota": "Primera lectura del contraste, hecha después de la codificación axial y con solo 200 avisos. Las columnas de interpretación son hipótesis para discutir, no conclusiones.",
+ "bloques": [
+  {
+   "titulo": "Lo que emergió de los avisos frente al Future of Jobs Report 2027",
+   "fuente": "Categorías de la primera iteración (200 avisos) y encuesta del Foro Económico Mundial a grandes empleadores; cifras del informe: porcentaje de empleadores",
+   "columnas": [
+    "Lo que emergió de los avisos",
+    "Avisos de 200",
+    "Lo que dice el informe",
+    "Lectura"
+   ],
+   "filas": [
+    [
+     "Inteligencia artificial",
+     "0",
+     "Alfabetización en IA es la primera habilidad base (53%) y la que más crece (82% espera más uso). En Colombia, aplicación de IA, automatización y datos lidera con 63%.",
+     "Es la mayor distancia. Los grandes empleadores la declaran prioridad, pero los avisos no la escriben: en las 90.563 vacantes, cerca del 1% la nombra por palabra clave. La demanda de IA no se ve todavía en lo que se publica."
+    ],
+    [
+     "Automatizar reportes y procesos, encargado a analistas y practicantes que no son programadores",
+     "4",
+     "Aplicación de IA, automatización y datos: 52% la considera base; 136 horas de formación para nivel inicial.",
+     "Señal incipiente y concreta: macros, scripts cortos, conectar aplicaciones. Es la forma en que la automatización ya aparece en cargos de oficina."
+    ],
+    [
+     "Usar y construir programas informáticos",
+     "33",
+     "Alfabetización tecnológica sin IA: 33% base. Programación: 13% y en discusión.",
+     "En los avisos es sobre todo Excel, el único saber que se gradúa por niveles, y el programa propio de cada sector (contable, de reservas, de salud)."
+    ],
+    [
+     "Cualidades personales dichas en fórmula",
+     "53",
+     "Resiliencia y flexibilidad 46%, motivación 30%, atención al detalle 26%, colaboración 39%.",
+     "Coinciden los nombres, no el contenido. En los avisos son listas de adjetivos sin objeto, más largas cuanto menos saber previo se exige."
+    ],
+    [
+     "Disponibilidad de tiempo, cuerpo y medios propios",
+     "47",
+     "No figura entre las 34 habilidades.",
+     "Es lo más pedido en cargos de entrada y no es una habilidad: turnos, aguante, moto o celular propios. Ningún curso la resuelve."
+    ],
+    [
+     "Licencias, cursos y papeles al día; títulos; experiencia como prueba",
+     "41, 34 y 32",
+     "Solo 23% de los empleadores considera relevante el título universitario para evaluar habilidades.",
+     "En Bogotá y Cundinamarca la credencial sigue siendo la puerta y muchas veces reemplaza la descripción del trabajo. Las certificaciones cortas con vigencia (alturas, manipulación de alimentos, licencias) pesan más que el título."
+    ],
+    [
+     "Atender y orientar al cliente; vender y negociar",
+     "37 y 31",
+     "Servicio al cliente es habilidad base (31%) y en Colombia está entre las cinco primeras, pero el rol de servicio al cliente es el que más cae en el país (−24).",
+     "Coincide con el peso de la demanda actual. La tensión es de horizonte: lo que hoy más se contrata es lo que los grandes empleadores esperan reducir."
+    ],
+    [
+     "Procesos contables, de nómina y de personal; registrar y tramitar documentos",
+     "21 y 21",
+     "Auxiliares contables y de nómina −16, digitadores −19, asistentes administrativos −20 en Colombia.",
+     "Los avisos los describen con detalle de tareas y con la figura de quien lo hace todo solo. Son los cargos donde Excel ya es piso."
+    ],
+    [
+     "Oficios de manos y materiales, máquinas y vehículos, mantenimiento, mercancía, aseo",
+     "22, 12, 17, 34 y 20",
+     "Operar equipos 11%, construir e instalar 6%, manejar materiales 6%; estables a 2032 y con baja neta esperada en América Latina.",
+     "Son buena parte de la demanda publicada y casi no aparecen en el informe, que recoge la voz de grandes empresas."
+    ],
+    [
+     "Ganas de aprender y formación en el cargo",
+     "19",
+     "Curiosidad y aprendizaje permanente 39%; 64 de cada 100 trabajadores necesitarán formación a 2032.",
+     "Los avisos casi nunca ofrecen formar: 17 de 1.136 códigos. Cuando lo hacen, enseñan el producto o el modo de la casa."
+    ],
+    [
+     "Criterio propio y decisión (incipiente)",
+     "8",
+     "Pensamiento analítico y sistémico 45%; liderazgo 39%.",
+     "Aparece solo donde no hay a quién preguntar. Se opone al apego al procedimiento que domina el material."
+    ],
+    [
+     "Trabajo bien hecho y sin errores (incipiente)",
+     "11",
+     "Atención al detalle y confiabilidad 26%.",
+     "La habilidad definida por la ausencia de falla, a veces con bono por cero errores."
+    ]
+   ]
+  },
+  {
+   "titulo": "Las ocho temáticas del borrador frente a lo que emergió",
+   "fuente": "Borrador del Programa Talento Capital Formación, 5 de diciembre de 2026. Las temáticas son candidatas en revisión.",
+   "columnas": [
+    "Temática del borrador",
+    "Categorías emergentes afines",
+    "Observación"
+   ],
+   "filas": [
+    [
+     "1. Alfabetización en IA generativa",
+     "Ninguna",
+     "Los avisos no la piden. Si se ofrece, responde a lo que anticipan los informes, no a la demanda escrita de hoy."
+    ],
+    [
+     "2. IA para atención y servicio al cliente",
+     "Atender y orientar al cliente; Vocación de servicio y trato humano",
+     "Categoría densa. Los avisos piden trato, aguante de turnos y manejo de reclamos; no nombran herramientas."
+    ],
+    [
+     "3. Productividad y gestión de oficina con IA",
+     "Registrar, archivar y tramitar documentos; Usar y construir programas informáticos",
+     "Es donde Excel por niveles ya es requisito y donde aparece la automatización encargada a no programadores."
+    ],
+    [
+     "4. IA y analítica para contabilidad y finanzas",
+     "Procesos contables, de nómina y de personal; Analizar información y hacer seguimiento",
+     "Los avisos piden el programa contable del sector y conocer la norma tributaria."
+    ],
+    [
+     "5. IA para ventas, comercio y emprendimiento",
+     "Vender y negociar; Rendir contra metas; Leer el mercado y cuidar la marca",
+     "Vender casi nunca viene solo: se suma surtir, inventariar y manejar caja."
+    ],
+    [
+     "6. Herramientas digitales para logística e inventarios",
+     "Abastecer, mover y contar mercancía; Operar máquinas y conducir vehículos",
+     "Lo que filtra la entrada es la licencia y la disponibilidad, no un saber digital."
+    ],
+    [
+     "7. Desarrollo web y de aplicaciones",
+     "Usar y construir programas informáticos (núcleo pequeño)",
+     "Pocos avisos, muy detallados; describen lo que se construye."
+    ],
+    [
+     "8. Análisis de datos y visualización",
+     "Analizar información y hacer seguimiento",
+     "En los avisos analizar suele querer decir hacer seguimiento a indicadores."
+    ],
+    [
+     "Sin temática en el borrador",
+     "Disponibilidad; Licencias y papeles; Oficios de manos; Mantenimiento; Atender y cuidar pacientes; Asear y desinfectar; Enseñar",
+     "Buena parte de lo que emergió queda fuera de las ocho temáticas."
+    ]
+   ]
+  }
+ ]
+}
