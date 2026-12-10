@@ -1,0 +1,54 @@
+# Herramientas y conocimientos que se buscan en el texto de las vacantes
+# (titulo, cargo y descripcion) y en el texto de los cursos.
+#
+# Los patrones son expresiones regulares sobre texto en minusculas y sin
+# tildes. Cada entrada: nombre visible -> patron.
+
+ofimatica:
+  Excel: '\bexcel\b'
+  Word: '\bword\b'
+  PowerPoint: '\bpower ?point\b'
+  Office / Microsoft 365: '(?<!back )(?<!world )\boffice\b|\bmicrosoft 365\b|\bofimatic'
+  Outlook: '\boutlook\b'
+  Google Workspace: '\bgoogle (workspace|sheets|docs|drive)\b|\bhojas de calculo\b'
+
+gestion_empresarial:
+  SAP: '\bsap\b'
+  Siigo: '\bsiigo\b'
+  World Office: '\bworld office\b'
+  Helisa: '\bhelisa\b'
+  CRM: '\bcrm\b|\bsalesforce\b|\bhubspot\b'
+  ERP: '\berp\b'
+
+datos:
+  Power BI: '\bpower ?bi\b'
+  SQL: '\bsql\b'
+  Python: '\bpython\b'
+  Tableau: '\btableau\b'
+  Looker: '\blooker\b'
+  Analisis de datos: '\banalisis de (datos|la informacion)\b|\banalitica\b|\bbig data\b|\bciencia de datos\b'
+  Estadistica: '\bestadistic'
+
+desarrollo:
+  Java: '\bjava\b'
+  JavaScript: '\bjavascript\b|\btypescript\b|\bnode\.?js\b|\breact\b|\bangular\b'
+  .NET / C#: '\.net\b|\bc#'
+  PHP: '\bphp\b'
+  HTML / CSS: '\bhtml\b|\bcss\b'
+  Git / GitHub: '\bgit(hub|lab)?\b'
+  Docker / Kubernetes: '\bdocker\b|\bkubernetes\b'
+  Nube (AWS, Azure, GCP): '\baws\b|\bazure\b|\bgcp\b|\bgoogle cloud\b|\bcomputacion en la nube\b'
+  API: '\bapis?\b'
+  Figma: '\bfigma\b'
+  Jira: '\bjira\b'
+
+inteligencia_artificial:
+  Inteligencia artificial: '\binteligencia artificial\b|\bia\b|\bi\.a\.|\bartificial intelligence\b'
+  IA generativa: '\bia generativa\b|\bgenerativ[ao]\b|\bchat ?gpt\b|\bcopilot\b|\bgemini\b|\bclaude\b|\bllms?\b|\bprompt'
+  Aprendizaje automatico: '\bmachine learning\b|\baprendizaje automatico\b|\bdeep learning\b|\bredes neuronales\b'
+  Automatizacion: '\brpa\b|\bpower automate\b|\bautomatizacion de procesos\b|\bn8n\b|\bzapier\b'
+  Chatbots: '\bchatbots?\b|\bbots?\b|\basistentes? virtual'
+
+ciberseguridad:
+  Ciberseguridad: '\bciberseguridad\b|\bseguridad (informatica|de la informacion)\b|\biso ?27001\b'
+  Proteccion de datos: '\bproteccion de datos\b|\bhabeas data\b'

@@ -1,0 +1,30 @@
+# Datos: insumos, intermedios y salidas se regeneran o se descargan de nuevo
+data/*
+!data/.gitkeep
+
+# Adjuntos extraidos de los correos (documentos de trabajo, no se versionan)
+ref/*
+!ref/.gitkeep
+
+# Correos y credenciales
+*.eml
+.env
+.env.*
+!.env.example
+
+# Libros y documentos de oficina
+*.xlsx
+*.xls
+*.docx
+*.pdf
+~$*
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.pytest_cache/
+venv/
+.venv/
+.ipynb_checkpoints/

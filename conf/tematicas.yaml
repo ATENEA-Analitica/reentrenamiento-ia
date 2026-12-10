@@ -1,0 +1,62 @@
+# Tematicas candidatas de formacion.
+#
+# Origen: borrador "Identificacion de necesidades de formacion en inteligencia
+# artificial y tematicas propuestas para la ciudadania de Bogota" (Programa
+# Talento Capital Formacion, Gerencia Posmedia, enviado el 5/12/2026).
+# Es un borrador en revision: estas ocho tematicas son candidatas, no una
+# decision. Si el documento cambia, se cambia este archivo.
+#
+# ocupacion: patron sobre titulo y cargo de la vacante. Dice que publico
+#            (oficio) atiende la tematica y permite medir su demanda.
+# contenido: patron sobre el texto de un curso. Dice si el curso trata la
+#            tematica.
+# La tematica 1 es transversal (toda la ciudadania): no tiene ocupacion y su
+# demanda se mide por las vacantes que mencionan IA.
+
+- id: 1
+  nivel: 1
+  nombre: Alfabetizacion en IA generativa para la vida y el trabajo
+  ocupacion: null
+  contenido: 'inteligencia artificial|\bia\b|generativ|chat ?gpt|copilot|gemini|prompt|alfabetizacion digital|competencias digitales'
+
+- id: 2
+  nivel: 2
+  nombre: IA para atencion y servicio al cliente
+  ocupacion: 'call ?center|contact ?center|\bbpo\b|servicio al cliente|atencion al (cliente|usuario)|agente (de )?(servicio|atencion|soporte)|asesor(a|/a)? (de )?servicio|agente bilingue|bilingual agent|customer service|back ?office'
+  contenido: 'servicio al cliente|atencion al (cliente|usuario)|call ?center|contact ?center|chatbot|experiencia de(l)? cliente'
+
+- id: 3
+  nivel: 2
+  nombre: Productividad y gestion de oficina con IA
+  ocupacion: 'auxiliar administrativ|asistente administrativ|secretari|recepcionista|digitador|oficinista|auxiliar de (oficina|archivo)|gestion documental|asistente de gerencia'
+  contenido: '\bexcel\b|\bword\b|\boffice\b|ofimatic|power ?bi|productividad|gestion documental|microsoft 365|hojas de calculo'
+
+- id: 4
+  nivel: 2
+  nombre: IA y analitica basica para contabilidad y finanzas
+  ocupacion: 'contab|contador|nomina|\bcajer|tesorer|facturacion|\bcartera\b|auxiliar financier|analista financier'
+  contenido: 'contab|finanz|financier|nomina|\bsiigo\b|tesoreri|facturacion'
+
+- id: 5
+  nivel: 2
+  nombre: IA para ventas, comercio electronico y emprendimiento
+  ocupacion: 'vendedor|\bventas\b|comercial|mercade|marketing|community|e-?commerce|impulsador|mercaderista'
+  contenido: '\bventas\b|marketing|mercadeo|comercio electronico|e-?commerce|emprendimiento|redes sociales|publicidad'
+
+- id: 6
+  nivel: 2
+  nombre: Herramientas digitales y de IA para logistica e inventarios
+  ocupacion: 'logistic|bodega|inventario|almacen|conductor|despacho|montacarg|\bpicking\b|separador|mensajero|domiciliario'
+  contenido: 'logistic|inventario|cadena de suministro|abastecimiento|almacen|transporte|flota'
+
+- id: 7
+  nivel: 3
+  nombre: Desarrollo web y de aplicaciones con asistentes de IA
+  ocupacion: 'desarrollador|programador|software|full ?stack|back ?end|front ?end|devops|ingenier[oa] de sistemas|\bqa\b|tester|analista de sistemas|soporte (tecnico|ti)|mesa de ayuda'
+  contenido: 'programacion|desarrollo (web|de software|de aplicaciones)|\bpython\b|javascript|\bhtml\b|github|\bnube\b|\bcloud\b|\bapi\b|algoritm'
+
+- id: 8
+  nivel: 3
+  nombre: Analisis de datos y visualizacion con IA
+  ocupacion: 'analista de (datos|informacion|bi)|cientific[oa] de datos|business intelligence|\bbi\b|\bdata\b|estadistic|inteligencia de negocios'
+  contenido: 'analisis de datos|ciencia de datos|visualizacion|power ?bi|looker|tableau|\bsql\b|estadistic|machine learning|aprendizaje automatico'
