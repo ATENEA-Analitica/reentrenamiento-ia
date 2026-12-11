@@ -235,7 +235,7 @@ a{color:var(--acento)}
 
 <section id="habilidades"><div class="ancho">
   <div class="paso-n">Datos de apoyo</div>
-  <h2>La prueba piloto: 200 avisos leídos a mano para construir las categorías</h2>
+  <h2>Las 30 categorías de habilidades, medidas en todas las vacantes</h2>
   <p class="bajada">Análisis cualitativo con teoría fundamentada. Agentes lectores codifican cada aviso sin categorías previas; las categorías salen de comparar los códigos entre sí. Los informes externos no participan en esta parte.</p>
   <div id="cuali"></div>
 </div></section>
@@ -268,12 +268,16 @@ const $ = id => document.getElementById(id);
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let medida = 'ofertas'; const graficos = [];
+/* las categorías se construyeron leyendo 200 avisos; aquí se miden en todas las vacantes */
+function catsMercado(){ const q = D.cualitativo, M = {}; if(!q) return []; (D.masivo?.categorias||[]).forEach(c=>M[c.categoria]=c);
+  return q.categorias.map(c=>{ const m = M[c.categoria]; return m ? {...c, piloto:c.vacantes, vacantes:m.vacantes, pct:m.pct_vacantes, puestos:m.puestos, exigencia:m.exigencia, por_nivel:m.por_nivel, medido:true} : {...c, piloto:c.vacantes, pct:null}; })
+    .sort((a,b)=>b.vacantes-a.vacantes); }
 const d = D.descriptivo, k = d.kpi;
 
 /* cabecera y cifras */
 $('bajada').textContent = `Se leyeron las ${n(k.ofertas)} vacantes vigentes del Servicio Público de Empleo al ${fecha(d.corte)} para responder una pregunta: qué formación en inteligencia artificial conviene ofrecer desde Academia Atenea, según lo que piden hoy los empleadores.`;
 const historia = [['inicio','La pregunta'],['potencial','Dónde está la demanda de IA'],['ia','Quién nombra la IA'],['masivo','Todo lo que se pide'],['prospectiva','Qué dicen los informes'],['metodo','Cómo se hizo'],['cursos','Lo que sigue: los cursos']];
-const apoyo = [['fechas','Fechas'],['perfil','A quién se busca'],['donde','Dónde y quién publica'],['cargos','Cargos y palabras'],['habilidades','Prueba piloto: 200 avisos'],['contraste','Contraste con informes'],['fuentes','Otras fuentes']];
+const apoyo = [['fechas','Fechas'],['perfil','A quién se busca'],['donde','Dónde y quién publica'],['cargos','Cargos y palabras'],['habilidades','Categorías de habilidades'],['contraste','Contraste con informes'],['fuentes','Otras fuentes']];
 const secciones = [...historia, ...apoyo];
 $('nav').innerHTML = '<div class="grupo">La historia</div>' + historia.map(([i,t],j) => `<a href="#${i}" data-s="${i}"><span class="nm">${j+1}</span>${t}</a>`).join('') +
   '<div class="grupo">Datos de apoyo</div>' + apoyo.map(([i,t]) => `<a href="#${i}" data-s="${i}"><span class="nm">·</span>${t}</a>`).join('');
@@ -415,24 +419,24 @@ function opciones(){
   /* cualitativo */
   const q = D.cualitativo;
   if (q){
-    const cs = [...q.categorias].sort((a,b)=>b.vacantes-a.vacantes);
-    o.push(barrasH('g-cat', cs.map(c=>({categoria:c.categoria,v:c.vacantes})), 'v', {izq:330, etiq:n}));
+    const cs = catsMercado(), tot = cs.every(c=>c.medido);
+    o.push(barrasH('g-cat', cs.map(c=>({categoria:c.categoria,v:tot?c.pct:c.vacantes})), 'v', {izq:330, etiq:tot?(v=>p1(v)+'%'):n}));
     const ex = ['requisito','deseable','implicita_en_tareas','se_forma_en_el_cargo'], exN = ['Requisito','Deseable','Implícita en las tareas','Se forma en el cargo'], exC = ['--s1','--s4','--s3','--s5'].map(css);
-    o.push(['g-exig',{ tooltip:{...b.tooltip,trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:v=>v+' códigos'},
+    o.push(['g-exig',{ tooltip:{...b.tooltip,trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:v=>tot?p1(v)+'%':v+' códigos'},
       legend:{top:0,textStyle:{color:css('--tinta2')},icon:'roundRect',itemWidth:12,itemHeight:12}, grid:{left:330,right:20,top:34,bottom:8},
       xAxis:{type:'value',...b._y,axisLabel:{show:false},splitLine:{show:false}},
       yAxis:{type:'category',inverse:true,data:cs.map(c=>c.categoria),...b._x,axisLabel:{color:css('--tinta'),width:316,overflow:'truncate'}},
-      series:ex.map((e,j)=>({name:exN[j],type:'bar',stack:'t',barMaxWidth:16,itemStyle:{color:exC[j],borderColor:css('--sup'),borderWidth:1},data:cs.map(c=>c.exigencia[e]||0)})) }]);
+      series:ex.map((e,j)=>({name:exN[j],type:'bar',stack:'t',barMaxWidth:16,itemStyle:{color:exC[j],borderColor:css('--sup'),borderWidth:1},data:cs.map(c=>tot?+(100*(c.exigencia[e]||0)).toFixed(1):(c.exigencia[e]||0))})) }]);
     const s = q.saturacion;
     o.push(['g-sat',{ tooltip:{...b.tooltip,trigger:'axis',valueFormatter:n}, legend:{top:0,textStyle:{color:css('--tinta2')}}, grid:{left:40,right:16,top:34,bottom:28},
       xAxis:{type:'category',data:s.map(x=>x.lote.replace('lote_','Lote ')),...b._x,axisLabel:{color:css('--tinta2'),fontSize:11}}, yAxis:{type:'value',...b._y},
       series:[{name:'Categorías acumuladas',type:'line',data:s.map(x=>x.categorias_acumuladas),lineStyle:{width:2,color:css('--s1')},itemStyle:{color:css('--s1')},symbolSize:8,areaStyle:{color:css('--s1'),opacity:.1}},
               {name:'Categorías nuevas en el lote',type:'bar',data:s.map(x=>x.categorias_nuevas),barMaxWidth:20,itemStyle:{color:css('--s2'),borderRadius:[4,4,0,0]}}] }]);
     const niv = q.niveles, cal = cs.map(c=>niv.map(g=>c.por_nivel[g]||0));
-    o.push(calorAbs('g-catniv', cs.map(c=>c.categoria), niv, q.vacantes_por_nivel, cal));
+    o.push(calorAbs('g-catniv', cs.map(c=>c.categoria), niv, tot?Object.fromEntries(niv.map(g=>[g,100])):q.vacantes_por_nivel, cal));
     if (q.relaciones?.length){ const tipos = {aparece_con:'--s1',es_condicion_de:'--s3',sustituye_a:'--s2',se_opone_a:'--s8'};
       const nombres = new Set(cs.map(c=>c.categoria)), rel = q.relaciones.filter(r=>nombres.has(r.origen)&&nombres.has(r.destino)), mx = Math.max(...cs.map(c=>c.vacantes));
-      o.push(['g-red',{ tooltip:{...b.tooltip,formatter:p=>p.dataType==='edge'?`${esc(p.data.source)} → ${esc(p.data.target)}<br><b>${esc(p.data.tipo.replaceAll('_',' '))}</b><br>${esc(p.data.nota||'')}`:`<b>${esc(p.name)}</b><br>${p.value} vacantes`},
+      o.push(['g-red',{ tooltip:{...b.tooltip,formatter:p=>p.dataType==='edge'?`${esc(p.data.source)} → ${esc(p.data.target)}<br><b>${esc(p.data.tipo.replaceAll('_',' '))}</b><br>${esc(p.data.nota||'')}`:`<b>${esc(p.name)}</b><br>${n(p.value)} vacantes`},
         series:[{type:'graph',layout:'circular',circular:{rotateLabel:true},roam:false,left:240,right:240,top:200,bottom:200,label:{show:true,color:css('--tinta'),fontSize:11,formatter:p=>p.name.length>30?p.name.slice(0,29)+'…':p.name},
           data:cs.map(c=>({name:c.categoria,value:c.vacantes,symbolSize:10+30*c.vacantes/mx,itemStyle:{color:css(c.incipiente?'--s2':'--s1'),borderColor:css('--sup'),borderWidth:2}})),
           links:rel.map(r=>({source:r.origen,target:r.destino,tipo:r.tipo,nota:r.nota,lineStyle:{color:css(tipos[r.tipo]||'--neutro'),width:1.6,opacity:.65,curveness:.25}})),
@@ -595,17 +599,17 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
   const hechas = q ? (q.fases_hechas||3) : 0;
   let h = `<div class="fases">${fases.map((f,i)=>`<div class="fase ${i<hechas?'hecha':''}"><div class="n">${f[0]}</div><b>${f[1]}</b><div class="e">${f[2]}</div></div>`).join('')}</div>`;
   if (!q){ c.innerHTML = h + '<div class="aviso">La codificación todavía no se ha corrido. Ejecute el muestreo y los agentes y vuelva a generar el tablero.</div>'; return; }
-  const TM = {}; (D.masivo?.categorias||[]).forEach(c=>TM[c.categoria]=c);
-  h += `<div class="aviso"><b>Esta pestaña es la prueba piloto, no el resultado.</b> Aquí los números son pequeños porque solo se leyeron ${n(q.n_vacantes)} avisos, a mano, para construir las categorías. Después esas categorías se midieron en las ${n(D.descriptivo.kpi.ofertas)} vacantes; ese resultado está en la pestaña «Todo lo que se pide» y aparece al lado de cada categoría. ${n(q.n_vacantes)} avisos leídos uno por uno, ${n(q.n_codigos)} códigos abiertos, ${q.categorias.length} categorías axiales. La muestra busca variedad (reparte por igual entre niveles de estudio y quita textos repetidos), así que los porcentajes describen la muestra y no el mercado. ${esc(q.nota_saturacion||'')}</div>
+  const CS = catsMercado(), tot = CS.length && CS.every(x=>x.medido), NV = n(D.descriptivo.kpi.ofertas);
+  h += `<div class="aviso"><b>Las cifras de esta pestaña salen de las ${NV} vacantes.</b> Las ${q.categorias.length} categorías se construyeron leyendo a fondo ${n(q.n_vacantes)} avisos, uno por uno, y después se midieron en todos los avisos. La única gráfica que habla de esos ${n(q.n_vacantes)} avisos es la de saturación, porque muestra cómo fueron apareciendo las categorías durante la lectura.</div>
   <div class="rej">
-   <div class="tar c12"><h3>Categorías de habilidades que emergen</h3><div class="sub">Número de avisos en que aparece cada categoría, de los ${n(q.n_vacantes)} de la prueba piloto. El tamaño real de cada una en el mercado está en «Todo lo que se pide»</div><div class="graf" id="g-cat" style="height:${Math.max(320,q.categorias.length*26+30)}px"></div></div>
-   <div class="tar c12"><h3>Cómo pide el empleador cada habilidad</h3><div class="sub">Códigos por tipo de exigencia: lo que se pone como requisito, lo que se da por supuesto en las tareas y lo que se ofrece formar</div><div class="graf" id="g-exig" style="height:${Math.max(340,q.categorias.length*26+60)}px"></div></div>
-   <div class="tar c7"><h3>Dónde aparece cada categoría</h3><div class="sub">Porcentaje de los avisos de cada nivel de estudios en que aparece</div><div class="graf" id="g-catniv" style="height:${Math.max(340,q.categorias.length*26+60)}px"></div></div>
-   <div class="tar c5"><h3>Saturación</h3><div class="sub">Categorías que aparecen por primera vez en cada lote de 25 avisos</div><div class="graf bajo" id="g-sat"></div>${q.proximo?.length?`<h3 style="margin-top:18px">Qué salir a buscar en el siguiente muestreo</h3><div class="sub">Según el memo axial</div><ol style="margin:6px 0 10px;padding-left:20px;font-size:13.5px">${q.proximo.map(t=>`<li style="margin-bottom:6px">${esc(t)}</li>`).join('')}</ol>`:''}</div>
+   <div class="tar c12"><h3>Categorías de habilidades que emergen</h3><div class="sub">Porcentaje de las ${NV} vacantes en que aparece cada categoría</div><div class="graf" id="g-cat" style="height:${Math.max(320,q.categorias.length*26+30)}px"></div></div>
+   <div class="tar c12"><h3>Cómo pide el empleador cada habilidad</h3><div class="sub">Reparto de cada categoría por tipo de exigencia, en todas las vacantes: lo que se pone como requisito, lo que se da por supuesto en las tareas y lo que se ofrece formar</div><div class="graf" id="g-exig" style="height:${Math.max(340,q.categorias.length*26+60)}px"></div></div>
+   <div class="tar c7"><h3>Dónde aparece cada categoría</h3><div class="sub">Porcentaje de las vacantes de cada nivel de estudios en que aparece, sobre todas las vacantes</div><div class="graf" id="g-catniv" style="height:${Math.max(340,q.categorias.length*26+60)}px"></div></div>
+   <div class="tar c5"><h3>Saturación de la lectura inicial</h3><div class="sub">Solo sobre los ${n(q.n_vacantes)} avisos leídos a fondo: categorías que aparecen por primera vez en cada lote de 25</div><div class="graf bajo" id="g-sat"></div>${q.proximo?.length?`<h3 style="margin-top:18px">Qué salir a buscar en el siguiente muestreo</h3><div class="sub">Según el memo axial</div><ol style="margin:6px 0 10px;padding-left:20px;font-size:13.5px">${q.proximo.map(t=>`<li style="margin-bottom:6px">${esc(t)}</li>`).join('')}</ol>`:''}</div>
    ${q.relaciones?.length?`<div class="tar c12"><h3>Relaciones entre categorías</h3><div class="sub">Azul: aparecen juntas. Verde: una es condición de otra. Naranja: una sustituye a otra. Rojo: se oponen. En naranja, las categorías incipientes.</div><div class="graf" id="g-red" style="height:820px"></div></div>`:''}
   </div>
   <h3 style="margin:28px 0 12px">Libro de categorías</h3>` +
-  [...q.categorias].sort((a,b)=>b.vacantes-a.vacantes).map(x=>`<details class="cat"><summary><b>${esc(x.categoria)}${x.incipiente?'<span class="marca">incipiente</span>':''}</b><span>${x.vacantes} de ${q.n_vacantes} avisos del piloto${TM[x.categoria]?` · en todo el mercado: ${n(TM[x.categoria].vacantes)} vacantes (${p1(TM[x.categoria].pct_vacantes)}%)`:''}</span></summary>
+  CS.map(x=>`<details class="cat"><summary><b>${esc(x.categoria)}${x.incipiente?'<span class="marca">incipiente</span>':''}</b><span>${x.medido?`${p1(x.pct)}% de las vacantes · ${n(x.vacantes)} vacantes · ${n(x.puestos)} puestos`:`${x.vacantes} avisos`}</span></summary>
     <p>${esc(x.definicion)}</p>${x.cita_ejemplar?`<div class="cita">«${esc(x.cita_ejemplar)}»</div>`:''}
     <dl>${x.paradigma?`<dt>Condiciones</dt><dd>${esc(x.paradigma.condiciones)}</dd><dt>Qué hace el empleador</dt><dd>${esc(x.paradigma.acciones)}</dd><dt>Consecuencias</dt><dd>${esc(x.paradigma.consecuencias)}</dd>`:''}
     ${x.dimensiones?`<dt>Dimensiones</dt><dd>${esc([].concat(x.dimensiones).join('; '))}</dd>`:''}</dl>
