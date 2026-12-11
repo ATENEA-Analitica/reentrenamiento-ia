@@ -1,0 +1,998 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands,es-tabla,es-nodecimaldot]{babel}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[a4paper,margin=2.4cm,top=2.6cm,bottom=2.6cm]{geometry}
+\usepackage{xcolor,graphicx,booktabs,array,longtable,tabularx,enumitem,fancyhdr,titlesec,caption,float,colortbl}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\usepackage[hidelinks]{hyperref}
+\definecolor{atazul}{HTML}{257DE0}
+\definecolor{atnaranja}{HTML}{F47230}
+\definecolor{atverde}{HTML}{00B894}
+\definecolor{atambar}{HTML}{F2A600}
+\definecolor{atrosa}{HTML}{EE7FAC}
+\definecolor{atoscuro}{HTML}{0E3D7E}
+\definecolor{atsuave}{HTML}{E8F1FD}
+\definecolor{atgris}{HTML}{666666}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\linespread{1.08}
+\titleformat{\section}{\Large\bfseries\color{atoscuro}}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{18pt}{6pt}
+\setlist[itemize]{label=\textbullet,leftmargin=1.3em,itemsep=2pt,topsep=2pt}
+\setlist[enumerate]{leftmargin=1.5em,itemsep=2pt,topsep=2pt}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\color{atgris}Formación en IA y mercado laboral de Bogotá y Cundinamarca}
+\fancyhead[R]{\footnotesize\color{atgris}Datos a corte del 10 de diciembre de 2026}
+\fancyfoot[C]{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\recuadro}[1]{\par\smallskip\noindent\colorbox{atsuave}{\parbox{\dimexpr\textwidth-2\fboxsep\relax}{\vspace{4pt}#1\vspace{4pt}}}\par\smallskip}
+\newcommand{\cifra}[2]{\parbox[t]{0.31\textwidth}{\raggedright{\fontsize{26}{28}\selectfont\bfseries\color{atazul}#1}\\[2pt]{\small #2}}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\begin{document}
+
+
+\begin{titlepage}
+\thispagestyle{empty}
+{\color{atoscuro}\rule{\textwidth}{3pt}}\par\vspace{1.2cm}
+{\small\color{atgris}AGENCIA ATENEA \quad·\quad REENTRENAMIENTO EN IA \quad·\quad PRUEBA DE CONCEPTO}\par\vspace{1.6cm}
+{\raggedright\fontsize{27}{33}\selectfont\bfseries\color{atoscuro}Qué formación en inteligencia artificial pide el mercado laboral de Bogotá y Cundinamarca\par}
+\vspace{0.9cm}
+{\Large Lectura de 90.563 vacantes del Servicio Público de Empleo para orientar la oferta de Academia Atenea\par}
+\vspace{0.9cm}{\large SAIGC\par}\vspace{1.4cm}
+\cifra{90.563}{avisos leídos, uno por uno}\hfill\cifra{0,6\,\%}{nombran la inteligencia artificial}\hfill\cifra{30,6\,\%}{piden una habilidad que la IA ya mejora}
+\vfill
+{\small \textbf{Datos a corte del 10 de diciembre de 2026}\\ Fuente: Servicio Público de Empleo. Universo: todas las vacantes vigentes para Bogotá y Cundinamarca en esa fecha\\ Documento de trabajo, versión preliminar. Bogotá, 11 de diciembre de 2026}\par\vspace{0.4cm}
+{\color{atoscuro}\rule{\textwidth}{1pt}}
+\end{titlepage}
+
+
+\section*{Resumen}
+
+\recuadro{\textbf{La tesis.} El mercado laboral de Bogotá y Cundinamarca casi no pide «inteligencia artificial», y de ahí suele concluirse que no hay demanda de formación en IA. Este informe sostiene que esa conclusión es equivocada. La demanda existe, pero no está en la palabra: está en las tareas. Tres de cada diez vacantes piden reportes, hojas de cálculo, redacción o respuestas a clientes, que son justo las tareas que hoy se hacen mejor con IA. La formación que tiene mercado no es la que enseña IA en abstracto, sino la que enseña a hacer esas tareas con IA.}
+
+\begin{itemize}
+
+\item \textbf{Fuente y universo.} Vacantes registradas en el Servicio Público de Empleo y vigentes a corte del 10 de diciembre de 2026 para Bogotá (73.759) y Cundinamarca (16.804). Se analizó el universo completo, no una muestra.
+
+\item \textbf{Qué se hizo.} Se leyeron las 90.563 vacantes con una sola pregunta abierta, sin lista previa de habilidades. El resultado son 522.827 habilidades anotadas, cada una atada a la frase del aviso que la respalda.
+
+\item \textbf{La demanda explícita es pequeña.} Solo 518 vacantes (0,6\,\%) nombran la inteligencia artificial. Y cuando la nombran, la piden como herramienta de trabajo, no como especialidad.
+
+\item \textbf{La demanda que no la nombra es grande.} 27.721 vacantes (30,6\,\%) piden al menos una habilidad en la que la IA de uso general hace hoy buena parte del trabajo. Por cada aviso que dice «IA» hay 54 que piden una tarea que la IA ya hace bien.
+
+\item \textbf{Los temas con más mercado.} Hojas de cálculo, datos y reportes (15,0\,\%); redactar, resumir y manejar documentos (8,5\,\%); contabilidad, nómina y gestión de personal (4,6\,\%); vender, mercadear y crear contenido (4,0\,\%); atender y responder a clientes (3,6\,\%).
+
+\item \textbf{La brecha por nivel de estudios.} Piden una de estas habilidades el 54,2\,\% de las vacantes para universitarios y el 42,8\,\% de las de técnicos y tecnólogos, frente al 12,5\,\% de las de educación media.
+
+\item \textbf{Lo que falta.} Este informe responde la mitad de la pregunta. Dice qué pide el mercado; no dice si los cursos actuales lo cubren. Esa segunda tarea necesita información de la oferta que todavía no se tiene.
+
+\end{itemize}
+
+\textit{Dos advertencias. Lo que la IA puede mejorar es una estimación de lectura, no una medición. Y las lecturas para la oferta que aparecen al final son propuestas para discutir, no decisiones.}
+
+\newpage\tableofcontents\newpage
+
+\section{La pregunta y el alcance}
+
+Academia Atenea quiere orientar su oferta de formación en inteligencia artificial según lo que pide el mercado laboral de Bogotá y la región. La forma habitual de responder es contar cuántos avisos de empleo mencionan la IA. El problema de ese conteo no es que esté mal hecho, sino que responde otra pregunta: mide cuántos empleadores ya saben nombrar lo que necesitan, no cuántos lo necesitan.
+
+Este informe parte de una pregunta distinta y más útil para quien diseña cursos: de todo lo que los empleadores piden hoy, qué se puede hacer mejor con IA, quién lo necesita y en qué temas de formación se agrupa.
+
+El trabajo completo tiene dos tareas. Este documento avanza en la primera y deja planteada la segunda.
+
+\begin{center}\begin{tabularx}{\textwidth}{@{}L{0.47\textwidth}X@{}}
+\toprule
+\textbf{Tarea 1. Levantar la información de afuera} & \textbf{Tarea 2. Entender los cursos} \\
+\midrule
+Qué pide el mercado laboral y hacia dónde va. & Qué enseña hoy la oferta y cuánto de esa demanda cubre. \\[3pt]
+\textit{Estado: avanzada en esta prueba de concepto.} & \textit{Estado: por hacer; aún no hay datos de la oferta.} \\[3pt]
+Vacantes del Servicio Público de Empleo leídas completas, informes de prospectiva resumidos y comparación con otras mediciones del país. & Reunir el catálogo de cursos y sus contenidos, leerlos con la misma pregunta que los avisos y cruzar oferta con demanda. \\
+\bottomrule
+\end{tabularx}\end{center}
+
+La primera tarea se apoya en una sola fuente, leída completa: las 90.563 vacantes vigentes al 10 de diciembre de 2026, que ofrecen 1.250.255 puestos. La sección siguiente la describe.
+
+\section{Fuente de los datos y universo analizado}
+
+Todas las cifras de este informe están a corte del 10 de diciembre de 2026 y salen de una sola fuente: el registro de vacantes del Servicio Público de Empleo, descargado ese día para Bogotá y Cundinamarca. No es una muestra ni una encuesta. Es el universo de lo que estaba abierto en esa fecha, y esa es a la vez su fuerza y su límite.
+
+\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.26\textwidth}X@{}}\toprule
+
+\textbf{Fuente} & Servicio Público de Empleo (SPE), sistema público que reúne las vacantes que reportan los prestadores autorizados: bolsas de empleo, cajas de compensación, agencias y portales. \\[3pt]
+
+\textbf{Fecha de corte} & 10 de diciembre de 2026. Es la fecha de la descarga; todas las cifras se refieren a ese día. \\[3pt]
+
+\textbf{Universo analizado} & Todas las vacantes vigentes en esa fecha para Bogotá y Cundinamarca: 90.563 vacantes, que ofrecen 1.250.255 puestos. No es una muestra. \\[3pt]
+
+\textbf{Territorio} & Bogotá: 73.759 vacantes. Cundinamarca: 16.804 vacantes. \\[3pt]
+
+\textbf{Unidad de análisis} & La vacante: una fila por código de vacante. Un aviso puede ofrecer varios puestos. \\[3pt]
+
+\textbf{Periodo que cubre} & Vacantes publicadas en su mayoría entre el 12 de octubre de 2026 y el 8 de diciembre de 2026. El 89,3\,\% tiene vigencia de 60 días, así que el corte recoge lo publicado en los dos meses anteriores. \\[3pt]
+
+\textbf{Textos leídos} & 69.356 textos distintos con habilidades. El 31,5\,\% de los avisos repite palabra por palabra el texto de otro; cada texto se leyó una vez y el resultado se aplicó a todas sus copias. \\[3pt]
+
+\textbf{Quién reporta} & El 77,8\,\% de las vacantes llega al SPE por un solo prestador (Computrabajo). \\[3pt]
+
+\textbf{Qué queda por fuera} & Las vacantes que no se registran en el SPE, el empleo que se consigue sin aviso, las vacantes ya vencidas al corte y cualquier oferta fuera de Bogotá y Cundinamarca. \\[3pt]
+
+\bottomrule\end{tabularx}\end{center}
+
+\par\medskip\noindent \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}90.563}\\[2pt]{\footnotesize vacantes vigentes al corte}}\hfill \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}1,25 M}\\[2pt]{\footnotesize puestos ofrecidos}}\hfill \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}46,5\,\%}\\[2pt]{\footnotesize no exigen educación superior}}\hfill \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}33,6\,\%}\\[2pt]{\footnotesize no exigen experiencia}}\par\medskip
+
+\subsection{Cuándo se publicaron}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[ybar, width=0.92\textwidth, height=4.6cm, bar width=5.2pt, ymin=0,
+xtick={1,8,15,22,29,36,43,50,57}, xticklabels={{12/10},{19/10},{26/10},{2/11},{9/11},{16/11},{23/11},{30/11},{7/12}}, xticklabel style={font=\scriptsize, rotate=0},
+axis y line=none, axis x line*=bottom, x axis line style={draw=black!35}, tick style={draw=none}, enlarge x limits={abs=0.7}, enlarge y limits={upper, value=0.12},
+]
+\addplot[fill=atazul, draw=none] coordinates {(1,314.00) [314] (2,2071.00) [2.071] (3,1976.00) [1.976] (4,1807.00) [1.807] (5,1848.00) [1.848] (6,335.00) [335] (7,199.00) [199] (8,2140.00) [2.140] (9,2229.00) [2.229] (10,1884.00) [1.884] (11,1861.00) [1.861] (12,1984.00) [1.984] (13,296.00) [296] (14,245.00) [245] (15,342.00) [342] (16,2000.00) [2.000] (17,2022.00) [2.022] (18,1820.00) [1.820] (19,1362.00) [1.362] (20,321.00) [321] (21,191.00) [191] (22,409.00) [409] (23,2948.00) [2.948] (24,2714.00) [2.714] (25,2532.00) [2.532] (26,2501.00) [2.501] (27,435.00) [435] (28,291.00) [291] (29,2205.00) [2.205] (30,2278.00) [2.278] (31,3953.00) [3.953] (32,2479.00) [2.479] (33,2406.00) [2.406] (34,325.00) [325] (35,130.00) [130] (36,341.00) [341] (37,2271.00) [2.271] (38,2151.00) [2.151] (39,1997.00) [1.997] (40,2084.00) [2.084] (41,339.00) [339] (42,223.00) [223] (43,2268.00) [2.268] (44,2220.00) [2.220] (45,2149.00) [2.149] (46,2177.00) [2.177] (47,1804.00) [1.804] (48,302.00) [302] (49,213.00) [213] (50,2439.00) [2.439] (51,2933.00) [2.933] (52,2434.00) [2.434] (53,2435.00) [2.435] (54,2371.00) [2.371] (55,257.00) [257] (56,208.00) [208] (57,2250.00) [2.250] (58,178.00) [178]};
+\end{axis}
+\end{tikzpicture}
+\caption{Vacantes vigentes al corte, según el día en que se publicaron. Las caídas son los fines de semana.}\end{figure}
+
+Lo que se tiene es una fotografía, no una película. Describe bien la demanda abierta en esos dos meses; no permite hablar de tendencias. Solo 1.666 vacantes son anteriores a esa ventana.
+
+\subsection{A quién se busca}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.72\textwidth, height=7.4cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11}, yticklabels={{Primaria},{Básica Secundaria},{Media},{Técnico},{Tecnológico},{Universitarios},{Especialización},{Maestría},{Doctorado},{Otro},{No Aplica}}, yticklabel style={font=\footnotesize, align=right, text width=4cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atazul, draw=none] coordinates {(2892.00,1) [2.892] (5425.00,2) [5.425] (33801.00,3) [33.801] (18726.00,4) [18.726] (7036.00,5) [7.036] (18947.00,6) [18.947] (2549.00,7) [2.549] (221.00,8) [221] (93.00,9) [93] (552.00,10) [552] (321.00,11) [321]};
+\end{axis}
+\end{tikzpicture}
+\caption{Vacantes según el nivel de estudios exigido.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.72\textwidth, height=9.0cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12,13,14}, yticklabels={{Menos del mínimo},{0,6 a 0,9 M},{0,9 a 1,0 M},{1,0 a 1,5 M},{1,5 a 2,0 M},{2,0 a 3,0 M},{3,0 a 4,0 M},{4,0 a 6,0 M},{6,0 a 8,0 M},{8,0 a 10,0 M},{10,0 a 12,0 M},{12,0 a 15,0 M},{Más de 15 M},{A Convenir}}, yticklabel style={font=\footnotesize, align=right, text width=4cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atnaranja, draw=none] coordinates {(451.00,1) [451] (93.00,2) [93] (389.00,3) [389] (3746.00,4) [3.746] (38098.00,5) [38.098] (16750.00,6) [16.750] (5451.00,7) [5.451] (3614.00,8) [3.614] (811.00,9) [811] (274.00,10) [274] (71.00,11) [71] (143.00,12) [143] (189.00,13) [189] (20483.00,14) [20.483]};
+\end{axis}
+\end{tikzpicture}
+\caption{Vacantes según el salario ofrecido. M: millones de pesos al mes.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.70\textwidth, height=4.6cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6}, yticklabels={{Por obra o labor},{Término indefinido},{Término fijo},{Otra},{Prestación de servicios},{Temporal}}, yticklabel style={font=\footnotesize, align=right, text width=4.6cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atazul, draw=none] coordinates {(41894.00,1) [41.894] (28699.00,2) [28.699] (14910.00,3) [14.910] (3076.00,4) [3.076] (1949.00,5) [1.949] (35.00,6) [35]};
+\end{axis}
+\end{tikzpicture}
+\caption{Vacantes según el tipo de contrato.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.72\textwidth, height=5.3cm, bar width=4.6pt, y dir=reverse,
+ytick={1,2,3,4,5}, yticklabels={{1 puesto},{2 a 5},{6 a 20},{21 a 99},{100 o más}}, yticklabel style={font=\footnotesize, align=right, text width=3cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atnaranja, draw=none] coordinates {(3.11,1) [3,1\,\%] (4.99,2) [5,0\,\%] (18.93,3) [18,9\,\%] (31.28,4) [31,3\,\%] (41.68,5) [41,7\,\%]};
+\addlegendentry{Porcentaje de los puestos}
+\addplot[fill=atazul, draw=none] coordinates {(42.97,1) [43,0\,\%] (21.22,2) [21,2\,\%] (20.73,3) [20,7\,\%] (9.48,4) [9,5\,\%] (5.61,5) [5,6\,\%]};
+\addlegendentry{Porcentaje de los avisos}
+\end{axis}
+\end{tikzpicture}
+\caption{Tamaño de los avisos: pocos avisos masivos concentran buena parte de los puestos.}\end{figure}
+
+\subsection{Dónde y quién publica}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.70\textwidth, height=9.0cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12,13,14}, yticklabels={{RRHH / Personal},{Telecomunicaciones},{Servicios Profesionales},{Venta al consumidor},{Transporte},{Salud / Medicina},{Otros},{Fabricación},{Salud},{Publicidad / RRPP},{Venta al por mayor},{Hostelería / Turismo},{Construcción / obras},{Educación}}, yticklabel style={font=\footnotesize, align=right, text width=4.6cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atazul, draw=none] coordinates {(26542.00,1) [26.542] (11583.00,2) [11.583] (8042.00,3) [8.042] (4955.00,4) [4.955] (3882.00,5) [3.882] (3201.00,6) [3.201] (2711.00,7) [2.711] (2400.00,8) [2.400] (1853.00,9) [1.853] (1549.00,10) [1.549] (1323.00,11) [1.323] (1283.00,12) [1.283] (1271.00,13) [1.271] (1194.00,14) [1.194]};
+\end{axis}
+\end{tikzpicture}
+\caption{Sector económico que declara quien publica el aviso. Muchas ofertas llegan por empresas de selección, por eso «RRHH / Personal» aparece primero.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.70\textwidth, height=7.9cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12}, yticklabels={{Funza},{Mosquera, Cun},{Chía},{Cota},{Tocancipá},{La Calera},{Madrid},{Soacha},{Cajicá},{Zipaquirá},{Facatativá},{Girardot}}, yticklabel style={font=\footnotesize, align=right, text width=4.6cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atnaranja, draw=none] coordinates {(3442.00,1) [3.442] (2114.00,2) [2.114] (1770.00,3) [1.770] (1130.00,4) [1.130] (912.00,5) [912] (881.00,6) [881] (860.00,7) [860] (834.00,8) [834] (687.00,9) [687] (677.00,10) [677] (614.00,11) [614] (566.00,12) [566]};
+\end{axis}
+\end{tikzpicture}
+\caption{Municipios de Cundinamarca con más vacantes.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.56\textwidth, height=4.6cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6}, yticklabels={{Computrabajo},{Leadersearch Sas},{Magneto Global S.A.S.},{Caja Colombiana De Subsidio Familiar- Colsubsidio},{Caja De Compensación Familiar Compensar},{Caja De Compensación Familiar Cafam}}, yticklabel style={font=\footnotesize, align=right, text width=7cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atazul, draw=none] coordinates {(70455.00,1) [70.455] (13778.00,2) [13.778] (1921.00,3) [1.921] (1012.00,4) [1.012] (613.00,5) [613] (543.00,6) [543]};
+\end{axis}
+\end{tikzpicture}
+\caption{Prestadores que reportan las vacantes al Servicio Público de Empleo.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.66\textwidth, height=9.6cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15}, yticklabels={{Asesor comercial},{Auxiliar de bodega},{Auxiliar de cocina},{Auxiliar contable},{Operario de produccion},{Auxiliar logistico},{Analista contable},{Conductor},{Auxiliar de servicios generales},{Auxiliar administrativo},{Auxiliar de produccion},{Auxiliar de farmacia},{Auxiliar de enfermeria},{Ejecutivo comercial},{Montacarguista}}, yticklabel style={font=\footnotesize, align=right, text width=5.4cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atazul, draw=none] coordinates {(828.00,1) [828] (449.00,2) [449] (411.00,3) [411] (393.00,4) [393] (366.00,5) [366] (273.00,6) [273] (260.00,7) [260] (246.00,8) [246] (242.00,9) [242] (237.00,10) [237] (225.00,11) [225] (181.00,12) [181] (181.00,13) [181] (169.00,14) [169] (167.00,15) [167]};
+\end{axis}
+\end{tikzpicture}
+\caption{Los quince cargos más repetidos, tal como los escribe el empleador.}\end{figure}
+
+\section{Cómo se hizo}
+
+La decisión de método más importante fue no buscar lo que se esperaba encontrar. Si se parte de una lista de habilidades de IA, solo se encuentran esas, y el resultado confirma la lista. Aquí se hizo al revés: primero se escuchó lo que dicen los avisos, y los informes sobre el futuro del trabajo solo entraron al final, para comparar.
+
+\begin{center}\begin{tabularx}{\textwidth}{@{}c L{0.27\textwidth} X R{0.19\textwidth}@{}}\toprule
+
+& \textbf{Paso} & \textbf{Qué se hizo} & \textbf{Resultado} \\ \midrule
+
+\textbf{\color{atazul}1} & \textbf{Reunir los avisos} & {\small Todas las vacantes vigentes del Servicio Público de Empleo para Bogotá y Cundinamarca. Muchos avisos están repetidos palabra por palabra, así que cada texto se leyó una sola vez y el resultado se aplicó a todas sus copias.} & {\small 90.563 vacantes} \\[4pt]
+
+\textbf{\color{atazul}2} & \textbf{Leer cada aviso con una pregunta abierta} & {\small «¿Qué tiene que saber hacer esta persona?» Sin lista previa de habilidades ni categorías. Cada habilidad se anotó con la frase exacta del aviso, y se comprobó que la frase estuviera de verdad en el texto.} & {\small 522.827 habilidades anotadas} \\[4pt]
+
+\textbf{\color{atazul}3} & \textbf{Juntar lo que significa lo mismo} & {\small «Manejo de Excel», «Excel intermedio» y «dominio de hojas de cálculo» son la misma habilidad. Las formas de decirlo se agruparon por cercanía de significado.} & {\small 1.198 grupos} \\[4pt]
+
+\textbf{\color{atazul}4} & \textbf{Ponerles nombre comparando} & {\small Cada grupo se comparó con las categorías que habían salido de una lectura a fondo de 200 avisos. Lo que no cabía en ninguna se nombró como categoría nueva.} & {\small 30 categorías conocidas y 18 nuevas} \\[4pt]
+
+\textbf{\color{atazul}5} & \textbf{Preguntar a cada habilidad si la IA la mejora} & {\small Para cada grupo: ¿la IA de uso general que existe hoy puede hacer buena parte de esta tarea, ayudar a prepararla, o nada? Y si ayuda, en qué tema de formación caería.} & {\small 107 grupos con apoyo alto} \\[4pt]
+
+\textbf{\color{atazul}6} & \textbf{Solo al final, comparar con los informes} & {\small Los informes de prospectiva y otras mediciones se leen al lado de los resultados para ver coincidencias y vacíos. No se usaron para decidir qué buscar.} & {\small 4 informes y 2 mediciones} \\
+
+\bottomrule\end{tabularx}\end{center}
+
+El procedimiento sigue la teoría fundamentada, un método de la investigación cualitativa en el que las categorías no se traen de antemano: se construyen comparando lo que dicen los datos. La novedad es la escala. Leer 90.563 avisos uno por uno no es posible para una persona, y por eso la lectura la hicieron modelos de lenguaje.
+
+Esto obliga a una aclaración. Que un modelo lea un aviso no garantiza que lo haya leído bien, y la confianza en estos resultados no descansa en el modelo. Descansa en el procedimiento. Primero, cada habilidad está atada a una frase literal del aviso, y se comprobó por programa que la frase estuviera en el texto. Segundo, las categorías salieron de comparar los avisos entre sí, no de la opinión del modelo. Tercero, los resultados se contrastaron con mediciones independientes. Lo que hace válida una cifra no es quién la produjo, sino que se pueda rastrear y verificar.
+
+\subsection*{Qué significa «la IA puede mejorar una habilidad»}
+
+\begin{itemize}\item \textbf{Apoyo alto:} la IA hace buena parte de la tarea y la persona revisa y decide. Por ejemplo, redactar un informe o armar una tabla en la hoja de cálculo.\item \textbf{Apoyo medio:} la IA ayuda a preparar, consultar o revisar, pero el núcleo del trabajo sigue siendo de la persona. Por ejemplo, vender por teléfono o liderar un equipo.\item \textbf{Apoyo bajo o no aplica:} trabajo físico o presencial, y requisitos que no son tareas, como la experiencia o la disponibilidad.\end{itemize}
+
+Todo el argumento de este informe se apoya en el apoyo alto, que es la definición más exigente. El apoyo medio se muestra, pero no se usa para sostener ninguna conclusión.
+
+\section{Resultado principal: dónde está la demanda de formación en IA}
+
+Si solo se cuentan los avisos que escriben «inteligencia artificial», el mercado parece no pedirla: son 518 de 90.563 vacantes, el 0,6\,\%. La cifra es correcta. Lo que no se sigue de ella es que no haya demanda de formación. Un empleador que pide «elaborar informes» o «manejar Excel» no está pidiendo IA, pero está pidiendo una tarea que hoy se hace de otra manera. Si se miran esas tareas, aparece un mercado grande: 27.721 vacantes, el 30,6\,\%, que suman 220.723 puestos.
+
+\recuadro{\textbf{La demanda de formación en IA está en las habilidades que ya se piden, no en la palabra.} Por cada vacante que nombra la IA hay 54 que piden una tarea que la IA ya hace bien.}
+
+\par\medskip\noindent \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}30,6\,\%}\\[2pt]{\footnotesize piden una habilidad con apoyo alto de IA}}\hfill \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}27.721}\\[2pt]{\footnotesize vacantes}}\hfill \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}220.723}\\[2pt]{\footnotesize puestos}}\hfill \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}0,6\,\%}\\[2pt]{\footnotesize nombran la IA en el aviso}}\par\medskip
+
+\subsection{Los temas de formación}
+
+Decir que hay demanda no basta para diseñar un curso; hay que saber de qué. Las habilidades con apoyo de IA se agruparon en doce temas de formación. La figura muestra, para cada tema, el porcentaje de vacantes que piden al menos una de sus habilidades.
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.60\textwidth, height=11.0cm, bar width=4.6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12}, yticklabels={{Hojas de cálculo, datos y reportes},{Redactar, resumir y manejar documentos},{Contabilidad, nómina y gestión de personal},{Vender, mercadear y crear contenido},{Atender y responder a clientes},{Programar, automatizar y dar soporte técnico},{Enseñar y formar},{Normas, calidad y cumplimiento},{Logística, compras e inventarios},{Planear, coordinar y hacer seguimiento},{Diagnóstico, mantenimiento y diseño técnico},{Servicios de salud}}, yticklabel style={font=\footnotesize, align=right, text width=7.4cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atnaranja, draw=none] coordinates {(18.30,1) [18,3\,\%] (15.50,2) [15,5\,\%] (14.60,3) [14,6\,\%] (26.20,4) [26,2\,\%] (19.50,5) [19,5\,\%] (6.50,6) [6,5\,\%] (2.70,7) [2,7\,\%] (15.50,8) [15,5\,\%] (16.20,9) [16,2\,\%] (21.00,10) [21,0\,\%] (9.10,11) [9,1\,\%] (5.50,12) [5,5\,\%]};
+\addlegendentry{Con apoyo alto o medio}
+\addplot[fill=atazul, draw=none] coordinates {(15.00,1) [15,0\,\%] (8.50,2) [8,5\,\%] (4.60,3) [4,6\,\%] (4.00,4) [4,0\,\%] (3.60,5) [3,6\,\%] (2.70,6) [2,7\,\%] (0.90,7) [0,9\,\%] (0.70,8) [0,7\,\%] (0.70,9) [0,7\,\%] (0.00,10) [0,0\,\%] (0.00,11) [0,0\,\%] (0.00,12) [0,0\,\%]};
+\addlegendentry{Con apoyo alto}
+\end{axis}
+\end{tikzpicture}
+\caption{Temas de formación según el porcentaje de vacantes que piden al menos una habilidad del tema.}\end{figure}
+
+Los doce temas no pesan igual. Seis concentran la demanda con apoyo alto, y la tabla resume quién los necesita.
+
+\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.30\textwidth} R{0.10\textwidth} R{0.10\textwidth} X@{}}\toprule
+
+\textbf{Tema de formación} & \textbf{Vacantes} & \textbf{\% del total} & \textbf{Quién lo pide} \\ \midrule
+
+Hojas de cálculo, datos y reportes & 13.622 & 15,0 & Nivel universitario y técnico o tecnólogo. Cargos: auxiliar contable, analista contable, asesor comercial. \\[2pt]
+
+Redactar, resumir y manejar documentos & 7.732 & 8,5 & Nivel técnico o tecnólogo y universitario. Cargos: auxiliar contable, auxiliar administrativo, asistente administrativo. \\[2pt]
+
+Contabilidad, nómina y gestión de personal & 4.197 & 4,6 & Nivel técnico o tecnólogo y universitario. Cargos: auxiliar contable, analista contable, asistente contable. \\[2pt]
+
+Vender, mercadear y crear contenido & 3.582 & 4,0 & Nivel media y técnico o tecnólogo. Cargos: asesor comercial, ejecutivo comercial, asesor call center. \\[2pt]
+
+Atender y responder a clientes & 3.272 & 3,6 & Nivel media y técnico o tecnólogo. Cargos: asesor comercial, asesor call center, auxiliar administrativo. \\[2pt]
+
+Programar, automatizar y dar soporte técnico & 2.448 & 2,7 & Nivel universitario y técnico o tecnólogo. Cargos: asesor comercial, analista de datos, operador de medios tecnológicos. \\[2pt]
+
+\bottomrule\end{tabularx}\end{center}
+
+Los otros seis (enseñar y formar, normas, calidad y cumplimiento, logística, compras e inventarios, planear, coordinar y hacer seguimiento, diagnóstico, mantenimiento y diseño técnico, servicios de salud) muestran el caso contrario: muchas vacantes con apoyo medio y muy pocas con apoyo alto. Allí la IA ayuda a preparar o consultar, pero el núcleo del trabajo es presencial o de responsabilidad propia. No son un mercado para cursos aparte; son, a lo sumo, módulos dentro de otra formación.
+
+\subsection{En qué nivel de estudios está esa demanda}
+
+La demanda no se reparte por igual. Crece con el nivel de estudios, y en todos los niveles es mucho mayor que la demanda que nombra la IA.
+
+\begin{figure}[H]\centering
+
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.60\textwidth, height=7.0cm, bar width=4.6pt, y dir=reverse,
+ytick={1,2,3,4,5}, yticklabels={{Hasta secundaria},{Media},{Técnico o tecnólogo},{Universitario},{Posgrado}}, yticklabel style={font=\footnotesize, align=right, text width=7.4cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atnaranja, draw=none] coordinates {(0.01,1) [menos de 0,1\,\%] (0.04,2) [menos de 0,1\,\%] (0.50,3) [0,5\,\%] (1.64,4) [1,6\,\%] (1.93,5) [1,9\,\%]};
+\addlegendentry{Nombran la IA}
+\addplot[fill=atazul, draw=none] coordinates {(7.20,1) [7,2\,\%] (12.50,2) [12,5\,\%] (42.80,3) [42,8\,\%] (54.20,4) [54,2\,\%] (48.90,5) [48,9\,\%]};
+\addlegendentry{Piden una habilidad con apoyo alto de IA}
+\end{axis}
+\end{tikzpicture}
+
+\caption{Porcentaje de las vacantes de cada nivel de estudios.}\end{figure}
+
+Este es quizá el dato más incómodo para la oferta. Las vacantes que piden educación media son las más numerosas del mercado (33.712), y son las que menos piden estas habilidades. Para esa población la entrada a la IA no pasa por la hoja de cálculo, sino por la atención al cliente y la venta.
+
+\subsection{Las habilidades más pedidas que la IA puede mejorar}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.58\textwidth, height=12.4cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20}, yticklabels={{Manejar Excel a nivel intermedio},{Manejar herramientas ofimáticas},{Elaborar informes},{Manejar bases de datos},{Manejar Excel},{Hacer seguimiento a indicadores de gestión},{Atender clientes por chat},{Realizar conciliaciones bancarias},{Hacer seguimiento a indicadores},{Validar documentos},{Gestionar peticiones, quejas y reclamos},{Manejar CRM},{Analizar información comercial},{Elaborar estados financieros},{Controlar presupuestos},{Hacer seguimiento a indicadores comerciales},{Manejar Excel avanzado},{Analizar datos},{Elaborar y revisar contratos},{Elaborar informes de gestión}}, yticklabel style={font=\footnotesize, align=right, text width=7.4cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atazul, draw=none] coordinates {(1904.00,1) [1.904] (1448.00,2) [1.448] (1417.00,3) [1.417] (1346.00,4) [1.346] (1276.00,5) [1.276] (1200.00,6) [1.200] (1029.00,7) [1.029] (989.00,8) [989] (966.00,9) [966] (901.00,10) [901] (781.00,11) [781] (742.00,12) [742] (730.00,13) [730] (716.00,14) [716] (711.00,15) [711] (702.00,16) [702] (683.00,17) [683] (683.00,18) [683] (671.00,19) [671] (670.00,20) [670]};
+\end{axis}
+\end{tikzpicture}
+\caption{Las veinte habilidades con apoyo alto de IA que aparecen en más vacantes.}\end{figure}
+
+{\small\begin{longtable}{@{}L{0.24\textwidth} R{0.08\textwidth} L{0.40\textwidth} L{0.20\textwidth}@{}}\toprule
+
+\textbf{Habilidad que piden los avisos} & \textbf{Vacantes} & \textbf{Qué haría la IA} & \textbf{Tema} \\ \midrule\endhead
+
+Manejar Excel a nivel intermedio & 1.904 & Pedirle al asistente de Excel que arme tablas dinámicas, escriba y explique fórmulas de búsqueda y limpie una base antes de reportar & Hojas de cálculo, datos y reportes \\[2pt]
+
+Manejar herramientas ofimáticas & 1.448 & Usar el asistente del procesador de texto, la hoja de cálculo y el correo para redactar, dar formato y resumir documentos de oficina & Redactar, resumir y manejar documentos \\[2pt]
+
+Elaborar informes & 1.417 & Pedirle al asistente de la hoja de cálculo que resuma los datos del periodo y redacte el borrador del informe, para luego revisarlo y corregirlo & Hojas de cálculo, datos y reportes \\[2pt]
+
+Manejar bases de datos & 1.346 & Pedirle al asistente de la hoja de cálculo que limpie, cruce y resuma una base de datos de contactos o ventas, y que explique la consulta o la fórmula que usó & Hojas de cálculo, datos y reportes \\[2pt]
+
+Manejar Excel & 1.276 & Pedirle al asistente de la hoja de cálculo que arme la fórmula, la tabla o el reporte básico y explique cada paso & Hojas de cálculo, datos y reportes \\[2pt]
+
+Hacer seguimiento a indicadores de gestión & 1.200 & Pedirle al asistente de la hoja de cálculo que calcule los indicadores del mes, arme el tablero y señale cuáles se desviaron de la meta & Hojas de cálculo, datos y reportes \\[2pt]
+
+Atender clientes por chat & 1.029 & Pedirle al asistente que proponga la respuesta escrita al chat del cliente a partir de la política de la empresa, y revisarla antes de enviar & Atender y responder a clientes \\[2pt]
+
+Realizar conciliaciones bancarias & 989 & Pedirle al asistente de la hoja de cálculo que cruce el extracto del banco con el libro auxiliar y marque las partidas que no coinciden & Contabilidad, nómina y gestión de personal \\[2pt]
+
+Hacer seguimiento a indicadores & 966 & Pedirle al asistente de la hoja de cálculo que calcule los indicadores del mes, los grafique y redacte el comentario de las variaciones & Hojas de cálculo, datos y reportes \\[2pt]
+
+Validar documentos & 901 & Darle al asistente los documentos recibidos y la lista de requisitos para que señale qué falta, qué no coincide y qué datos extraer & Redactar, resumir y manejar documentos \\[2pt]
+
+Gestionar peticiones, quejas y reclamos & 781 & Pedirle al asistente un borrador de respuesta a una queja o a un derecho de petición con base en el caso y la norma, y revisarlo antes de enviarlo & Atender y responder a clientes \\[2pt]
+
+Manejar CRM & 742 & Dictarle o pegarle al asistente las notas de la llamada para que las deje como registro del CRM y proponga el siguiente paso con cada cliente & Vender, mercadear y crear contenido \\[2pt]
+
+Analizar información comercial & 730 & Cargar las ventas por periodo en la hoja de cálculo y pedirle al asistente que identifique tendencias, compare con la competencia y resuma oportunidades & Hojas de cálculo, datos y reportes \\[2pt]
+
+Elaborar estados financieros & 716 & Pedirle al asistente de la hoja de cálculo que consolide los saldos, calcule indicadores y redacte las notas del informe financiero para revisión del contador & Contabilidad, nómina y gestión de personal \\[2pt]
+
+Controlar presupuestos & 711 & Pedirle al asistente de la hoja de cálculo que arme el presupuesto, compare lo ejecutado con lo planeado y explique las desviaciones & Hojas de cálculo, datos y reportes \\[2pt]
+
+\bottomrule\caption{Las quince habilidades con apoyo alto de IA que aparecen en más vacantes.}\end{longtable}}
+
+\section{Los avisos que ya nombran la IA}
+
+La demanda explícita es pequeña, pero no es inútil: muestra cómo empieza a pedirse la IA cuando el empleador ya sabe nombrarla. 518 vacantes (0,6\,\%) piden algo que nombra la inteligencia artificial. Si se suman las que piden automatización (894) y trabajo con datos como Power BI, SQL o Python (1.476), son 2.449 vacantes, el 2,7\,\%.
+
+\par\medskip\noindent \parbox[t]{0.300\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}518}\\[2pt]{\footnotesize IA nombrada: 0,57 \% de las vacantes}}\hfill \parbox[t]{0.300\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}894}\\[2pt]{\footnotesize Automatización: 0,99 \% de las vacantes}}\hfill \parbox[t]{0.300\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}1.476}\\[2pt]{\footnotesize Datos y analítica: 1,63 \% de las vacantes}}\par\medskip
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.74\textwidth, height=8.6cm, bar width=4.6pt, y dir=reverse,
+ytick={1,2,3,4,5}, yticklabels={{Hasta secundaria},{Media},{Técnico o tecnólogo},{Universitario},{Posgrado}}, yticklabel style={font=\footnotesize, align=right, text width=3.6cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atverde, draw=none] coordinates {(0.17,1) [0,2\,\%] (0.08,2) [0,1\,\%] (1.43,3) [1,4\,\%] (4.91,4) [4,9\,\%] (4.37,5) [4,4\,\%]};
+\addlegendentry{Datos y analítica}
+\addplot[fill=atnaranja, draw=none] coordinates {(0.12,1) [0,1\,\%] (0.07,2) [0,1\,\%] (0.99,3) [1,0\,\%] (2.79,4) [2,8\,\%] (2.51,5) [2,5\,\%]};
+\addlegendentry{Automatización}
+\addplot[fill=atazul, draw=none] coordinates {(0.01,1) [menos de 0,1\,\%] (0.04,2) [menos de 0,1\,\%] (0.50,3) [0,5\,\%] (1.66,4) [1,7\,\%] (1.96,5) [2,0\,\%]};
+\addlegendentry{IA nombrada}
+\end{axis}
+\end{tikzpicture}
+\caption{Porcentaje de las vacantes de cada nivel de estudios que pide cada familia de habilidades.}\end{figure}
+
+Lo revelador no es cuántos avisos nombran la IA, sino qué esperan que la persona haga con ella. La mayoría la pide como herramienta para el trabajo de siempre. Construir soluciones de IA, que es lo que suele imaginarse cuando se habla de formación en IA, es una demanda mucho menor.
+
+\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.36\textwidth} R{0.10\textwidth} X@{}}\toprule
+
+\textbf{Qué se espera de la persona} & \textbf{Vacantes} & \textbf{Cómo lo dicen los avisos} \\ \midrule
+
+Usar herramientas de IA en el trabajo & 350 & usar herramientas de inteligencia artificial; manejar herramientas de inteligencia artificial; integrar herramientas de inteligencia artificial \\[2pt]
+
+Construir o entrenar soluciones de IA & 92 & desarrollar soluciones de inteligencia artificial; desarrollar agentes de inteligencia artificial; diseñar soluciones de inteligencia artificial \\[2pt]
+
+Enseñar o acompañar a otros en IA & 9 & orientar procesos de formación en inteligencia artificial; enseñar fundamentos de inteligencia artificial en diseño seguro; enseñar a estructurar prompts eficientes \\[2pt]
+
+Conocer o interesarse por la IA & 49 & conocer inteligencia artificial; conocer inteligencia artificial aplicada; conocer Azure AI y Power Platform \\[2pt]
+
+\bottomrule\end{tabularx}\end{center}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.56\textwidth, height=3.4cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4}, yticklabels={{Usar herramientas de IA en el trabajo},{Construir o entrenar soluciones de IA},{Enseñar o acompañar a otros en IA},{Conocer o interesarse por la IA}}, yticklabel style={font=\footnotesize, align=right, text width=7.4cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atazul, draw=none] coordinates {(350.00,1) [350] (92.00,2) [92] (9.00,3) [9] (49.00,4) [49]};
+\end{axis}
+\end{tikzpicture}
+\caption{Qué se espera que la persona haga con la IA, en las vacantes que la nombran.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.52\textwidth, height=7.9cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12}, yticklabels={{Usar herramientas de inteligencia artificial},{Integrar herramientas de inteligencia artificial},{Manejar herramientas de inteligencia artificial},{Conocer inteligencia artificial},{Automatizar procesos con inteligencia artificial},{Desarrollar soluciones de inteligencia artificial},{Implementar herramientas de inteligencia artificial},{Usar herramientas de IA generativa},{Diseñar soluciones de inteligencia artificial},{Usar inteligencia artificial},{Conocer herramientas de inteligencia artificial},{Evaluar riesgos en proyectos, aplicaciones, nube e inteligencia artificial}}, yticklabel style={font=\footnotesize, align=right, text width=8.2cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atazul, draw=none] coordinates {(73.00,1) [73] (11.00,2) [11] (11.00,3) [11] (10.00,4) [10] (8.00,5) [8] (7.00,6) [7] (7.00,7) [7] (7.00,8) [7] (6.00,9) [6] (6.00,10) [6] (5.00,11) [5] (5.00,12) [5]};
+\end{axis}
+\end{tikzpicture}
+\caption{Cómo piden la IA los avisos: las formas más frecuentes, por número de avisos distintos.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.52\textwidth, height=7.9cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12}, yticklabels={{Automatizar procesos},{Automatizar pruebas de software},{Conocer automatización industrial},{Identificar oportunidades de automatización},{Automatizar procesos operativos},{Automatizar procesos con Power Automate},{Automatizar procesos con RPA},{Automatizar procesos con inteligencia artificial},{Automatizar reportes},{Automatizar procesos empresariales},{Automatizar procesos de negocio},{Participar en proyectos de automatización}}, yticklabel style={font=\footnotesize, align=right, text width=8.2cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atnaranja, draw=none] coordinates {(31.00,1) [31] (22.00,2) [22] (15.00,3) [15] (11.00,4) [11] (11.00,5) [11] (9.00,6) [9] (8.00,7) [8] (8.00,8) [8] (7.00,9) [7] (7.00,10) [7] (6.00,11) [6] (5.00,12) [5]};
+\end{axis}
+\end{tikzpicture}
+\caption{Cómo piden la automatización: las formas más frecuentes, por número de avisos distintos.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.52\textwidth, height=7.9cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12}, yticklabels={{Manejar Power BI},{Usar Power BI},{Programar en Python},{Administrar bases de datos},{Consultar bases de datos con SQL},{Analizar datos con Power BI},{Conocer Power BI},{Administrar bases de datos Oracle},{Manejar SQL},{Manejar herramientas de análisis de datos},{Acreditar experiencia en análisis de datos},{Programar en Python avanzado}}, yticklabel style={font=\footnotesize, align=right, text width=8.2cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atverde, draw=none] coordinates {(133.00,1) [133] (94.00,2) [94] (67.00,3) [67] (58.00,4) [58] (45.00,5) [45] (16.00,6) [16] (14.00,7) [14] (14.00,8) [14] (13.00,9) [13] (12.00,10) [12] (12.00,11) [12] (11.00,12) [11]};
+\end{axis}
+\end{tikzpicture}
+\caption{Cómo piden el trabajo con datos: las formas más frecuentes, por número de avisos distintos.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.52\textwidth, height=7.9cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12}, yticklabels={{Programar en Python},{Crear contenido para redes sociales},{Adaptar piezas a múltiples formatos},{Automatizar procesos},{Gestionar bibliotecas de contenido digital},{Manejar Excel},{Producir alto volumen de contenido},{Identificar oportunidades de mejora en procesos},{Manejar Excel avanzado},{Pensar analíticamente},{Analizar datos},{Manejar Power BI}}, yticklabel style={font=\footnotesize, align=right, text width=8.2cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=black!30, draw=none] coordinates {(18.00,1) [18] (12.00,2) [12] (8.00,3) [8] (8.00,4) [8] (8.00,5) [8] (8.00,6) [8] (8.00,7) [8] (7.00,8) [7] (7.00,9) [7] (7.00,10) [7] (6.00,11) [6] (6.00,12) [6]};
+\end{axis}
+\end{tikzpicture}
+\caption{Qué más piden los avisos que nombran la IA: otras habilidades en los mismos avisos.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[ybar, width=0.80\textwidth, height=4.4cm, bar width=16.0pt, ymin=0,
+xtick={1,2,3,4,5,6,7,8,9}, xticklabels={{12/10},{19/10},{26/10},{2/11},{9/11},{16/11},{23/11},{30/11},{7/12}}, xticklabel style={font=\scriptsize, rotate=0},
+axis y line=none, axis x line*=bottom, x axis line style={draw=black!35}, tick style={draw=none}, enlarge x limits={abs=0.7}, enlarge y limits={upper, value=0.12},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70}]
+\addplot[fill=atazul, draw=none] coordinates {(1,57.00) [57] (2,83.00) [83] (3,52.00) [52] (4,63.00) [63] (5,70.00) [70] (6,54.00) [54] (7,55.00) [55] (8,63.00) [63] (9,9.00) [9]};
+\end{axis}
+\end{tikzpicture}
+\caption{Vacantes que nombran la IA según la semana de publicación. Solo cubre la ventana de dos meses; no es una tendencia.}\end{figure}
+
+\textbf{En palabras de los avisos.} «llevar agentes de IA a producción real». «Conocimiento de herramientas digitales e IA aplicada a procesos organizacionales». «Conocimientos en PowerPoint, Power BI e inteligencia artificial». «aportarás información clave para la configuración de Chatbot». «Experiencia en desarrollo asistido por Inteligencia Artificial (AI-Assisted Development)».
+
+Por nivel de estudios, nombran la IA el 1,64\,\% de las vacantes para universitarios y el 1,93\,\% de las de posgrado, frente al 0,50\,\% de las de técnicos y tecnólogos y casi ninguna de educación media.
+
+\section{El mapa completo de habilidades}
+
+La IA es una parte pequeña de lo que piden los avisos, y conviene no perder de vista el conjunto. Esta sección muestra todo lo que piden las vacantes. Son 48 categorías: 30 que salieron de la lectura a fondo inicial y 18 que aparecieron al leer todos los avisos. Una vacante suele pedir varias.
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.56\textwidth, height=18.0cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30}, yticklabels={{Experiencia previa como prueba del oficio},{Títulos y estudios},{Disponibilidad de tiempo, cuerpo y medios propios},{Cualidades personales dichas en fórmula},{Atender y orientar al cliente},{Vender y negociar},{Abastecer, mover y contar mercancía},{Usar y construir programas informáticos},{Mandar, planear y coordinar},{Cumplir normas, protocolos y procedimientos},{Procesos contables, de nómina y de personal},{Licencias, cursos y papeles al día},{Conocer el sector y el producto},{Oficios de manos y materiales},{Analizar información y hacer seguimiento},{Registrar, archivar y tramitar documentos},{Dominar la norma y administrar sistemas de gestión},{Operar máquinas y conducir vehículos},{Vocación de servicio y trato humano},{Mantener y reparar equipos e instalaciones},{Rendir contra metas},{Asear, desinfectar y mantener el orden},{Trabajo bien hecho y sin errores},{Atender y cuidar pacientes},{Manejar dinero y custodiar bienes},{Leer el mercado y cuidar la marca},{Ganas de aprender y formación en el cargo},{Hablar y trabajar en otro idioma},{Inspeccionar y controlar la calidad},{Enseñar y formar a otros}}, yticklabel style={font=\footnotesize, align=right, text width=7.4cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atazul, draw=none] coordinates {(54.60,1) [54,6\,\%] (47.60,2) [47,6\,\%] (41.50,3) [41,5\,\%] (28.90,4) [28,9\,\%] (27.40,5) [27,4\,\%] (24.40,6) [24,4\,\%] (23.90,7) [23,9\,\%] (19.50,8) [19,5\,\%] (16.10,9) [16,1\,\%] (15.50,10) [15,5\,\%] (14.50,11) [14,5\,\%] (14.50,12) [14,5\,\%] (13.80,13) [13,8\,\%] (13.50,14) [13,5\,\%] (13.00,15) [13,0\,\%] (12.80,16) [12,8\,\%] (12.60,17) [12,6\,\%] (12.10,18) [12,1\,\%] (10.50,19) [10,5\,\%] (10.20,20) [10,2\,\%] (9.30,21) [9,3\,\%] (7.80,22) [7,8\,\%] (6.50,23) [6,5\,\%] (6.50,24) [6,5\,\%] (6.00,25) [6,0\,\%] (5.50,26) [5,5\,\%] (4.10,27) [4,1\,\%] (3.90,28) [3,9\,\%] (3.60,29) [3,6\,\%] (2.30,30) [2,3\,\%]};
+\end{axis}
+\end{tikzpicture}
+\caption{Las treinta categorías de habilidades más extendidas, por porcentaje de vacantes.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.52\textwidth, height=11.3cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18}, yticklabels={{Hablar y trabajar en otro idioma},{Inspeccionar y controlar la calidad},{Dispensar medicamentos y llevar el servicio farmacéutico},{Dar soporte técnico a usuarios},{Trabajar en la línea de producción},{Coordinar transporte y flota},{Leer, escribir y redactar con buena ortografía},{Llevar asuntos jurídicos de la empresa},{Monitorear alertas y responder a incidentes},{Organizar agendas, reuniones y eventos},{Trabajar con comunidades y gestión social y ambiental},{Tramitar comercio exterior y aduanas},{Conocer la ciudad y sus rutas},{Cuidar y acompañar a niños y familias},{Licitar y contratar con el Estado},{Cuidar y manejar animales},{Analizar en laboratorio con equipos e instrumentos},{Habilidad numérica básica}}, yticklabel style={font=\footnotesize, align=right, text width=8.2cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atnaranja, draw=none] coordinates {(3.90,1) [3,9\,\%] (3.60,2) [3,6\,\%] (1.50,3) [1,5\,\%] (1.50,4) [1,5\,\%] (1.40,5) [1,4\,\%] (1.10,6) [1,1\,\%] (0.90,7) [0,9\,\%] (0.90,8) [0,9\,\%] (0.90,9) [0,9\,\%] (0.60,10) [0,6\,\%] (0.60,11) [0,6\,\%] (0.60,12) [0,6\,\%] (0.50,13) [0,5\,\%] (0.40,14) [0,4\,\%] (0.30,15) [0,3\,\%] (0.30,16) [0,3\,\%] (0.20,17) [0,2\,\%] (0.20,18) [0,2\,\%]};
+\end{axis}
+\end{tikzpicture}
+\caption{Categorías que no estaban en la lectura inicial y aparecieron al leer todos los avisos.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar stacked, width=0.58\textwidth, height=11.4cm, bar width=6pt, y dir=reverse, xmin=0, xmax=100,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20}, yticklabels={{Experiencia previa como prueba del oficio},{Títulos y estudios},{Disponibilidad de tiempo, cuerpo y medios propios},{Cualidades personales dichas en fórmula},{Atender y orientar al cliente},{Vender y negociar},{Abastecer, mover y contar mercancía},{Usar y construir programas informáticos},{Mandar, planear y coordinar},{Cumplir normas, protocolos y procedimientos},{Procesos contables, de nómina y de personal},{Licencias, cursos y papeles al día},{Conocer el sector y el producto},{Oficios de manos y materiales},{Analizar información y hacer seguimiento},{Registrar, archivar y tramitar documentos},{Dominar la norma y administrar sistemas de gestión},{Operar máquinas y conducir vehículos},{Vocación de servicio y trato humano},{Mantener y reparar equipos e instalaciones}}, yticklabel style={font=\footnotesize, align=right, text width=7.4cm},
+axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none}, enlarge y limits={abs=0.55},
+legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atazul, draw=white, line width=0.3pt] coordinates {(95.00,1) (96.90,2) (88.10,3) (85.80,4) (25.90,5) (34.50,6) (22.70,7) (68.30,8) (37.50,9) (30.60,10) (31.20,11) (92.40,12) (66.90,13) (45.30,14) (26.00,15) (19.30,16) (42.20,17) (48.30,18) (76.30,19) (40.60,20)};
+\addlegendentry{Requisito}
+\addplot[fill=atambar, draw=white, line width=0.3pt] coordinates {(4.10,1) (2.00,2) (1.80,3) (5.80,4) (1.70,5) (2.60,6) (1.70,7) (8.40,8) (2.30,9) (1.60,10) (1.30,11) (4.30,12) (14.90,13) (2.30,14) (1.80,15) (1.10,16) (4.20,17) (2.90,18) (3.60,19) (2.20,20)};
+\addlegendentry{Deseable}
+\addplot[fill=atverde, draw=white, line width=0.3pt] coordinates {(0.80,1) (0.80,2) (10.00,3) (8.30,4) (71.90,5) (62.40,6) (75.60,7) (23.20,8) (60.10,9) (67.70,10) (67.20,11) (3.10,12) (17.00,13) (52.10,14) (72.10,15) (79.40,16) (53.40,17) (48.60,18) (20.10,19) (57.10,20)};
+\addlegendentry{Implícita en las tareas}
+\addplot[fill=atrosa, draw=white, line width=0.3pt] coordinates {(0.10,1) (0.30,2) (0.00,3) (0.10,4) (0.60,5) (0.50,6) (0.00,7) (0.20,8) (0.10,9) (0.10,10) (0.20,11) (0.30,12) (1.20,13) (0.30,14) (0.10,15) (0.20,16) (0.20,17) (0.30,18) (0.00,19) (0.10,20)};
+\addlegendentry{Se forma en el cargo}
+\end{axis}
+\end{tikzpicture}
+\caption{Cómo pide el empleador cada habilidad: lo que pone como requisito, lo que da por supuesto en las tareas y lo que ofrece formar.}\end{figure}
+
+\begin{table}[H]\centering
+
+{\footnotesize\setlength{\tabcolsep}{3pt}\begin{tabular}{@{}L{0.44\textwidth}ccccc@{}}\toprule
+ & \parbox[b]{1.5cm}{\centering Hasta secundaria} & \parbox[b]{1.5cm}{\centering Media} & \parbox[b]{1.5cm}{\centering Técnico o tecnólogo} & \parbox[b]{1.5cm}{\centering Universitario} & \parbox[b]{1.5cm}{\centering Posgrado} \\ \midrule
+Experiencia previa como prueba del oficio & \cellcolor{atazul!85}{\color{white}57} & \cellcolor{atazul!89}{\color{white}60} & \cellcolor{atazul!81}{\color{white}55} & \cellcolor{atazul!69}{\color{white}46} & \cellcolor{atazul!73}{\color{white}49} \\
+Títulos y estudios & \cellcolor{atazul!47}{\color{black}32} & \cellcolor{atazul!66}{\color{white}44} & \cellcolor{atazul!82}{\color{white}55} & \cellcolor{atazul!74}{\color{white}50} & \cellcolor{atazul!90}{\color{white}60} \\
+Disponibilidad de tiempo, cuerpo y medios propios & \cellcolor{atazul!89}{\color{white}60} & \cellcolor{atazul!87}{\color{white}58} & \cellcolor{atazul!49}{\color{black}33} & \cellcolor{atazul!29}{\color{black}20} & \cellcolor{atazul!18}{\color{black}12} \\
+Cualidades personales dichas en fórmula & \cellcolor{atazul!49}{\color{black}33} & \cellcolor{atazul!52}{\color{black}35} & \cellcolor{atazul!39}{\color{black}26} & \cellcolor{atazul!33}{\color{black}22} & \cellcolor{atazul!24}{\color{black}16} \\
+Atender y orientar al cliente & \cellcolor{atazul!38}{\color{black}26} & \cellcolor{atazul!55}{\color{black}37} & \cellcolor{atazul!41}{\color{black}28} & \cellcolor{atazul!20}{\color{black}14} & \cellcolor{atazul!12}{\color{black}8} \\
+Vender y negociar & \cellcolor{atazul!28}{\color{black}19} & \cellcolor{atazul!48}{\color{black}32} & \cellcolor{atazul!31}{\color{black}21} & \cellcolor{atazul!29}{\color{black}20} & \cellcolor{atazul!25}{\color{black}17} \\
+Abastecer, mover y contar mercancía & \cellcolor{atazul!42}{\color{black}29} & \cellcolor{atazul!45}{\color{black}30} & \cellcolor{atazul!30}{\color{black}20} & \cellcolor{atazul!26}{\color{black}18} & \cellcolor{atazul!13}{\color{black}9} \\
+Usar y construir programas informáticos & \cellcolor{atazul!7}{\color{black}5} & \cellcolor{atazul!13}{\color{black}9} & \cellcolor{atazul!42}{\color{black}28} & \cellcolor{atazul!48}{\color{black}32} & \cellcolor{atazul!39}{\color{black}26} \\
+Mandar, planear y coordinar & \cellcolor{atazul!9}{\color{black}6} & \cellcolor{atazul!11}{\color{black}8} & \cellcolor{atazul!23}{\color{black}16} & \cellcolor{atazul!47}{\color{black}32} & \cellcolor{atazul!67}{\color{white}45} \\
+Cumplir normas, protocolos y procedimientos & \cellcolor{atazul!30}{\color{black}20} & \cellcolor{atazul!23}{\color{black}16} & \cellcolor{atazul!22}{\color{black}15} & \cellcolor{atazul!21}{\color{black}14} & \cellcolor{atazul!18}{\color{black}12} \\
+Procesos contables, de nómina y de personal & \cellcolor{atazul!6}{\color{black}4} & \cellcolor{atazul!8}{\color{black}6} & \cellcolor{atazul!31}{\color{black}21} & \cellcolor{atazul!36}{\color{black}25} & \cellcolor{atazul!36}{\color{black}24} \\
+Licencias, cursos y papeles al día & \cellcolor{atazul!32}{\color{black}22} & \cellcolor{atazul!20}{\color{black}13} & \cellcolor{atazul!20}{\color{black}14} & \cellcolor{atazul!21}{\color{black}14} & \cellcolor{atazul!23}{\color{black}16} \\
+Conocer el sector y el producto & \cellcolor{atazul!17}{\color{black}12} & \cellcolor{atazul!21}{\color{black}14} & \cellcolor{atazul!21}{\color{black}15} & \cellcolor{atazul!20}{\color{black}14} & \cellcolor{atazul!16}{\color{black}11} \\
+Oficios de manos y materiales & \cellcolor{atazul!39}{\color{black}27} & \cellcolor{atazul!23}{\color{black}16} & \cellcolor{atazul!17}{\color{black}12} & \cellcolor{atazul!10}{\color{black}7} & \cellcolor{atazul!5}{\color{black}4} \\
+Analizar información y hacer seguimiento & \cellcolor{atazul!4}{\color{black}3} & \cellcolor{atazul!7}{\color{black}5} & \cellcolor{atazul!25}{\color{black}17} & \cellcolor{atazul!37}{\color{black}25} & \cellcolor{atazul!36}{\color{black}24} \\
+Registrar, archivar y tramitar documentos & \cellcolor{atazul!9}{\color{black}7} & \cellcolor{atazul!13}{\color{black}9} & \cellcolor{atazul!28}{\color{black}19} & \cellcolor{atazul!21}{\color{black}14} & \cellcolor{atazul!11}{\color{black}7} \\
+Dominar la norma y administrar sistemas de gestión & \cellcolor{atazul!4}{\color{black}3} & \cellcolor{atazul!3}{\color{black}3} & \cellcolor{atazul!21}{\color{black}14} & \cellcolor{atazul!41}{\color{black}28} & \cellcolor{atazul!63}{\color{white}42} \\
+Operar máquinas y conducir vehículos & \cellcolor{atazul!40}{\color{black}27} & \cellcolor{atazul!26}{\color{black}17} & \cellcolor{atazul!10}{\color{black}7} & \cellcolor{atazul!6}{\color{black}4} & \cellcolor{atazul!2}{\color{black}2} \\
+Vocación de servicio y trato humano & \cellcolor{atazul!16}{\color{black}11} & \cellcolor{atazul!21}{\color{black}14} & \cellcolor{atazul!15}{\color{black}10} & \cellcolor{atazul!7}{\color{black}5} & \cellcolor{atazul!7}{\color{black}5} \\
+Mantener y reparar equipos e instalaciones & \cellcolor{atazul!15}{\color{black}11} & \cellcolor{atazul!12}{\color{black}8} & \cellcolor{atazul!24}{\color{black}16} & \cellcolor{atazul!10}{\color{black}7} & \cellcolor{atazul!4}{\color{black}3} \\
+\bottomrule\end{tabular}}
+
+\caption{Porcentaje de las vacantes de cada nivel de estudios en que aparece cada categoría.}\end{table}
+
+Lo primero que piden los avisos no son habilidades, sino condiciones: experiencia previa, títulos y disponibilidad. Después vienen atender al cliente, vender y mover mercancía. El uso de programas informáticos aparece en una de cada cinco vacantes, y es la puerta por la que entra buena parte de la demanda con apoyo de IA. El anexo B trae la lista completa.
+
+\section{Qué dicen los informes y otras mediciones}
+
+Las vacantes dicen lo que se pide hoy; los informes de prospectiva dicen hacia dónde creen sus autores que va la demanda. Son dos cosas distintas y ninguna reemplaza a la otra. Por eso los informes se leyeron después de tener los resultados, no antes.
+
+\textbf{Future of Jobs Report 2027} (Foro Económico Mundial, diciembre de 2026). Encuesta a más de 1.500 grandes empleadores de 28 industrias y 55 economías, que suman más de 24 millones de trabajadores. Es la voz de las grandes empresas, no una medición del mercado laboral, y casi no representa a la microempresa. \textit{Para este proyecto:} Marca la dirección: IA como alfabetización general y como aplicación en el oficio. Los tiempos de formación que reporta (7 a 136 horas) son compatibles con cursos cortos.
+
+\par\medskip\noindent \parbox[t]{0.300\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}40\,\%}\\[2pt]{\footnotesize de las habilidades base cambiará en cinco años según los empleadores; en Colombia, 45\%}}\hfill \parbox[t]{0.300\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}53\,\%}\\[2pt]{\footnotesize nombra la alfabetización en IA como habilidad base hoy; es la primera de la lista y la que más crece (82\% espera más uso)}}\hfill \parbox[t]{0.300\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}63\,\%}\\[2pt]{\footnotesize de los empleadores en Colombia ve la aplicación de IA, automatización y datos como habilidad base, frente a 52\% global}}\par\medskip
+
+\textbf{Identificación de necesidades de formación en IA y temáticas propuestas para la ciudadanía de Bogotá} (Borrador de Talento Capital Formación, 5 de diciembre de 2026). Reúne cifras del Índice de Prospectiva Ocupacional 2026, Asocapitales, la Encuesta de Demanda Laboral de la Secretaría de Desarrollo Económico, el Servicio Público de Empleo y Fedesoft para sustentar la necesidad y proponer temáticas de educación informal y ciclo corto. \textit{Para este proyecto:} Es la hipótesis de trabajo que las vacantes pueden confirmar o matizar. Sus ocho temáticas son candidatas, no decisiones.
+
+\par\medskip\noindent \parbox[t]{0.300\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}28,7\,\%}\\[2pt]{\footnotesize de los ocupados de Bogotá está en ocupaciones de alta exposición y baja complementariedad con la IA; la proporción más alta entre 23 ciudades}}\hfill \parbox[t]{0.300\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}87,9\,\%}\\[2pt]{\footnotesize de las empresas de Bogotá implementó digitalización o automatización; el 97,8\% de ellas no reemplazó trabajadores}}\hfill \parbox[t]{0.300\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}51,5\,\%}\\[2pt]{\footnotesize de las empresas necesitará capacitar en servicio al cliente, la mayor necesidad técnica declarada}}\par\medskip
+
+\textbf{Competencias en inteligencia artificial y transformación digital para funcionarios públicos} (Unesco y Comisión de la Banda Ancha, 2022). Marco pensado para servidores públicos, no para la ciudadanía que busca empleo. Propone cinco actitudes (confianza, creatividad, capacidad de adaptación, curiosidad y experimentación) y tres áreas de competencia. \textit{Para este proyecto:} Academia Atenea ya usa estas tres áreas como las competencias que quiere promover. Sirven para organizar la oferta, pero no nacieron de la demanda laboral de Bogotá.
+
+\textbf{Guía de búsqueda y evaluación de recursos educativos abiertos en IA} (Academia Atenea, 2026). Instrucciones para encontrar y evaluar recursos abiertos de IA en español para jóvenes y adultos de 15 a 45 años, con la intención de integrar la IA en distintos oficios. \textit{Para este proyecto:} Las cuatro áreas temáticas son de perfil técnico. El propósito declarado (IA dentro de los oficios) está más cerca de lo que muestran las vacantes que las áreas mismas.
+
+\subsection*{¿Coincide con otras mediciones?}
+
+Un resultado que solo se sostiene en su propia fuente es frágil. La cifra de avisos que nombran la IA se comparó con dos mediciones publicadas en prensa durante 2026. No miden exactamente lo mismo, pero están en el mismo orden de magnitud, y eso es lo que importa.
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.50\textwidth, height=3.4cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4}, yticklabels={{Este ejercicio: avisos que nombran la IA},{Universidad del Rosario: vacantes con requerimientos de IA},{McKinsey: empleo que exige habilidades de IA},{Este ejercicio: IA, automatización o datos}}, yticklabel style={font=\footnotesize, align=right, text width=8.6cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atazul, draw=none] coordinates {(0.57,1) [0,6\,\%] (2.00,2) [2,0\,\%] (2.30,3) [2,3\,\%] (2.70,4) [2,7\,\%]};
+\end{axis}
+\end{tikzpicture}
+\caption{La demanda explícita de IA en Colombia según tres mediciones. No miden exactamente lo mismo, pero están en el mismo orden de magnitud.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.70\textwidth, height=4.0cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5}, yticklabels={{Argentina},{Chile},{Brasil},{México},{Colombia}}, yticklabel style={font=\footnotesize, align=right, text width=3cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atnaranja, draw=none] coordinates {(13.00,1) [13,0\,\%] (6.40,2) [6,4\,\%] (4.90,3) [4,9\,\%] (2.40,4) [2,4\,\%] (2.30,5) [2,3\,\%]};
+\end{axis}
+\end{tikzpicture}
+\caption{Ocupaciones que exigen habilidades de IA como parte del empleo, cuarto trimestre de 2025. Fuente: McKinsey Global Institute, citado por Portafolio.}\end{figure}
+
+{\small\begin{longtable}{@{}L{0.30\textwidth} L{0.27\textwidth} L{0.09\textwidth} L{0.24\textwidth}@{}}\toprule
+
+\textbf{Fuente} & \textbf{Qué mide} & \textbf{Cifra} & \textbf{Frente a este ejercicio} \\ \midrule\endhead
+
+Este ejercicio: vacantes del SPE para Bogotá y Cundinamarca, vigentes el 10 de diciembre de 2026 & Vacantes cuyo texto nombra la IA; y vacantes que nombran IA, automatización o trabajo con datos & 0,6\% y 2,7\% & Referencia propia \\[3pt]
+
+Observatorio Laboral de la Universidad del Rosario, declaración de Andrés García a El País (1 de mayo de 2026) & Vacantes con requerimientos asociados a la IA, en Colombia. La nota no dice de qué datos sale & 2\% & Mismo orden de magnitud. Queda entre nuestra cifra estricta y la amplia \\[3pt]
+
+McKinsey Global Institute, «Agents, Robots, and Us», citado por Portafolio (4 de septiembre de 2026) & Ocupaciones que exigen habilidades de IA como parte del empleo ocupado en Colombia, cuarto trimestre de 2025. No son vacantes & 2,3\% & Mismo orden de magnitud. Es el nivel más bajo entre las cinco mayores economías de la región: Argentina 13\%, Chile 6,4\%, Brasil 4,9\%, México 2,4\% \\[3pt]
+
+elempleo, primeras ofertas listadas para «inteligencia artificial» en Bogotá (11 de diciembre de 2026) & Títulos de los avisos; sin total & Sin cifra & Mismos perfiles que en el SPE: docentes de IA, ingenieros y desarrolladores, aprendices y analistas junior, y cargos de mercadeo con IA \\[3pt]
+
+\bottomrule\end{longtable}}
+
+{\footnotesize Fuentes: \href{https://www.elpais.com.co/economia/que-tanto-la-ia-ha-reemplazado-las-ocupaciones-en-colombia-asi-esta-el-mercado-laboral-0130.html}{El País, 1 de mayo de 2026}; \href{https://www.portafolio.co/tecnologia/solo-el-2-3-del-empleo-en-colombia-exige-habilidades-de-ia-el-nivel-mas-bajo-de-la-region-segun-mckinsey-501881}{Portafolio, 4 de septiembre de 2026}; \href{https://www.elempleo.com/co/ofertas-empleo/bogota/trabajo-inteligencia-artificial}{elempleo, ofertas de inteligencia artificial en Bogotá}.}
+
+\section{Lecturas para la oferta de Academia Atenea}
+
+De los resultados se desprenden las siguientes lecturas. Se proponen como punto de partida para la discusión, no como decisiones: la decisión sobre la oferta necesita la segunda tarea.
+
+\begin{enumerate}\item La demanda de formación en IA no está en los avisos que la nombran (0,6\%), sino en las habilidades de oficina que ya se piden: 3 de cada 10 vacantes exigen al menos una tarea en la que la IA de uso general hace hoy buena parte del trabajo.\item El primer candidato a curso es IA para hojas de cálculo, datos y reportes: 15\% de las vacantes piden Excel, informes, indicadores o manejo de bases de datos. Lo piden sobre todo cargos de auxiliar y analista contable y administrativo, de nivel técnico y universitario.\item El segundo es IA para redactar, resumir y manejar documentos (8,5\%): ofimática, validación de documentos, contratos y respuestas escritas. Tiene el público más técnico y tecnólogo.\item Siguen tres temas aplicados a un oficio: contabilidad y nómina (4,6\%), ventas y contenido (4,0\%) y atención por canales escritos (3,6\%). En estos dos últimos el público es sobre todo de educación media, la población más numerosa del mercado.\item La brecha por nivel es grande: la mitad de las vacantes para universitarios y 43\% de las de técnicos y tecnólogos piden una habilidad con apoyo alto de IA, frente a 12,5\% de las de educación media. Un curso de entrada para media tendría que partir de la atención al cliente y la venta, no de Excel.\item En temas como planeación, logística, normas, mantenimiento y salud la IA ayuda a preparar o consultar, pero el núcleo del trabajo es presencial o de responsabilidad propia. Sirven más como módulos dentro de otra formación que como cursos aparte.\item Estas cifras son una estimación de lectura: los lectores juzgaron cada grupo de habilidades por lo que la IA de uso general hace hoy. Conviene que alguien que conozca los oficios revise la clasificación antes de usarla para decidir la oferta.\end{enumerate}
+
+\section{Lo que sigue: saber si los cursos cubren esta demanda}
+
+Hasta aquí se levantó la información de afuera. Con ella se puede decir qué pide el mercado, pero no si Academia Atenea ya lo ofrece. Para eso hay que mirar hacia adentro: qué enseñan hoy los cursos y cuánto de esta demanda atienden. De eso todavía no hay datos, y sin ellos cualquier afirmación sobre brechas sería una suposición.
+
+\textbf{Qué información se necesita, por cada curso de la oferta:}
+
+\begin{itemize}\item nombre, contenidos y resultados de aprendizaje;\item a quién va dirigido y qué nivel de estudios supone;\item duración y modalidad;\item cupos, inscritos y personas que terminan;\item quién lo dicta y desde cuándo.\end{itemize}
+
+\textbf{Qué se haría con ella:} leer cada curso con la misma pregunta abierta (¿qué enseña a hacer?), ponerlo al lado de los temas de demanda, y marcar qué demanda tiene curso, cuál no, y qué cursos no tienen demanda visible. También ver si el nivel del curso coincide con el nivel de quienes piden la habilidad.
+
+El resultado tendría esta forma. La mitad de la tabla ya existe; la otra mitad es la segunda tarea.
+
+\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.33\textwidth} R{0.13\textwidth} X L{0.14\textwidth} L{0.12\textwidth}@{}}\toprule
+
+\textbf{Tema de formación} & \textbf{Vacantes que lo piden} & \textbf{Quién lo necesita} & \textbf{Cursos que lo cubren} & \textbf{Brecha} \\ \midrule
+
+Hojas de cálculo, datos y reportes & 15,0\,\% & universitario y técnico o tecnólogo & \textit{\color{atgris}por levantar} & \textit{\color{atgris}por calcular} \\[2pt]
+
+Redactar, resumir y manejar documentos & 8,5\,\% & técnico o tecnólogo y universitario & \textit{\color{atgris}por levantar} & \textit{\color{atgris}por calcular} \\[2pt]
+
+Contabilidad, nómina y gestión de personal & 4,6\,\% & técnico o tecnólogo y universitario & \textit{\color{atgris}por levantar} & \textit{\color{atgris}por calcular} \\[2pt]
+
+Vender, mercadear y crear contenido & 4,0\,\% & media y técnico o tecnólogo & \textit{\color{atgris}por levantar} & \textit{\color{atgris}por calcular} \\[2pt]
+
+Atender y responder a clientes & 3,6\,\% & media y técnico o tecnólogo & \textit{\color{atgris}por levantar} & \textit{\color{atgris}por calcular} \\[2pt]
+
+Programar, automatizar y dar soporte técnico & 2,7\,\% & universitario y técnico o tecnólogo & \textit{\color{atgris}por levantar} & \textit{\color{atgris}por calcular} \\[2pt]
+
+\bottomrule\end{tabularx}\end{center}
+
+\textbf{Preguntas que esta segunda tarea permitiría responder:}
+
+\begin{itemize}\item ¿Qué parte de la demanda de habilidades con apoyo de IA ya tiene un curso que la atienda?\item ¿Qué temas con demanda grande no tienen ningún curso?\item ¿Hay cursos de IA pensados para universitarios cuando una parte grande de la demanda es de técnicos, tecnólogos y educación media?\item ¿Conviene crear cursos nuevos o agregar un módulo de IA a cursos que ya existen, como los de Excel, contabilidad o servicio al cliente?\item ¿Qué cursos enseñan IA en abstracto, sin conectarla con una tarea que el mercado pida?\end{itemize}
+
+\section{Qué no dicen estos datos}
+
+Un informe que solo muestra lo que encontró invita a creerle más de lo debido. Estos son los límites que conviene tener presentes al usar las cifras.
+
+\begin{itemize}
+
+\item \textbf{Es una foto, no una película.} Son las vacantes abiertas en dos meses; no muestran tendencias ni estacionalidad.
+
+\item \textbf{Una sola fuente.} El 77,8\,\% de los avisos llega al Servicio Público de Empleo por un mismo portal, y el 62,2\,\% trae la descripción cortada a unos mil caracteres.
+
+\item \textbf{Lo que la IA puede mejorar es una estimación,} hecha grupo por grupo de habilidades. Falta que la revise alguien que conozca los oficios.
+
+\item \textbf{Un aviso dice lo que el empleador escribe,} no todo lo que el trabajo exige.
+
+\item \textbf{La lectura la hicieron modelos de lenguaje.} Las citas se verificaron por programa contra el texto de cada aviso, pero las decisiones de agrupación y clasificación no han tenido revisión humana completa.
+
+\end{itemize}
+
+\newpage\appendix
+
+\section{Cada tema de formación por dentro}
+
+Para cada tema con demanda de apoyo alto: las habilidades que lo sostienen, con el número de vacantes y lo que haría la IA.
+
+\subsection*{IA para hojas de cálculo, datos y reportes}
+
+{\small 13.622 vacantes con apoyo alto (15,0\,\% del total); 16.596 si se suma el apoyo medio. 252 de ellas ya nombran la IA.}
+
+{\small\begin{longtable}{@{}L{0.30\textwidth} R{0.09\textwidth} L{0.10\textwidth} L{0.42\textwidth}@{}}\toprule
+
+\textbf{Habilidad pedida} & \textbf{Vacantes} & \textbf{Apoyo} & \textbf{Qué haría la IA} \\ \midrule\endhead
+
+Manejar Excel a nivel intermedio & 1.904 & alto & Pedirle al asistente de Excel que arme tablas dinámicas, escriba y explique fórmulas de búsqueda y limpie una base antes de reportar \\[2pt]
+
+Elaborar informes & 1.417 & alto & Pedirle al asistente de la hoja de cálculo que resuma los datos del periodo y redacte el borrador del informe, para luego revisarlo y corregirlo \\[2pt]
+
+Manejar bases de datos & 1.346 & alto & Pedirle al asistente de la hoja de cálculo que limpie, cruce y resuma una base de datos de contactos o ventas, y que explique la consulta o la fórmula que usó \\[2pt]
+
+Manejar Excel & 1.276 & alto & Pedirle al asistente de la hoja de cálculo que arme la fórmula, la tabla o el reporte básico y explique cada paso \\[2pt]
+
+Hacer seguimiento a indicadores de gestión & 1.200 & alto & Pedirle al asistente de la hoja de cálculo que calcule los indicadores del mes, arme el tablero y señale cuáles se desviaron de la meta \\[2pt]
+
+Hacer seguimiento a indicadores & 966 & alto & Pedirle al asistente de la hoja de cálculo que calcule los indicadores del mes, los grafique y redacte el comentario de las variaciones \\[2pt]
+
+\bottomrule\end{longtable}}
+
+\subsection*{IA para redactar, resumir y manejar documentos}
+
+{\small 7.732 vacantes con apoyo alto (8,5\,\% del total); 14.029 si se suma el apoyo medio. 129 de ellas ya nombran la IA.}
+
+{\small\begin{longtable}{@{}L{0.30\textwidth} R{0.09\textwidth} L{0.10\textwidth} L{0.42\textwidth}@{}}\toprule
+
+\textbf{Habilidad pedida} & \textbf{Vacantes} & \textbf{Apoyo} & \textbf{Qué haría la IA} \\ \midrule\endhead
+
+Manejar herramientas ofimáticas & 1.448 & alto & Usar el asistente del procesador de texto, la hoja de cálculo y el correo para redactar, dar formato y resumir documentos de oficina \\[2pt]
+
+Reportar novedades & 1.344 & medio & Dictarle al asistente lo ocurrido en el turno para que redacte el reporte de novedades claro y ordenado antes de enviarlo al jefe \\[2pt]
+
+Gestionar documentos & 1.148 & medio & Pedirle al asistente que clasifique y resuma documentos, proponga nombres y carpetas y arme el listado de control de lo recibido y lo pendiente \\[2pt]
+
+Documentar y actualizar registros en sistemas & 911 & medio & Dictar o pegar las notas de la conversación y pedirle al asistente un resumen ordenado para copiarlo al sistema de la empresa \\[2pt]
+
+Validar documentos & 901 & alto & Darle al asistente los documentos recibidos y la lista de requisitos para que señale qué falta, qué no coincide y qué datos extraer \\[2pt]
+
+Elaborar y revisar contratos & 671 & alto & Pedirle al asistente un borrador de contrato a partir de una minuta y que revise cláusulas, vacíos e inconsistencias antes de la revisión propia \\[2pt]
+
+\bottomrule\end{longtable}}
+
+\subsection*{IA para contabilidad, nómina y gestión de personal}
+
+{\small 4.197 vacantes con apoyo alto (4,6\,\% del total); 13.208 si se suma el apoyo medio. 79 de ellas ya nombran la IA.}
+
+{\small\begin{longtable}{@{}L{0.30\textwidth} R{0.09\textwidth} L{0.10\textwidth} L{0.42\textwidth}@{}}\toprule
+
+\textbf{Habilidad pedida} & \textbf{Vacantes} & \textbf{Apoyo} & \textbf{Qué haría la IA} \\ \midrule\endhead
+
+Realizar conciliaciones bancarias & 989 & alto & Pedirle al asistente de la hoja de cálculo que cruce el extracto del banco con el libro auxiliar y marque las partidas que no coinciden \\[2pt]
+
+Apoyar procesos de facturación & 849 & medio & Pedirle al asistente que revise un lote de facturas contra los soportes y marque inconsistencias antes de registrarlas en el sistema \\[2pt]
+
+Verificar identidad de personas & 800 & medio & Pedirle al asistente que extraiga los datos de una factura escaneada y los compare con la orden de compra para señalar diferencias \\[2pt]
+
+Cobrar y manejar transacciones & 778 & medio & Pedirle al asistente que cruce el listado de pagos recibidos con las cuentas por cobrar y redacte los recordatorios de pago \\[2pt]
+
+Gestionar cartera & 723 & medio & Pedirle al asistente de la hoja de cálculo que ordene la cartera por edad de mora y redacte los mensajes de cobro para cada cliente \\[2pt]
+
+Elaborar estados financieros & 716 & alto & Pedirle al asistente de la hoja de cálculo que consolide los saldos, calcule indicadores y redacte las notas del informe financiero para revisión del contador \\[2pt]
+
+\bottomrule\end{longtable}}
+
+\subsection*{IA para vender, mercadear y crear contenido}
+
+{\small 3.582 vacantes con apoyo alto (4,0\,\% del total); 23.759 si se suma el apoyo medio. 202 de ellas ya nombran la IA.}
+
+{\small\begin{longtable}{@{}L{0.30\textwidth} R{0.09\textwidth} L{0.10\textwidth} L{0.42\textwidth}@{}}\toprule
+
+\textbf{Habilidad pedida} & \textbf{Vacantes} & \textbf{Apoyo} & \textbf{Qué haría la IA} \\ \midrule\endhead
+
+Vender por teléfono & 2.026 & medio & Pedirle al asistente guiones de llamada y respuestas a las objeciones más comunes, y practicar la venta con él antes del turno \\[2pt]
+
+Cumplir metas comerciales & 1.866 & medio & Pedirle al asistente que ordene la lista de clientes pendientes, calcule cuánto falta para la meta y redacte los mensajes de seguimiento \\[2pt]
+
+Negociar con clientes & 1.527 & medio & Ensayar con el asistente la negociación: preparar argumentos, respuestas a objeciones y la propuesta por escrito antes de hablar con el cliente \\[2pt]
+
+Negociar y cerrar ventas & 1.205 & medio & Preparar con el asistente los argumentos de cierre y las respuestas a objeciones, y redactar los mensajes de seguimiento al cliente \\[2pt]
+
+Brindar asesoría personalizada a clientes & 1.187 & medio & Preparar con el asistente la comparación de productos y las respuestas a las preguntas frecuentes antes de asesorar al cliente \\[2pt]
+
+Gestionar relaciones con clientes & 1.052 & medio & Preparar con el asistente los mensajes de seguimiento y un resumen del historial de cada cliente antes de contactarlo \\[2pt]
+
+\bottomrule\end{longtable}}
+
+\subsection*{IA para atender y responder a clientes}
+
+{\small 3.272 vacantes con apoyo alto (3,6\,\% del total); 17.629 si se suma el apoyo medio. 33 de ellas ya nombran la IA.}
+
+{\small\begin{longtable}{@{}L{0.30\textwidth} R{0.09\textwidth} L{0.10\textwidth} L{0.42\textwidth}@{}}\toprule
+
+\textbf{Habilidad pedida} & \textbf{Vacantes} & \textbf{Apoyo} & \textbf{Qué haría la IA} \\ \midrule\endhead
+
+Atender y servir al cliente & 2.303 & medio & Preparar con el asistente respuestas a las preguntas frecuentes y redactar los mensajes de seguimiento al cliente \\[2pt]
+
+Atender clientes en inglés & 2.006 & medio & Pedirle al asistente que proponga respuestas y guiones de atención, y que traduzca o pula mensajes en inglés antes de enviarlos \\[2pt]
+
+Atender llamadas de clientes & 1.715 & medio & Durante o después de la llamada, pedirle al asistente que busque la respuesta en el manual del servicio y que redacte la nota de la gestión \\[2pt]
+
+Manejar objeciones de clientes & 1.358 & medio & Consultar al asistente la política o el procedimiento que aplica a la inquietud del cliente y pedirle una respuesta clara para decirla o enviarla \\[2pt]
+
+Atender clientes por chat & 1.029 & alto & Pedirle al asistente que proponga la respuesta escrita al chat del cliente a partir de la política de la empresa, y revisarla antes de enviar \\[2pt]
+
+Asesorar sobre productos & 952 & medio & Consultarle al asistente las características y diferencias de los productos para explicárselas al cliente en palabras sencillas y redactar la respuesta escrita \\[2pt]
+
+\bottomrule\end{longtable}}
+
+\subsection*{IA para programar, automatizar y dar soporte técnico}
+
+{\small 2.448 vacantes con apoyo alto (2,7\,\% del total); 5.856 si se suma el apoyo medio. 238 de ellas ya nombran la IA.}
+
+{\small\begin{longtable}{@{}L{0.30\textwidth} R{0.09\textwidth} L{0.10\textwidth} L{0.42\textwidth}@{}}\toprule
+
+\textbf{Habilidad pedida} & \textbf{Vacantes} & \textbf{Apoyo} & \textbf{Qué haría la IA} \\ \midrule\endhead
+
+Brindar soporte técnico a usuarios & 892 & medio & Describirle la falla al asistente para que proponga pasos de solución y redacte la respuesta al usuario \\[2pt]
+
+Monitorear sistemas de seguridad & 650 & medio & Pedirle al asistente que explique una alerta de la plataforma de monitoreo y redacte el reporte de la novedad \\[2pt]
+
+Automatizar procesos & 582 & alto & Describirle al asistente la tarea repetitiva para que arme el flujo en un automatizador sin código o escriba el script, y probarlo antes de usarlo \\[2pt]
+
+Gestionar incidentes y requerimientos & 485 & medio & Describirle el incidente al asistente para que sugiera causas y pasos de solución, y dejar que redacte el registro del caso \\[2pt]
+
+Planear la demanda & 455 & medio & Grabar o anotar la reunión con el usuario y pedirle al asistente que redacte los requerimientos funcionales, los casos de uso y las preguntas que faltan \\[2pt]
+
+Operar y mantener redes fijas y móviles & 432 & medio & Pedirle al asistente los comandos de configuración de un equipo de red y ayuda para interpretar un error \\[2pt]
+
+\bottomrule\end{longtable}}
+
+\section{Todas las categorías de habilidades}
+
+{\small\begin{longtable}{@{}L{0.56\textwidth} R{0.12\textwidth} R{0.12\textwidth} L{0.12\textwidth}@{}}\toprule
+
+\textbf{Categoría} & \textbf{Vacantes} & \textbf{\% del total} & \textbf{Origen} \\ \midrule\endhead
+
+Experiencia previa como prueba del oficio & 49.468 & 54,6 & inicial \\
+
+Títulos y estudios & 43.100 & 47,6 & inicial \\
+
+Disponibilidad de tiempo, cuerpo y medios propios & 37.554 & 41,5 & inicial \\
+
+Cualidades personales dichas en fórmula & 26.209 & 28,9 & inicial \\
+
+Atender y orientar al cliente & 24.793 & 27,4 & inicial \\
+
+Vender y negociar & 22.064 & 24,4 & inicial \\
+
+Abastecer, mover y contar mercancía & 21.627 & 23,9 & inicial \\
+
+Usar y construir programas informáticos & 17.650 & 19,5 & inicial \\
+
+Mandar, planear y coordinar & 14.614 & 16,1 & inicial \\
+
+Cumplir normas, protocolos y procedimientos & 14.080 & 15,5 & inicial \\
+
+Procesos contables, de nómina y de personal & 13.170 & 14,5 & inicial \\
+
+Licencias, cursos y papeles al día & 13.089 & 14,5 & inicial \\
+
+Conocer el sector y el producto & 12.492 & 13,8 & inicial \\
+
+Oficios de manos y materiales & 12.267 & 13,5 & inicial \\
+
+Analizar información y hacer seguimiento & 11.774 & 13,0 & inicial \\
+
+Registrar, archivar y tramitar documentos & 11.573 & 12,8 & inicial \\
+
+Dominar la norma y administrar sistemas de gestión & 11.384 & 12,6 & inicial \\
+
+Operar máquinas y conducir vehículos & 10.992 & 12,1 & inicial \\
+
+Vocación de servicio y trato humano & 9.503 & 10,5 & inicial \\
+
+Mantener y reparar equipos e instalaciones & 9.282 & 10,2 & inicial \\
+
+Rendir contra metas & 8.388 & 9,3 & inicial \\
+
+Asear, desinfectar y mantener el orden & 7.080 & 7,8 & inicial \\
+
+Trabajo bien hecho y sin errores & 5.855 & 6,5 & inicial \\
+
+Atender y cuidar pacientes & 5.846 & 6,5 & inicial \\
+
+Manejar dinero y custodiar bienes & 5.477 & 6,0 & inicial \\
+
+Leer el mercado y cuidar la marca & 5.024 & 5,5 & inicial \\
+
+Ganas de aprender y formación en el cargo & 3.738 & 4,1 & inicial \\
+
+Hablar y trabajar en otro idioma & 3.518 & 3,9 & nueva \\
+
+Inspeccionar y controlar la calidad & 3.296 & 3,6 & nueva \\
+
+Enseñar y formar a otros & 2.040 & 2,3 & inicial \\
+
+Polivalencia y hacer lo que haga falta & 1.709 & 1,9 & inicial \\
+
+Dispensar medicamentos y llevar el servicio farmacéutico & 1.389 & 1,5 & nueva \\
+
+Dar soporte técnico a usuarios & 1.331 & 1,5 & nueva \\
+
+Trabajar en la línea de producción & 1.238 & 1,4 & nueva \\
+
+Criterio propio y decisión & 1.226 & 1,4 & inicial \\
+
+Coordinar transporte y flota & 1.022 & 1,1 & nueva \\
+
+Leer, escribir y redactar con buena ortografía & 833 & 0,9 & nueva \\
+
+Llevar asuntos jurídicos de la empresa & 824 & 0,9 & nueva \\
+
+Monitorear alertas y responder a incidentes & 811 & 0,9 & nueva \\
+
+Organizar agendas, reuniones y eventos & 560 & 0,6 & nueva \\
+
+Trabajar con comunidades y gestión social y ambiental & 559 & 0,6 & nueva \\
+
+Tramitar comercio exterior y aduanas & 549 & 0,6 & nueva \\
+
+Conocer la ciudad y sus rutas & 450 & 0,5 & nueva \\
+
+Cuidar y acompañar a niños y familias & 337 & 0,4 & nueva \\
+
+Licitar y contratar con el Estado & 277 & 0,3 & nueva \\
+
+Cuidar y manejar animales & 232 & 0,3 & nueva \\
+
+Analizar en laboratorio con equipos e instrumentos & 188 & 0,2 & nueva \\
+
+Habilidad numérica básica & 172 & 0,2 & nueva \\
+
+\bottomrule\end{longtable}}
+
+\section{Detalle técnico}
+
+La lectura de los avisos la hizo un modelo de lenguaje (claude-haiku-5-5) con una instrucción de codificación abierta y salida estructurada: código, cita literal, nivel de exigencia y tipo de saber. Se procesaron 69.356 textos distintos sin fallos y las citas se verificaron por programa contra el texto del aviso. La agrupación usa vectores de significado en español y un agrupamiento en 1.200 grupos. La comparación con las categorías la hicieron lectores automáticos por tramos, con estas decisiones: 921 grupos encajan en una categoría conocida, 163 la amplían, 42 son nuevas, 65 mezclan cosas distintas y 7 no son habilidades. La estimación del apoyo de IA clasificó los 1.198 grupos así: 107 con apoyo alto, 412 medio, 280 bajo y 399 no aplica. Todo el proceso está en el repositorio del proyecto y se repite con comandos.
+
+\end{document}

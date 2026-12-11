@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse
 import sys
 
-from . import clasificar, config, consolidar, correos, cualitativo, ia, cursos, descriptivo, extraer, lotes_api, potencial, resumen, tablero, vacantes
+from . import informe, clasificar, config, consolidar, correos, cualitativo, ia, cursos, descriptivo, extraer, lotes_api, potencial, resumen, tablero, vacantes
 
 
 def _insumos(_):
@@ -83,6 +83,10 @@ def _conceptos(_):
     print(consolidar.conceptos(k=1200))
 
 
+def _informe(_):
+    print(informe.construir())
+
+
 def _integrar(_):
     ia.construir()
     if any(potencial.LECTURA.glob("tramo_*.json")):
@@ -116,6 +120,7 @@ PASOS = {
     "extraer": (_extraer, "extraccion masiva de habilidades con un modelo local (Ollama); se reanuda sola"),
     "lotes": (_lotes, "extraccion con Claude Haiku 5.5 por lotes: enviar, estado, recoger"),
     "conceptos": (_conceptos, "agrupa los codigos de la extraccion masiva en conceptos y arma los tramos de lectura"),
+    "informe": (_informe, "escribe el informe en LaTeX y lo compila a PDF en informes/compartir"),
     "integrar": (_integrar, "une conceptos y decisiones de los agentes; escribe data/salida/habilidades.json"),
     "tablero": (_tablero, "arma informes/tablero.html"),
     "todo": (_todo, "corre la cadena completa"),
