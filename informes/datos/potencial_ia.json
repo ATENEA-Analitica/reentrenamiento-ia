@@ -1,0 +1,1502 @@
+{
+ "total_vacantes": 90563,
+ "total_puestos": 1250255,
+ "conceptos_leidos": 1198,
+ "conceptos_por_potencial": {
+  "alto": 107,
+  "medio": 412,
+  "bajo": 280,
+  "no_aplica": 399
+ },
+ "resumen": {
+  "alto": {
+   "vacantes": 27721,
+   "puestos": 220723,
+   "pct_vacantes": 30.6
+  },
+  "alto_o_medio": {
+   "vacantes": 72746,
+   "puestos": 956307,
+   "pct_vacantes": 80.3
+  },
+  "solo_medio": {
+   "vacantes": 45025,
+   "puestos": 735584,
+   "pct_vacantes": 49.7
+  },
+  "sin_apoyo_claro": {
+   "vacantes": 17817,
+   "puestos": 293948,
+   "pct_vacantes": 19.7
+  },
+  "nombra_ia": {
+   "vacantes": 518,
+   "puestos": 979,
+   "pct_vacantes": 0.6
+  },
+  "alto_sin_nombrar": {
+   "vacantes": 27212,
+   "puestos": 219755,
+   "pct_vacantes": 30.0
+  },
+  "razon": 54,
+  "altas_por_vacante": 1.8
+ },
+ "niveles": [
+  {
+   "nivel": "hasta secundaria",
+   "vacantes": 8296,
+   "pct_alto": 7.2,
+   "pct_medio": 47.2,
+   "pct_nombra": 0.01
+  },
+  {
+   "nivel": "media",
+   "vacantes": 33712,
+   "pct_alto": 12.5,
+   "pct_medio": 59.1,
+   "pct_nombra": 0.04
+  },
+  {
+   "nivel": "otro",
+   "vacantes": 875,
+   "pct_alto": 16.3,
+   "pct_medio": 49.6,
+   "pct_nombra": 0.69
+  },
+  {
+   "nivel": "posgrado",
+   "vacantes": 2856,
+   "pct_alto": 48.9,
+   "pct_medio": 47.1,
+   "pct_nombra": 1.93
+  },
+  {
+   "nivel": "técnico o tecnólogo",
+   "vacantes": 25703,
+   "pct_alto": 42.8,
+   "pct_medio": 47.0,
+   "pct_nombra": 0.5
+  },
+  {
+   "nivel": "universitario",
+   "vacantes": 19121,
+   "pct_alto": 54.2,
+   "pct_medio": 38.3,
+   "pct_nombra": 1.64
+  }
+ ],
+ "temas": [
+  {
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "vacantes": 16596,
+   "puestos": 84028,
+   "pct_vacantes": 18.3,
+   "vacantes_alto": 13622,
+   "pct_alto": 15.0,
+   "nombra_ia": 252,
+   "conceptos": 45,
+   "nivel": {
+    "hasta secundaria": 0.022,
+    "media": 0.138,
+    "otro": 0.006,
+    "posgrado": 0.058,
+    "técnico o tecnólogo": 0.373,
+    "universitario": 0.403
+   },
+   "principales": [
+    {
+     "concepto": "Manejar Excel a nivel intermedio",
+     "vacantes": 1904,
+     "potencial": "alto",
+     "uso": "pedirle al asistente de Excel que arme tablas dinámicas, escriba y explique fórmulas de búsqueda y limpie una base antes de reportar",
+     "cita": "Manejo intermedio de Excel."
+    },
+    {
+     "concepto": "Elaborar informes",
+     "vacantes": 1417,
+     "potencial": "alto",
+     "uso": "pedirle al asistente de la hoja de cálculo que resuma los datos del periodo y redacte el borrador del informe, para luego revisarlo y corregirlo",
+     "cita": "elaboración de informes y cortes de obra"
+    },
+    {
+     "concepto": "Manejar bases de datos",
+     "vacantes": 1346,
+     "potencial": "alto",
+     "uso": "pedirle al asistente de la hoja de cálculo que limpie, cruce y resuma una base de datos de contactos o ventas, y que explique la consulta o la fórmula que usó",
+     "cita": "gestionando base de datos de personas"
+    },
+    {
+     "concepto": "Manejar Excel",
+     "vacantes": 1276,
+     "potencial": "alto",
+     "uso": "pedirle al asistente de la hoja de cálculo que arme la fórmula, la tabla o el reporte básico y explique cada paso",
+     "cita": "manejo de Excel básico"
+    },
+    {
+     "concepto": "Hacer seguimiento a indicadores de gestión",
+     "vacantes": 1200,
+     "potencial": "alto",
+     "uso": "Pedirle al asistente de la hoja de cálculo que calcule los indicadores del mes, arme el tablero y señale cuáles se desviaron de la meta.",
+     "cita": "Posibilidad de laborar de lunes a viernes de acuerdo a cumplimiento de indicadores!"
+    },
+    {
+     "concepto": "Hacer seguimiento a indicadores",
+     "vacantes": 966,
+     "potencial": "alto",
+     "uso": "pedirle al asistente de la hoja de cálculo que calcule los indicadores del mes, los grafique y redacte el comentario de las variaciones",
+     "cita": "Hacer seguimiento a indicadores y generar reportes de gestión."
+    },
+    {
+     "concepto": "Manejar SAP",
+     "vacantes": 839,
+     "potencial": "medio",
+     "uso": "pedirle al asistente que explique una transacción o un reporte del sistema y ayude a cruzar en la hoja de cálculo los datos que se exportan",
+     "cita": "Ingresar al programa SAP para verificar y realizar el Picking de los pedidos"
+    },
+    {
+     "concepto": "Analizar información comercial",
+     "vacantes": 730,
+     "potencial": "alto",
+     "uso": "cargar las ventas por periodo en la hoja de cálculo y pedirle al asistente que identifique tendencias, compare con la competencia y resuma oportunidades",
+     "cita": "Analizar las ventas por período para identificar oportunidades de crecimiento."
+    }
+   ],
+   "cargos": [
+    {
+     "cargo": "Auxiliar contable",
+     "vacantes": 150
+    },
+    {
+     "cargo": "Analista contable",
+     "vacantes": 117
+    },
+    {
+     "cargo": "Asesor comercial",
+     "vacantes": 58
+    },
+    {
+     "cargo": "Auxiliar administrativo",
+     "vacantes": 54
+    },
+    {
+     "cargo": "Asistente contable",
+     "vacantes": 40
+    },
+    {
+     "cargo": "Asistente administrativo",
+     "vacantes": 37
+    }
+   ]
+  },
+  {
+   "tema": "IA para redactar, resumir y manejar documentos",
+   "vacantes": 14029,
+   "puestos": 105696,
+   "pct_vacantes": 15.5,
+   "vacantes_alto": 7732,
+   "pct_alto": 8.5,
+   "nombra_ia": 129,
+   "conceptos": 36,
+   "nivel": {
+    "hasta secundaria": 0.037,
+    "media": 0.228,
+    "otro": 0.007,
+    "posgrado": 0.026,
+    "técnico o tecnólogo": 0.429,
+    "universitario": 0.273
+   },
+   "principales": [
+    {
+     "concepto": "Manejar herramientas ofimáticas",
+     "vacantes": 1448,
+     "potencial": "alto",
+     "uso": "usar el asistente del procesador de texto, la hoja de cálculo y el correo para redactar, dar formato y resumir documentos de oficina",
+     "cita": "Manejo de herramientas ofimáticas"
+    },
+    {
+     "concepto": "Reportar novedades",
+     "vacantes": 1344,
+     "potencial": "medio",
+     "uso": "dictarle al asistente lo ocurrido en el turno para que redacte el reporte de novedades claro y ordenado antes de enviarlo al jefe",
+     "cita": "Ejecución de entregas y recolecciones según programación, reportando novedades."
+    },
+    {
+     "concepto": "Gestionar documentos",
+     "vacantes": 1148,
+     "potencial": "medio",
+     "uso": "pedirle al asistente que clasifique y resuma documentos, proponga nombres y carpetas y arme el listado de control de lo recibido y lo pendiente",
+     "cita": "gestión documental y procesos licitatorios"
+    },
+    {
+     "concepto": "Documentar y actualizar registros en sistemas",
+     "vacantes": 911,
+     "potencial": "medio",
+     "uso": "dictar o pegar las notas de la conversación y pedirle al asistente un resumen ordenado para copiarlo al sistema de la empresa",
+     "cita": "Mantener registros precisos de las conversaciones y transacciones con los clientes."
+    },
+    {
+     "concepto": "Validar documentos",
+     "vacantes": 901,
+     "potencial": "alto",
+     "uso": "darle al asistente los documentos recibidos y la lista de requisitos para que señale qué falta, qué no coincide y qué datos extraer",
+     "cita": "Validadores - Back Office"
+    },
+    {
+     "concepto": "Elaborar y revisar contratos",
+     "vacantes": 671,
+     "potencial": "alto",
+     "uso": "pedirle al asistente un borrador de contrato a partir de una minuta y que revise cláusulas, vacíos e inconsistencias antes de la revisión propia",
+     "cita": "Contrato: obra labor NO SE CUENTA COON SERVICIO DE RUTA"
+    },
+    {
+     "concepto": "Gestionar incidentes de seguridad",
+     "vacantes": 615,
+     "potencial": "medio",
+     "uso": "Dictarle al asistente lo ocurrido y pedirle que redacte el reporte del incidente en el formato establecido.",
+     "cita": "Documentar incidentes y seguimientos en sistemas de soporte."
+    },
+    {
+     "concepto": "Manejar Microsoft Office",
+     "vacantes": 559,
+     "potencial": "alto",
+     "uso": "Usar el asistente del procesador de texto, la hoja de cálculo y las presentaciones para redactar, dar formato y resumir documentos.",
+     "cita": "manejo de Microsoft Office, Excel intermedio"
+    }
+   ],
+   "cargos": [
+    {
+     "cargo": "Auxiliar contable",
+     "vacantes": 98
+    },
+    {
+     "cargo": "Auxiliar administrativo",
+     "vacantes": 90
+    },
+    {
+     "cargo": "Asistente administrativo",
+     "vacantes": 48
+    },
+    {
+     "cargo": "Auxiliar administrativo/a",
+     "vacantes": 46
+    },
+    {
+     "cargo": "Auxiliar de bodega",
+     "vacantes": 44
+    },
+    {
+     "cargo": "Asesor comercial",
+     "vacantes": 43
+    }
+   ]
+  },
+  {
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "vacantes": 13208,
+   "puestos": 83597,
+   "pct_vacantes": 14.6,
+   "vacantes_alto": 4197,
+   "pct_alto": 4.6,
+   "nombra_ia": 79,
+   "conceptos": 75,
+   "nivel": {
+    "hasta secundaria": 0.029,
+    "media": 0.159,
+    "otro": 0.007,
+    "posgrado": 0.053,
+    "técnico o tecnólogo": 0.393,
+    "universitario": 0.359
+   },
+   "principales": [
+    {
+     "concepto": "Realizar conciliaciones bancarias",
+     "vacantes": 989,
+     "potencial": "alto",
+     "uso": "pedirle al asistente de la hoja de cálculo que cruce el extracto del banco con el libro auxiliar y marque las partidas que no coinciden",
+     "cita": "Realizar conciliaciones bancarias y registros contables de cierre."
+    },
+    {
+     "concepto": "Apoyar procesos de facturación",
+     "vacantes": 849,
+     "potencial": "medio",
+     "uso": "pedirle al asistente que revise un lote de facturas contra los soportes y marque inconsistencias antes de registrarlas en el sistema",
+     "cita": "EXPERIENCIA EN SERVICIO AL CLIENTE, PQRS , SOPORTE TECNICO, FACTURACION"
+    },
+    {
+     "concepto": "Verificar identidad de personas",
+     "vacantes": 800,
+     "potencial": "medio",
+     "uso": "Pedirle al asistente que extraiga los datos de una factura escaneada y los compare con la orden de compra para señalar diferencias.",
+     "cita": "Experiencia en registro, revisión y validación de ingresos y egresos."
+    },
+    {
+     "concepto": "Cobrar y manejar transacciones",
+     "vacantes": 778,
+     "potencial": "medio",
+     "uso": "pedirle al asistente que cruce el listado de pagos recibidos con las cuentas por cobrar y redacte los recordatorios de pago",
+     "cita": "Recuperar cartera administrativa por medio call center."
+    },
+    {
+     "concepto": "Gestionar cartera",
+     "vacantes": 723,
+     "potencial": "medio",
+     "uso": "Pedirle al asistente de la hoja de cálculo que ordene la cartera por edad de mora y redacte los mensajes de cobro para cada cliente.",
+     "cita": "la gestión externa de un portafolio multiproducto financiero"
+    },
+    {
+     "concepto": "Elaborar estados financieros",
+     "vacantes": 716,
+     "potencial": "alto",
+     "uso": "pedirle al asistente de la hoja de cálculo que consolide los saldos, calcule indicadores y redacte las notas del informe financiero para revisión del contador",
+     "cita": "Build a report of our clients financial status."
+    },
+    {
+     "concepto": "Recaudar cuotas moderadoras y copagos",
+     "vacantes": 704,
+     "potencial": "medio",
+     "uso": "pedirle al asistente que revise soportes de gastos contra la política de anticipos y arme el cuadro de legalización",
+     "cita": "en caso de tener comparendos debe contar con acuerdo de pago al día"
+    },
+    {
+     "concepto": "Registrar operaciones contables",
+     "vacantes": 703,
+     "potencial": "medio",
+     "uso": "Pedirle al asistente que sugiera la cuenta contable de un documento y revise que los registros cuadren antes de cargarlos al programa contable.",
+     "cita": "Registrar los respectivos egresos"
+    }
+   ],
+   "cargos": [
+    {
+     "cargo": "Auxiliar contable",
+     "vacantes": 339
+    },
+    {
+     "cargo": "Analista contable",
+     "vacantes": 219
+    },
+    {
+     "cargo": "Asistente contable",
+     "vacantes": 84
+    },
+    {
+     "cargo": "Analista de nomina",
+     "vacantes": 55
+    },
+    {
+     "cargo": "Auxiliar de cartera",
+     "vacantes": 50
+    },
+    {
+     "cargo": "Contador",
+     "vacantes": 46
+    }
+   ]
+  },
+  {
+   "tema": "IA para vender, mercadear y crear contenido",
+   "vacantes": 23759,
+   "puestos": 456251,
+   "pct_vacantes": 26.2,
+   "vacantes_alto": 3582,
+   "pct_alto": 4.0,
+   "nombra_ia": 202,
+   "conceptos": 88,
+   "nivel": {
+    "hasta secundaria": 0.061,
+    "media": 0.45,
+    "otro": 0.007,
+    "posgrado": 0.026,
+    "técnico o tecnólogo": 0.252,
+    "universitario": 0.204
+   },
+   "principales": [
+    {
+     "concepto": "Vender por teléfono",
+     "vacantes": 2026,
+     "potencial": "medio",
+     "uso": "pedirle al asistente guiones de llamada y respuestas a las objeciones más comunes, y practicar la venta con él antes del turno",
+     "cita": "Responsable de VENDER portabilidades para una reconocida campaña de telecomunicaciones vía call center."
+    },
+    {
+     "concepto": "Cumplir metas comerciales",
+     "vacantes": 1866,
+     "potencial": "medio",
+     "uso": "Pedirle al asistente que ordene la lista de clientes pendientes, calcule cuánto falta para la meta y redacte los mensajes de seguimiento.",
+     "cita": "asegurando el cumplimiento de metas comerciales"
+    },
+    {
+     "concepto": "Negociar con clientes",
+     "vacantes": 1527,
+     "potencial": "medio",
+     "uso": "ensayar con el asistente la negociación: preparar argumentos, respuestas a objeciones y la propuesta por escrito antes de hablar con el cliente",
+     "cita": "Habilidades de negociación, comunicación y orientación a resultados."
+    },
+    {
+     "concepto": "Negociar y cerrar ventas",
+     "vacantes": 1205,
+     "potencial": "medio",
+     "uso": "preparar con el asistente los argumentos de cierre y las respuestas a objeciones, y redactar los mensajes de seguimiento al cliente",
+     "cita": "ofrecimiento de la oferta y asegurar el cierre de la venta"
+    },
+    {
+     "concepto": "Brindar asesoría personalizada a clientes",
+     "vacantes": 1187,
+     "potencial": "medio",
+     "uso": "preparar con el asistente la comparación de productos y las respuestas a las preguntas frecuentes antes de asesorar al cliente",
+     "cita": "Ofrecer asesoramiento comercial experto y personalizado a los clientes."
+    },
+    {
+     "concepto": "Gestionar relaciones con clientes",
+     "vacantes": 1052,
+     "potencial": "medio",
+     "uso": "Preparar con el asistente los mensajes de seguimiento y un resumen del historial de cada cliente antes de contactarlo.",
+     "cita": "responsable de generar y mantener relaciones comerciales"
+    },
+    {
+     "concepto": "Identificar necesidades del cliente",
+     "vacantes": 1044,
+     "potencial": "medio",
+     "uso": "preparar con el asistente las preguntas para sondear al cliente y resumir sus respuestas en un perfil con los productos que le convienen",
+     "cita": "Analizar las necesidades de los clientes y proporcionar soluciones efectivas."
+    },
+    {
+     "concepto": "Realizar seguimiento y gestión de ventas",
+     "vacantes": 1032,
+     "potencial": "medio",
+     "uso": "pedirle al asistente que ordene la lista de clientes y ventas en curso, proponga a quién llamar primero y redacte los mensajes de seguimiento",
+     "cita": "Realizar seguimiento y gestión de ventas, asegurando la satisfacción del cliente"
+    }
+   ],
+   "cargos": [
+    {
+     "cargo": "Asesor comercial",
+     "vacantes": 443
+    },
+    {
+     "cargo": "Ejecutivo comercial",
+     "vacantes": 89
+    },
+    {
+     "cargo": "Asesor call center",
+     "vacantes": 57
+    },
+    {
+     "cargo": "Mercaderista",
+     "vacantes": 48
+    },
+    {
+     "cargo": "Asesor/a comercial",
+     "vacantes": 46
+    },
+    {
+     "cargo": "Asesor comercial call center",
+     "vacantes": 42
+    }
+   ]
+  },
+  {
+   "tema": "IA para atender y responder a clientes",
+   "vacantes": 17629,
+   "puestos": 440404,
+   "pct_vacantes": 19.5,
+   "vacantes_alto": 3272,
+   "pct_alto": 3.6,
+   "nombra_ia": 33,
+   "conceptos": 35,
+   "nivel": {
+    "hasta secundaria": 0.071,
+    "media": 0.464,
+    "otro": 0.006,
+    "posgrado": 0.011,
+    "técnico o tecnólogo": 0.331,
+    "universitario": 0.117
+   },
+   "principales": [
+    {
+     "concepto": "Atender y servir al cliente",
+     "vacantes": 2303,
+     "potencial": "medio",
+     "uso": "preparar con el asistente respuestas a las preguntas frecuentes y redactar los mensajes de seguimiento al cliente",
+     "cita": "Sectores laborales: Servicio al cliente, ventas y afines"
+    },
+    {
+     "concepto": "Atender clientes en inglés",
+     "vacantes": 2006,
+     "potencial": "medio",
+     "uso": "pedirle al asistente que proponga respuestas y guiones de atención, y que traduzca o pula mensajes en inglés antes de enviarlos",
+     "cita": "para realizar presentación, perfilamiento, ofrecimiento de la oferta"
+    },
+    {
+     "concepto": "Atender llamadas de clientes",
+     "vacantes": 1715,
+     "potencial": "medio",
+     "uso": "Durante o después de la llamada, pedirle al asistente que busque la respuesta en el manual del servicio y que redacte la nota de la gestión.",
+     "cita": "backoffice (70%) llamadas (30%)"
+    },
+    {
+     "concepto": "Manejar objeciones de clientes",
+     "vacantes": 1358,
+     "potencial": "medio",
+     "uso": "Consultar al asistente la política o el procedimiento que aplica a la inquietud del cliente y pedirle una respuesta clara para decirla o enviarla.",
+     "cita": "Atender y gestionar las consultas de clientes de manera efectiva."
+    },
+    {
+     "concepto": "Atender clientes por chat",
+     "vacantes": 1029,
+     "potencial": "alto",
+     "uso": "pedirle al asistente que proponga la respuesta escrita al chat del cliente a partir de la política de la empresa, y revisarla antes de enviar",
+     "cita": "Atención por Chat y Llamadas"
+    },
+    {
+     "concepto": "Asesorar sobre productos",
+     "vacantes": 952,
+     "potencial": "medio",
+     "uso": "consultarle al asistente las características y diferencias de los productos para explicárselas al cliente en palabras sencillas y redactar la respuesta escrita",
+     "cita": "Proporcionar información y asesoramiento sobre los productos y servicios de la empresa."
+    },
+    {
+     "concepto": "Atender llamadas en call center",
+     "vacantes": 911,
+     "potencial": "medio",
+     "uso": "Consultar al asistente el guion o la política que aplica al caso y pedirle el resumen de la llamada para registrarla.",
+     "cita": "comprometidos con ofrecer un excelente servicio al cliente"
+    },
+    {
+     "concepto": "Resolver inquietudes de usuarios",
+     "vacantes": 897,
+     "potencial": "medio",
+     "uso": "consultarle al asistente el trámite o la norma que aplica al caso y pedirle una respuesta clara para darle al usuario",
+     "cita": "resolviendo inquietudes de usuarios"
+    }
+   ],
+   "cargos": [
+    {
+     "cargo": "Asesor comercial",
+     "vacantes": 196
+    },
+    {
+     "cargo": "Asesor call center",
+     "vacantes": 82
+    },
+    {
+     "cargo": "Auxiliar administrativo",
+     "vacantes": 42
+    },
+    {
+     "cargo": "Auxiliar de servicio al cliente",
+     "vacantes": 34
+    },
+    {
+     "cargo": "Recepcionista",
+     "vacantes": 33
+    },
+    {
+     "cargo": "Auxiliar de farmacia",
+     "vacantes": 26
+    }
+   ]
+  },
+  {
+   "tema": "IA para programar, automatizar y dar soporte técnico",
+   "vacantes": 5856,
+   "puestos": 37017,
+   "pct_vacantes": 6.5,
+   "vacantes_alto": 2448,
+   "pct_alto": 2.7,
+   "nombra_ia": 238,
+   "conceptos": 27,
+   "nivel": {
+    "hasta secundaria": 0.026,
+    "media": 0.125,
+    "otro": 0.005,
+    "posgrado": 0.068,
+    "técnico o tecnólogo": 0.343,
+    "universitario": 0.433
+   },
+   "principales": [
+    {
+     "concepto": "Brindar soporte técnico a usuarios",
+     "vacantes": 892,
+     "potencial": "medio",
+     "uso": "describirle la falla al asistente para que proponga pasos de solución y redacte la respuesta al usuario",
+     "cita": "SOPORTE TECNICO VENTAS FIDELIZACION RETENCION VENTAS CRUZADAS"
+    },
+    {
+     "concepto": "Monitorear sistemas de seguridad",
+     "vacantes": 650,
+     "potencial": "medio",
+     "uso": "pedirle al asistente que explique una alerta de la plataforma de monitoreo y redacte el reporte de la novedad",
+     "cita": "Tu rol será acompanar y monitorear la gestión diaria de los equipos de trabajo"
+    },
+    {
+     "concepto": "Automatizar procesos",
+     "vacantes": 582,
+     "potencial": "alto",
+     "uso": "describirle al asistente la tarea repetitiva para que arme el flujo en un automatizador sin código o escriba el script, y probarlo antes de usarlo",
+     "cita": "Proyectos de digitalización de operaciones y automatización de información."
+    },
+    {
+     "concepto": "Gestionar incidentes y requerimientos",
+     "vacantes": 485,
+     "potencial": "medio",
+     "uso": "describirle el incidente al asistente para que sugiera causas y pasos de solución, y dejar que redacte el registro del caso",
+     "cita": "Documentar interacciones y resolver incidencias."
+    },
+    {
+     "concepto": "Planear la demanda",
+     "vacantes": 455,
+     "potencial": "medio",
+     "uso": "grabar o anotar la reunión con el usuario y pedirle al asistente que redacte los requerimientos funcionales, los casos de uso y las preguntas que faltan",
+     "cita": "Brindar soluciones rápidas, amables y precisas en la primera interacción, garantizando una excelente experiencia al cliente."
+    },
+    {
+     "concepto": "Operar y mantener redes fijas y móviles",
+     "vacantes": 432,
+     "potencial": "medio",
+     "uso": "pedirle al asistente los comandos de configuración de un equipo de red y ayuda para interpretar un error",
+     "cita": "configuración de routers, orientación en aplicaciones y smartphone"
+    },
+    {
+     "concepto": "Programar PLC",
+     "vacantes": 427,
+     "potencial": "alto",
+     "uso": "Pedirle al asistente de programación que escriba, explique o corrija el código (un programa, una rutina de PLC o de CNC) y probarlo antes de usarlo.",
+     "cita": "Excelente manejo de Ofimática tablas de Excel y macros (si tiene certificado de la competencia mejor)"
+    },
+    {
+     "concepto": "Desarrollar interfaces con Angular",
+     "vacantes": 426,
+     "potencial": "alto",
+     "uso": "usar el asistente de programación para escribir y explicar código, generar pruebas y revisar errores, y validar el resultado antes de integrarlo",
+     "cita": "Desarrollo de plugins nativos con Kotlin, Swift y Platform Channels."
+    }
+   ],
+   "cargos": [
+    {
+     "cargo": "Asesor comercial",
+     "vacantes": 23
+    },
+    {
+     "cargo": "Analista de datos",
+     "vacantes": 19
+    },
+    {
+     "cargo": "Operador de medios tecnológicos",
+     "vacantes": 11
+    },
+    {
+     "cargo": "Desarrollador full stack",
+     "vacantes": 10
+    },
+    {
+     "cargo": "Asesor call center",
+     "vacantes": 10
+    },
+    {
+     "cargo": "Operador de medios tecnologicos",
+     "vacantes": 10
+    }
+   ]
+  },
+  {
+   "tema": "IA para enseñar y formar",
+   "vacantes": 2430,
+   "puestos": 10519,
+   "pct_vacantes": 2.7,
+   "vacantes_alto": 808,
+   "pct_alto": 0.9,
+   "nombra_ia": 32,
+   "conceptos": 9,
+   "nivel": {
+    "hasta secundaria": 0.014,
+    "media": 0.111,
+    "otro": 0.006,
+    "posgrado": 0.147,
+    "técnico o tecnólogo": 0.25,
+    "universitario": 0.472
+   },
+   "principales": [
+    {
+     "concepto": "Aplicar metodologías activas de enseñanza",
+     "vacantes": 489,
+     "potencial": "medio",
+     "uso": "pedirle al asistente planes de clase con actividades de aprendizaje activo, rúbricas y ejercicios adaptados al grupo",
+     "cita": "con ganas de transformar vidas a través de la educación"
+    },
+    {
+     "concepto": "Manejar grupos de estudiantes",
+     "vacantes": 479,
+     "potencial": "medio",
+     "uso": "Pedirle al asistente actividades de refuerzo para un estudiante y el borrador del mensaje de seguimiento a la familia.",
+     "cita": "Atender y fidelizar estudiantes de Brasil."
+    },
+    {
+     "concepto": "Capacitar y acompañar equipos comerciales",
+     "vacantes": 458,
+     "potencial": "medio",
+     "uso": "pedirle al asistente la guía de la capacitación, las diapositivas y un cuestionario corto para comprobar lo aprendido",
+     "cita": "Capacitar y apoyar al personal nuevo."
+    },
+    {
+     "concepto": "Diseñar programas de formación",
+     "vacantes": 449,
+     "potencial": "alto",
+     "uso": "pedirle al asistente que proponga el plan de capacitación, los objetivos por sesión, las actividades y la evaluación, y ajustarlo al público",
+     "cita": "Coordinar actividades de capacitación, inspecciones y seguimiento a controles de seguridad."
+    },
+    {
+     "concepto": "Planear contenidos de centros de interés",
+     "vacantes": 388,
+     "potencial": "alto",
+     "uso": "pedirle al asistente planes de clase, actividades y material didáctico ajustados a la edad y al tema, y adaptarlos al grupo",
+     "cita": "Disenar, planificar y facilitar talleres de pintura, dibujo, escultura"
+    },
+    {
+     "concepto": "Vender programas académicos",
+     "vacantes": 361,
+     "potencial": "medio",
+     "uso": "pedirle al asistente borradores de programaciones, comunicados y fichas de la oferta académica para estudiantes y familias",
+     "cita": "Con un impresionante catálogo de más de 14.000 programas académicos disponibles en 11 idiomas"
+    },
+    {
+     "concepto": "Comprender la realidad infantil y juvenil",
+     "vacantes": 337,
+     "potencial": "medio",
+     "uso": "pedirle al asistente ideas de actividades por edad, el planeador de la semana y el borrador del informe de seguimiento de cada niño",
+     "cita": "buscamos profesionales comprometidos con los derechos sexuales y reproductivos"
+    },
+    {
+     "concepto": "Enseñar escritura académica",
+     "vacantes": 321,
+     "potencial": "medio",
+     "uso": "pedirle al asistente ejercicios, guías, evaluaciones y explicaciones alternativas de un tema para preparar la clase",
+     "cita": "Yoga, Rumbo terapia, zumba, Pilates, kickboxing, pausas activas,aeróbicoS, Risoterapia"
+    }
+   ],
+   "cargos": [
+    {
+     "cargo": "Docente",
+     "vacantes": 20
+    },
+    {
+     "cargo": "Docente de matemáticas",
+     "vacantes": 11
+    },
+    {
+     "cargo": "Coordinador académico",
+     "vacantes": 10
+    },
+    {
+     "cargo": "Docente de inglés",
+     "vacantes": 10
+    },
+    {
+     "cargo": "Terapeuta ocupacional",
+     "vacantes": 9
+    },
+    {
+     "cargo": "Docente de educacion basica secundaria",
+     "vacantes": 7
+    }
+   ]
+  },
+  {
+   "tema": "IA para normas, calidad y cumplimiento",
+   "vacantes": 13999,
+   "puestos": 84458,
+   "pct_vacantes": 15.5,
+   "vacantes_alto": 634,
+   "pct_alto": 0.7,
+   "nombra_ia": 81,
+   "conceptos": 52,
+   "nivel": {
+    "hasta secundaria": 0.048,
+    "media": 0.187,
+    "otro": 0.008,
+    "posgrado": 0.077,
+    "técnico o tecnólogo": 0.315,
+    "universitario": 0.365
+   },
+   "principales": [
+    {
+     "concepto": "Aplicar buenas prácticas de manufactura",
+     "vacantes": 1310,
+     "potencial": "medio",
+     "uso": "preguntarle al asistente qué exige la norma de buenas prácticas de manufactura en un caso concreto y pedirle una lista de chequeo para el turno",
+     "cita": "conocimiento de buenas prácticas de manufactura (preferible no indispensable)"
+    },
+    {
+     "concepto": "Identificar peligros y evaluar riesgos",
+     "vacantes": 754,
+     "potencial": "medio",
+     "uso": "pedirle al asistente un borrador de la matriz de peligros de una tarea y completarlo con lo que se observa en el sitio",
+     "cita": "controlando permisos de trabajo y análisis de riesgos"
+    },
+    {
+     "concepto": "Realizar inspecciones de seguridad",
+     "vacantes": 751,
+     "potencial": "medio",
+     "uso": "pedirle al asistente que arme la lista de chequeo de la inspección según la norma y que redacte el informe con los hallazgos anotados en campo",
+     "cita": "INSPECTOR DE MANTENIMIENTO VIAL"
+    },
+    {
+     "concepto": "Implementar el SG-SST",
+     "vacantes": 726,
+     "potencial": "medio",
+     "uso": "pedirle al asistente borradores de matrices de peligros, procedimientos y actas, y que resuma lo que exige la norma de seguridad y salud en el trabajo",
+     "cita": "Velar por el cumplimiento del SG-SST y los requis"
+    },
+    {
+     "concepto": "Reportar condiciones inseguras",
+     "vacantes": 721,
+     "potencial": "medio",
+     "uso": "dictarle al asistente lo que se observó para que lo deje como un reporte claro de la novedad, con fecha, lugar y riesgo",
+     "cita": "Analizar el estado del vehículo y reportar cualquier anomalía."
+    },
+    {
+     "concepto": "Realizar control de calidad",
+     "vacantes": 698,
+     "potencial": "medio",
+     "uso": "pasar los registros de inspección a una hoja y pedirle al asistente que resuma los defectos más repetidos y redacte el informe de calidad",
+     "cita": "Apoyo en control de calidad e inventarios."
+    },
+    {
+     "concepto": "Realizar auditorías de calidad",
+     "vacantes": 676,
+     "potencial": "medio",
+     "uso": "pedirle al asistente la lista de verificación de la auditoría según la norma y que ordene los hallazgos en el borrador del informe",
+     "cita": "Contact with businesses to finalize properly auditing procedures."
+    },
+    {
+     "concepto": "Aplicar normas de seguridad y salud en el trabajo",
+     "vacantes": 654,
+     "potencial": "medio",
+     "uso": "preguntarle al asistente qué exige la norma de seguridad y salud en el trabajo para una tarea y pedirle la lista de verificación o la charla de cinco minutos",
+     "cita": "Cumplir normas de seguridad y salud laboral."
+    }
+   ],
+   "cargos": [
+    {
+     "cargo": "Auxiliar de cocina",
+     "vacantes": 50
+    },
+    {
+     "cargo": "Analista de calidad",
+     "vacantes": 42
+    },
+    {
+     "cargo": "Operario de producción",
+     "vacantes": 36
+    },
+    {
+     "cargo": "Analista contable",
+     "vacantes": 35
+    },
+    {
+     "cargo": "Regente de farmacia",
+     "vacantes": 34
+    },
+    {
+     "cargo": "Auxiliar de farmacia",
+     "vacantes": 32
+    }
+   ]
+  },
+  {
+   "tema": "IA para logística, compras e inventarios",
+   "vacantes": 14655,
+   "puestos": 149449,
+   "pct_vacantes": 16.2,
+   "vacantes_alto": 621,
+   "pct_alto": 0.7,
+   "nombra_ia": 32,
+   "conceptos": 44,
+   "nivel": {
+    "hasta secundaria": 0.068,
+    "media": 0.36,
+    "otro": 0.01,
+    "posgrado": 0.017,
+    "técnico o tecnólogo": 0.341,
+    "universitario": 0.204
+   },
+   "principales": [
+    {
+     "concepto": "Controlar inventarios",
+     "vacantes": 2306,
+     "potencial": "medio",
+     "uso": "pedirle al asistente de la hoja de cálculo que cruce el conteo físico con el sistema y señale las diferencias y los productos por agotarse",
+     "cita": "control de inventarios de productos químicos y farmacéuticos"
+    },
+    {
+     "concepto": "Gestionar inventarios",
+     "vacantes": 963,
+     "potencial": "medio",
+     "uso": "pedirle al asistente de la hoja de cálculo que calcule rotación, existencias mínimas y punto de pedido a partir de los movimientos del sistema",
+     "cita": "Gestionar el inventario y realizar control de existencias."
+    },
+    {
+     "concepto": "Negociar con proveedores",
+     "vacantes": 922,
+     "potencial": "medio",
+     "uso": "comparar cotizaciones de proveedores en una tabla, preparar los argumentos de la negociación y redactar los correos; la negociación es de la persona",
+     "cita": "manejo de proveedores  con experiencia en REPUESTOS"
+    },
+    {
+     "concepto": "Coordinar operaciones logísticas",
+     "vacantes": 899,
+     "potencial": "medio",
+     "uso": "Pedirle al asistente que ordene los despachos del día, redacte los mensajes al operador logístico y lleve el seguimiento de entregas en una tabla.",
+     "cita": "Colaborar con el equipo de logística para optimizar el servicio."
+    },
+    {
+     "concepto": "Gestionar la operación de transporte terrestre",
+     "vacantes": 877,
+     "potencial": "medio",
+     "uso": "usar el asistente para comparar cotizaciones de fletes, armar la programación de despachos y redactar el seguimiento a las transportadoras",
+     "cita": "FUNCIÓN: 100% Ventas Call Center Portabilidad."
+    },
+    {
+     "concepto": "Realizar inventarios",
+     "vacantes": 678,
+     "potencial": "medio",
+     "uso": "Cargar el conteo en la hoja de cálculo y pedirle al asistente que lo compare con el sistema y arme el informe de diferencias.",
+     "cita": "Ejecutar conteos periódicos de inventario y asegurar la correcta gestión de los medicamentos"
+    },
+    {
+     "concepto": "Manejar inventarios",
+     "vacantes": 667,
+     "potencial": "medio",
+     "uso": "pedirle al asistente de la hoja de cálculo que cruce el conteo físico con el registro y señale las diferencias",
+     "cita": "manejo de inventario"
+    },
+    {
+     "concepto": "Planificar rutas de entrega",
+     "vacantes": 658,
+     "potencial": "medio",
+     "uso": "Pedirle al asistente que ordene las direcciones del día por zona y proponga la secuencia de entregas.",
+     "cita": "Auxiliar de Camioneta de Distribución y Recolección"
+    }
+   ],
+   "cargos": [
+    {
+     "cargo": "Auxiliar de bodega",
+     "vacantes": 178
+    },
+    {
+     "cargo": "Auxiliar logístico",
+     "vacantes": 89
+    },
+    {
+     "cargo": "Almacenista",
+     "vacantes": 69
+    },
+    {
+     "cargo": "Asesor comercial",
+     "vacantes": 65
+    },
+    {
+     "cargo": "Analista de compras",
+     "vacantes": 60
+    },
+    {
+     "cargo": "Auxiliar bodega",
+     "vacantes": 60
+    }
+   ]
+  },
+  {
+   "tema": "IA para planear, coordinar y hacer seguimiento",
+   "vacantes": 19017,
+   "puestos": 135025,
+   "pct_vacantes": 21.0,
+   "vacantes_alto": 0,
+   "pct_alto": 0.0,
+   "nombra_ia": 214,
+   "conceptos": 59,
+   "nivel": {
+    "hasta secundaria": 0.037,
+    "media": 0.184,
+    "otro": 0.008,
+    "posgrado": 0.075,
+    "técnico o tecnólogo": 0.301,
+    "universitario": 0.394
+   },
+   "principales": [
+    {
+     "concepto": "Liderar equipos de trabajo",
+     "vacantes": 1193,
+     "potencial": "medio",
+     "uso": "pedirle al asistente que arme el plan de turnos y tareas del equipo, la agenda de la reunión y el resumen de compromisos",
+     "cita": "manejo de cuadrillas"
+    },
+    {
+     "concepto": "Liderar equipos asistenciales",
+     "vacantes": 996,
+     "potencial": "medio",
+     "uso": "usar el asistente para armar la programación de tareas del equipo, resumir las novedades del turno y preparar la retroalimentación",
+     "cita": "preferiblemente liderando equipos"
+    },
+    {
+     "concepto": "Hacer seguimiento a acciones correctivas",
+     "vacantes": 984,
+     "potencial": "medio",
+     "uso": "llevar la lista de compromisos y fechas en una hoja y pedirle al asistente que resuma pendientes y redacte los recordatorios",
+     "cita": "Mantener registros precisos de las interacciones y seguimiento de casos."
+    },
+    {
+     "concepto": "Gestionar personal",
+     "vacantes": 817,
+     "potencial": "medio",
+     "uso": "usar el asistente para armar planes de trabajo del equipo, redactar retroalimentaciones y llevar el seguimiento de tareas y novedades",
+     "cita": "Manejo de personal."
+    },
+    {
+     "concepto": "Liderar equipos",
+     "vacantes": 790,
+     "potencial": "medio",
+     "uso": "Armar con el asistente el plan de turnos y tareas del equipo y redactar la retroalimentación o el acta de la reunión.",
+     "cita": "Formación en liderazgo y manejo de equipos de trabajo."
+    },
+    {
+     "concepto": "Coordinar equipos de trabajo",
+     "vacantes": 769,
+     "potencial": "medio",
+     "uso": "Pedirle al asistente que reparta tareas en un cronograma, resuma la reunión del equipo y redacte los recordatorios de pendientes.",
+     "cita": "Coordinar con equipos internos para resolver problemas y consultas de los clientes."
+    },
+    {
+     "concepto": "Cumplir indicadores de desempeño",
+     "vacantes": 753,
+     "potencial": "medio",
+     "uso": "llevar sus indicadores en una hoja y pedirle al asistente que muestre cómo va frente a la meta y qué ajustar en la semana",
+     "cita": "por el cumplimiento de los indicadores establecidos"
+    },
+    {
+     "concepto": "Organizar el punto de venta",
+     "vacantes": 753,
+     "potencial": "medio",
+     "uso": "Pedirle al asistente que arme la lista de apertura y cierre, el cuadro de turnos y el resumen de ventas del día del punto de venta.",
+     "cita": "Contribuir al orden y la organización del punto de venta."
+    }
+   ],
+   "cargos": [
+    {
+     "cargo": "Asesor comercial",
+     "vacantes": 60
+    },
+    {
+     "cargo": "Auxiliar administrativo",
+     "vacantes": 35
+    },
+    {
+     "cargo": "Coordinador de operaciones",
+     "vacantes": 31
+    },
+    {
+     "cargo": "Asistente administrativo",
+     "vacantes": 28
+    },
+    {
+     "cargo": "Asistente de gerencia",
+     "vacantes": 28
+    },
+    {
+     "cargo": "Coordinador comercial",
+     "vacantes": 27
+    }
+   ]
+  },
+  {
+   "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+   "vacantes": 8202,
+   "puestos": 64856,
+   "pct_vacantes": 9.1,
+   "vacantes_alto": 0,
+   "pct_alto": 0.0,
+   "nombra_ia": 110,
+   "conceptos": 25,
+   "nivel": {
+    "hasta secundaria": 0.053,
+    "media": 0.222,
+    "otro": 0.007,
+    "posgrado": 0.027,
+    "técnico o tecnólogo": 0.439,
+    "universitario": 0.253
+   },
+   "principales": [
+    {
+     "concepto": "Interpretar planos técnicos",
+     "vacantes": 1136,
+     "potencial": "medio",
+     "uso": "Subir la foto del plano y pedirle al asistente que explique un símbolo, una tolerancia o una norma de dibujo; la lectura y la fabricación siguen siendo de la persona.",
+     "cita": "Conocimientos en interpretación de planos técnicos y procesos de mecanizado."
+    },
+    {
+     "concepto": "Ejecutar mantenimiento preventivo y correctivo",
+     "vacantes": 1046,
+     "potencial": "medio",
+     "uso": "pedirle al asistente que arme el cronograma de mantenimiento preventivo a partir del manual del equipo y que redacte el reporte de cada intervención",
+     "cita": "Planificar, programar y ejecutar actividades de mantenimiento preventivo y correctivo."
+    },
+    {
+     "concepto": "Diagnosticar fallas en equipos",
+     "vacantes": 826,
+     "potencial": "medio",
+     "uso": "describirle al asistente los síntomas de la falla y pedirle las causas probables y el orden en que conviene revisarlas, con el manual del equipo a la mano",
+     "cita": "Conocimientos en diagnóstico, mantenimiento y reparación de equipos."
+    },
+    {
+     "concepto": "Diagnosticar y solucionar fallas",
+     "vacantes": 656,
+     "potencial": "medio",
+     "uso": "describirle los síntomas al asistente para obtener causas probables y pasos de verificación, y luego redactar el reporte de la falla",
+     "cita": "averías móvil, fijo, internet fijo, TV, cobertura de senal de móvil"
+    },
+    {
+     "concepto": "Resolver problemas técnicos",
+     "vacantes": 627,
+     "potencial": "medio",
+     "uso": "consultar al asistente el manual o el código de error del equipo para acotar la causa y documentar la solución aplicada",
+     "cita": "Analizar y resolver consultas y problemas técnicos relacionados con sistemas GDS y Amadeus"
+    },
+    {
+     "concepto": "Manejar programas de diseño",
+     "vacantes": 590,
+     "potencial": "medio",
+     "uso": "Pedirle al generador de imágenes bocetos o vistas de una propuesta de diseño y al asistente que revise la norma de diseño que aplica.",
+     "cita": "Realizar disenos y levantamientos arquitectónicos."
+    },
+    {
+     "concepto": "Conocer sistemas eléctricos",
+     "vacantes": 573,
+     "potencial": "medio",
+     "uso": "consultarle al asistente el funcionamiento de un circuito o equipo, pedirle que explique un manual o un plano y que proponga pasos de revisión",
+     "cita": "Conocimiento de sistemas GDS y Amadeus."
+    },
+    {
+     "concepto": "Diagnosticar y solucionar fallas eléctricas",
+     "vacantes": 524,
+     "potencial": "medio",
+     "uso": "describirle al asistente los síntomas y las lecturas del equipo para que proponga causas probables y un orden de revisión, y consultar el manual del fabricante resumido",
+     "cita": "Realizar diagnósticos y reparación de fallos con el uso de Scanner."
+    }
+   ],
+   "cargos": [
+    {
+     "cargo": "Auxiliar de mantenimiento",
+     "vacantes": 66
+    },
+    {
+     "cargo": "Técnico electromecánico",
+     "vacantes": 46
+    },
+    {
+     "cargo": "Técnico de mantenimiento",
+     "vacantes": 45
+    },
+    {
+     "cargo": "Técnico de mantenimiento industrial",
+     "vacantes": 39
+    },
+    {
+     "cargo": "Soldador",
+     "vacantes": 39
+    },
+    {
+     "cargo": "Electromecanico",
+     "vacantes": 23
+    }
+   ]
+  },
+  {
+   "tema": "IA en servicios de salud",
+   "vacantes": 5020,
+   "puestos": 36864,
+   "pct_vacantes": 5.5,
+   "vacantes_alto": 0,
+   "pct_alto": 0.0,
+   "nombra_ia": 9,
+   "conceptos": 18,
+   "nivel": {
+    "hasta secundaria": 0.018,
+    "media": 0.086,
+    "otro": 0.006,
+    "posgrado": 0.109,
+    "técnico o tecnólogo": 0.401,
+    "universitario": 0.38
+   },
+   "principales": [
+    {
+     "concepto": "Gestionar y autorizar citas médicas",
+     "vacantes": 746,
+     "potencial": "medio",
+     "uso": "Consultar al asistente el paso a paso del trámite de autorización y redactar el mensaje de confirmación de la cita al usuario.",
+     "cita": "la gestión y autorización de citas médicas"
+    },
+    {
+     "concepto": "Desarrollar actividades de promoción y prevención",
+     "vacantes": 552,
+     "potencial": "medio",
+     "uso": "pedirle al asistente el material educativo de la charla o campaña en lenguaje sencillo y el registro de las actividades realizadas",
+     "cita": "campañas extramurales de promoción y captación en salud"
+    },
+    {
+     "concepto": "Acompañar al equipo de auxiliares de enfermería",
+     "vacantes": 546,
+     "potencial": "medio",
+     "uso": "usar el asistente para organizar la asignación de tareas del turno y preparar guías cortas de repaso para los auxiliares",
+     "cita": "brindar soporte y acompanamiento a los auxiliares de enfermería"
+    },
+    {
+     "concepto": "Diagnosticar y tratar pacientes",
+     "vacantes": 504,
+     "potencial": "medio",
+     "uso": "usar el asistente para repasar guías de práctica clínica y ordenar los hallazgos de la consulta; el diagnóstico lo decide el profesional",
+     "cita": "pacientes adultos y pediátricos con alteraciones neurológicas, cognitivas y sensoriales"
+    },
+    {
+     "concepto": "Ofrecer planes complementarios de salud",
+     "vacantes": 466,
+     "potencial": "medio",
+     "uso": "consultar con el asistente los requisitos de una autorización o de un plan de salud y redactar la explicación para el usuario",
+     "cita": "para brindar soporte en procesos de autorización de servicios de salud"
+    },
+    {
+     "concepto": "Conocer legislación en salud",
+     "vacantes": 444,
+     "potencial": "medio",
+     "uso": "consultarle al asistente qué dice la norma de salud sobre un trámite o un requisito y pedirle un resumen para aplicarlo",
+     "cita": "valora tu conocimiento en salud y tu vocación de servicio"
+    },
+    {
+     "concepto": "Supervisar el estado de salud de pacientes",
+     "vacantes": 415,
+     "potencial": "medio",
+     "uso": "pedirle al asistente que ordene las notas de seguimiento del paciente en un resumen para el equipo médico y programe los recordatorios de control, sin datos que identifiquen al paciente",
+     "cita": "Realizar seguimiento integral a los pacientes, garantizando la continuidad y calidad de la atención."
+    },
+    {
+     "concepto": "Diligenciar historias clínicas",
+     "vacantes": 397,
+     "potencial": "medio",
+     "uso": "dictar la nota y usar un transcriptor para pasarla a texto ordenado, revisándola antes de registrarla en la historia clínica",
+     "cita": "Actualización historias clínicas"
+    }
+   ],
+   "cargos": [
+    {
+     "cargo": "Auxiliar de enfermería",
+     "vacantes": 50
+    },
+    {
+     "cargo": "Auxiliar enfermeria",
+     "vacantes": 27
+    },
+    {
+     "cargo": "Auxiliar de farmacia",
+     "vacantes": 25
+    },
+    {
+     "cargo": "Fisioterapeuta",
+     "vacantes": 25
+    },
+    {
+     "cargo": "Medico general",
+     "vacantes": 23
+    },
+    {
+     "cargo": "Nutricionista",
+     "vacantes": 19
+    }
+   ]
+  }
+ ],
+ "habilidades": [
+  {
+   "concepto": "Manejar Excel a nivel intermedio",
+   "vacantes": 1904,
+   "pct_vacantes": 2.1,
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "uso": "pedirle al asistente de Excel que arme tablas dinámicas, escriba y explique fórmulas de búsqueda y limpie una base antes de reportar"
+  },
+  {
+   "concepto": "Manejar herramientas ofimáticas",
+   "vacantes": 1448,
+   "pct_vacantes": 1.6,
+   "tema": "IA para redactar, resumir y manejar documentos",
+   "uso": "usar el asistente del procesador de texto, la hoja de cálculo y el correo para redactar, dar formato y resumir documentos de oficina"
+  },
+  {
+   "concepto": "Elaborar informes",
+   "vacantes": 1417,
+   "pct_vacantes": 1.6,
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "uso": "pedirle al asistente de la hoja de cálculo que resuma los datos del periodo y redacte el borrador del informe, para luego revisarlo y corregirlo"
+  },
+  {
+   "concepto": "Manejar bases de datos",
+   "vacantes": 1346,
+   "pct_vacantes": 1.5,
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "uso": "pedirle al asistente de la hoja de cálculo que limpie, cruce y resuma una base de datos de contactos o ventas, y que explique la consulta o la fórmula que usó"
+  },
+  {
+   "concepto": "Manejar Excel",
+   "vacantes": 1276,
+   "pct_vacantes": 1.4,
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "uso": "pedirle al asistente de la hoja de cálculo que arme la fórmula, la tabla o el reporte básico y explique cada paso"
+  },
+  {
+   "concepto": "Hacer seguimiento a indicadores de gestión",
+   "vacantes": 1200,
+   "pct_vacantes": 1.3,
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "uso": "Pedirle al asistente de la hoja de cálculo que calcule los indicadores del mes, arme el tablero y señale cuáles se desviaron de la meta."
+  },
+  {
+   "concepto": "Atender clientes por chat",
+   "vacantes": 1029,
+   "pct_vacantes": 1.1,
+   "tema": "IA para atender y responder a clientes",
+   "uso": "pedirle al asistente que proponga la respuesta escrita al chat del cliente a partir de la política de la empresa, y revisarla antes de enviar"
+  },
+  {
+   "concepto": "Realizar conciliaciones bancarias",
+   "vacantes": 989,
+   "pct_vacantes": 1.1,
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "uso": "pedirle al asistente de la hoja de cálculo que cruce el extracto del banco con el libro auxiliar y marque las partidas que no coinciden"
+  },
+  {
+   "concepto": "Hacer seguimiento a indicadores",
+   "vacantes": 966,
+   "pct_vacantes": 1.1,
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "uso": "pedirle al asistente de la hoja de cálculo que calcule los indicadores del mes, los grafique y redacte el comentario de las variaciones"
+  },
+  {
+   "concepto": "Validar documentos",
+   "vacantes": 901,
+   "pct_vacantes": 1.0,
+   "tema": "IA para redactar, resumir y manejar documentos",
+   "uso": "darle al asistente los documentos recibidos y la lista de requisitos para que señale qué falta, qué no coincide y qué datos extraer"
+  },
+  {
+   "concepto": "Gestionar peticiones, quejas y reclamos",
+   "vacantes": 781,
+   "pct_vacantes": 0.9,
+   "tema": "IA para atender y responder a clientes",
+   "uso": "Pedirle al asistente un borrador de respuesta a una queja o a un derecho de petición con base en el caso y la norma, y revisarlo antes de enviarlo."
+  },
+  {
+   "concepto": "Manejar CRM",
+   "vacantes": 742,
+   "pct_vacantes": 0.8,
+   "tema": "IA para vender, mercadear y crear contenido",
+   "uso": "dictarle o pegarle al asistente las notas de la llamada para que las deje como registro del CRM y proponga el siguiente paso con cada cliente"
+  },
+  {
+   "concepto": "Analizar información comercial",
+   "vacantes": 730,
+   "pct_vacantes": 0.8,
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "uso": "cargar las ventas por periodo en la hoja de cálculo y pedirle al asistente que identifique tendencias, compare con la competencia y resuma oportunidades"
+  },
+  {
+   "concepto": "Elaborar estados financieros",
+   "vacantes": 716,
+   "pct_vacantes": 0.8,
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "uso": "pedirle al asistente de la hoja de cálculo que consolide los saldos, calcule indicadores y redacte las notas del informe financiero para revisión del contador"
+  },
+  {
+   "concepto": "Controlar presupuestos",
+   "vacantes": 711,
+   "pct_vacantes": 0.8,
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "uso": "pedirle al asistente de la hoja de cálculo que arme el presupuesto, compare lo ejecutado con lo planeado y explique las desviaciones"
+  },
+  {
+   "concepto": "Hacer seguimiento a indicadores comerciales",
+   "vacantes": 702,
+   "pct_vacantes": 0.8,
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "uso": "pedirle al asistente de la hoja de cálculo que calcule y grafique los indicadores de ventas y redacte la lectura de qué subió, qué bajó y por qué"
+  },
+  {
+   "concepto": "Manejar Excel avanzado",
+   "vacantes": 683,
+   "pct_vacantes": 0.8,
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "uso": "Pedirle al asistente de la hoja de cálculo que arme la tabla dinámica, escriba la fórmula o la macro y explique cómo funciona."
+  },
+  {
+   "concepto": "Analizar datos",
+   "vacantes": 683,
+   "pct_vacantes": 0.8,
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "uso": "pedirle al asistente de la hoja de cálculo que limpie los datos, arme tablas dinámicas y gráficos, y explique qué muestran las cifras"
+  },
+  {
+   "concepto": "Elaborar y revisar contratos",
+   "vacantes": 671,
+   "pct_vacantes": 0.7,
+   "tema": "IA para redactar, resumir y manejar documentos",
+   "uso": "pedirle al asistente un borrador de contrato a partir de una minuta y que revise cláusulas, vacíos e inconsistencias antes de la revisión propia"
+  },
+  {
+   "concepto": "Elaborar informes de gestión",
+   "vacantes": 670,
+   "pct_vacantes": 0.7,
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "uso": "entregarle al asistente los datos del periodo para que arme las tablas e indicadores y redacte el borrador del informe de gestión, que la persona revisa"
+  },
+  {
+   "concepto": "Analizar información financiera",
+   "vacantes": 662,
+   "pct_vacantes": 0.7,
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "uso": "pedirle al asistente que calcule indicadores a partir de los estados financieros, explique las variaciones y redacte el resumen del análisis"
+  },
+  {
+   "concepto": "Atender usuarios por chat",
+   "vacantes": 600,
+   "pct_vacantes": 0.7,
+   "tema": "IA para atender y responder a clientes",
+   "uso": "Pedirle al asistente un borrador de respuesta para el chat o WhatsApp con base en la consulta del usuario y la política del servicio, y ajustarlo antes de enviar."
+  },
+  {
+   "concepto": "Elaborar propuestas comerciales",
+   "vacantes": 593,
+   "pct_vacantes": 0.7,
+   "tema": "IA para vender, mercadear y crear contenido",
+   "uso": "darle al asistente los datos del cliente y los precios para que redacte la propuesta, la cotización y la presentación, y luego ajustarlas"
+  },
+  {
+   "concepto": "Gestionar PQRS",
+   "vacantes": 587,
+   "pct_vacantes": 0.6,
+   "tema": "IA para atender y responder a clientes",
+   "uso": "pedirle al asistente que clasifique la petición o queja, redacte la respuesta al cliente dentro del plazo y lleve el cuadro de seguimiento"
+  },
+  {
+   "concepto": "Automatizar procesos",
+   "vacantes": 582,
+   "pct_vacantes": 0.6,
+   "tema": "IA para programar, automatizar y dar soporte técnico",
+   "uso": "describirle al asistente la tarea repetitiva para que arme el flujo en un automatizador sin código o escriba el script, y probarlo antes de usarlo"
+  }
+ ],
+ "nota": "El potencial es una estimación de lectura hecha concepto por concepto; no es una medición ni un pronóstico.",
+ "lectura": [
+  "La demanda de formación en IA no está en los avisos que la nombran (0,6%), sino en las habilidades de oficina que ya se piden: 3 de cada 10 vacantes exigen al menos una tarea en la que la IA de uso general hace hoy buena parte del trabajo.",
+  "El primer candidato a curso es IA para hojas de cálculo, datos y reportes: 15% de las vacantes piden Excel, informes, indicadores o manejo de bases de datos. Lo piden sobre todo cargos de auxiliar y analista contable y administrativo, de nivel técnico y universitario.",
+  "El segundo es IA para redactar, resumir y manejar documentos (8,5%): ofimática, validación de documentos, contratos y respuestas escritas. Tiene el público más técnico y tecnólogo.",
+  "Siguen tres temas aplicados a un oficio: contabilidad y nómina (4,6%), ventas y contenido (4,0%) y atención por canales escritos (3,6%). En estos dos últimos el público es sobre todo de educación media, la población más numerosa del mercado.",
+  "La brecha por nivel es grande: la mitad de las vacantes para universitarios y 43% de las de técnicos y tecnólogos piden una habilidad con apoyo alto de IA, frente a 12,5% de las de educación media. Un curso de entrada para media tendría que partir de la atención al cliente y la venta, no de Excel.",
+  "En temas como planeación, logística, normas, mantenimiento y salud la IA ayuda a preparar o consultar, pero el núcleo del trabajo es presencial o de responsabilidad propia. Sirven más como módulos dentro de otra formación que como cursos aparte.",
+  "Estas cifras son una estimación de lectura: los lectores juzgaron cada grupo de habilidades por lo que la IA de uso general hace hoy. Conviene que alguien que conozca los oficios revise la clasificación antes de usarla para decidir la oferta."
+ ]
+}

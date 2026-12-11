@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse
 import sys
 
-from . import clasificar, config, consolidar, correos, cualitativo, ia, cursos, descriptivo, extraer, lotes_api, resumen, tablero, vacantes
+from . import clasificar, config, consolidar, correos, cualitativo, ia, cursos, descriptivo, extraer, lotes_api, potencial, resumen, tablero, vacantes
 
 
 def _insumos(_):
@@ -85,6 +85,8 @@ def _conceptos(_):
 
 def _integrar(_):
     ia.construir()
+    if any(potencial.LECTURA.glob("tramo_*.json")):
+        potencial.construir()
     print(consolidar.integrar())
 
 

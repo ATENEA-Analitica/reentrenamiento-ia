@@ -17,6 +17,8 @@ def construir():
     for bloque in ("descriptivo", "cualitativo", "contraste", "fuentes", "ia", "prospectiva", "masivo"):
         ruta = INFORMES / "datos" / f"{bloque}.json"
         datos[bloque] = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else None
+    pot = INFORMES / "datos" / "potencial_ia.json"
+    datos["potencial"] = json.loads(pot.read_text(encoding="utf-8")) if pot.exists() else None
     if datos["descriptivo"] is None:
         datos["descriptivo"] = descriptivo.construir()
     html = (INFORMES / "plantillas" / "tablero.html").read_text(encoding="utf-8")

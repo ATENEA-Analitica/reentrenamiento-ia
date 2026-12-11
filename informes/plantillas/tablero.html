@@ -81,41 +81,109 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .pros ul,.lect ul{margin:8px 0;padding-left:18px;font-size:13.5px}.pros li,.lect li{margin-bottom:5px}.para{border-top:1px solid var(--linea);margin-top:10px;padding-top:10px;font-size:13.5px}
 .tres{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px}.tres .kpi .val{font-size:30px}
 @media(max-width:980px){.pros,.tres{grid-template-columns:1fr}}
+body{display:grid;grid-template-columns:268px minmax(0,1fr);min-height:100vh}
+aside.lat{position:sticky;top:0;height:100vh;overflow:auto;background:var(--sup);border-right:1px solid var(--borde);padding:22px 14px 16px;display:flex;flex-direction:column}
+aside.lat .quien{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta2);padding:0 10px}
+aside.lat .que{font-weight:650;font-size:15.5px;line-height:1.25;padding:4px 10px 6px}
+aside.lat .grupo{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta2);margin:18px 10px 6px}
+aside.lat a{display:flex;gap:10px;align-items:baseline;padding:9px 10px;border-radius:9px;color:var(--tinta2);text-decoration:none;font-size:14px;font-weight:550;line-height:1.3}
+aside.lat a .nm{flex:0 0 20px;height:20px;border-radius:50%;background:var(--plano);color:var(--tinta2);font-size:11.5px;display:inline-flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
+aside.lat a:hover{color:var(--tinta);background:var(--plano)}
+aside.lat a.activa{background:var(--acento-suave);color:var(--acento)} aside.lat a.activa .nm{background:var(--acento);color:#fff}
+aside.lat .abajo{margin-top:auto;padding:16px 10px 0;font-size:12px;color:var(--tinta2)}
+aside.lat .tema{background:var(--plano);border:1px solid var(--borde);color:var(--tinta);margin-bottom:10px}
+main{min-width:0}
+main>section{display:none;padding:34px 0 8px} main>section.act{display:block}
+main>section>.ancho>h2{font-size:29px;line-height:1.18;max-width:900px;margin-bottom:8px}
+main>section>.ancho>.bajada{font-size:16px;max-width:860px}
+.paso-n{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acento);font-weight:650;margin-bottom:6px}
+main>section#inicio{padding-top:0}
+main>section#inicio header.cab{padding:44px 0 40px}
+.kpis{margin:0 0 18px}
+.pasan{display:flex;justify-content:space-between;gap:12px;margin:26px 0 8px}
+.pasan button{border:1px solid var(--borde);background:var(--sup);color:var(--tinta);border-radius:10px;padding:10px 16px;font:inherit;font-size:14px;cursor:pointer;max-width:48%;text-align:left}
+.pasan button.sig{background:var(--acento);color:#fff;border-color:var(--acento);text-align:right;margin-left:auto}
+.pasan button small{display:block;opacity:.75;font-size:11.5px}
+.hilo{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}
+.hilo .tar{padding:16px 18px}.hilo .tar .k{font-size:12px;color:var(--acento);font-weight:650;letter-spacing:.08em;text-transform:uppercase}
+.hilo .tar b{display:block;font-size:16px;margin:4px 0;line-height:1.25}.hilo .tar p{margin:0;font-size:13.5px;color:var(--tinta2)}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.tarea{border-radius:14px;padding:20px 22px;border:1px solid var(--borde);background:var(--sup);box-shadow:var(--sombra)}
+.tarea .est{display:inline-block;border-radius:999px;font-size:11.5px;padding:2px 10px;font-weight:650;margin-bottom:8px;background:var(--acento);color:#fff}
+.tarea.pend{border-style:dashed;box-shadow:none}.tarea.pend .est{background:var(--plano);color:var(--tinta2);border:1px solid var(--eje)}
+.tarea h3{margin:0 0 6px;font-size:19px}.tarea p{margin:0 0 8px;color:var(--tinta2)}.tarea ul{margin:6px 0 0;padding-left:18px;font-size:14px}.tarea li{margin-bottom:4px}
+.grande{font-size:44px;font-weight:650;line-height:1.05;color:var(--acento);font-variant-numeric:tabular-nums}
+.met{display:grid;grid-template-columns:44px 1fr 210px;gap:6px 18px;align-items:start;padding:16px 0;border-bottom:1px solid var(--linea)}
+.met:last-child{border-bottom:0}.met .nn{width:36px;height:36px;border-radius:50%;background:var(--acento);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:650}
+.met b{font-size:16px}.met p{margin:4px 0 0;color:var(--tinta2);font-size:14px}.met .cifra{text-align:right;font-size:13px;color:var(--tinta2)}.met .cifra b{display:block;font-size:22px;color:var(--tinta);font-variant-numeric:tabular-nums}
+.vacio{color:var(--tinta2);font-style:italic}
+@media(max-width:980px){body{display:block}aside.lat{position:static;height:auto}.hilo,.dos{grid-template-columns:1fr}.met{grid-template-columns:44px 1fr}.met .cifra{grid-column:2;text-align:left}}
 footer{color:var(--tinta2);font-size:13px;padding:40px 0 60px}
 a{color:var(--acento)}
 @media(max-width:980px){.kpis{grid-template-columns:repeat(2,1fr)}.c8,.c7,.c6,.c5,.c4{grid-column:span 12}.fases{grid-template-columns:1fr 1fr}.cab h1{font-size:27px}}
 </style>
 </head>
 <body>
+<aside class="lat">
+  <div class="quien">Agencia Atenea</div>
+  <div class="que">Reentrenamiento en IA: qué pide el mercado</div>
+  <div id="nav"></div>
+  <div class="abajo"><button class="tema" id="tema">Modo oscuro</button><div>Use las flechas del teclado para pasar de una pestaña a otra.</div></div>
+</aside>
+<main>
+<section id="inicio">
 <header class="cab"><div class="ancho">
-  <div class="fila"><div>
-    <div class="sobre">Agencia Atenea · Reentrenamiento IA</div>
+    <div class="sobre">Agencia Atenea · Reentrenamiento IA · Prueba de concepto</div>
     <h1>Qué formación en IA pide el mercado laboral de Bogotá y Cundinamarca</h1>
     <p id="bajada"></p>
-  </div><button class="tema" id="tema">Modo oscuro</button></div>
 </div></header>
-<div class="ancho"><div class="kpis" id="kpis"></div></div>
-<nav class="pest"><div class="ancho" id="nav"></div></nav>
+<div class="ancho" id="inicio-c"></div>
+</section>
+
+<section id="potencial"><div class="ancho">
+  <div class="paso-n">Hallazgo principal</div>
+  <h2 id="pot-h">La demanda de formación en IA está en las habilidades que ya se piden</h2>
+  <p class="bajada">Si solo se cuentan los avisos que escriben «inteligencia artificial», el mercado parece no pedirla. Si se miran las tareas que sí se piden y que la IA ya hace bien, aparece un mercado grande y con temas claros.</p>
+  <div id="pot-c"></div>
+</div></section>
 
 <section id="ia"><div class="ancho">
-  <h2>Inteligencia artificial: qué piden hoy las vacantes</h2>
-  <p class="bajada">El objetivo del ejercicio es orientar qué formación en IA ofrecer. Esta sección mira, en todas las vacantes, las habilidades que nombran IA, automatización o trabajo con datos.</p>
+  <div class="paso-n">La demanda explícita</div>
+  <h2>Casi ningún aviso pide IA por su nombre, y cuando lo hace la pide como herramienta</h2>
+  <p class="bajada">La demanda explícita: habilidades que nombran IA, automatización o trabajo con datos. Es pequeña y sirve para ver cómo empieza a pedirse.</p>
   <div id="ia-c"></div>
 </div></section>
 
 <section id="prospectiva"><div class="ancho">
-  <h2>Qué dicen los textos de prospectiva</h2>
+  <div class="paso-n">Lo que dicen los informes</div>
+  <h2>Los informes miran más lejos que los avisos, y coinciden en la dirección</h2>
   <p class="bajada">Resumen de los documentos de referencia: hacia dónde dicen que va la demanda. Se leen al lado de las vacantes, que muestran lo que se pide hoy.</p>
   <div id="prosp"></div>
 </div></section>
 
 <section id="masivo"><div class="ancho">
-  <h2>Todas las habilidades que piden las vacantes</h2>
+  <div class="paso-n">El mapa completo</div>
+  <h2>Lo que el mercado sí pide: el mapa completo de habilidades</h2>
   <p class="bajada">Lectura de todos los avisos con la misma pregunta abierta, sin categorías previas. Los códigos se agruparon por cercanía de significado y se compararon con el libro de categorías de la primera lectura.</p>
   <div id="masivo-c"></div>
 </div></section>
 
+<section id="metodo"><div class="ancho">
+  <div class="paso-n">Cómo se hizo</div>
+  <h2>Se leyeron todos los avisos con una pregunta abierta, sin lista previa de habilidades</h2>
+  <p class="bajada">La regla del ejercicio: primero se escucha lo que dicen los empleadores; los informes y las expectativas sobre la IA solo entran al final, para comparar.</p>
+  <div id="metodo-c"></div>
+</div></section>
+
+<section id="cursos"><div class="ancho">
+  <div class="paso-n">Lo que sigue</div>
+  <h2>La segunda tarea: saber si los cursos cubren esta demanda</h2>
+  <p class="bajada">Hasta aquí se levantó la información de afuera. Falta mirar hacia adentro: qué enseñan hoy los cursos y cuánto de esta demanda atienden. De eso todavía no hay datos.</p>
+  <div id="cursos-c"></div>
+</div></section>
+
 <section id="fechas"><div class="ancho">
+  <div class="paso-n">Datos de apoyo</div>
   <h2>Las fechas: qué ventana estamos mirando</h2>
   <p class="bajada">Antes de leer cualquier cifra hay que saber de cuándo es. La descarga no es una serie histórica.</p>
   <div class="aviso" id="aviso-fechas"></div>
@@ -128,8 +196,10 @@ a{color:var(--acento)}
 </div></section>
 
 <section id="perfil"><div class="ancho">
+  <div class="paso-n">Datos de apoyo</div>
   <h2>A quién se busca</h2>
   <p class="bajada">Dos medidas que cuentan historias distintas: ofertas (avisos publicados) y puestos (personas que esos avisos dicen necesitar).</p>
+  <div class="kpis" id="kpis"></div>
   <div class="conm" id="medida"><button data-m="ofertas" class="on">Ofertas</button><button data-m="puestos">Puestos</button></div>
   <div class="rej">
     <div class="tar c6"><h3>Nivel de estudios exigido</h3><div class="sub" id="s-nivel"></div><div class="graf" id="g-nivel"></div></div>
@@ -142,6 +212,7 @@ a{color:var(--acento)}
 </div></section>
 
 <section id="donde"><div class="ancho">
+  <div class="paso-n">Datos de apoyo</div>
   <h2>Dónde y quién publica</h2>
   <p class="bajada">El sector es el que declara quien publica el aviso; muchas ofertas llegan a través de empresas de selección y por eso «RRHH / Personal» aparece primero.</p>
   <div class="rej">
@@ -152,6 +223,7 @@ a{color:var(--acento)}
 </div></section>
 
 <section id="cargos"><div class="ancho">
+  <div class="paso-n">Datos de apoyo</div>
   <h2>Qué cargos y con qué palabras</h2>
   <p class="bajada">Lectura léxica de los títulos, sin clasificarlos: qué palabras y qué pares de palabras usan los empleadores para nombrar lo que buscan.</p>
   <div class="rej">
@@ -162,24 +234,28 @@ a{color:var(--acento)}
 </div></section>
 
 <section id="habilidades"><div class="ancho">
-  <h2>Primera lectura a mano: 200 avisos</h2>
+  <div class="paso-n">Datos de apoyo</div>
+  <h2>La prueba piloto: 200 avisos leídos a mano para construir las categorías</h2>
   <p class="bajada">Análisis cualitativo con teoría fundamentada. Agentes lectores codifican cada aviso sin categorías previas; las categorías salen de comparar los códigos entre sí. Los informes externos no participan en esta parte.</p>
   <div id="cuali"></div>
 </div></section>
 
 <section id="contraste"><div class="ancho">
+  <div class="paso-n">Datos de apoyo</div>
   <h2>Contraste con los informes</h2>
   <p class="bajada">Solo después de que las categorías emergieron de los datos se ponen al lado de lo que dicen los informes. Sirve para ver coincidencias, vacíos y sorpresas, no para corregir la codificación.</p>
   <div id="contr"></div>
 </div></section>
 
 <section id="fuentes"><div class="ancho">
+  <div class="paso-n">Datos de apoyo</div>
   <h2>Otras fuentes para Bogotá</h2>
   <p class="bajada">Qué otros conjuntos de datos a nivel de vacante podrían dar historia más larga o actualización automática.</p>
   <div id="fuent"></div>
 </div></section>
 
 <footer><div class="ancho" id="pie"></div></footer>
+</main>
 
 <script>
 const D = /*DATOS*/null;
@@ -195,9 +271,12 @@ let medida = 'ofertas'; const graficos = [];
 const d = D.descriptivo, k = d.kpi;
 
 /* cabecera y cifras */
-$('bajada').textContent = `${n(k.ofertas)} vacantes del Servicio Público de Empleo, vigentes el ${fecha(d.corte)}. Para orientar la oferta de Academia Atenea: qué habilidades piden los avisos, cuáles tienen que ver con IA y qué dicen los textos de prospectiva.`;
-const secciones = [['ia','IA en las vacantes'],['prospectiva','Prospectiva'],['masivo','Todas las habilidades'],['fechas','Fechas'],['perfil','A quién se busca'],['donde','Dónde y quién'],['cargos','Cargos y palabras'],['habilidades','Lectura a mano'],['contraste','Contraste con informes'],['fuentes','Otras fuentes']];
-$('nav').innerHTML = secciones.map(([i,t]) => `<a href="#${i}" data-s="${i}">${t}</a>`).join('');
+$('bajada').textContent = `Se leyeron las ${n(k.ofertas)} vacantes vigentes del Servicio Público de Empleo al ${fecha(d.corte)} para responder una pregunta: qué formación en inteligencia artificial conviene ofrecer desde Academia Atenea, según lo que piden hoy los empleadores.`;
+const historia = [['inicio','La pregunta'],['potencial','Dónde está la demanda de IA'],['ia','Quién nombra la IA'],['masivo','Todo lo que se pide'],['prospectiva','Qué dicen los informes'],['metodo','Cómo se hizo'],['cursos','Lo que sigue: los cursos']];
+const apoyo = [['fechas','Fechas'],['perfil','A quién se busca'],['donde','Dónde y quién publica'],['cargos','Cargos y palabras'],['habilidades','Prueba piloto: 200 avisos'],['contraste','Contraste con informes'],['fuentes','Otras fuentes']];
+const secciones = [...historia, ...apoyo];
+$('nav').innerHTML = '<div class="grupo">La historia</div>' + historia.map(([i,t],j) => `<a href="#${i}" data-s="${i}"><span class="nm">${j+1}</span>${t}</a>`).join('') +
+  '<div class="grupo">Datos de apoyo</div>' + apoyo.map(([i,t]) => `<a href="#${i}" data-s="${i}"><span class="nm">·</span>${t}</a>`).join('');
 $('kpis').innerHTML = [
   ['Vacantes vigentes', n(k.ofertas), `${n(k.ofertas_bogota)} en Bogotá, ${n(k.ofertas-k.ofertas_bogota)} en Cundinamarca`],
   ['Puestos ofrecidos', comp(k.puestos), `${p1(k.puestos_en_avisos_de_100_o_mas_pct)}% sale del ${p1(k.avisos_de_100_o_mas_pct)}% de avisos con 100 puestos o más`],
@@ -284,6 +363,23 @@ function opciones(){
   /* léxico */
   o.push(barrasH('g-lex', d.lexico_titulos.slice(0,28), 'ofertas', {izq:120}));
   o.push(barrasH('g-par', d.lexico_pares.slice(0,28), 'ofertas', {izq:170, color:'--s7'}));
+  /* potencial */
+  const P = D.potencial;
+  if (P){ const T = [...P.temas].reverse(), nom = t => t.tema.replace(/^IA (para|en) /,'').replace(/^./,m=>m.toUpperCase());
+    o.push(['g-pottema',{ tooltip:{...b.tooltip,trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:v=>p1(v)+'%'},
+      legend:{top:0,textStyle:{color:css('--tinta2')},icon:'roundRect',itemWidth:12,itemHeight:12}, grid:{left:300,right:56,top:34,bottom:8},
+      xAxis:{type:'value',...b._y,axisLabel:{show:false},splitLine:{show:false}},
+      yAxis:{type:'category',data:T.map(nom),...b._x,axisLabel:{color:css('--tinta'),width:286,overflow:'truncate'}},
+      series:[{name:'Con apoyo alto',type:'bar',barMaxWidth:12,itemStyle:{color:css('--s1'),borderRadius:[0,4,4,0]},data:T.map(t=>t.pct_alto),label:{show:true,position:'right',color:css('--tinta2'),formatter:q=>p1(q.value)+'%'}},
+              {name:'Con apoyo alto o medio',type:'bar',barMaxWidth:12,itemStyle:{color:css('--s2'),borderRadius:[0,4,4,0]},data:T.map(t=>t.pct_vacantes),label:{show:true,position:'right',color:css('--tinta2'),formatter:q=>p1(q.value)+'%'}}] }]);
+    const nvs = ['hasta secundaria','media','técnico o tecnólogo','universitario','posgrado'].map(k=>P.niveles.find(q=>q.nivel===k)).filter(Boolean).reverse();
+    o.push(['g-potniv',{ tooltip:{...b.tooltip,trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:v=>p1(v)+'%'},
+      legend:{top:0,textStyle:{color:css('--tinta2')},icon:'roundRect',itemWidth:12,itemHeight:12}, grid:{left:150,right:56,top:34,bottom:8},
+      xAxis:{type:'value',...b._y,axisLabel:{show:false},splitLine:{show:false}},
+      yAxis:{type:'category',data:nvs.map(q=>q.nivel[0].toUpperCase()+q.nivel.slice(1)),...b._x,axisLabel:{color:css('--tinta')}},
+      series:[{name:'Habilidad con apoyo alto',type:'bar',barMaxWidth:14,itemStyle:{color:css('--s1'),borderRadius:[0,4,4,0]},data:nvs.map(q=>q.pct_alto),label:{show:true,position:'right',color:css('--tinta2'),formatter:q=>p1(q.value)+'%'}},
+              {name:'Nombran la IA',type:'bar',barMaxWidth:14,itemStyle:{color:css('--s2'),borderRadius:[0,4,4,0]},data:nvs.map(q=>q.pct_nombra),label:{show:true,position:'right',color:css('--tinta2'),formatter:q=>p1(q.value)+'%'}}] }]);
+  }
   /* IA */
   const A = D.ia;
   if (A){ const F = A.familias, cod = (f,k=14) => f.codigos.slice(0,k).map(c=>({categoria:c.codigo,v:c.textos}));
@@ -367,6 +463,93 @@ function textos(){
 $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><th class="n">Puestos</th><th>Nivel más pedido</th><th>Salario más frecuente</th></tr></thead><tbody>' +
   d.cargos.map(c=>`<tr><td>${esc(c.cargo)}</td><td class="n">${n(c.ofertas)}</td><td class="n">${n(c.puestos)}</td><td>${esc(c.nivel)}</td><td>${esc(c.salario)}</td></tr>`).join('') + '</tbody>';
 
+/* inicio, metodología y lo que sigue */
+(function(){ const P = D.potencial, M = D.masivo && D.masivo.meta, r = P && P.resumen, T = P ? P.temas.filter(t=>t.pct_alto>=2) : [];
+  const corto = t => t.replace(/^IA (para|en) /,'').replace(/^./,m=>m.toUpperCase());
+  $('inicio-c').innerHTML = (r?`<div class="tres" style="margin-top:22px">
+    <div class="kpi"><div class="et">Avisos leídos, uno por uno</div><div class="grande">${n(k.ofertas)}</div><div class="nota">Todas las vacantes vigentes de Bogotá y Cundinamarca, no una muestra</div></div>
+    <div class="kpi"><div class="et">Nombran la inteligencia artificial</div><div class="grande" style="color:var(--s2)">${p1(r.nombra_ia.pct_vacantes)}%</div><div class="nota">${n(r.nombra_ia.vacantes)} vacantes. Si solo se cuenta la palabra, parece que no hay demanda</div></div>
+    <div class="kpi"><div class="et">Piden una habilidad que la IA ya mejora</div><div class="grande">${p1(r.alto.pct_vacantes)}%</div><div class="nota">${n(r.alto.vacantes)} vacantes. Aquí está el mercado de la formación</div></div>
+  </div>
+  <div class="aviso" style="font-size:16px"><b>La idea en una frase.</b> Los empleadores casi no piden «IA», pero tres de cada diez vacantes piden tareas de oficina que hoy se hacen mejor con IA: reportes, hojas de cálculo, redacción, respuestas a clientes. La formación que tiene mercado es la que enseña a hacer esas tareas con IA, no la que enseña IA en abstracto.</div>`:'') + `
+  <h3 style="margin:26px 0 0;font-size:19px">El recorrido</h3>
+  <div class="hilo">
+    <div class="tar"><div class="k">1 · Hallazgo</div><b>Dónde está la demanda</b><p>Qué habilidades pedidas puede mejorar la IA y en qué temas de formación se agrupan.</p></div>
+    <div class="tar"><div class="k">2 · Contexto</div><b>Qué pide hoy el mercado</b><p>Quién nombra la IA, el mapa completo de habilidades y lo que anticipan los informes.</p></div>
+    <div class="tar"><div class="k">3 · Método</div><b>Cómo se hizo</b><p>Lectura abierta de todos los avisos, con cita literal de cada habilidad.</p></div>
+    <div class="tar"><div class="k">4 · Lo que sigue</div><b>Los cursos</b><p>Saber si la oferta actual cubre esta demanda. Aún sin datos.</p></div>
+  </div>
+  <h3 style="margin:26px 0 0;font-size:19px">El trabajo completo son dos tareas</h3>
+  <div class="dos">
+    <div class="tarea"><span class="est">Tarea 1 · avanzada en esta prueba</span><h3>Levantar la información de afuera</h3><p>Qué pide el mercado laboral y hacia dónde va.</p><ul><li>Vacantes del Servicio Público de Empleo, leídas completas</li><li>Informes de prospectiva resumidos</li><li>Comparación con otras mediciones del país</li></ul></div>
+    <div class="tarea pend"><span class="est">Tarea 2 · por hacer, sin datos todavía</span><h3>Entender los cursos</h3><p>Qué enseña hoy la oferta y cuánto de esa demanda cubre.</p><ul><li>Reunir el catálogo de cursos y sus contenidos</li><li>Leerlos con la misma pregunta que los avisos</li><li>Cruzar oferta y demanda: qué está cubierto y qué falta</li></ul></div>
+  </div>`;
+
+  if(M){ const dsc = D.descriptivo.kpi, dec = M.decisiones;
+   const pasos = [
+    ['Reunir los avisos','Todas las vacantes vigentes del Servicio Público de Empleo para Bogotá y Cundinamarca. Muchos avisos están repetidos palabra por palabra, así que cada texto se leyó una sola vez y el resultado se aplicó a todas sus copias.', n(M.vacantes), `vacantes, ${n(M.textos)} textos distintos con habilidades`],
+    ['Leer cada aviso con una pregunta abierta','«¿Qué tiene que saber hacer esta persona?» Sin lista previa de habilidades ni categorías. Cada habilidad se anotó con la frase exacta del aviso que la respalda, y se comprobó que la frase estuviera de verdad en el texto.', n(M.codigos), 'habilidades anotadas con su cita'],
+    ['Juntar lo que significa lo mismo','«Manejo de Excel», «Excel intermedio» y «dominio de hojas de cálculo» son la misma habilidad. Las formas de decirlo se agruparon por cercanía de significado.', n(M.conceptos_leidos), `grupos, a partir de ${n(M.codigos_distintos)} formas distintas`],
+    ['Ponerles nombre comparando','Cada grupo se comparó con las categorías que habían salido de una primera lectura detallada de 200 avisos. Lo que no cabía en ninguna se nombró como categoría nueva.', `${M.categorias_del_libro} + ${M.categorias_nuevas}`, 'categorías conocidas y nuevas'],
+    ['Preguntar a cada habilidad si la IA la mejora','Para cada grupo: ¿la IA de uso general que existe hoy puede hacer buena parte de esta tarea, ayudar a prepararla o nada? Y si ayuda, en qué tema de formación caería.', P?n(P.conceptos_por_potencial.alto):'', 'grupos con apoyo alto de IA'],
+    ['Solo al final, comparar con los informes','Los informes de prospectiva y otras mediciones se leen al lado de los resultados, para ver coincidencias y vacíos. No se usaron para decidir qué buscar.', '4', 'informes y 2 mediciones externas'],
+   ];
+   $('metodo-c').innerHTML = `<div class="tar" style="padding:8px 22px">${pasos.map((s,i)=>`<div class="met"><div class="nn">${i+1}</div><div><b>${s[0]}</b><p>${s[1]}</p></div><div class="cifra"><b>${s[2]}</b>${s[3]}</div></div>`).join('')}</div>
+   <div class="dos">
+    <div class="tarea"><h3>Por qué así</h3><ul>
+      <li><b>No se buscó lo que se esperaba encontrar.</b> Si se parte de una lista de habilidades de IA, solo se encuentran esas. Aquí las categorías salieron de los avisos.</li>
+      <li><b>Todo se puede rastrear.</b> Cada cifra baja hasta la frase literal de un aviso.</li>
+      <li><b>Se leyó todo, no una muestra.</b> Por eso se pueden ver habilidades poco frecuentes, como las de IA.</li>
+      <li><b>Es el método de la investigación cualitativa</b> conocido como teoría fundamentada, aplicado a gran escala.</li></ul></div>
+    <div class="tarea"><h3>Qué no dicen estos datos</h3><ul>
+      <li><b>Es una foto, no una película.</b> Son las vacantes abiertas en dos meses; no muestran tendencias.</li>
+      <li><b>Una sola fuente.</b> El ${p1(dsc.primer_prestador_pct)}% de los avisos llega por un mismo portal, y el ${p1(dsc.descripcion_cortada_pct)}% trae la descripción cortada.</li>
+      <li><b>Lo que la IA puede mejorar es una estimación,</b> hecha grupo por grupo. Falta que la revise alguien que conozca los oficios.</li>
+      <li><b>Un aviso dice lo que el empleador escribe,</b> no todo lo que el trabajo exige.</li></ul></div>
+   </div>
+   <details class="cat"><summary><b>Detalle técnico</b><span>para quien quiera reproducirlo</span></summary>
+    <p>La lectura de los avisos la hizo un modelo de lenguaje (${esc(M.modelo)}) con una instrucción de codificación abierta y salida estructurada: código, cita literal, nivel de exigencia y tipo de saber. Todos los textos se procesaron sin fallos y las citas se verificaron por programa contra el texto del aviso. La agrupación usa vectores de significado en español y un agrupamiento en ${n(M.conceptos)} grupos. La comparación con las categorías la hicieron lectores automáticos por tramos, con estas decisiones: ${n(dec.encaja)} grupos encajan en una categoría conocida, ${n(dec.amplia)} la amplían, ${n(dec.nueva)} son nuevas, ${n(dec.mezcla)} mezclan cosas distintas y ${n(dec.no_es_habilidad)} no son habilidades. Las decisiones de los lectores no han tenido revisión humana completa. Todo el proceso está en el repositorio y se repite con comandos.</p></details>`; }
+
+  $('cursos-c').innerHTML = `<div class="dos">
+    <div class="tarea"><span class="est">Tarea 1 · lo que ya se tiene</span><h3>La demanda</h3><p>Qué habilidades pide el mercado y cuáles puede mejorar la IA, agrupadas en temas de formación con su tamaño, sus cargos y su nivel de estudios.</p></div>
+    <div class="tarea pend"><span class="est">Tarea 2 · lo que falta</span><h3>La oferta</h3><p>Qué enseña cada curso, a quién, en qué nivel y con qué resultados. Sin esto no se puede decir si la demanda está cubierta.</p></div>
+  </div>
+  <div class="rej">
+   <div class="tar c6"><h3>Qué información se necesita</h3><div class="sub">Por cada curso de la oferta</div><ul style="margin:6px 0 10px;padding-left:18px;font-size:14px"><li>Nombre, contenidos y resultados de aprendizaje</li><li>A quién va dirigido y qué nivel de estudios supone</li><li>Duración y modalidad</li><li>Cupos, inscritos y personas que terminan</li><li>Quién lo dicta y desde cuándo</li></ul></div>
+   <div class="tar c6"><h3>Qué se haría con ella</h3><div class="sub">El mismo método, aplicado a los cursos</div><ul style="margin:6px 0 10px;padding-left:18px;font-size:14px"><li>Leer cada curso con una pregunta abierta: ¿qué enseña a hacer?</li><li>Poner cada curso al lado de los temas de demanda</li><li>Marcar qué demanda tiene curso, cuál no, y qué cursos no tienen demanda visible</li><li>Ver si el nivel del curso coincide con el nivel de quienes piden la habilidad</li></ul></div>
+   <div class="tar c12"><h3>Así se vería el resultado</h3><div class="sub">La columna de demanda ya existe. Las de cursos están vacías porque aún no hay datos de la oferta</div>
+    <table><thead><tr><th>Tema de formación</th><th class="n">Vacantes que lo piden</th><th>Quién lo necesita</th><th>Cursos que lo cubren</th><th>Brecha</th></tr></thead><tbody>${T.map(t=>{ const nv = Object.entries(t.nivel).sort((a,b)=>b[1]-a[1]).slice(0,2).map(q=>q[0]).join(' y '); return `<tr><td><b>${esc(corto(t.tema))}</b></td><td class="n">${p1(t.pct_alto)}%</td><td>${esc(nv)}</td><td class="vacio">por levantar</td><td class="vacio">por calcular</td></tr>`; }).join('')}</tbody></table></div>
+   <div class="tar c12 lect"><h3>Preguntas que la segunda tarea permitiría responder</h3><div class="sub">Candidatas a discutir, no decisiones</div><ul>
+    <li>¿Qué parte de la demanda de habilidades con apoyo de IA ya tiene un curso que la atienda?</li>
+    <li>¿Qué temas con demanda grande no tienen ningún curso?</li>
+    <li>¿Hay cursos de IA pensados para universitarios cuando una parte grande de la demanda es de técnicos, tecnólogos y educación media?</li>
+    <li>¿Conviene crear cursos nuevos o agregar un módulo de IA a cursos que ya existen, como los de Excel, contabilidad o servicio al cliente?</li>
+    <li>¿Qué cursos enseñan IA en abstracto, sin conectarla con una tarea que el mercado pida?</li></ul></div>
+  </div>`;
+})();
+
+/* habilidades que la IA puede mejorar */
+(function(){ const x = D.potencial, c = $('pot-c'); if(!x){ c.innerHTML = '<div class="aviso">Pendiente: falta la lectura de potencial de IA.</div>'; return; }
+  const r = x.resumen, corto = t => t.replace(/^IA (para|en) /,'').replace(/^./,m=>m.toUpperCase());
+  const chip = v => `<span class="marca" style="margin-left:0;margin-right:6px">${v==='alto'?'apoyo alto':'apoyo medio'}</span>`;
+  c.innerHTML = `<div class="aviso"><b>La demanda de formación en IA está en las habilidades que ya se piden, no en la palabra.</b> Solo ${n(r.nombra_ia.vacantes)} vacantes (${p1(r.nombra_ia.pct_vacantes)}%) nombran la IA. Pero ${n(r.alto.vacantes)} (${p1(r.alto.pct_vacantes)}%) piden al menos una habilidad en la que la IA de uso general hace hoy buena parte del trabajo, como redactar, hacer reportes, trabajar con hojas de cálculo o responder por canales escritos. Son ${n(r.razon)} veces más. ${esc(x.nota)}</div>
+  <div class="tres">
+   <div class="kpi"><div class="et">Piden una habilidad con apoyo alto de IA</div><div class="val">${p1(r.alto.pct_vacantes)}%</div><div class="nota">${n(r.alto.vacantes)} vacantes · ${n(r.alto.puestos)} puestos<br>La IA hace buena parte de la tarea; la persona revisa y decide</div></div>
+   <div class="kpi"><div class="et">Con apoyo alto o medio</div><div class="val">${p1(r.alto_o_medio.pct_vacantes)}%</div><div class="nota">${n(r.alto_o_medio.vacantes)} vacantes<br>Medio: la IA ayuda a preparar, consultar o revisar, pero el núcleo sigue siendo de la persona</div></div>
+   <div class="kpi"><div class="et">Nombran la IA en el aviso</div><div class="val">${p1(r.nombra_ia.pct_vacantes)}%</div><div class="nota">${n(r.nombra_ia.vacantes)} vacantes<br>La demanda explícita, que es la que ven los conteos por palabra</div></div>
+  </div>
+  <div class="rej">
+   <div class="tar c7"><h3>Temas de formación según las vacantes que tocan</h3><div class="sub">Porcentaje de vacantes con al menos una habilidad del tema: apoyo alto y apoyo medio</div><div class="graf muyalto" id="g-pottema"></div></div>
+   <div class="tar c5"><h3>En qué nivel de estudios está esa demanda</h3><div class="sub">Porcentaje de las vacantes de cada nivel: habilidad con apoyo alto de IA frente a avisos que nombran la IA</div><div class="graf muyalto" id="g-potniv"></div></div>
+   <div class="tar c12"><h3>Las habilidades más pedidas que la IA puede mejorar</h3><div class="sub">Habilidades con apoyo alto, por número de vacantes, y para qué serviría la IA en cada una</div><div class="desl" style="max-height:460px"><table><thead><tr><th>Habilidad que piden los avisos</th><th class="n">Vacantes</th><th class="n">%</th><th>Qué haría la IA</th><th>Tema de formación</th></tr></thead><tbody>${x.habilidades.map(h=>`<tr><td><b>${esc(h.concepto)}</b></td><td class="n">${n(h.vacantes)}</td><td class="n">${p1(h.pct_vacantes)}</td><td>${esc(h.uso)}</td><td>${esc(corto(h.tema))}</td></tr>`).join('')}</tbody></table></div></div>
+   <div class="tar c12"><h3>Cada tema por dentro</h3><div class="sub">Candidatos a curso: qué habilidades lo sostienen, qué cargos las piden y en qué nivel de estudios. Abrir cada uno para ver el detalle</div>
+   ${x.temas.map(t=>{ const nv = Object.entries(t.nivel).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([k,v])=>`${k} ${Math.round(v*100)}%`).join(' · ');
+     return `<details class="cat"><summary><b>${esc(t.tema)}</b><span>${p1(t.pct_vacantes)}% de las vacantes · ${n(t.vacantes)} vacantes · ${n(t.vacantes_alto)} con apoyo alto · ${n(t.nombra_ia)} ya nombran la IA</span></summary>
+      <p><b>Quién lo necesita:</b> ${esc(nv)}. <b>Cargos:</b> ${t.cargos.map(k=>esc(k.cargo)).join(', ')}.</p>
+      <table><thead><tr><th>Habilidad pedida</th><th class="n">Vacantes</th><th>Qué haría la IA</th></tr></thead><tbody>${t.principales.map(h=>`<tr><td>${chip(h.potencial)}${esc(h.concepto)}${h.cita?`<div class="cita" style="margin-top:4px">«${esc(h.cita)}»</div>`:''}</td><td class="n">${n(h.vacantes)}</td><td>${esc(h.uso)}</td></tr>`).join('')}</tbody></table></details>`; }).join('')}</div>
+   ${x.lectura?`<div class="tar c12 lect"><h3>Lectura para la oferta de Academia Atenea</h3><div class="sub">Candidatas a discutir, no decisiones</div><ul>${x.lectura.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
+  </div>`; })();
+
 /* IA en las vacantes */
 (function(){ const x = D.ia, c = $('ia-c'); if(!x){ c.innerHTML = '<div class="aviso">Pendiente: falta correr la extracción masiva.</div>'; return; }
   const F = x.familias, ia = F[0], col = ['--s1','--s2','--s3'];
@@ -412,16 +595,17 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
   const hechas = q ? (q.fases_hechas||3) : 0;
   let h = `<div class="fases">${fases.map((f,i)=>`<div class="fase ${i<hechas?'hecha':''}"><div class="n">${f[0]}</div><b>${f[1]}</b><div class="e">${f[2]}</div></div>`).join('')}</div>`;
   if (!q){ c.innerHTML = h + '<div class="aviso">La codificación todavía no se ha corrido. Ejecute el muestreo y los agentes y vuelva a generar el tablero.</div>'; return; }
-  h += `<div class="aviso"><b>Primera iteración.</b> ${n(q.n_vacantes)} avisos leídos uno por uno, ${n(q.n_codigos)} códigos abiertos, ${q.categorias.length} categorías axiales. La muestra busca variedad (reparte por igual entre niveles de estudio y quita textos repetidos), así que los porcentajes describen la muestra y no el mercado. ${esc(q.nota_saturacion||'')}</div>
+  const TM = {}; (D.masivo?.categorias||[]).forEach(c=>TM[c.categoria]=c);
+  h += `<div class="aviso"><b>Esta pestaña es la prueba piloto, no el resultado.</b> Aquí los números son pequeños porque solo se leyeron ${n(q.n_vacantes)} avisos, a mano, para construir las categorías. Después esas categorías se midieron en las ${n(D.descriptivo.kpi.ofertas)} vacantes; ese resultado está en la pestaña «Todo lo que se pide» y aparece al lado de cada categoría. ${n(q.n_vacantes)} avisos leídos uno por uno, ${n(q.n_codigos)} códigos abiertos, ${q.categorias.length} categorías axiales. La muestra busca variedad (reparte por igual entre niveles de estudio y quita textos repetidos), así que los porcentajes describen la muestra y no el mercado. ${esc(q.nota_saturacion||'')}</div>
   <div class="rej">
-   <div class="tar c12"><h3>Categorías de habilidades que emergen</h3><div class="sub">Número de avisos de la muestra en que aparece cada categoría</div><div class="graf" id="g-cat" style="height:${Math.max(320,q.categorias.length*26+30)}px"></div></div>
+   <div class="tar c12"><h3>Categorías de habilidades que emergen</h3><div class="sub">Número de avisos en que aparece cada categoría, de los ${n(q.n_vacantes)} de la prueba piloto. El tamaño real de cada una en el mercado está en «Todo lo que se pide»</div><div class="graf" id="g-cat" style="height:${Math.max(320,q.categorias.length*26+30)}px"></div></div>
    <div class="tar c12"><h3>Cómo pide el empleador cada habilidad</h3><div class="sub">Códigos por tipo de exigencia: lo que se pone como requisito, lo que se da por supuesto en las tareas y lo que se ofrece formar</div><div class="graf" id="g-exig" style="height:${Math.max(340,q.categorias.length*26+60)}px"></div></div>
    <div class="tar c7"><h3>Dónde aparece cada categoría</h3><div class="sub">Porcentaje de los avisos de cada nivel de estudios en que aparece</div><div class="graf" id="g-catniv" style="height:${Math.max(340,q.categorias.length*26+60)}px"></div></div>
    <div class="tar c5"><h3>Saturación</h3><div class="sub">Categorías que aparecen por primera vez en cada lote de 25 avisos</div><div class="graf bajo" id="g-sat"></div>${q.proximo?.length?`<h3 style="margin-top:18px">Qué salir a buscar en el siguiente muestreo</h3><div class="sub">Según el memo axial</div><ol style="margin:6px 0 10px;padding-left:20px;font-size:13.5px">${q.proximo.map(t=>`<li style="margin-bottom:6px">${esc(t)}</li>`).join('')}</ol>`:''}</div>
    ${q.relaciones?.length?`<div class="tar c12"><h3>Relaciones entre categorías</h3><div class="sub">Azul: aparecen juntas. Verde: una es condición de otra. Naranja: una sustituye a otra. Rojo: se oponen. En naranja, las categorías incipientes.</div><div class="graf" id="g-red" style="height:820px"></div></div>`:''}
   </div>
   <h3 style="margin:28px 0 12px">Libro de categorías</h3>` +
-  [...q.categorias].sort((a,b)=>b.vacantes-a.vacantes).map(x=>`<details class="cat"><summary><b>${esc(x.categoria)}${x.incipiente?'<span class="marca">incipiente</span>':''}</b><span>${x.vacantes} avisos · ${x.codigos} códigos</span></summary>
+  [...q.categorias].sort((a,b)=>b.vacantes-a.vacantes).map(x=>`<details class="cat"><summary><b>${esc(x.categoria)}${x.incipiente?'<span class="marca">incipiente</span>':''}</b><span>${x.vacantes} de ${q.n_vacantes} avisos del piloto${TM[x.categoria]?` · en todo el mercado: ${n(TM[x.categoria].vacantes)} vacantes (${p1(TM[x.categoria].pct_vacantes)}%)`:''}</span></summary>
     <p>${esc(x.definicion)}</p>${x.cita_ejemplar?`<div class="cita">«${esc(x.cita_ejemplar)}»</div>`:''}
     <dl>${x.paradigma?`<dt>Condiciones</dt><dd>${esc(x.paradigma.condiciones)}</dd><dt>Qué hace el empleador</dt><dd>${esc(x.paradigma.acciones)}</dd><dt>Consecuencias</dt><dd>${esc(x.paradigma.consecuencias)}</dd>`:''}
     ${x.dimensiones?`<dt>Dimensiones</dt><dd>${esc([].concat(x.dimensiones).join('; '))}</dd>`:''}</dl>
@@ -444,8 +628,22 @@ pintar();
 addEventListener('resize',()=>graficos.forEach(g=>g.resize()));
 $('medida').addEventListener('click',e=>{ const b = e.target.closest('button'); if(!b) return; medida = b.dataset.m; [...$('medida').children].forEach(x=>x.classList.toggle('on',x===b)); pintar(); });
 $('tema').addEventListener('click',()=>{ const o = document.documentElement.dataset.theme==='dark'; document.documentElement.dataset.theme = o?'light':'dark'; $('tema').textContent = o?'Modo oscuro':'Modo claro'; pintar(); });
-const obs = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) document.querySelectorAll('nav.pest a').forEach(a=>a.classList.toggle('activa',a.dataset.s===e.target.id)); }),{rootMargin:'-30% 0px -60% 0px'});
-document.querySelectorAll('section').forEach(s=>obs.observe(s));
+/* pestañas: una sección a la vez, como diapositivas */
+let actual = null;
+function ir(id, mover=true){ if(!secciones.some(s=>s[0]===id)) id = 'inicio'; actual = id;
+  document.querySelectorAll('main>section').forEach(s=>s.classList.toggle('act', s.id===id));
+  document.querySelectorAll('aside.lat a').forEach(a=>a.classList.toggle('activa', a.dataset.s===id));
+  if(location.hash.slice(1)!==id) history.replaceState(null,'','#'+id);
+  graficos.forEach(g=>{ if(g.getDom().offsetParent) g.resize(); });
+  if(mover) scrollTo(0,0); }
+secciones.forEach(([id],i)=>{ const s = $(id), a = secciones[i-1], b = secciones[i+1]; if(!s) return;
+  s.querySelector(':scope > .ancho').insertAdjacentHTML('beforeend', `<div class="pasan">${a?`<button data-ir="${a[0]}"><small>Anterior</small>${a[1]}</button>`:''}${b?`<button class="sig" data-ir="${b[0]}"><small>Siguiente</small>${b[1]}</button>`:''}</div>`); });
+document.addEventListener('click',e=>{ const a = e.target.closest('aside.lat a,[data-ir]'); if(!a) return; e.preventDefault(); ir(a.dataset.s || a.dataset.ir); });
+addEventListener('keydown',e=>{ if(e.target.closest('input,textarea,select,summary')) return; const i = secciones.findIndex(s=>s[0]===actual);
+  if(e.key==='ArrowRight'||e.key==='PageDown'){ if(secciones[i+1]){ e.preventDefault(); ir(secciones[i+1][0]); } }
+  if(e.key==='ArrowLeft'||e.key==='PageUp'){ if(secciones[i-1]){ e.preventDefault(); ir(secciones[i-1][0]); } } });
+addEventListener('hashchange',()=>ir(location.hash.slice(1)));
+ir(location.hash.slice(1) || 'inicio', false);
 </script>
 </body>
 </html>

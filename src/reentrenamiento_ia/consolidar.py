@@ -227,6 +227,8 @@ def integrar(modelo: str = MODELO) -> dict:
     config.SALIDA.mkdir(parents=True, exist_ok=True)
     ia_ruta = descriptivo.INFORMES / "datos" / "ia.json"
     salida = {**r, "conceptos": conceptos, "ia": json.loads(ia_ruta.read_text(encoding="utf-8")) if ia_ruta.exists() else None}
+    pot_ruta = descriptivo.INFORMES / "datos" / "potencial_ia.json"
+    salida["potencial_ia"] = json.loads(pot_ruta.read_text(encoding="utf-8")) if pot_ruta.exists() else None
     (config.SALIDA / "habilidades.json").write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
     # una entrada por vacante, con sus habilidades ya ubicadas en concepto y categoria
     nombre_con = {i: d["nombre"] for i, d in dec.items()}

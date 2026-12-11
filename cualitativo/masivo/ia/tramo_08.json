@@ -1,0 +1,1049 @@
+{
+ "tramo": "tramo_08",
+ "lectura": [
+  {
+   "id": "c0202",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0027",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0308",
+   "potencial": "medio",
+   "uso": "Durante o después de la llamada, pedirle al asistente que busque la respuesta en el manual del servicio y que redacte la nota de la gestión.",
+   "tema": "IA para atender y responder a clientes",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0850",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0052",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0015",
+   "potencial": "medio",
+   "uso": "Consultar al asistente la política o el procedimiento que aplica a la inquietud del cliente y pedirle una respuesta clara para decirla o enviarla.",
+   "tema": "IA para atender y responder a clientes",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0459",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0646",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que calcule los indicadores del mes, arme el tablero y señale cuáles se desviaron de la meta.",
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0058",
+   "potencial": "medio",
+   "uso": "Subir la foto del plano y pedirle al asistente que explique un símbolo, una tolerancia o una norma de dibujo; la lectura y la fabricación siguen siendo de la persona.",
+   "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0304",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0192",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0913",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0552",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente qué productos complementarios ofrecer según lo que compró el cliente y cómo decirlo en una frase.",
+   "tema": "IA para vender, mercadear y crear contenido",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0576",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0455",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0622",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0443",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que ordene los despachos del día, redacte los mensajes al operador logístico y lleve el seguimiento de entregas en una tabla.",
+   "tema": "IA para logística, compras e inventarios",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0270",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0223",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0104",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente del procesador de texto que corrija ortografía y redacción de un correo o un informe, y revisar los cambios antes de enviarlo.",
+   "tema": "IA para redactar, resumir y manejar documentos",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0100",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0094",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que extraiga los datos de una factura escaneada y los compare con la orden de compra para señalar diferencias.",
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0469",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente un borrador de respuesta a una queja o a un derecho de petición con base en el caso y la norma, y revisarlo antes de enviarlo.",
+   "tema": "IA para atender y responder a clientes",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0275",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que reparta tareas en un cronograma, resuma la reunión del equipo y redacte los recordatorios de pendientes.",
+   "tema": "IA para planear, coordinar y hacer seguimiento",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0557",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1163",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que arme la lista de apertura y cierre, el cuadro de turnos y el resumen de ventas del día del punto de venta.",
+   "tema": "IA para planear, coordinar y hacer seguimiento",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0382",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0023",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0211",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que ordene la cartera por edad de mora y redacte los mensajes de cobro para cada cliente.",
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0592",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0344",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que sugiera la cuenta contable de un documento y revise que los registros cuadren antes de cargarlos al programa contable.",
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0331",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0896",
+   "potencial": "medio",
+   "uso": "Cargar el conteo en la hoja de cálculo y pedirle al asistente que lo compare con el sistema y arme el informe de diferencias.",
+   "tema": "IA para logística, compras e inventarios",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0399",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0085",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0514",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que resuma la norma que aplica y la convierta en una lista de chequeo para revisar el proceso.",
+   "tema": "IA para normas, calidad y cumplimiento",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0859",
+   "potencial": "medio",
+   "uso": "Ensayar con el asistente cómo responder las objeciones más frecuentes y pedirle el mensaje de seguimiento para cerrar la venta.",
+   "tema": "IA para vender, mercadear y crear contenido",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0011",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0069",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0732",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que resuma el portafolio en argumentos cortos según el tipo de cliente y prepare la presentación.",
+   "tema": "IA para vender, mercadear y crear contenido",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0878",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente un borrador de respuesta para el chat o WhatsApp con base en la consulta del usuario y la política del servicio, y ajustarlo antes de enviar.",
+   "tema": "IA para atender y responder a clientes",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1069",
+   "potencial": "medio",
+   "uso": "Pedirle al generador de imágenes bocetos o vistas de una propuesta de diseño y al asistente que revise la norma de diseño que aplica.",
+   "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0710",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0316",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0228",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0287",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1016",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0235",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0794",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0224",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0787",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que cruce el extracto con el libro auxiliar y marque las partidas que no coinciden.",
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0725",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0257",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0313",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0478",
+   "potencial": "alto",
+   "uso": "Dictarle al asistente los datos y hallazgos de la visita y pedirle el borrador del informe o de la ficha técnica con la estructura de la empresa.",
+   "tema": "IA para redactar, resumir y manejar documentos",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1003",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0988",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que prepare la visita con información del cliente, ordene la ruta de la semana y redacte el resumen de lo acordado.",
+   "tema": "IA para vender, mercadear y crear contenido",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1197",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0855",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que compare opciones de itinerario y redacte la confirmación o el cambio de reserva para el cliente.",
+   "tema": "IA para atender y responder a clientes",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0047",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1124",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente que escriba la medida o la consulta de Power BI, explique por qué da error y proponga el gráfico adecuado.",
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0704",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0738",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0699",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente actividades de refuerzo para un estudiante y el borrador del mensaje de seguimiento a la familia.",
+   "tema": "IA para enseñar y formar",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0232",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0250",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente el guion de la llamada saliente y que resuma lo hablado para registrarlo en el sistema.",
+   "tema": "IA para atender y responder a clientes",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0089",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que redacte correos y oficios, organice la agenda y resuma documentos para el jefe o el área.",
+   "tema": "IA para redactar, resumir y manejar documentos",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0219",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0055",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0756",
+   "potencial": "medio",
+   "uso": "Describirle al asistente el problema y sus datos y pedirle causas posibles y un plan de mejora con responsables y fechas.",
+   "tema": "IA para planear, coordinar y hacer seguimiento",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0497",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0342",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que busque la referencia equivalente de un repuesto y arme en la hoja de cálculo el listado de mínimos para pedir.",
+   "tema": "IA para logística, compras e inventarios",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1028",
+   "potencial": "medio",
+   "uso": "Preguntarle al asistente cómo hacer un proceso en el programa contable y pedirle que revise en la hoja de cálculo el archivo antes de importarlo.",
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1138",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que arme el cronograma de obra, resuma el contrato y redacte las actas e informes de avance.",
+   "tema": "IA para planear, coordinar y hacer seguimiento",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0079",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0934",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que resuma los resultados del periodo en tablas y gráficos y redacte el texto del informe.",
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0378",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que prepare los argumentos de venta por tipo de cliente y que ordene la ruta y el registro de visitas.",
+   "tema": "IA para vender, mercadear y crear contenido",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0726",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0004",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de programación que escriba, explique o corrija el código (un programa, una rutina de PLC o de CNC) y probarlo antes de usarlo.",
+   "tema": "IA para programar, automatizar y dar soporte técnico",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0453",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0647",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que redacte la retroalimentación a partir de las notas de la evaluación y proponga el plan de desarrollo.",
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0292",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0431",
+   "potencial": "medio",
+   "uso": "Idiomas: practicar conversación en inglés con el asistente y pedirle que corrija o traduzca un texto; hablarlo con fluidez sigue siendo de la persona.",
+   "tema": "otro",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0792",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0026",
+   "potencial": "medio",
+   "uso": "Ensayar con el asistente una venta simulada y pedirle preguntas para perfilar al cliente y respuestas a sus objeciones.",
+   "tema": "IA para vender, mercadear y crear contenido",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0367",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0681",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0199",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que convierta la norma de inocuidad en una lista de chequeo del turno y redacte el registro de limpieza.",
+   "tema": "IA para normas, calidad y cumplimiento",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1096",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0629",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que consolide las novedades del mes, detecte duplicados o datos faltantes y arme el archivo para cargar.",
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0297",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1052",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0712",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0799",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente una lista de empresas posibles por sector y zona y el mensaje de primer contacto para cada una.",
+   "tema": "IA para vender, mercadear y crear contenido",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0892",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0346",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente el borrador de un procedimiento o un formato del sistema de calidad y que lo compare con el requisito de la norma.",
+   "tema": "IA para normas, calidad y cumplimiento",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0095",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente la guía de preguntas por competencias para el cargo y que ordene las notas de la entrevista en un informe.",
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1117",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que resuma lo que se sabe del cliente antes de la reunión y redacte la propuesta de alianza.",
+   "tema": "IA para vender, mercadear y crear contenido",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0606",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que compare el conteo de bodega con el sistema y liste los faltantes y sobrantes.",
+   "tema": "IA para logística, compras e inventarios",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0222",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0633",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0805",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0168",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que arme el informe de ventas de la semana con tabla dinámica, gráfico y tres conclusiones.",
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0972",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente que revise en la hoja de cálculo las fórmulas de horas extras, recargos y prestaciones y explique la regla que aplica.",
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1066",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0173",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que redacte la oferta, proponga dónde buscar candidatos y prepare los mensajes de citación.",
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0122",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente una estructura de carpetas y nombres de archivo, y que resuma o clasifique los documentos digitalizados.",
+   "tema": "IA para redactar, resumir y manejar documentos",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1067",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que explique un error del servidor o la red, proponga los pasos de solución y redacte el instructivo.",
+   "tema": "IA para programar, automatizar y dar soporte técnico",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0945",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1170",
+   "potencial": "alto",
+   "uso": "Pedirle al generador de imágenes varias propuestas de la pieza y al asistente los textos, y terminar el arte en el programa de diseño.",
+   "tema": "IA para vender, mercadear y crear contenido",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1162",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0136",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que arme el programa de producción de la semana según pedidos y capacidad.",
+   "tema": "IA para planear, coordinar y hacer seguimiento",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0393",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente que pase las cotizaciones a un cuadro comparativo de precio, plazo y condiciones y redacte la solicitud a proveedores.",
+   "tema": "IA para logística, compras e inventarios",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1137",
+   "potencial": "medio",
+   "uso": "Consultarle al asistente qué exige la norma aduanera para una operación y pedirle la lista de documentos por revisar.",
+   "tema": "IA para normas, calidad y cumplimiento",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0265",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que programe qué referencias contar cada semana y arme el reporte de diferencias.",
+   "tema": "IA para logística, compras e inventarios",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0420",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0067",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0336",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente que resuma el pliego, liste los requisitos y fechas y arme el borrador de la oferta.",
+   "tema": "IA para redactar, resumir y manejar documentos",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0693",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0155",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0715",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0599",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1175",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que resuma las llamadas o chats del día, saque los motivos de contacto y proponga guiones para el equipo.",
+   "tema": "IA para atender y responder a clientes",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0350",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que explique paso a paso cómo hacer una tarea en un programa o plataforma que la persona no conoce.",
+   "tema": "IA para programar, automatizar y dar soporte técnico",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0909",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0714",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que programe las citas de los exámenes y arme el consolidado de resultados y recomendaciones; el examen lo hace el profesional.",
+   "tema": "IA en servicios de salud",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0479",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0059",
+   "potencial": "medio",
+   "uso": "Consultarle al asistente qué dice la norma sobre un aporte o una prestación y pedirle un ejemplo de cálculo para verificarlo.",
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1120",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de programación que escriba o corrija el archivo de configuración del despliegue automático y explique el error.",
+   "tema": "IA para programar, automatizar y dar soporte técnico",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0709",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que lleve en la hoja de cálculo el seguimiento de cada incapacidad y redacte la reclamación a la entidad.",
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0903",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0915",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente el plan de auditoría, el borrador de procedimientos y el resumen de hallazgos para la revisión por la dirección.",
+   "tema": "IA para normas, calidad y cumplimiento",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0864",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente el texto y el código de una actualización de la página web, o el comando para crear y cambiar usuarios.",
+   "tema": "IA para programar, automatizar y dar soporte técnico",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0256",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente el cuadro de turnos, el seguimiento de tareas del equipo y el guion de una conversación de retroalimentación.",
+   "tema": "IA para planear, coordinar y hacer seguimiento",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0717",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1023",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente un borrador de minuta o de material de educación nutricional para que el profesional lo ajuste al paciente.",
+   "tema": "IA en servicios de salud",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0684",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0120",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0755",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0765",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0000",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1078",
+   "potencial": "alto",
+   "uso": "Grabar la reunión, pasarla por el transcriptor y pedirle al asistente el acta con decisiones, responsables y fechas.",
+   "tema": "IA para redactar, resumir y manejar documentos",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0696",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente que compare cada hoja de vida con los requisitos del cargo y arme un cuadro de quién cumple y por qué; la decisión es de la persona.",
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0125",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0262",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente la estructura del plan anual o del presupuesto en la hoja de cálculo, con cronograma y seguimiento mensual.",
+   "tema": "IA para planear, coordinar y hacer seguimiento",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0491",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1113",
+   "potencial": "bajo",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1167",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que arme fórmulas, tablas dinámicas o macros, y al del procesador y las diapositivas que monte el documento.",
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0225",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que explique un requisito de la norma ISO y lo convierta en lista de verificación para la auditoría interna.",
+   "tema": "IA para normas, calidad y cumplimiento",
+   "ya_la_nombra": false
+  }
+ ],
+ "memo": "Fue fácil decidir en dos extremos: las condiciones de entrada (tiempo de experiencia, títulos, licencias, disponibilidad, medios propios, RETHUS) y las cualidades en fórmula (buena actitud, orientación al logro, atención al detalle, satisfacción del cliente) quedaron en no_aplica; y los oficios de bodega, cocina, conducción, empaque, impresión, medición y arreglos locativos quedaron en bajo. También fue claro el alto cuando el núcleo es un producto escrito o numérico: informes, actas, conciliaciones, novedades y liquidación de nómina, Power BI, Office avanzado, piezas gráficas, programación, filtro de hojas de vida, cuadros comparativos de cotizaciones y respuestas a PQR o por chat. Dudé sobre todo en cuatro frentes y en todos bajé un nivel. Primero, las ventas y la atención: vender en visita o puerta a puerta quedó en medio por la parte de preparación y registro, pero atender o vender dentro de la tienda quedó en bajo por ser trabajo de mostrador; la atención por llamada quedó en medio y solo el chat en alto. Segundo, el trabajo administrativo y contable hecho dentro de un programa cerrado (registrar asientos, Siigo, cartera, incapacidades, apoyo administrativo genérico, planeación de producción, plan anual) quedó en medio aunque ocurra en computador, porque la ficha no deja ver cuánto es producción propia y cuánto digitación o gestión. Tercero, los inventarios: el conteo es físico, pero el cruce y el reporte se apoyan bien, así que medio; verificar vencimientos y archivar o foliar quedaron en bajo. Cuarto, las fichas mezcladas: las juzgué por sus códigos centrales cuando daban un sentido (diseño, CI/CD, dietas y nutrición, herramientas tecnológicas, en medio) y las dejé en no_aplica cuando no lo daban (labores operativas, habilidad manual y numérica, orientación al detalle con nomenclatura). Las fichas de conocer normas (ISO, aduanera, seguridad social, inocuidad, cumplimiento) quedaron en medio: la IA ayuda a consultar y a volver la norma lista de chequeo, pero la responsabilidad es de la persona. El dominio del inglés quedó en medio con tema otro, porque es un idioma y no cabe en la lista. Ninguna ficha nombra la inteligencia artificial ni una herramienta de IA en sus códigos o citas."
+}
