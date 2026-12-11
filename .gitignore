@@ -17,6 +17,7 @@ ref/*
 *.xls
 *.docx
 *.pdf
+!informes/compartir/informe_reentrenamiento_ia.pdf
 ~$*
 
 # Python
