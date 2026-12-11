@@ -80,7 +80,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .cif{display:grid;grid-template-columns:96px 1fr;gap:6px 12px;font-size:13.5px;margin:8px 0}.cif b{font-size:17px;color:var(--acento);font-variant-numeric:tabular-nums}
 .pros ul,.lect ul{margin:8px 0;padding-left:18px;font-size:13.5px}.pros li,.lect li{margin-bottom:5px}.para{border-top:1px solid var(--linea);margin-top:10px;padding-top:10px;font-size:13.5px}
 .tres{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px}.tres .kpi .val{font-size:30px}
-@media(max-width:980px){.pros,.tres{grid-template-columns:1fr}}
+@media screen and (max-width:980px){.pros,.tres{grid-template-columns:1fr}}
 body{display:grid;grid-template-columns:268px minmax(0,1fr);min-height:100vh}
 aside.lat{position:sticky;top:0;height:100vh;overflow:auto;background:var(--sup);border-right:1px solid var(--borde);padding:22px 14px 16px;display:flex;flex-direction:column}
 aside.lat .quien{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta2);padding:0 10px}
@@ -117,10 +117,20 @@ main>section#inicio header.cab{padding:44px 0 40px}
 .met:last-child{border-bottom:0}.met .nn{width:36px;height:36px;border-radius:50%;background:var(--acento);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:650}
 .met b{font-size:16px}.met p{margin:4px 0 0;color:var(--tinta2);font-size:14px}.met .cifra{text-align:right;font-size:13px;color:var(--tinta2)}.met .cifra b{display:block;font-size:22px;color:var(--tinta);font-variant-numeric:tabular-nums}
 .vacio{color:var(--tinta2);font-style:italic}
-@media(max-width:980px){body{display:block}aside.lat{position:static;height:auto}.hilo,.dos{grid-template-columns:1fr}.met{grid-template-columns:44px 1fr}.met .cifra{grid-column:2;text-align:left}}
+/* versión para imprimir o exportar a PDF: todas las pestañas seguidas (abrir con ?imprimir) */
+@page{size:16in 10in;margin:.35in}
+.imp body{display:block}.imp aside.lat,.imp .pasan,.imp footer{display:none}
+.imp main>section{display:block;break-before:page;padding-top:10px}.imp main>section#inicio{break-before:auto}
+.imp .desl{max-height:none!important;overflow:visible}.imp th{position:static}
+.imp .tar,.imp .kpi,.imp .cat,.imp .tarea,.imp .met,.imp tr{break-inside:avoid}
+.imp *{box-shadow:none!important}
+/* PDF vertical (?imprimir&vertical): hoja A3 de pie y tarjetas a todo el ancho */
+.vert .rej>.tar{grid-column:span 12}.vert .ancho{padding:0 18px}.vert .hilo{grid-template-columns:repeat(2,1fr)}.imp .tar:has(table),.imp .tar:has(details),.imp .tar.lect{break-inside:auto}
+.imp header.cab,.imp .nn,.imp .est,.imp .marca,.imp .aviso{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media screen and (max-width:980px){body{display:block}aside.lat{position:static;height:auto}.hilo,.dos{grid-template-columns:1fr}.met{grid-template-columns:44px 1fr}.met .cifra{grid-column:2;text-align:left}}
 footer{color:var(--tinta2);font-size:13px;padding:40px 0 60px}
 a{color:var(--acento)}
-@media(max-width:980px){.kpis{grid-template-columns:repeat(2,1fr)}.c8,.c7,.c6,.c5,.c4{grid-column:span 12}.fases{grid-template-columns:1fr 1fr}.cab h1{font-size:27px}}
+@media screen and (max-width:980px){.kpis{grid-template-columns:repeat(2,1fr)}.c8,.c7,.c6,.c5,.c4{grid-column:span 12}.fases{grid-template-columns:1fr 1fr}.cab h1{font-size:27px}}
 </style>
 </head>
 <body>
@@ -259,6 +269,8 @@ a{color:var(--acento)}
 
 <script>
 const D = /*DATOS*/null;
+const IMP = new URLSearchParams(location.search).has('imprimir'); if(IMP) document.documentElement.classList.add('imp');
+if(IMP && new URLSearchParams(location.search).has('vertical')){ document.documentElement.classList.add('vert'); document.head.insertAdjacentHTML('beforeend','<style>@page{size:297mm 420mm;margin:10mm}</style>'); }
 const nf = new Intl.NumberFormat('es-CO'), n = v => nf.format(Math.round(v)), p1 = v => Number(v).toLocaleString('es-CO',{maximumFractionDigits:1});
 const rango = r => { const m = r.match(/\$([\d.]+) - \$([\d.]+)/); if(!m) return r.replace('Menos del Salario Mínimo','Menos del mínimo').replace('Mayor de $15.000.001','Más de 15 M'); const f = x => p1(Math.round(parseInt(x.replaceAll('.',''))/1e5)/10); return `${f(m[1])} a ${f(m[2])} M`; };
 const comp = v => v >= 1e6 ? (v/1e6).toLocaleString('es-CO',{maximumFractionDigits:2})+' M' : v >= 1e4 ? (v/1e3).toLocaleString('es-CO',{maximumFractionDigits:1})+' mil' : n(v);
@@ -627,7 +639,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
   c.innerHTML = (x.nota?`<div class="aviso">${esc(x.nota)}</div>`:'') + `<div class="tar"><div class="desl" style="max-height:none"><table><thead><tr><th>Fuente</th><th>Qué trae</th><th>Historia</th><th>Acceso</th><th>Viabilidad</th></tr></thead><tbody>${x.filas.map(f=>`<tr><td><b>${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.fuente)}</a>`:esc(f.fuente)}</b></td><td>${esc(f.contenido)}</td><td>${esc(f.historia)}</td><td>${esc(f.acceso)}</td><td>${esc(f.viabilidad)}</td></tr>`).join('')}</tbody></table></div></div>`; })();
 
 /* render */
-function pintar(){ textos(); opciones().forEach(([id,op])=>{ const el = $(id); if(!el) return; let g = echarts.getInstanceByDom(el) || echarts.init(el,null,{renderer:'svg'}); g.setOption({animationDuration:400,...op,textStyle:op.textStyle||base().textStyle},true); if(!graficos.includes(g)) graficos.push(g); }); }
+function pintar(){ textos(); opciones().forEach(([id,op])=>{ const el = $(id); if(!el) return; let g = echarts.getInstanceByDom(el) || echarts.init(el,null,{renderer:'svg'}); g.setOption({animationDuration:400,...op,animation:!IMP,textStyle:op.textStyle||base().textStyle},true); if(!graficos.includes(g)) graficos.push(g); }); }
 pintar();
 addEventListener('resize',()=>graficos.forEach(g=>g.resize()));
 $('medida').addEventListener('click',e=>{ const b = e.target.closest('button'); if(!b) return; medida = b.dataset.m; [...$('medida').children].forEach(x=>x.classList.toggle('on',x===b)); pintar(); });
@@ -647,7 +659,7 @@ addEventListener('keydown',e=>{ if(e.target.closest('input,textarea,select,summa
   if(e.key==='ArrowRight'||e.key==='PageDown'){ if(secciones[i+1]){ e.preventDefault(); ir(secciones[i+1][0]); } }
   if(e.key==='ArrowLeft'||e.key==='PageUp'){ if(secciones[i-1]){ e.preventDefault(); ir(secciones[i-1][0]); } } });
 addEventListener('hashchange',()=>ir(location.hash.slice(1)));
-ir(location.hash.slice(1) || 'inicio', false);
+if(IMP){ document.querySelectorAll('#metodo details').forEach(d=>d.open=true); if(new URLSearchParams(location.search).get('imprimir')!=='todo') apoyo.forEach(([id])=>$(id)?.remove()); } else ir(location.hash.slice(1) || 'inicio', false);
 </script>
 </body>
 </html>

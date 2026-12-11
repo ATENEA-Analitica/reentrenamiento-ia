@@ -25,4 +25,11 @@ def construir():
     incrustado = json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")
     salida = INFORMES / "tablero.html"
     salida.write_text(html.replace("/*DATOS*/null", incrustado), encoding="utf-8")
+    # copia de un solo archivo para compartir: la librería de gráficos va dentro
+    libreria = (INFORMES / "vendor" / "echarts.min.js").read_text(encoding="utf-8").replace("</script", "<\\/script")
+    etiqueta = '<script src="vendor/echarts.min.js"></script>'
+    assert etiqueta in html
+    unico = html.replace(etiqueta, "<script>" + libreria + "</script>").replace("/*DATOS*/null", incrustado)
+    (INFORMES / "compartir").mkdir(exist_ok=True)
+    (INFORMES / "compartir" / "tablero_reentrenamiento_ia.html").write_text(unico, encoding="utf-8")
     return salida
