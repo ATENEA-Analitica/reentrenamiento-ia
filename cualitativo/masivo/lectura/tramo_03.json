@@ -1,0 +1,1256 @@
+{
+ "tramo": "tramo_03",
+ "decisiones": [
+  {
+   "id": "c0507",
+   "nombre": "Trabajar en equipo",
+   "decision": "encaja",
+   "categoria": "Cualidades personales dichas en fórmula",
+   "nota": "Etiqueta de competencia que el libro ya trae como código representativo; se pide sin objeto ni tarea («disposición para trabajar en equipo»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0458",
+   "nombre": "Controlar inventarios",
+   "decision": "encaja",
+   "categoria": "Abastecer, mover y contar mercancía",
+   "nota": "Es el código «Controlar inventarios» del libro, casi siempre implícito en tareas de bodega y almacén.",
+   "incipiente": false
+  },
+  {
+   "id": "c0101",
+   "nombre": "Excel intermedio",
+   "decision": "encaja",
+   "categoria": "Usar y construir programas informáticos",
+   "nota": "Programa nombrado y con nivel declarado; confirma que Excel intermedio es el piso de los cargos contables y de oficina.",
+   "incipiente": false
+  },
+  {
+   "id": "c0354",
+   "nombre": "Orientación a resultados",
+   "decision": "encaja",
+   "categoria": "Cualidades personales dichas en fórmula",
+   "nota": "Se pide como rasgo de la persona en lista con comunicación y empatía, sin meta ni indicador que lo mida; por eso va a la fórmula y no a rendir contra metas.",
+   "incipiente": false
+  },
+  {
+   "id": "c1115",
+   "nombre": "Responsabilidad y compromiso",
+   "decision": "encaja",
+   "categoria": "Cualidades personales dichas en fórmula",
+   "nota": "Cualidades morales en lista («personas responsables, comprometidas y con buena actitud»), cargadas en cargos de base.",
+   "incipiente": false
+  },
+  {
+   "id": "c0416",
+   "nombre": "Manejar herramientas ofimáticas",
+   "decision": "encaja",
+   "categoria": "Usar y construir programas informáticos",
+   "nota": "Ofimática común pedida como requisito, sin nombrar programa ni nivel.",
+   "incipiente": false
+  },
+  {
+   "id": "c0061",
+   "nombre": "Reportar novedades",
+   "decision": "amplia",
+   "categoria": "Registrar, archivar y tramitar documentos",
+   "nota": "Cabe en informe o bitácora, pero agrega el aviso oportuno al jefe de lo que se sale de lo normal (averías, mermas, incidentes), a menudo de palabra y no por escrito: «reportando oportunamente las novedades al jefe inmediato».",
+   "incipiente": false
+  },
+  {
+   "id": "c0898",
+   "nombre": "Preparar alimentos",
+   "decision": "encaja",
+   "categoria": "Oficios de manos y materiales",
+   "nota": "Preparación y alistamiento de cocina («mise en place», según recetas), como el libro describe el oficio de alimentos.",
+   "incipiente": false
+  },
+  {
+   "id": "c0351",
+   "nombre": "Asesorar al cliente de forma personalizada",
+   "decision": "encaja",
+   "categoria": "Atender y orientar al cliente",
+   "nota": "Corresponde a la propiedad de asesoría y recomendación; aparece implícita en tareas de asesores comerciales.",
+   "incipiente": false
+  },
+  {
+   "id": "c0665",
+   "nombre": "Resolver problemas",
+   "decision": "encaja",
+   "categoria": "Cualidades personales dichas en fórmula",
+   "nota": "Mayoritariamente etiqueta de competencia sin objeto («habilidades de comunicación y resolución de problemas»); una parte menor es resolver el caso del cliente en el primer contacto, que tocaría atención.",
+   "incipiente": false
+  },
+  {
+   "id": "c0019",
+   "nombre": "Mantener orden y aseo del área",
+   "decision": "encaja",
+   "categoria": "Asear, desinfectar y mantener el orden",
+   "nota": "Orden del puesto propio como tarea de cierre de otro oficio (cocina, planta, obra), atada a BPM.",
+   "incipiente": false
+  },
+  {
+   "id": "c0487",
+   "nombre": "Atender clientes por chat y llamadas",
+   "decision": "encaja",
+   "categoria": "Atender y orientar al cliente",
+   "nota": "Canal de atención nombrado (chat, voz, WhatsApp) en centros de contacto.",
+   "incipiente": false
+  },
+  {
+   "id": "c0796",
+   "nombre": "Experiencia en un área o tipo de empresa",
+   "decision": "encaja",
+   "categoria": "Experiencia previa como prueba del oficio",
+   "nota": "Grupo heterogéneo en el objeto (soporte, selección, mensajería, temporales) pero uniforme en la forma: tiempo trabajado puesto en lugar de la descripción del saber. Trae un caso inverso, experiencia que excluye: «No haber trabajado antes con Grupo Éxito».",
+   "incipiente": false
+  },
+  {
+   "id": "c0441",
+   "nombre": "Cumplir estándares de calidad y seguridad",
+   "decision": "encaja",
+   "categoria": "Cumplir normas, protocolos y procedimientos",
+   "nota": "Estándar de la casa redactado con «establecidos por la compañía»; apego, no criterio.",
+   "incipiente": false
+  },
+  {
+   "id": "c0861",
+   "nombre": "Gestionar inventarios",
+   "decision": "encaja",
+   "categoria": "Abastecer, mover y contar mercancía",
+   "nota": "Peldaño de administrar inventarios, con mención de sistemas de inventario; el libro ya describe esa escalera.",
+   "incipiente": false
+  },
+  {
+   "id": "c1091",
+   "nombre": "Atender pacientes",
+   "decision": "encaja",
+   "categoria": "Atender y cuidar pacientes",
+   "nota": "Atención y comunicación con pacientes en hospitalización y domicilio; incluye la gestión de citas y algo de calidez que roza la vocación de servicio.",
+   "incipiente": false
+  },
+  {
+   "id": "c0473",
+   "nombre": "Experiencia en producción",
+   "decision": "encaja",
+   "categoria": "Experiencia previa como prueba del oficio",
+   "nota": "Meses contados, recientes y certificados en planta («mínimo 3 meses de experiencia reciente y certificada»), sin describir el saber.",
+   "incipiente": false
+  },
+  {
+   "id": "c0353",
+   "nombre": "Capacitación recibida y capacitación dictada",
+   "decision": "mezcla",
+   "categoria": "",
+   "nota": "La palabra capacitación junta dos cosas que el libro separa: la que el empleador ofrece («Capacitación: 100% Paga», «Aquí te enseñamos todo») y la que el cargo debe dictar o planear (capacitaciones en seguridad, programas de formación).",
+   "incipiente": false
+  },
+  {
+   "id": "c0031",
+   "nombre": "Gestionar la operación de transporte de carga",
+   "decision": "nueva",
+   "categoria": "Coordinar transporte y flota",
+   "nota": "Trabajo de oficina sobre el transporte: coordinar operaciones, negociar fletes, gestionar remesas y seguir servicios (despachador, analista de transporte). El libro tiene conducir y almacenar, no esto. El grupo arrastra ruido por la raíz de la palabra (portabilidad de líneas, bandas transportadoras).",
+   "incipiente": false
+  },
+  {
+   "id": "c0753",
+   "nombre": "Gestionar facturación",
+   "decision": "encaja",
+   "categoria": "Procesos contables, de nómina y de personal",
+   "nota": "Facturación como parte del ciclo administrativo, con sistema de facturación y caja.",
+   "incipiente": false
+  },
+  {
+   "id": "c0074",
+   "nombre": "Comunicarse en inglés",
+   "decision": "nueva",
+   "categoria": "Comunicarse en otro idioma",
+   "nota": "Ninguna categoría del libro recoge el idioma. Se exige como requisito, con nivel declarado (conversacional, A2, B2) y atado al cargo bilingüe de centro de contacto y al comercio exterior.",
+   "incipiente": false
+  },
+  {
+   "id": "c0502",
+   "nombre": "Tareas varias sobre «productos»",
+   "decision": "mezcla",
+   "categoria": "",
+   "nota": "Unido solo por la palabra producto: codificar, preventa, ensamble, garantías, planear demanda, bloqueos. Son piezas de logística, producción, venta y servicio que no admiten un nombre común.",
+   "incipiente": false
+  },
+  {
+   "id": "c0572",
+   "nombre": "Ser responsable y comprometido",
+   "decision": "encaja",
+   "categoria": "Cualidades personales dichas en fórmula",
+   "nota": "Código representativo del libro, pedido en cargos de bodega, cocina y planta.",
+   "incipiente": false
+  },
+  {
+   "id": "c0097",
+   "nombre": "Resolver dudas sobre productos o servicios",
+   "decision": "encaja",
+   "categoria": "Atender y orientar al cliente",
+   "nota": "Resolver la necesidad del usuario en el contacto; fórmula repetida de avisos de centro de contacto.",
+   "incipiente": false
+  },
+  {
+   "id": "c0688",
+   "nombre": "Título de técnico en auxiliar de enfermería",
+   "decision": "encaja",
+   "categoria": "Títulos y estudios",
+   "nota": "Nivel y área exactos; en salud el título nombra la habilidad, como dice el libro.",
+   "incipiente": false
+  },
+  {
+   "id": "c0093",
+   "nombre": "Disposición para aprender",
+   "decision": "encaja",
+   "categoria": "Ganas de aprender y formación en el cargo",
+   "nota": "Lado de lo que pide el empleador, en cargos de entrada, aprendices y practicantes.",
+   "incipiente": false
+  },
+  {
+   "id": "c0385",
+   "nombre": "Realizar inspecciones de seguridad",
+   "decision": "encaja",
+   "categoria": "Dominar la norma y administrar sistemas de gestión",
+   "nota": "Tarea de quien administra el sistema de seguridad y salud en el trabajo (analistas y profesionales SST); se cuelan algunas inspecciones de calidad y de vías.",
+   "incipiente": false
+  },
+  {
+   "id": "c0078",
+   "nombre": "Entregar y distribuir mercancía",
+   "decision": "encaja",
+   "categoria": "Abastecer, mover y contar mercancía",
+   "nota": "Despacho llevado hasta el cliente, tienda a tienda, en cargos de conductor y auxiliar logístico.",
+   "incipiente": false
+  },
+  {
+   "id": "c0077",
+   "nombre": "Analizar información comercial y de mercado",
+   "decision": "encaja",
+   "categoria": "Leer el mercado y cuidar la marca",
+   "nota": "Lectura de tendencias y oportunidades («Analizar el comportamiento del mercado»); una parte es análisis de ventas y compras que linda con analizar información y hacer seguimiento.",
+   "incipiente": false
+  },
+  {
+   "id": "c0456",
+   "nombre": "Trabajar en línea de producción",
+   "decision": "nueva",
+   "categoria": "Trabajar en la línea de producción",
+   "nota": "Hacer parte de una línea sin máquina ni oficio nombrados: operar, balancear y controlar la línea, seguir fichas técnicas. El libro reparte al operario entre máquina, empaque, aseo y norma, pero no tiene el trabajo de línea como tal.",
+   "incipiente": false
+  },
+  {
+   "id": "c0207",
+   "nombre": "Manejar y controlar presupuestos",
+   "decision": "encaja",
+   "categoria": "Mandar, planear y coordinar",
+   "nota": "Propiedad de presupuesto y recursos, en cargos de jefatura y coordinación.",
+   "incipiente": false
+  },
+  {
+   "id": "c0993",
+   "nombre": "Adquirir o tener competencias bilingües",
+   "decision": "nueva",
+   "categoria": "Comunicarse en otro idioma",
+   "nota": "Segundo idioma como condición y, sobre todo, como algo que el empleador ofrece formar («mientras adquieres competencias bilingües»); incluye pocos casos de Lengua de Señas Colombiana y francés.",
+   "incipiente": false
+  },
+  {
+   "id": "c0964",
+   "nombre": "Limpiar y desinfectar equipos",
+   "decision": "encaja",
+   "categoria": "Asear, desinfectar y mantener el orden",
+   "nota": "Lavado y desinfección de equipos, utensilios, maquinaria y galpones.",
+   "incipiente": false
+  },
+  {
+   "id": "c0577",
+   "nombre": "Licencia de conducción B1 o C1",
+   "decision": "encaja",
+   "categoria": "Licencias, cursos y papeles al día",
+   "nota": "Licencia por categoría exacta y vigente.",
+   "incipiente": false
+  },
+  {
+   "id": "c1198",
+   "nombre": "Aprender de forma continua",
+   "decision": "encaja",
+   "categoria": "Ganas de aprender y formación en el cargo",
+   "nota": "Junta los dos lados que el libro describe: disposición pedida y formación ofrecida («Capacitación diaria, plan carrera»); suma la promesa de crecer en la empresa.",
+   "incipiente": false
+  },
+  {
+   "id": "c1029",
+   "nombre": "Analizar información financiera",
+   "decision": "amplia",
+   "categoria": "Procesos contables, de nómina y de personal",
+   "nota": "El libro describe registrar, conciliar y declarar; aquí se pide además interpretar estados financieros y evaluar capacidad de pago, es decir, leer la contabilidad y no solo llevarla.",
+   "incipiente": false
+  },
+  {
+   "id": "c0870",
+   "nombre": "Disponibilidad para fines de semana y festivos",
+   "decision": "encaja",
+   "categoria": "Disponibilidad de tiempo, cuerpo y medios propios",
+   "nota": "Tiempo puesto como requisito, con compensatorio entre semana.",
+   "incipiente": false
+  },
+  {
+   "id": "c1176",
+   "nombre": "Apoyar el control de inventarios",
+   "decision": "encaja",
+   "categoria": "Abastecer, mover y contar mercancía",
+   "nota": "Peldaño bajo de la escalera de inventario: apoyar, no responder por él.",
+   "incipiente": false
+  },
+  {
+   "id": "c0425",
+   "nombre": "Garantizar la confiabilidad de la información",
+   "decision": "encaja",
+   "categoria": "Trabajo bien hecho y sin errores",
+   "nota": "Habilidad definida por la ausencia de error en el dato («precisión de los datos», «información financiera confiable»), como «cuidar la precisión de los reportes».",
+   "incipiente": false
+  },
+  {
+   "id": "c0608",
+   "nombre": "Experiencia en el sector salud",
+   "decision": "encaja",
+   "categoria": "Conocer el sector y el producto",
+   "nota": "Sector nombrado como llave, sobre todo para centros de contacto de línea de salud y facturación.",
+   "incipiente": false
+  },
+  {
+   "id": "c0583",
+   "nombre": "Manejar procesos contables",
+   "decision": "encaja",
+   "categoria": "Procesos contables, de nómina y de personal",
+   "nota": "Ciclo contable de apoyar a liderar, tal como la escalera del libro.",
+   "incipiente": false
+  },
+  {
+   "id": "c0664",
+   "nombre": "Aplicar metodologías con nombre (ágiles, 5S, Lean, BIM)",
+   "decision": "amplia",
+   "categoria": "Dominar la norma y administrar sistemas de gestión",
+   "nota": "Cabe en la propiedad de métodos con nombre propio, pero la saca del terreno normativo: son métodos de trabajo de proyectos, software, planta y diseño (Scrum, Lean, 5S, BIM) que no vienen de una norma ni de un regulador.",
+   "incipiente": false
+  },
+  {
+   "id": "c1050",
+   "nombre": "Seguir órdenes de producción y de trabajo",
+   "decision": "encaja",
+   "categoria": "Cumplir normas, protocolos y procedimientos",
+   "nota": "Propiedad de orden o programa asignado («elaborar montaje según especificación de la orden»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0339",
+   "nombre": "Automatizar procesos",
+   "decision": "encaja",
+   "categoria": "Usar y construir programas informáticos",
+   "nota": "Propiedad de automatización ya prevista en el libro; aquí con herramientas nombradas (Power Automate, RPA) y con pruebas de software.",
+   "incipiente": false
+  },
+  {
+   "id": "c0565",
+   "nombre": "Visitar clientes en ruta",
+   "decision": "amplia",
+   "categoria": "Vender y negociar",
+   "nota": "El libro tiene el canal de calle y visita; esto agrega el rutero y la cuota diaria contada («visita a clientes en promedio de 70 a 90 clientes al día»), que mide la venta por recorrido.",
+   "incipiente": false
+  },
+  {
+   "id": "c1182",
+   "nombre": "Cumplir indicadores comerciales",
+   "decision": "encaja",
+   "categoria": "Rendir contra metas",
+   "nota": "Indicador que activa el pago variable («Variable por cumplimiento de indicadores de hasta $1.600.000»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0179",
+   "nombre": "Desarrollar negocios comerciales",
+   "decision": "encaja",
+   "categoria": "Vender y negociar",
+   "nota": "Prospección y desarrollo de negocio (B2B, PYME, pipeline, apertura de comercios); grupo suelto que además trae la «energía comercial» como actitud.",
+   "incipiente": false
+  },
+  {
+   "id": "c1030",
+   "nombre": "Formación en seguridad y salud en el trabajo",
+   "decision": "encaja",
+   "categoria": "Títulos y estudios",
+   "nota": "Título, tecnólogo o especialización en el área; el código más frecuente lo dice como conocimiento, pero las citas lo piden como formación acreditada.",
+   "incipiente": false
+  },
+  {
+   "id": "c0017",
+   "nombre": "Apoyar procesos de producción",
+   "decision": "nueva",
+   "categoria": "Trabajar en la línea de producción",
+   "nota": "Peldaño de ayudante de la misma categoría nueva: «Apoyo en producción, empaque, etiquetado, cargue, descargue y organización de material», sin oficio ni máquina nombrados.",
+   "incipiente": false
+  },
+  {
+   "id": "c0231",
+   "nombre": "Conocer electricidad básica",
+   "decision": "encaja",
+   "categoria": "Mantener y reparar equipos e instalaciones",
+   "nota": "Base técnica de electricidad y mecánica del todero y del auxiliar de mantenimiento.",
+   "incipiente": false
+  },
+  {
+   "id": "c0220",
+   "nombre": "Mantener limpia el área de trabajo",
+   "decision": "encaja",
+   "categoria": "Asear, desinfectar y mantener el orden",
+   "nota": "Orden del puesto propio como tarea añadida.",
+   "incipiente": false
+  },
+  {
+   "id": "c0444",
+   "nombre": "Título de técnico en servicios farmacéuticos",
+   "decision": "encaja",
+   "categoria": "Títulos y estudios",
+   "nota": "Nivel y área exactos para auxiliar de farmacia.",
+   "incipiente": false
+  },
+  {
+   "id": "c0564",
+   "nombre": "Apoyar procesos de un área",
+   "decision": "mezcla",
+   "categoria": "",
+   "nota": "Lo único común es el verbo apoyar: empaque, tesorería, exportación, soldadura, planeación institucional, donación. Cada objeto pertenece a una categoría distinta.",
+   "incipiente": false
+  },
+  {
+   "id": "c0879",
+   "nombre": "Realizar conciliaciones contables",
+   "decision": "encaja",
+   "categoria": "Procesos contables, de nómina y de personal",
+   "nota": "Coincide con «Conciliar y depurar cuentas» y con la cita ejemplar del libro.",
+   "incipiente": false
+  },
+  {
+   "id": "c0905",
+   "nombre": "Gestionar procesos de talento humano",
+   "decision": "encaja",
+   "categoria": "Procesos contables, de nómina y de personal",
+   "nota": "La parte de personal de la categoría, de practicante a generalista.",
+   "incipiente": false
+  },
+  {
+   "id": "c0071",
+   "nombre": "Inspeccionar equipos",
+   "decision": "encaja",
+   "categoria": "Mantener y reparar equipos e instalaciones",
+   "nota": "Revisión del equipo antes de usarlo («inspección diaria del equipo (checklist)»).",
+   "incipiente": false
+  },
+  {
+   "id": "c1133",
+   "nombre": "Instalar y mantener sistemas de refrigeración",
+   "decision": "amplia",
+   "categoria": "Mantener y reparar equipos e instalaciones",
+   "nota": "Agrega un sistema intervenido que el libro no nombra (refrigeración, aire acondicionado, ventilación) y el verbo instalar junto a mantener y reparar.",
+   "incipiente": false
+  },
+  {
+   "id": "c0203",
+   "nombre": "Valorar y diagnosticar pacientes",
+   "decision": "encaja",
+   "categoria": "Atender y cuidar pacientes",
+   "nota": "Valoración y diagnóstico, con criterio clínico; coincide con los códigos representativos.",
+   "incipiente": false
+  },
+  {
+   "id": "c0216",
+   "nombre": "Asegurar el cumplimiento de procesos",
+   "decision": "encaja",
+   "categoria": "Cumplir normas, protocolos y procedimientos",
+   "nota": "Polo de hacer cumplir, cargado en enfermería profesional; fórmula repetida de un mismo empleador.",
+   "incipiente": false
+  },
+  {
+   "id": "c1131",
+   "nombre": "Gestionar novedades operativas",
+   "decision": "amplia",
+   "categoria": "Analizar información y hacer seguimiento",
+   "nota": "Seguimiento de casos, pero con un objeto que el libro no nombra: la novedad, lo que se sale de lo programado en el día (cambios de turno, envíos, aperturas) y hay que tratar hasta cerrarlo. Es el peldaño de arriba de «reportar novedades».",
+   "incipiente": false
+  },
+  {
+   "id": "c0423",
+   "nombre": "Lavar menaje y utensilios de cocina",
+   "decision": "encaja",
+   "categoria": "Asear, desinfectar y mantener el orden",
+   "nota": "Coincide con «lavar y desinfectar loza y menaje»; cargo de steward y auxiliar de cocina.",
+   "incipiente": false
+  },
+  {
+   "id": "c0638",
+   "nombre": "Conocer mecánica automotriz básica",
+   "decision": "encaja",
+   "categoria": "Mantener y reparar equipos e instalaciones",
+   "nota": "Base técnica de mecánica, pedida también a conductores.",
+   "incipiente": false
+  },
+  {
+   "id": "c0334",
+   "nombre": "Organizar información y documentación",
+   "decision": "encaja",
+   "categoria": "Registrar, archivar y tramitar documentos",
+   "nota": "Clasificar y custodiar documentos y consolidar información en cargos administrativos.",
+   "incipiente": false
+  },
+  {
+   "id": "c1188",
+   "nombre": "Experiencia en el sector automotriz",
+   "decision": "encaja",
+   "categoria": "Conocer el sector y el producto",
+   "nota": "Sector nombrado que cubre oficios distintos (mecánica, latonería, venta de vehículos).",
+   "incipiente": false
+  },
+  {
+   "id": "c0272",
+   "nombre": "Registro en Rethus",
+   "decision": "encaja",
+   "categoria": "Licencias, cursos y papeles al día",
+   "nota": "Habilitación legal en salud, la misma de la cita ejemplar del libro; aquí pedida a técnicos de farmacia y enfermería.",
+   "incipiente": false
+  },
+  {
+   "id": "c0806",
+   "nombre": "Dispensar medicamentos y operar la droguería",
+   "decision": "nueva",
+   "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "nota": "Oficio con nombre propio que el libro no recoge: no es cuidar pacientes ni vender a secas, sino dispensar, aplicar los «procesos técnicos y administrativos definidos para la operación de droguerías» y dirigir técnicamente la farmacia.",
+   "incipiente": false
+  },
+  {
+   "id": "c0041",
+   "nombre": "Brindar atención cálida y cordial",
+   "decision": "encaja",
+   "categoria": "Vocación de servicio y trato humano",
+   "nota": "Trato cálido o humanizado pedido como rasgo («Te apasiona ayudar a otros»).",
+   "incipiente": false
+  },
+  {
+   "id": "c1071",
+   "nombre": "Reparar equipos y sistemas eléctricos",
+   "decision": "encaja",
+   "categoria": "Mantener y reparar equipos e instalaciones",
+   "nota": "Diagnóstico y reparación en sistema eléctrico, de vehículos y de instalaciones.",
+   "incipiente": false
+  },
+  {
+   "id": "c1077",
+   "nombre": "Mantener instalaciones en orden y limpieza",
+   "decision": "encaja",
+   "categoria": "Asear, desinfectar y mantener el orden",
+   "nota": "Servicios generales como oficio completo; incluye verificar el aseo de otros.",
+   "incipiente": false
+  },
+  {
+   "id": "c1098",
+   "nombre": "Organizar y almacenar materiales",
+   "decision": "encaja",
+   "categoria": "Abastecer, mover y contar mercancía",
+   "nota": "Recibir, almacenar y rotar materiales y materias primas.",
+   "incipiente": false
+  },
+  {
+   "id": "c0679",
+   "nombre": "Manejar software contable",
+   "decision": "encaja",
+   "categoria": "Usar y construir programas informáticos",
+   "nota": "Programa propio del oficio, nombrado (Helisa, World Office, Siigo), que actúa como llave.",
+   "incipiente": false
+  },
+  {
+   "id": "c0154",
+   "nombre": "Identificar oportunidades de mejora en procesos",
+   "decision": "encaja",
+   "categoria": "Analizar información y hacer seguimiento",
+   "nota": "Calza con la cita ejemplar del libro (identificar tendencias y oportunidades de mejora); implícita en cargos de analista.",
+   "incipiente": false
+  },
+  {
+   "id": "c1109",
+   "nombre": "Diseñar y coordinar programas de capacitación",
+   "decision": "amplia",
+   "categoria": "Enseñar y formar a otros",
+   "nota": "El libro describe dictar, entrenar y evaluar; esto agrega planear y administrar la formación (diseñar planes, coordinar su logística) como oficio de analista de formación.",
+   "incipiente": false
+  },
+  {
+   "id": "c0579",
+   "nombre": "Hacer trabajos de plomería",
+   "decision": "encaja",
+   "categoria": "Mantener y reparar equipos e instalaciones",
+   "nota": "Mantenimiento hidrosanitario del todero, amplio y poco profundo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0392",
+   "nombre": "Ejecutar la estrategia comercial en el punto de venta",
+   "decision": "encaja",
+   "categoria": "Leer el mercado y cuidar la marca",
+   "nota": "Polo de ejecutar el lineamiento: exhibición, planometría, visibilidad e impulso a cargo de mercaderistas.",
+   "incipiente": false
+  },
+  {
+   "id": "c0389",
+   "nombre": "Hacer mantenimiento eléctrico y electromecánico",
+   "decision": "encaja",
+   "categoria": "Mantener y reparar equipos e instalaciones",
+   "nota": "Par preventivo y correctivo sobre sistema eléctrico, lado del técnico especializado.",
+   "incipiente": false
+  },
+  {
+   "id": "c0654",
+   "nombre": "Manejar «canales» (digitales, de distribución, de atención)",
+   "decision": "mezcla",
+   "categoria": "",
+   "nota": "La palabra canal junta venta por medios digitales, canales de distribución, canales de atención y visibilidad en el canal. En el libro el canal es una dimensión de vender y de atender, no un saber aparte.",
+   "incipiente": false
+  },
+  {
+   "id": "c0773",
+   "nombre": "Usar herramientas ofimáticas",
+   "decision": "encaja",
+   "categoria": "Usar y construir programas informáticos",
+   "nota": "Ofimática común como requisito.",
+   "incipiente": false
+  },
+  {
+   "id": "c0603",
+   "nombre": "Liderar equipos comerciales",
+   "decision": "encaja",
+   "categoria": "Mandar, planear y coordinar",
+   "nota": "Personal a cargo («Experiencia liderando equipos de hasta 22 personas»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0531",
+   "nombre": "Desarrollar software",
+   "decision": "encaja",
+   "categoria": "Usar y construir programas informáticos",
+   "nota": "Polo de construir el programa, con lenguajes y marcos nombrados (Angular, Java, Spring Boot).",
+   "incipiente": false
+  },
+  {
+   "id": "c1184",
+   "nombre": "Ofrecer el portafolio de productos",
+   "decision": "encaja",
+   "categoria": "Vender y negociar",
+   "nota": "Parte del ciclo de venta: ofrecer y presentar el portafolio, sobre todo tienda a tienda.",
+   "incipiente": false
+  },
+  {
+   "id": "c0133",
+   "nombre": "Escuchar activamente",
+   "decision": "encaja",
+   "categoria": "Vocación de servicio y trato humano",
+   "nota": "Código representativo del libro («Escuchar activamente»); en parte ya es fórmula junto a comunicación.",
+   "incipiente": false
+  },
+  {
+   "id": "c0435",
+   "nombre": "Operar máquinas de sellado, envasado e inyección",
+   "decision": "encaja",
+   "categoria": "Operar máquinas y conducir vehículos",
+   "nota": "Máquina fija de proceso nombrada por referencia.",
+   "incipiente": false
+  },
+  {
+   "id": "c0834",
+   "nombre": "Experiencia en mantenimiento",
+   "decision": "encaja",
+   "categoria": "Experiencia previa como prueba del oficio",
+   "nota": "Años contados y certificados sobre el oficio.",
+   "incipiente": false
+  },
+  {
+   "id": "c0111",
+   "nombre": "Gestionar compras",
+   "decision": "encaja",
+   "categoria": "Abastecer, mover y contar mercancía",
+   "nota": "Peldaño alto de la escalera: compra y trato con proveedores, con requisiciones y solicitudes de las áreas.",
+   "incipiente": false
+  },
+  {
+   "id": "c0412",
+   "nombre": "Diligenciar historias clínicas",
+   "decision": "amplia",
+   "categoria": "Registrar, archivar y tramitar documentos",
+   "nota": "Registro en formatos, pero con un rasgo propio: el registro clínico es parte del acto de atender, lo hace el propio profesional de salud y luego se audita («Registros de enfermería claros y concisos»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0158",
+   "nombre": "Seguir recetas, protocolos y guías",
+   "decision": "encaja",
+   "categoria": "Cumplir normas, protocolos y procedimientos",
+   "nota": "Procedimiento ajeno seguido al pie de la letra: servicio farmacéutico, guías clínicas, recetas estándar de cocina.",
+   "incipiente": false
+  },
+  {
+   "id": "c0215",
+   "nombre": "Experiencia en mantenimiento industrial",
+   "decision": "encaja",
+   "categoria": "Experiencia previa como prueba del oficio",
+   "nota": "Experiencia certificada en el tipo de equipo, que el libro señala para el técnico de planta.",
+   "incipiente": false
+  },
+  {
+   "id": "c0121",
+   "nombre": "Título en ingeniería mecánica o afines",
+   "decision": "encaja",
+   "categoria": "Títulos y estudios",
+   "nota": "Área de carrera con margen de afines.",
+   "incipiente": false
+  },
+  {
+   "id": "c0672",
+   "nombre": "Mantener la tienda organizada",
+   "decision": "encaja",
+   "categoria": "Asear, desinfectar y mantener el orden",
+   "nota": "Dejar ordenado el lugar de trabajo; en algunas citas el orden es estándar de marca («conforme a los estándares de MANGO») y linda con exhibición y surtido.",
+   "incipiente": false
+  },
+  {
+   "id": "c0928",
+   "nombre": "Conocer el sector asegurador",
+   "decision": "encaja",
+   "categoria": "Conocer el sector y el producto",
+   "nota": "Sector y portafolio nombrados (seguros, pólizas, coberturas).",
+   "incipiente": false
+  },
+  {
+   "id": "c1102",
+   "nombre": "Ser médico general o especialista",
+   "decision": "encaja",
+   "categoria": "Títulos y estudios",
+   "nota": "El título nombra la habilidad: se pide ser médico o tener la especialización y no se describe más.",
+   "incipiente": false
+  },
+  {
+   "id": "c0107",
+   "nombre": "Formación en carreras administrativas o afines",
+   "decision": "encaja",
+   "categoria": "Títulos y estudios",
+   "nota": "Área amplia y nivel variable, de técnico a profesional.",
+   "incipiente": false
+  },
+  {
+   "id": "c1046",
+   "nombre": "Reparar carrocerías y piezas",
+   "decision": "encaja",
+   "categoria": "Mantener y reparar equipos e instalaciones",
+   "nota": "Núcleo de latonería y reparación de carrocería de vehículos; arrastra por el verbo reparar unos pocos casos ajenos (dobladillos, pisos, tendidos de cama).",
+   "incipiente": false
+  },
+  {
+   "id": "c0357",
+   "nombre": "Liquidar impuestos",
+   "decision": "encaja",
+   "categoria": "Procesos contables, de nómina y de personal",
+   "nota": "Declaraciones tributarias nacionales y distritales; se cuelan liquidaciones de fletes y comisiones.",
+   "incipiente": false
+  },
+  {
+   "id": "c0319",
+   "nombre": "Tomar decisiones",
+   "decision": "encaja",
+   "categoria": "Criterio propio y decisión",
+   "nota": "Decisión con consecuencias y bajo presión, en jefaturas y administración de sedes; una parte menor es tratar con «tomadores de decisión», que es venta.",
+   "incipiente": false
+  },
+  {
+   "id": "c0580",
+   "nombre": "Cumplir políticas y procedimientos de la compañía",
+   "decision": "encaja",
+   "categoria": "Cumplir normas, protocolos y procedimientos",
+   "nota": "Estándar o lineamiento de la casa, con la redacción «dando estricto cumplimiento a».",
+   "incipiente": false
+  },
+  {
+   "id": "c0981",
+   "nombre": "Trabajar con inmuebles y propiedad horizontal",
+   "decision": "encaja",
+   "categoria": "Conocer el sector y el producto",
+   "nota": "Grupo armado por el ramo inmobiliario: junta vender vivienda, mostrar inmuebles y administrar propiedad horizontal. Lo común es conocer el sector, no una tarea.",
+   "incipiente": false
+  },
+  {
+   "id": "c0644",
+   "nombre": "Manejar programas de diseño asistido",
+   "decision": "encaja",
+   "categoria": "Usar y construir programas informáticos",
+   "nota": "Programa propio de un oficio (Inventor, SolidWorks, Civil 3D, CorelDRAW, ArcGIS). Cohesión baja y con ruido, pero el núcleo es claro.",
+   "incipiente": false
+  },
+  {
+   "id": "c0083",
+   "nombre": "Experiencia en almacenes de cadena",
+   "decision": "encaja",
+   "categoria": "Conocer el sector y el producto",
+   "nota": "Tipo de empresa o instalación como llave (almacenes de cadena, supermercados, centros de distribución).",
+   "incipiente": false
+  },
+  {
+   "id": "c1012",
+   "nombre": "Brindar un servicio excepcional al cliente",
+   "decision": "encaja",
+   "categoria": "Atender y orientar al cliente",
+   "nota": "Estilo pedido de la atención («una atención memorable marcando la diferencia en cada llamada»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0642",
+   "nombre": "Manejar impuestos y retenciones",
+   "decision": "encaja",
+   "categoria": "Procesos contables, de nómina y de personal",
+   "nota": "Parte tributaria del ciclo contable.",
+   "incipiente": false
+  },
+  {
+   "id": "c0239",
+   "nombre": "Liderar y motivar equipos",
+   "decision": "encaja",
+   "categoria": "Mandar, planear y coordinar",
+   "nota": "Personal a cargo, dicho con tono de actitud; se cuela «pasión por el deporte» de una tienda deportiva.",
+   "incipiente": false
+  },
+  {
+   "id": "c0958",
+   "nombre": "Facturar y auditar cuentas médicas",
+   "decision": "amplia",
+   "categoria": "Procesos contables, de nómina y de personal",
+   "nota": "Facturación, pero dentro de la lógica del sistema de salud: cuentas médicas, radicación, autorizaciones y auditoría concurrente. Es un ciclo administrativo propio que pide saber clínico y no está en las propiedades del libro.",
+   "incipiente": false
+  },
+  {
+   "id": "c0968",
+   "nombre": "Administrar infraestructura en la nube",
+   "decision": "amplia",
+   "categoria": "Usar y construir programas informáticos",
+   "nota": "Cabe en infraestructura y seguridad, pero la infraestructura ya no es el servidor propio: se alquila a un proveedor nombrado (AWS, Azure, GCP) y se acredita con certificaciones de ese proveedor.",
+   "incipiente": false
+  },
+  {
+   "id": "c0320",
+   "nombre": "Registrar movimientos de inventario",
+   "decision": "encaja",
+   "categoria": "Abastecer, mover y contar mercancía",
+   "nota": "Inventario y control de existencias; es el punto donde contar mercancía se vuelve registro en sistema.",
+   "incipiente": false
+  },
+  {
+   "id": "c0943",
+   "nombre": "Experiencia en farmacia",
+   "decision": "encaja",
+   "categoria": "Experiencia previa como prueba del oficio",
+   "nota": "Tiempo certificado en el mismo cargo; admite prácticas («se acepta tiempo de prácticas»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0193",
+   "nombre": "Trabajar en cuartos fríos",
+   "decision": "encaja",
+   "categoria": "Disponibilidad de tiempo, cuerpo y medios propios",
+   "nota": "Cuerpo puesto en condiciones duras («Estar dispuesto a que vas a trabajar en áreas frías»), como «aguantar el trabajo en frío».",
+   "incipiente": false
+  },
+  {
+   "id": "c0588",
+   "nombre": "Licencia de conducción C1 o C2",
+   "decision": "encaja",
+   "categoria": "Licencias, cursos y papeles al día",
+   "nota": "Licencia por categoría exacta.",
+   "incipiente": false
+  },
+  {
+   "id": "c0749",
+   "nombre": "Posgrado en auditoría o administración en salud",
+   "decision": "encaja",
+   "categoria": "Títulos y estudios",
+   "nota": "Posgrado de área precisa exigido a profesionales de salud.",
+   "incipiente": false
+  },
+  {
+   "id": "c1084",
+   "nombre": "Usar elementos de protección personal",
+   "decision": "encaja",
+   "categoria": "Cumplir normas, protocolos y procedimientos",
+   "nota": "Norma de seguridad acatada; con un polo menor de hacer cumplir (verificar y supervisar su uso).",
+   "incipiente": false
+  },
+  {
+   "id": "c0900",
+   "nombre": "Tener visión estratégica",
+   "decision": "encaja",
+   "categoria": "Cualidades personales dichas en fórmula",
+   "nota": "Rasgo de mando dicho en fórmula; código representativo del libro.",
+   "incipiente": false
+  },
+  {
+   "id": "c0895",
+   "nombre": "Conocer normas de tránsito",
+   "decision": "encaja",
+   "categoria": "Cumplir normas, protocolos y procedimientos",
+   "nota": "Norma de la autoridad de tránsito que el conductor debe acatar; se pide como conocimiento, pero para cumplirla, no para administrarla.",
+   "incipiente": false
+  },
+  {
+   "id": "c0401",
+   "nombre": "Experiencia como mesero",
+   "decision": "encaja",
+   "categoria": "Experiencia previa como prueba del oficio",
+   "nota": "Haber ocupado el mismo cargo, reciente y con meses contados.",
+   "incipiente": false
+  },
+  {
+   "id": "c0381",
+   "nombre": "Producir contenido audiovisual",
+   "decision": "amplia",
+   "categoria": "Leer el mercado y cuidar la marca",
+   "nota": "Cabe en piezas y contenidos, pero añade un soporte y una técnica que el libro no describe: video, cámara, iluminación, guion y transmisiones en vivo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0157",
+   "nombre": "Gestionar el sistema de seguridad y salud en el trabajo",
+   "decision": "encaja",
+   "categoria": "Dominar la norma y administrar sistemas de gestión",
+   "nota": "Coincide con «Administrar el sistema de seguridad y salud en el trabajo».",
+   "incipiente": false
+  },
+  {
+   "id": "c0212",
+   "nombre": "Residir en municipios cercanos",
+   "decision": "encaja",
+   "categoria": "Disponibilidad de tiempo, cuerpo y medios propios",
+   "nota": "Medios propios y lugar de vida como requisito («que resida en Facatativá, Madrid, Mosquera o Funza»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0268",
+   "nombre": "Preparar y servir cafetería",
+   "decision": "amplia",
+   "categoria": "Oficios de manos y materiales",
+   "nota": "Preparación de alimentos con dos polos que el libro no distingue: el servicio de tintos añadido a servicios generales y el oficio de barista con técnica nombrada («preparación de expreso»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0470",
+   "nombre": "Ser proactivo y responsable",
+   "decision": "encaja",
+   "categoria": "Cualidades personales dichas en fórmula",
+   "nota": "Adjetivos en lista sin tarea que los ancle.",
+   "incipiente": false
+  },
+  {
+   "id": "c0650",
+   "nombre": "Manejar Office básico",
+   "decision": "encaja",
+   "categoria": "Usar y construir programas informáticos",
+   "nota": "Programa nombrado con nivel declarado, casi siempre básico.",
+   "incipiente": false
+  },
+  {
+   "id": "c0394",
+   "nombre": "Experiencia docente",
+   "decision": "encaja",
+   "categoria": "Experiencia previa como prueba del oficio",
+   "nota": "Años de docencia certificados, como el libro anota para la universidad; aquí también en colegios. Pesa más en la mitad reciente de la ventana, indicio débil.",
+   "incipiente": false
+  },
+  {
+   "id": "c0814",
+   "nombre": "Ser o no ser estudiante",
+   "decision": "amplia",
+   "categoria": "Títulos y estudios",
+   "nota": "El libro tiene el estado «en curso» como requisito para prácticas; aquí aparece además su reverso: estudiar excluye («No estar estudiando», «No estudiantes presenciales»), porque compite con la disponibilidad de tiempo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0675",
+   "nombre": "Manejar herramientas ofimáticas y de gestión",
+   "decision": "encaja",
+   "categoria": "Usar y construir programas informáticos",
+   "nota": "Ofimática avanzada mezclada con herramientas de mesa de servicio y de seguridad; todo dentro de usar o administrar programas.",
+   "incipiente": false
+  },
+  {
+   "id": "c0400",
+   "nombre": "Promover cultura de seguridad y autocuidado",
+   "decision": "amplia",
+   "categoria": "Dominar la norma y administrar sistemas de gestión",
+   "nota": "Además de implementar y auditar el sistema, se pide mover la conducta de la gente: «Promover la cultura de seguridad y autocuidado en el personal operativo». El libro no tiene esa cara persuasiva de la norma.",
+   "incipiente": false
+  },
+  {
+   "id": "c0857",
+   "nombre": "Formación en diseño gráfico",
+   "decision": "encaja",
+   "categoria": "Títulos y estudios",
+   "nota": "Área de carrera para diseñadores, de técnico a profesional.",
+   "incipiente": false
+  },
+  {
+   "id": "c0075",
+   "nombre": "Reportar faltantes y pedir reposición",
+   "decision": "encaja",
+   "categoria": "Abastecer, mover y contar mercancía",
+   "nota": "Control de existencias y surtido («Manejo y reporte de agotado»); se cuelan ausencias de personal por la palabra faltante.",
+   "incipiente": false
+  },
+  {
+   "id": "c0520",
+   "nombre": "Experiencia en servicios generales",
+   "decision": "encaja",
+   "categoria": "Experiencia previa como prueba del oficio",
+   "nota": "Experiencia certificada por empresa en el mismo cargo, incluso para aseo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0437",
+   "nombre": "Montar y desmontar cosas distintas",
+   "decision": "mezcla",
+   "categoria": "",
+   "nota": "Unido por el verbo: llantas, moldes de máquina, andamios, mesas de servicio, mobiliario urbano. Son oficios sin relación entre sí.",
+   "incipiente": false
+  },
+  {
+   "id": "c0785",
+   "nombre": "Gestionar campañas de pauta digital",
+   "decision": "amplia",
+   "categoria": "Leer el mercado y cuidar la marca",
+   "nota": "Cabe en campañas, pero con un rasgo nuevo: la campaña se hace en plataformas nombradas (Meta Ads, Google Ads), se automatiza y se juzga por métricas (KPIs, ROI), lo que la acerca a analizar información.",
+   "incipiente": false
+  },
+  {
+   "id": "c0888",
+   "nombre": "Operar montacargas de doble profundidad y pasillo angosto",
+   "decision": "encaja",
+   "categoria": "Operar máquinas y conducir vehículos",
+   "nota": "Máquina nombrada por referencia exacta; confirma que el saber vale para el equipo nombrado.",
+   "incipiente": false
+  },
+  {
+   "id": "c0637",
+   "nombre": "Manejar paquete Office",
+   "decision": "encaja",
+   "categoria": "Usar y construir programas informáticos",
+   "nota": "Ofimática común como requisito.",
+   "incipiente": false
+  },
+  {
+   "id": "c0002",
+   "nombre": "Estar habilitado para contrato de aprendizaje",
+   "decision": "amplia",
+   "categoria": "Licencias, cursos y papeles al día",
+   "nota": "Papel que habilita a entrar, pero de otra clase: no acredita un saber sino que la persona puede firmar esa modalidad de contrato («No haber firmado contrato de aprendizaje anteriormente», aval de la institución).",
+   "incipiente": false
+  },
+  {
+   "id": "c0530",
+   "nombre": "Formación técnica en salud o administración en salud",
+   "decision": "encaja",
+   "categoria": "Títulos y estudios",
+   "nota": "Nivel técnico y área para cargos de admisiones y facturación en salud.",
+   "incipiente": false
+  },
+  {
+   "id": "c1193",
+   "nombre": "Experiencia en nómina",
+   "decision": "encaja",
+   "categoria": "Experiencia previa como prueba del oficio",
+   "nota": "Años en el mismo proceso, a veces calificados por tamaño («con más de 1000 trabajadores»).",
+   "incipiente": false
+  },
+  {
+   "id": "c1021",
+   "nombre": "Preparar información exógena",
+   "decision": "encaja",
+   "categoria": "Procesos contables, de nómina y de personal",
+   "nota": "Obligación tributaria con nombre propio dentro de declaraciones; vocabulario que solo entiende quien ya está en el oficio.",
+   "incipiente": false
+  },
+  {
+   "id": "c0022",
+   "nombre": "«Estudios» de cosas distintas",
+   "decision": "mezcla",
+   "categoria": "",
+   "nota": "Unido por la palabra estudio: estabilidad de productos de laboratorio, estudios de seguridad y confiabilidad de personal, factibilidad de proyectos y hasta el estudio de seguridad que se le hace al candidato.",
+   "incipiente": false
+  },
+  {
+   "id": "c0871",
+   "nombre": "Atender la mesa de ayuda",
+   "decision": "amplia",
+   "categoria": "Usar y construir programas informáticos",
+   "nota": "El libro nombra la mesa de ayuda solo como programa de un oficio; aquí es una forma de trabajo: dar soporte técnico a usuarios y gestionar incidentes, a medio camino entre administrar programas y atender al cliente interno.",
+   "incipiente": false
+  },
+  {
+   "id": "c0707",
+   "nombre": "Liquidar nómina y prestaciones sociales",
+   "decision": "encaja",
+   "categoria": "Procesos contables, de nómina y de personal",
+   "nota": "Coincide con «liquidar nómina», con seguridad social y parafiscales.",
+   "incipiente": false
+  },
+  {
+   "id": "c0763",
+   "nombre": "Administrar la flota de vehículos",
+   "decision": "nueva",
+   "categoria": "Coordinar transporte y flota",
+   "nota": "Llevar inventario de la flota, recibirla y despacharla, gestionar flota propia y tercerizada. Va con la gestión de transporte que el libro no recoge.",
+   "incipiente": true
+  },
+  {
+   "id": "c0194",
+   "nombre": "Registrar operaciones en SAP",
+   "decision": "encaja",
+   "categoria": "Usar y construir programas informáticos",
+   "nota": "Coincide con «manejar SAP»; el programa aparece también en cargos de planta y logística.",
+   "incipiente": false
+  },
+  {
+   "id": "c0852",
+   "nombre": "Gestionar recursos humanos, técnicos y materiales",
+   "decision": "encaja",
+   "categoria": "Mandar, planear y coordinar",
+   "nota": "Propiedad de presupuesto y recursos, dicha en fórmula de jefatura.",
+   "incipiente": false
+  },
+  {
+   "id": "c1018",
+   "nombre": "Experiencia en tesorería y cartera",
+   "decision": "encaja",
+   "categoria": "Experiencia previa como prueba del oficio",
+   "nota": "Tiempo en el área como prueba.",
+   "incipiente": false
+  },
+  {
+   "id": "c0833",
+   "nombre": "Gestionar riesgos operativos",
+   "decision": "encaja",
+   "categoria": "Dominar la norma y administrar sistemas de gestión",
+   "nota": "Propiedad de gestión de riesgos, con sistema nombrado (administración de riesgo operativo).",
+   "incipiente": false
+  },
+  {
+   "id": "c0772",
+   "nombre": "Experiencia en labores agrícolas y de campo",
+   "decision": "encaja",
+   "categoria": "Conocer el sector y el producto",
+   "nota": "Se pide sobre todo como haber trabajado en el ramo (flores, cultivos, granjas). Rasgo incipiente: asoman saberes del oficio agrícola (horticultura, buenas prácticas agropecuarias) que el libro no describe entre los oficios de manos.",
+   "incipiente": true
+  },
+  {
+   "id": "c1017",
+   "nombre": "Experiencia en refrigeración",
+   "decision": "encaja",
+   "categoria": "Experiencia previa como prueba del oficio",
+   "nota": "Experiencia en el tipo de equipo; admite la informal («experiencia formal o informal en mantenimiento de neveras»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0649",
+   "nombre": "Pensar estratégicamente",
+   "decision": "encaja",
+   "categoria": "Cualidades personales dichas en fórmula",
+   "nota": "Rasgo de mando en lista («estratégico, visionario y orientado a resultados»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0554",
+   "nombre": "Aplicar retención en la fuente",
+   "decision": "encaja",
+   "categoria": "Procesos contables, de nómina y de personal",
+   "nota": "Pieza tributaria con nombre propio dentro del ciclo contable y de nómina.",
+   "incipiente": false
+  },
+  {
+   "id": "c0623",
+   "nombre": "Variadores de velocidad y vibrocompactador",
+   "decision": "mezcla",
+   "categoria": "",
+   "nota": "Dos cosas juntadas por parecido de palabras: variadores de frecuencia, que son saber de mantenimiento eléctrico, y operar vibrocompactador, que es máquina de obra.",
+   "incipiente": false
+  },
+  {
+   "id": "c1036",
+   "nombre": "Dibujo técnico y artes gráficas",
+   "decision": "mezcla",
+   "categoria": "",
+   "nota": "Pocos casos y dispersos: dibujar planos, enseñar dibujo o artes plásticas, animación, artes gráficas de imprenta. No hay un concepto común.",
+   "incipiente": false
+  },
+  {
+   "id": "c1038",
+   "nombre": "Hacer seguimiento a candidatos",
+   "decision": "encaja",
+   "categoria": "Procesos contables, de nómina y de personal",
+   "nota": "Parte de selección de personal en cargos de reclutador; tiene también del verbo seguir de la categoría de seguimiento.",
+   "incipiente": false
+  }
+ ],
+ "categorias_nuevas": [
+  {
+   "categoria": "Comunicarse en otro idioma",
+   "definicion": "Hablar, entender y escribir una lengua distinta del español para hacer el trabajo, casi siempre inglés: atender clientes de otro país, tratar con proveedores del exterior o trabajar en un equipo bilingüe.",
+   "propiedades": [
+    "Idioma nombrado (inglés sobre todo; portugués, francés y lengua de señas en pocos casos)",
+    "Nivel declarado (conversacional, básico, intermedio, A2 a C1)",
+    "Uso: atención por voz y chat, comercio exterior, docencia",
+    "Lado: exigido como requisito u ofrecido como formación patrocinada",
+    "Sustituye a la experiencia en cargos bilingües de entrada"
+   ],
+   "cita_ejemplar": "Tu capacidad para comunicarse fluidamente en inglés y español"
+  },
+  {
+   "categoria": "Trabajar en la línea de producción",
+   "definicion": "Hacer parte de una línea de producción sin oficio ni máquina con nombre propio: alimentar, ensamblar, empacar, etiquetar y revisar al ritmo de la línea, siguiendo la ficha técnica.",
+   "propiedades": [
+    "Proceso nombrado solo como producción o planta",
+    "Posición: apoyar la línea, operarla, balancearla o controlarla",
+    "Ficha técnica y estándar de calidad que se siguen",
+    "Tareas encadenadas (empaque, sellado, etiquetado, cargue)",
+    "Sector de la planta (alimentos, farmacéutico, cosméticos, autopartes)"
+   ],
+   "cita_ejemplar": "Apoyo en producción, empaque, etiquetado, cargue, descargue y organización de material."
+  },
+  {
+   "categoria": "Coordinar transporte y flota",
+   "definicion": "Organizar desde la oficina o el patio el movimiento de carga y de vehículos: programar y despachar, negociar fletes, tramitar remesas, seguir los servicios y llevar el control de la flota propia o tercerizada.",
+   "propiedades": [
+    "Despacho y programación de servicios",
+    "Negociación de fletes con transportadoras",
+    "Remesas y documentos del transporte",
+    "Seguimiento del servicio en ruta",
+    "Control e inventario de la flota"
+   ],
+   "cita_ejemplar": "experiencia en la recepción y despacho de flota"
+  },
+  {
+   "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "definicion": "Entregar medicamentos según fórmula y llevar la operación técnica y administrativa de una droguería o farmacia: dispensar, asesorar al usuario, vender productos farmacéuticos y responder por el establecimiento.",
+   "propiedades": [
+    "Dispensación y verificación de la fórmula",
+    "Procesos técnicos y administrativos de la droguería",
+    "Lugar: droguería del canal comercial o farmacia hospitalaria",
+    "Posición: asistir, dispensar, dirigir técnicamente",
+    "Venta y asesoría al usuario junto a la dispensación"
+   ],
+   "cita_ejemplar": "seis meses de experiencia en, venta, dispensación y asesoría de medicamentos o productos farmacéuticos en droguerías del canal comercial"
+  }
+ ],
+ "memo": "El tramo confirma el libro con holgura: de 150 fichas, la gran mayoría cabe sin forzar, y las más pobladas repiten códigos representativos casi palabra por palabra (trabajar en equipo, controlar inventarios, Excel intermedio, responsable y comprometido, licencia por categoría, registro en Rethus). Se sostienen en particular tres lecturas de la primera iteración: la experiencia puesta en lugar de la descripción del saber (once fichas son solo «acreditar experiencia en»), el título que nombra la habilidad en salud, y la ofimática como piso de los cargos de oficina (seis fichas distintas dicen lo mismo con otra palabra). Lo que se queda corto son propiedades, no categorías. En la norma aparecen métodos de trabajo con nombre que no vienen de ningún regulador (ágiles, Lean, BIM) y una cara persuasiva, promover cultura de autocuidado. En programas, la infraestructura alquilada en la nube y el soporte a usuarios por mesa de ayuda. En mercado y marca, el video y la pauta digital medida por métricas. En lo contable, interpretar estados financieros y el ciclo propio de cuentas médicas. En registro, la historia clínica y, sobre todo, la «novedad»: reportarla abajo y gestionarla arriba es una escalera que el libro no nombra y que en el material masivo pesa mucho. Aparecieron cuatro cosas que el libro no tenía. La más clara es el idioma: comunicarse en inglés se exige con nivel declarado y también se ofrece como formación patrocinada. La segunda es el trabajo de línea de producción sin oficio ni máquina nombrados, que el libro repartía entre máquina, empaque y aseo y que aquí tiene cuerpo propio. La tercera es coordinar transporte y flota desde el escritorio (fletes, remesas, despacho). La cuarta es dispensar medicamentos y llevar la droguería. Dudas. Varias fichas son grupos armados por una palabra y no por un concepto (producto, canal, estudio, montar, apoyar, capacitación); las dejé como mezcla. La frontera entre experiencia previa y conocer el sector es borrosa cuando la ficha dice «experiencia en sector X»: la mandé a sector cuando lo nombrado es un ramo o tipo de empresa y a experiencia cuando es un cargo u oficio. Orientación a resultados y resolver problemas las dejé en la fórmula porque llegan sin meta ni caso, pero rozan rendir contra metas y criterio propio. La categoría de línea de producción podría terminar como ampliación de abastecer o de operar máquinas si otros tramos no la sostienen; y la de transporte tiene ruido en su ficha principal. Las labores agrícolas asoman en una ficha pequeña como oficio que el libro no describe."
+}

@@ -11,6 +11,8 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+api = ["anthropic>=1.0"]
+conceptos = ["scikit-learn>=1.4"]
 
 [project.scripts]
 reia = "reentrenamiento_ia.cli:main"

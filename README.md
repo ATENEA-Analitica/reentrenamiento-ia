@@ -33,6 +33,13 @@ reia muestrear    # saca lotes de 25 avisos para la codificación abierta
 reia axial        # reúne los códigos para el agente codificador-axial
 reia cualitativo  # categorías, saturación y libro de códigos
 
+reia extraer               # extracción masiva con un modelo local (Ollama); se reanuda sola
+reia lotes enviar --limite 200   # extracción con Claude Haiku 5.5 por lotes (cuesta dinero)
+reia lotes estado          # cómo van los lotes enviados
+reia lotes recoger         # baja resultados y calcula el costo real
+reia conceptos             # agrupa los códigos en conceptos (vectores locales con Ollama)
+reia integrar              # une conceptos y decisiones de los agentes lectores; escribe data/salida/habilidades.json
+
 reia clasificar   # contraste: herramientas y temáticas del borrador por palabras clave
 reia resumen      # contraste: tablas de demanda por temática
 reia alinear      # contraste: puntúa un catálogo de cursos

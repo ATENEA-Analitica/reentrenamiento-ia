@@ -1,0 +1,1490 @@
+{
+ "total_vacantes": 90563,
+ "total_puestos": 1250255,
+ "textos_leidos": 69356,
+ "codigos": 522827,
+ "familias": [
+  {
+   "familia": "IA nombrada",
+   "vacantes": 518,
+   "puestos": 979,
+   "pct_vacantes": 0.57,
+   "exigencia": {
+    "requisito": 0.434,
+    "implicita_en_tareas": 0.421,
+    "deseable": 0.139,
+    "se_forma_en_el_cargo": 0.006
+   },
+   "codigos": [
+    {
+     "codigo": "Usar herramientas de inteligencia artificial",
+     "textos": 73
+    },
+    {
+     "codigo": "Integrar herramientas de inteligencia artificial",
+     "textos": 11
+    },
+    {
+     "codigo": "Manejar herramientas de inteligencia artificial",
+     "textos": 11
+    },
+    {
+     "codigo": "Conocer inteligencia artificial",
+     "textos": 10
+    },
+    {
+     "codigo": "Automatizar procesos con inteligencia artificial",
+     "textos": 8
+    },
+    {
+     "codigo": "Desarrollar soluciones de inteligencia artificial",
+     "textos": 7
+    },
+    {
+     "codigo": "Implementar herramientas de inteligencia artificial",
+     "textos": 7
+    },
+    {
+     "codigo": "Usar herramientas de IA generativa",
+     "textos": 7
+    },
+    {
+     "codigo": "Diseñar soluciones de inteligencia artificial",
+     "textos": 6
+    },
+    {
+     "codigo": "Usar inteligencia artificial",
+     "textos": 6
+    },
+    {
+     "codigo": "Conocer herramientas de inteligencia artificial",
+     "textos": 5
+    },
+    {
+     "codigo": "Evaluar riesgos en proyectos, aplicaciones, nube e inteligencia artificial",
+     "textos": 5
+    },
+    {
+     "codigo": "Orientar procesos de formación en inteligencia artificial",
+     "textos": 5
+    },
+    {
+     "codigo": "Desarrollar agentes de inteligencia artificial",
+     "textos": 4
+    },
+    {
+     "codigo": "Desarrollar modelos de machine learning",
+     "textos": 4
+    },
+    {
+     "codigo": "Usar inteligencia artificial en procesos",
+     "textos": 3
+    },
+    {
+     "codigo": "Implementar soluciones de inteligencia artificial",
+     "textos": 3
+    },
+    {
+     "codigo": "Integrar modelos de lenguaje",
+     "textos": 3
+    },
+    {
+     "codigo": "Participar en iniciativas de inteligencia artificial",
+     "textos": 3
+    },
+    {
+     "codigo": "Aplicar IA generativa y LLMs",
+     "textos": 3
+    },
+    {
+     "codigo": "Aplicar herramientas de inteligencia artificial",
+     "textos": 3
+    },
+    {
+     "codigo": "Construir agentes de inteligencia artificial",
+     "textos": 2
+    },
+    {
+     "codigo": "Facilitar aplicación práctica de herramientas de IA",
+     "textos": 2
+    },
+    {
+     "codigo": "Desarrollar soluciones de inteligencia artificial generativa",
+     "textos": 2
+    },
+    {
+     "codigo": "Conocer inteligencia artificial aplicada",
+     "textos": 2
+    }
+   ],
+   "acompanan": [
+    {
+     "codigo": "Programar en Python",
+     "textos": 18
+    },
+    {
+     "codigo": "Crear contenido para redes sociales",
+     "textos": 12
+    },
+    {
+     "codigo": "Adaptar piezas a múltiples formatos",
+     "textos": 8
+    },
+    {
+     "codigo": "Automatizar procesos",
+     "textos": 8
+    },
+    {
+     "codigo": "Gestionar bibliotecas de contenido digital",
+     "textos": 8
+    },
+    {
+     "codigo": "Manejar Excel",
+     "textos": 8
+    },
+    {
+     "codigo": "Producir alto volumen de contenido",
+     "textos": 8
+    },
+    {
+     "codigo": "Identificar oportunidades de mejora en procesos",
+     "textos": 7
+    },
+    {
+     "codigo": "Manejar Excel avanzado",
+     "textos": 7
+    },
+    {
+     "codigo": "Pensar analíticamente",
+     "textos": 7
+    },
+    {
+     "codigo": "Analizar datos",
+     "textos": 6
+    },
+    {
+     "codigo": "Manejar Power BI",
+     "textos": 6
+    },
+    {
+     "codigo": "Usar Power BI",
+     "textos": 6
+    },
+    {
+     "codigo": "Elaborar informes y recomendaciones de seguridad",
+     "textos": 5
+    },
+    {
+     "codigo": "Identificar oportunidades de mejora",
+     "textos": 5
+    }
+   ],
+   "nivel": [
+    {
+     "nombre": "universitario",
+     "vacantes": 314,
+     "puestos": 517,
+     "pct_del_grupo": 1.66
+    },
+    {
+     "nombre": "técnico o tecnólogo",
+     "vacantes": 128,
+     "puestos": 345,
+     "pct_del_grupo": 0.5
+    },
+    {
+     "nombre": "posgrado",
+     "vacantes": 56,
+     "puestos": 71,
+     "pct_del_grupo": 1.96
+    },
+    {
+     "nombre": "media",
+     "vacantes": 14,
+     "puestos": 40,
+     "pct_del_grupo": 0.04
+    },
+    {
+     "nombre": "otro",
+     "vacantes": 5,
+     "puestos": 5,
+     "pct_del_grupo": 0.57
+    },
+    {
+     "nombre": "hasta secundaria",
+     "vacantes": 1,
+     "puestos": 1,
+     "pct_del_grupo": 0.01
+    }
+   ],
+   "sector": [
+    {
+     "nombre": "RRHH / Personal",
+     "vacantes": 52,
+     "puestos": 78,
+     "pct_del_grupo": 0.2
+    },
+    {
+     "nombre": "Tecnología",
+     "vacantes": 51,
+     "puestos": 56,
+     "pct_del_grupo": 4.93
+    },
+    {
+     "nombre": "Salud",
+     "vacantes": 31,
+     "puestos": 33,
+     "pct_del_grupo": 1.67
+    },
+    {
+     "nombre": "Financiero",
+     "vacantes": 31,
+     "puestos": 35,
+     "pct_del_grupo": 2.67
+    },
+    {
+     "nombre": "Servicios Profesionales",
+     "vacantes": 29,
+     "puestos": 59,
+     "pct_del_grupo": 0.36
+    },
+    {
+     "nombre": "Transporte",
+     "vacantes": 24,
+     "puestos": 37,
+     "pct_del_grupo": 0.62
+    },
+    {
+     "nombre": "Educativo",
+     "vacantes": 21,
+     "puestos": 83,
+     "pct_del_grupo": 2.46
+    },
+    {
+     "nombre": "Informática / Software",
+     "vacantes": 19,
+     "puestos": 26,
+     "pct_del_grupo": 2.7
+    },
+    {
+     "nombre": "Telecomunicaciones",
+     "vacantes": 18,
+     "puestos": 67,
+     "pct_del_grupo": 0.16
+    },
+    {
+     "nombre": "Servicios",
+     "vacantes": 16,
+     "puestos": 18,
+     "pct_del_grupo": 1.8
+    }
+   ],
+   "cargos": [
+    {
+     "nombre": "Aprendiz Tecnico o tecnologo Administrativo contable gestion empresarial",
+     "vacantes": 4,
+     "puestos": 4
+    },
+    {
+     "nombre": "Ingeniero de Inteligencia Artificial",
+     "vacantes": 4,
+     "puestos": 5
+    },
+    {
+     "nombre": "Contador Financiero y Operativo 62857",
+     "vacantes": 3,
+     "puestos": 3
+    },
+    {
+     "nombre": "analista contable",
+     "vacantes": 3,
+     "puestos": 3
+    },
+    {
+     "nombre": "Auxiliar  contable  y Marketing",
+     "vacantes": 3,
+     "puestos": 3
+    },
+    {
+     "nombre": "Community manager",
+     "vacantes": 3,
+     "puestos": 3
+    },
+    {
+     "nombre": "Analista de formación y desarrollo",
+     "vacantes": 3,
+     "puestos": 3
+    },
+    {
+     "nombre": "Ingeniero Industrial - Servicio de Salas de Cirugía",
+     "vacantes": 3,
+     "puestos": 3
+    },
+    {
+     "nombre": "Profesional de Seguridad de la Información y Riesgos Tecnológicos",
+     "vacantes": 3,
+     "puestos": 3
+    },
+    {
+     "nombre": "Cientifico de mineria de datos",
+     "vacantes": 2,
+     "puestos": 2
+    },
+    {
+     "nombre": "Analista de proyectos",
+     "vacantes": 2,
+     "puestos": 2
+    },
+    {
+     "nombre": "Auxiliar Administrativo(a) -  (exlusiva para personal con discapacidad)",
+     "vacantes": 2,
+     "puestos": 20
+    },
+    {
+     "nombre": "Desarrollador Full Stack",
+     "vacantes": 2,
+     "puestos": 4
+    },
+    {
+     "nombre": "Comprador Senior",
+     "vacantes": 2,
+     "puestos": 2
+    },
+    {
+     "nombre": "Asistente de Cartera / Sector retail",
+     "vacantes": 2,
+     "puestos": 2
+    }
+   ],
+   "salario": [
+    {
+     "nombre": "A Convenir",
+     "vacantes": 197,
+     "puestos": 345
+    },
+    {
+     "nombre": "$2.000.001 - $3.000.000",
+     "vacantes": 80,
+     "puestos": 226
+    },
+    {
+     "nombre": "$4.000.001 - $6.000.000",
+     "vacantes": 63,
+     "puestos": 96
+    },
+    {
+     "nombre": "$3.000.001 - $4.000.000",
+     "vacantes": 58,
+     "puestos": 83
+    },
+    {
+     "nombre": "$1.500.001 - $2.000.000",
+     "vacantes": 55,
+     "puestos": 144
+    },
+    {
+     "nombre": "$6.000.001 - $8.000.000",
+     "vacantes": 30,
+     "puestos": 36
+    },
+    {
+     "nombre": "Mayor de $15.000.001",
+     "vacantes": 12,
+     "puestos": 12
+    },
+    {
+     "nombre": "$1.000.001 - $1.500.000",
+     "vacantes": 8,
+     "puestos": 12
+    },
+    {
+     "nombre": "Menos del Salario Mínimo",
+     "vacantes": 8,
+     "puestos": 18
+    },
+    {
+     "nombre": "$8.000.001 - $10.000.000",
+     "vacantes": 4,
+     "puestos": 4
+    },
+    {
+     "nombre": "$10.000.001 - $12.000.000",
+     "vacantes": 1,
+     "puestos": 1
+    },
+    {
+     "nombre": "$12.000.001 - $15.000.000",
+     "vacantes": 1,
+     "puestos": 1
+    }
+   ],
+   "teletrabajo_pct": 3.9,
+   "citas": [
+    {
+     "codigo": "Llevar agentes de IA a producción",
+     "cita": "llevar agentes de IA a producción real"
+    },
+    {
+     "codigo": "Usar herramientas digitales e IA",
+     "cita": "Conocimiento de herramientas digitales e IA aplicada a procesos organizacionales."
+    },
+    {
+     "codigo": "Manejar Power BI e inteligencia artificial",
+     "cita": "Conocimientos en PowerPoint, Power BI e inteligencia artificial"
+    },
+    {
+     "codigo": "Aportar información para configurar Chatbot",
+     "cita": "aportarás información clave para la configuración de Chatbot"
+    },
+    {
+     "codigo": "Desarrollar con inteligencia artificial",
+     "cita": "Experiencia en desarrollo asistido por Inteligencia Artificial (AI-Assisted Development)."
+    },
+    {
+     "codigo": "Llevar casos de uso de IA a producción",
+     "cita": "Lead AI use cases from concept to deployment"
+    },
+    {
+     "codigo": "Diseñar y entrenar chatbots con IA",
+     "cita": "Disenar, entrenar y desplegar chatbots impulsados por IA para el área comercial"
+    },
+    {
+     "codigo": "Generar imágenes y videos con IA",
+     "cita": "manejo de herramientas de IA para generación y edición de imágenes y videos"
+    }
+   ]
+  },
+  {
+   "familia": "Automatización",
+   "vacantes": 894,
+   "puestos": 1953,
+   "pct_vacantes": 0.99,
+   "exigencia": {
+    "implicita_en_tareas": 0.502,
+    "requisito": 0.418,
+    "deseable": 0.078,
+    "se_forma_en_el_cargo": 0.002
+   },
+   "codigos": [
+    {
+     "codigo": "Automatizar procesos",
+     "textos": 31
+    },
+    {
+     "codigo": "Automatizar pruebas de software",
+     "textos": 22
+    },
+    {
+     "codigo": "Conocer automatización industrial",
+     "textos": 15
+    },
+    {
+     "codigo": "Identificar oportunidades de automatización",
+     "textos": 11
+    },
+    {
+     "codigo": "Automatizar procesos operativos",
+     "textos": 11
+    },
+    {
+     "codigo": "Automatizar procesos con Power Automate",
+     "textos": 9
+    },
+    {
+     "codigo": "Automatizar procesos con RPA",
+     "textos": 8
+    },
+    {
+     "codigo": "Automatizar procesos con inteligencia artificial",
+     "textos": 8
+    },
+    {
+     "codigo": "Automatizar reportes",
+     "textos": 7
+    },
+    {
+     "codigo": "Automatizar procesos empresariales",
+     "textos": 7
+    },
+    {
+     "codigo": "Automatizar procesos de negocio",
+     "textos": 6
+    },
+    {
+     "codigo": "Participar en proyectos de automatización",
+     "textos": 5
+    },
+    {
+     "codigo": "Automatizar procesos con herramientas tecnológicas",
+     "textos": 5
+    },
+    {
+     "codigo": "Automatizar procesos de información",
+     "textos": 5
+    },
+    {
+     "codigo": "Manejar sistemas de automatización",
+     "textos": 5
+    },
+    {
+     "codigo": "Automatizar y optimizar procesos",
+     "textos": 5
+    },
+    {
+     "codigo": "Apoyar mejoras eléctricas y automatización",
+     "textos": 4
+    },
+    {
+     "codigo": "Configurar sistemas de automatización industrial",
+     "textos": 4
+    },
+    {
+     "codigo": "Automatizar procesos industriales",
+     "textos": 4
+    },
+    {
+     "codigo": "Mantener sistemas de automatización industrial",
+     "textos": 4
+    },
+    {
+     "codigo": "Implementar soluciones de automatización",
+     "textos": 4
+    },
+    {
+     "codigo": "Conocer electrónica y automatización",
+     "textos": 4
+    },
+    {
+     "codigo": "Reparar productos de automatización",
+     "textos": 4
+    },
+    {
+     "codigo": "Diseñar workflows de automatización",
+     "textos": 3
+    },
+    {
+     "codigo": "Apoyar la automatización de procesos",
+     "textos": 3
+    }
+   ],
+   "acompanan": [
+    {
+     "codigo": "Manejar Excel avanzado",
+     "textos": 23
+    },
+    {
+     "codigo": "Programar en Python",
+     "textos": 21
+    },
+    {
+     "codigo": "Trabajar en equipo",
+     "textos": 15
+    },
+    {
+     "codigo": "Consultar bases de datos con SQL",
+     "textos": 13
+    },
+    {
+     "codigo": "Realizar mantenimiento preventivo y correctivo",
+     "textos": 13
+    },
+    {
+     "codigo": "Analizar datos",
+     "textos": 10
+    },
+    {
+     "codigo": "Aplicar metodologías ágiles",
+     "textos": 10
+    },
+    {
+     "codigo": "Identificar oportunidades de mejora en procesos",
+     "textos": 10
+    },
+    {
+     "codigo": "Ejecutar mantenimiento preventivo y correctivo",
+     "textos": 9
+    },
+    {
+     "codigo": "Identificar oportunidades de mejora",
+     "textos": 9
+    },
+    {
+     "codigo": "Manejar bases de datos",
+     "textos": 9
+    },
+    {
+     "codigo": "Pensar analíticamente",
+     "textos": 9
+    },
+    {
+     "codigo": "Usar Excel avanzado",
+     "textos": 9
+    },
+    {
+     "codigo": "Usar Power BI",
+     "textos": 8
+    },
+    {
+     "codigo": "Usar herramientas de Inteligencia Artificial",
+     "textos": 8
+    }
+   ],
+   "nivel": [
+    {
+     "nombre": "universitario",
+     "vacantes": 529,
+     "puestos": 876,
+     "pct_del_grupo": 2.79
+    },
+    {
+     "nombre": "técnico o tecnólogo",
+     "vacantes": 254,
+     "puestos": 814,
+     "pct_del_grupo": 0.99
+    },
+    {
+     "nombre": "posgrado",
+     "vacantes": 72,
+     "puestos": 84,
+     "pct_del_grupo": 2.51
+    },
+    {
+     "nombre": "media",
+     "vacantes": 24,
+     "puestos": 116,
+     "pct_del_grupo": 0.07
+    },
+    {
+     "nombre": "hasta secundaria",
+     "vacantes": 10,
+     "puestos": 58,
+     "pct_del_grupo": 0.12
+    },
+    {
+     "nombre": "otro",
+     "vacantes": 5,
+     "puestos": 5,
+     "pct_del_grupo": 0.57
+    }
+   ],
+   "sector": [
+    {
+     "nombre": "RRHH / Personal",
+     "vacantes": 177,
+     "puestos": 652,
+     "pct_del_grupo": 0.67
+    },
+    {
+     "nombre": "Tecnología",
+     "vacantes": 101,
+     "puestos": 121,
+     "pct_del_grupo": 9.76
+    },
+    {
+     "nombre": "Financiero",
+     "vacantes": 64,
+     "puestos": 66,
+     "pct_del_grupo": 5.52
+    },
+    {
+     "nombre": "Servicios Profesionales",
+     "vacantes": 54,
+     "puestos": 194,
+     "pct_del_grupo": 0.67
+    },
+    {
+     "nombre": "Informática / Software",
+     "vacantes": 35,
+     "puestos": 52,
+     "pct_del_grupo": 4.98
+    },
+    {
+     "nombre": "Telecomunicaciones",
+     "vacantes": 31,
+     "puestos": 83,
+     "pct_del_grupo": 0.27
+    },
+    {
+     "nombre": "Otros",
+     "vacantes": 26,
+     "puestos": 27,
+     "pct_del_grupo": 0.96
+    },
+    {
+     "nombre": "Finanzas / Banca",
+     "vacantes": 24,
+     "puestos": 41,
+     "pct_del_grupo": 2.64
+    },
+    {
+     "nombre": "Agricultura / Pesca / Ganadería",
+     "vacantes": 24,
+     "puestos": 24,
+     "pct_del_grupo": 3.64
+    },
+    {
+     "nombre": "Servicios",
+     "vacantes": 22,
+     "puestos": 36,
+     "pct_del_grupo": 2.47
+    }
+   ],
+   "cargos": [
+    {
+     "nombre": "Líder de Mantenimiento Industrial",
+     "vacantes": 11,
+     "puestos": 11
+    },
+    {
+     "nombre": "Supervisor de Mantenimiento Industrial",
+     "vacantes": 10,
+     "puestos": 10
+    },
+    {
+     "nombre": "Asistente administrativa logistica/ Experiencia en sector industrial",
+     "vacantes": 5,
+     "puestos": 5
+    },
+    {
+     "nombre": "2512",
+     "vacantes": 5,
+     "puestos": 34
+    },
+    {
+     "nombre": "Electricista industrial  – facatativá Mantenimiento de Planta",
+     "vacantes": 4,
+     "puestos": 40
+    },
+    {
+     "nombre": "Analista de CRM",
+     "vacantes": 4,
+     "puestos": 4
+    },
+    {
+     "nombre": "Profesional DevOps – Sector Financiero",
+     "vacantes": 4,
+     "puestos": 4
+    },
+    {
+     "nombre": "SUPERVISOR DE EXCELENCIA OPERACIONAL - SECTOR AUTOMITRIZ O METALMECANICA",
+     "vacantes": 4,
+     "puestos": 4
+    },
+    {
+     "nombre": "Técnico de Mantenimiento Industrial",
+     "vacantes": 4,
+     "puestos": 44
+    },
+    {
+     "nombre": "Tècnico o Tecnològo Electricista",
+     "vacantes": 3,
+     "puestos": 15
+    },
+    {
+     "nombre": "Bacteriólogo Aptio",
+     "vacantes": 3,
+     "puestos": 4
+    },
+    {
+     "nombre": "Auxiliar Desarrollador de Sistemas | Bogotá",
+     "vacantes": 3,
+     "puestos": 3
+    },
+    {
+     "nombre": "Analista de formación y desarrollo",
+     "vacantes": 3,
+     "puestos": 3
+    },
+    {
+     "nombre": "Analista de Datos e Integraciones",
+     "vacantes": 3,
+     "puestos": 3
+    },
+    {
+     "nombre": "Electricista industrial",
+     "vacantes": 3,
+     "puestos": 18
+    }
+   ],
+   "salario": [
+    {
+     "nombre": "A Convenir",
+     "vacantes": 301,
+     "puestos": 501
+    },
+    {
+     "nombre": "$2.000.001 - $3.000.000",
+     "vacantes": 180,
+     "puestos": 597
+    },
+    {
+     "nombre": "$3.000.001 - $4.000.000",
+     "vacantes": 115,
+     "puestos": 199
+    },
+    {
+     "nombre": "$4.000.001 - $6.000.000",
+     "vacantes": 112,
+     "puestos": 189
+    },
+    {
+     "nombre": "$1.500.001 - $2.000.000",
+     "vacantes": 87,
+     "puestos": 318
+    },
+    {
+     "nombre": "$6.000.001 - $8.000.000",
+     "vacantes": 56,
+     "puestos": 66
+    },
+    {
+     "nombre": "$1.000.001 - $1.500.000",
+     "vacantes": 16,
+     "puestos": 34
+    },
+    {
+     "nombre": "Menos del Salario Mínimo",
+     "vacantes": 8,
+     "puestos": 10
+    },
+    {
+     "nombre": "$8.000.001 - $10.000.000",
+     "vacantes": 6,
+     "puestos": 11
+    },
+    {
+     "nombre": "Mayor de $15.000.001",
+     "vacantes": 5,
+     "puestos": 5
+    },
+    {
+     "nombre": "$12.000.001 - $15.000.000",
+     "vacantes": 4,
+     "puestos": 4
+    },
+    {
+     "nombre": "$10.000.001 - $12.000.000",
+     "vacantes": 2,
+     "puestos": 13
+    }
+   ],
+   "teletrabajo_pct": 1.5,
+   "citas": [
+    {
+     "codigo": "Automatizar el ciclo de vida del software",
+     "cita": "responsable de evolucionar, implementar y brindar soporte a soluciones de automatización del ciclo de vida del software (SDLC)"
+    },
+    {
+     "codigo": "Automatizar con OCR",
+     "cita": "modelos de IA y OCR para automatización inteligente"
+    },
+    {
+     "codigo": "Usar herramientas RPA",
+     "cita": "Experiencia deseable en herramientas RPA como UiPath, Automation Anywhere, Rocketbot o similares."
+    },
+    {
+     "codigo": "Automatizar consultas y análisis de datos",
+     "cita": "Automatizar procesos de consulta y análisis de datos para"
+    },
+    {
+     "codigo": "Conocer automatización y control industrial",
+     "cita": "frenos electromagnéticos, automatización y control"
+    },
+    {
+     "codigo": "Automatizar reportes y dashboards",
+     "cita": "Automatizar reportes y dashboards para la visualización de información relevante para la toma de decisiones"
+    },
+    {
+     "codigo": "Automatizar despliegues",
+     "cita": "Experiencia en gestión de releases y automatización de despliegues."
+    },
+    {
+     "codigo": "Asesorar en soluciones de empaque y automatización",
+     "cita": "Brindar asesoría técnica y comercial en soluciones de empaque, automatización y robotización."
+    }
+   ]
+  },
+  {
+   "familia": "Datos y analítica",
+   "vacantes": 1476,
+   "puestos": 2949,
+   "pct_vacantes": 1.63,
+   "exigencia": {
+    "requisito": 0.636,
+    "implicita_en_tareas": 0.233,
+    "deseable": 0.131,
+    "se_forma_en_el_cargo": 0.001
+   },
+   "codigos": [
+    {
+     "codigo": "Manejar Power BI",
+     "textos": 133
+    },
+    {
+     "codigo": "Usar Power BI",
+     "textos": 94
+    },
+    {
+     "codigo": "Programar en Python",
+     "textos": 67
+    },
+    {
+     "codigo": "Administrar bases de datos",
+     "textos": 58
+    },
+    {
+     "codigo": "Consultar bases de datos con SQL",
+     "textos": 45
+    },
+    {
+     "codigo": "Analizar datos con Power BI",
+     "textos": 16
+    },
+    {
+     "codigo": "Conocer Power BI",
+     "textos": 14
+    },
+    {
+     "codigo": "Administrar bases de datos Oracle",
+     "textos": 14
+    },
+    {
+     "codigo": "Manejar SQL",
+     "textos": 13
+    },
+    {
+     "codigo": "Manejar herramientas de análisis de datos",
+     "textos": 12
+    },
+    {
+     "codigo": "Acreditar experiencia en análisis de datos",
+     "textos": 12
+    },
+    {
+     "codigo": "Programar en Python avanzado",
+     "textos": 11
+    },
+    {
+     "codigo": "Usar herramientas de análisis de datos",
+     "textos": 11
+    },
+    {
+     "codigo": "Administrar bases de datos SQL Server",
+     "textos": 11
+    },
+    {
+     "codigo": "Consultar datos con SQL",
+     "textos": 10
+    },
+    {
+     "codigo": "Manejar bases de datos SQL",
+     "textos": 10
+    },
+    {
+     "codigo": "Administrar bases de datos de candidatos",
+     "textos": 9
+    },
+    {
+     "codigo": "Experiencia en análisis de datos",
+     "textos": 9
+    },
+    {
+     "codigo": "Visualizar datos con Power BI",
+     "textos": 8
+    },
+    {
+     "codigo": "Dominar Power BI",
+     "textos": 8
+    },
+    {
+     "codigo": "Conocer herramientas de análisis de datos",
+     "textos": 8
+    },
+    {
+     "codigo": "Elaborar tableros de control",
+     "textos": 7
+    },
+    {
+     "codigo": "Gestionar bases de datos SQL",
+     "textos": 7
+    },
+    {
+     "codigo": "Administrar bases de datos en SQL Server",
+     "textos": 7
+    },
+    {
+     "codigo": "Manejar Excel para análisis de datos",
+     "textos": 7
+    }
+   ],
+   "acompanan": [
+    {
+     "codigo": "Manejar Excel avanzado",
+     "textos": 119
+    },
+    {
+     "codigo": "Usar Excel avanzado",
+     "textos": 39
+    },
+    {
+     "codigo": "Trabajar en equipo",
+     "textos": 29
+    },
+    {
+     "codigo": "Manejar bases de datos",
+     "textos": 28
+    },
+    {
+     "codigo": "Manejar Excel a nivel intermedio",
+     "textos": 23
+    },
+    {
+     "codigo": "Analizar datos",
+     "textos": 22
+    },
+    {
+     "codigo": "Dominar Excel avanzado",
+     "textos": 22
+    },
+    {
+     "codigo": "Pensar analíticamente",
+     "textos": 19
+    },
+    {
+     "codigo": "Manejar SAP",
+     "textos": 18
+    },
+    {
+     "codigo": "Manejar herramientas ofimáticas",
+     "textos": 18
+    },
+    {
+     "codigo": "Manejar Excel",
+     "textos": 17
+    },
+    {
+     "codigo": "Manejar Excel intermedio",
+     "textos": 17
+    },
+    {
+     "codigo": "Manejar Excel intermedio o avanzado",
+     "textos": 15
+    },
+    {
+     "codigo": "Liderar equipos de trabajo",
+     "textos": 15
+    },
+    {
+     "codigo": "Gestionar bases de datos",
+     "textos": 15
+    }
+   ],
+   "nivel": [
+    {
+     "nombre": "universitario",
+     "vacantes": 931,
+     "puestos": 1363,
+     "pct_del_grupo": 4.91
+    },
+    {
+     "nombre": "técnico o tecnólogo",
+     "vacantes": 369,
+     "puestos": 1047,
+     "pct_del_grupo": 1.43
+    },
+    {
+     "nombre": "posgrado",
+     "vacantes": 125,
+     "puestos": 270,
+     "pct_del_grupo": 4.37
+    },
+    {
+     "nombre": "media",
+     "vacantes": 26,
+     "puestos": 193,
+     "pct_del_grupo": 0.08
+    },
+    {
+     "nombre": "hasta secundaria",
+     "vacantes": 14,
+     "puestos": 50,
+     "pct_del_grupo": 0.17
+    },
+    {
+     "nombre": "otro",
+     "vacantes": 11,
+     "puestos": 26,
+     "pct_del_grupo": 1.26
+    }
+   ],
+   "sector": [
+    {
+     "nombre": "RRHH / Personal",
+     "vacantes": 275,
+     "puestos": 874,
+     "pct_del_grupo": 1.04
+    },
+    {
+     "nombre": "Tecnología",
+     "vacantes": 148,
+     "puestos": 344,
+     "pct_del_grupo": 14.3
+    },
+    {
+     "nombre": "Servicios Profesionales",
+     "vacantes": 88,
+     "puestos": 151,
+     "pct_del_grupo": 1.09
+    },
+    {
+     "nombre": "Financiero",
+     "vacantes": 72,
+     "puestos": 95,
+     "pct_del_grupo": 6.21
+    },
+    {
+     "nombre": "Transporte",
+     "vacantes": 65,
+     "puestos": 102,
+     "pct_del_grupo": 1.67
+    },
+    {
+     "nombre": "Otros",
+     "vacantes": 59,
+     "puestos": 64,
+     "pct_del_grupo": 2.18
+    },
+    {
+     "nombre": "Salud",
+     "vacantes": 54,
+     "puestos": 134,
+     "pct_del_grupo": 2.91
+    },
+    {
+     "nombre": "Venta al consumidor",
+     "vacantes": 51,
+     "puestos": 69,
+     "pct_del_grupo": 1.03
+    },
+    {
+     "nombre": "Telecomunicaciones",
+     "vacantes": 42,
+     "puestos": 101,
+     "pct_del_grupo": 0.36
+    },
+    {
+     "nombre": "Informática / Software",
+     "vacantes": 42,
+     "puestos": 78,
+     "pct_del_grupo": 5.97
+    }
+   ],
+   "cargos": [
+    {
+     "nombre": "Analista de Datos",
+     "vacantes": 11,
+     "puestos": 13
+    },
+    {
+     "nombre": "analista de datos",
+     "vacantes": 6,
+     "puestos": 6
+    },
+    {
+     "nombre": "Analista de Sistemas / Procesos e Inventarios / Sector Retail / Bogotá",
+     "vacantes": 6,
+     "puestos": 6
+    },
+    {
+     "nombre": "4419",
+     "vacantes": 6,
+     "puestos": 33
+    },
+    {
+     "nombre": "Analista de datos",
+     "vacantes": 5,
+     "puestos": 5
+    },
+    {
+     "nombre": "2512",
+     "vacantes": 5,
+     "puestos": 5
+    },
+    {
+     "nombre": "2411",
+     "vacantes": 4,
+     "puestos": 5
+    },
+    {
+     "nombre": "Ingeniero de Datos",
+     "vacantes": 4,
+     "puestos": 5
+    },
+    {
+     "nombre": "Electricista industrial  – facatativá Mantenimiento de Planta",
+     "vacantes": 4,
+     "puestos": 40
+    },
+    {
+     "nombre": "2421",
+     "vacantes": 4,
+     "puestos": 6
+    },
+    {
+     "nombre": "AUDITOR Y SUSCRIPTOR EN SEGUROS",
+     "vacantes": 4,
+     "puestos": 4
+    },
+    {
+     "nombre": "Analista master control de operaciones",
+     "vacantes": 4,
+     "puestos": 4
+    },
+    {
+     "nombre": "2511",
+     "vacantes": 4,
+     "puestos": 4
+    },
+    {
+     "nombre": "Analista BI",
+     "vacantes": 4,
+     "puestos": 6
+    },
+    {
+     "nombre": "Disenador grafico",
+     "vacantes": 4,
+     "puestos": 10
+    }
+   ],
+   "salario": [
+    {
+     "nombre": "A Convenir",
+     "vacantes": 475,
+     "puestos": 813
+    },
+    {
+     "nombre": "$2.000.001 - $3.000.000",
+     "vacantes": 283,
+     "puestos": 583
+    },
+    {
+     "nombre": "$4.000.001 - $6.000.000",
+     "vacantes": 240,
+     "puestos": 620
+    },
+    {
+     "nombre": "$3.000.001 - $4.000.000",
+     "vacantes": 193,
+     "puestos": 313
+    },
+    {
+     "nombre": "$1.500.001 - $2.000.000",
+     "vacantes": 148,
+     "puestos": 386
+    },
+    {
+     "nombre": "$6.000.001 - $8.000.000",
+     "vacantes": 60,
+     "puestos": 126
+    },
+    {
+     "nombre": "$1.000.001 - $1.500.000",
+     "vacantes": 27,
+     "puestos": 37
+    },
+    {
+     "nombre": "$8.000.001 - $10.000.000",
+     "vacantes": 21,
+     "puestos": 31
+    },
+    {
+     "nombre": "Menos del Salario Mínimo",
+     "vacantes": 10,
+     "puestos": 21
+    },
+    {
+     "nombre": "Mayor de $15.000.001",
+     "vacantes": 9,
+     "puestos": 9
+    },
+    {
+     "nombre": "$12.000.001 - $15.000.000",
+     "vacantes": 6,
+     "puestos": 6
+    },
+    {
+     "nombre": "$884.251 - $1.000.000",
+     "vacantes": 3,
+     "puestos": 3
+    }
+   ],
+   "teletrabajo_pct": 1.9,
+   "citas": [
+    {
+     "codigo": "Trabajar con bases de datos SQL Server",
+     "cita": "Familiaridad con bases de datos de SQL Server."
+    },
+    {
+     "codigo": "Programar en Python o Node",
+     "cita": "Full-Stack (Python/Node, React/Vue, Cloud)"
+    },
+    {
+     "codigo": "Administrar Microsoft SQL Server 2016, 2019 y 2022",
+     "cita": "Conocimientos sólidos en administración de Microsoft SQL Server 2016, 2019 y 2022."
+    },
+    {
+     "codigo": "Manejar Power BI para visualizar datos",
+     "cita": "herramientas de visualización de datos como Power BI o Excel avanzado"
+    },
+    {
+     "codigo": "Usar Power BI para reportes",
+     "cita": "Actualizar reportes y bases de datos en Excel y Power BI."
+    },
+    {
+     "codigo": "Mantener tableros de control",
+     "cita": "Conocimientos en mantenimiento preventivo y correctivo de: Motores eléctricos Tableros de control"
+    },
+    {
+     "codigo": "Experiencia con Databricks y Apache Spark",
+     "cita": "Experiencia con Databricks, Apache Spark y plataformas Big Da"
+    },
+    {
+     "codigo": "Programar en SQL, Python, Java o JavaScript",
+     "cita": "Manejo en SQL, Python, Java, JavaScript o lenguajes similares."
+    }
+   ]
+  }
+ ],
+ "alguna_familia": {
+  "vacantes": 2449,
+  "pct": 2.7
+ },
+ "cruces": {
+  "IA nombrada + Automatización": 131,
+  "IA nombrada + Datos y analítica": 121,
+  "Automatización + Datos y analítica": 228
+ },
+ "usos_ia": [
+  {
+   "uso": "Usar herramientas de IA en el trabajo",
+   "textos": 327,
+   "vacantes": 350,
+   "ejemplos": [
+    "Usar herramientas de inteligencia artificial",
+    "Manejar herramientas de inteligencia artificial",
+    "Integrar herramientas de inteligencia artificial",
+    "Automatizar procesos con inteligencia artificial",
+    "Usar herramientas de IA generativa",
+    "Implementar herramientas de inteligencia artificial"
+   ]
+  },
+  {
+   "uso": "Construir o entrenar soluciones de IA",
+   "textos": 89,
+   "vacantes": 92,
+   "ejemplos": [
+    "Desarrollar soluciones de inteligencia artificial",
+    "Desarrollar agentes de inteligencia artificial",
+    "Diseñar soluciones de inteligencia artificial",
+    "Integrar modelos de lenguaje",
+    "Desarrollar modelos de machine learning",
+    "Implementar soluciones de inteligencia artificial"
+   ]
+  },
+  {
+   "uso": "Enseñar o acompañar a otros en IA",
+   "textos": 9,
+   "vacantes": 9,
+   "ejemplos": [
+    "Orientar procesos de formación en inteligencia artificial",
+    "Orientar procesos de formación en Inteligencia Artificial",
+    "Enseñar fundamentos de inteligencia artificial en diseño seguro",
+    "Enseñar a estructurar prompts eficientes",
+    "Enseñar en especialización de inteligencia artificial",
+    "Enseñar inteligencia artificial"
+   ]
+  },
+  {
+   "uso": "Conocer o interesarse por la IA",
+   "textos": 43,
+   "vacantes": 49,
+   "ejemplos": [
+    "Conocer inteligencia artificial",
+    "Conocer inteligencia artificial aplicada",
+    "Conocer Azure AI y Power Platform",
+    "Conocer IA generativa y LLMs",
+    "Conocer analítica de video e inteligencia artificial",
+    "Interesarse por la inteligencia artificial"
+   ]
+  },
+  {
+   "uso": "Otros",
+   "textos": 80,
+   "vacantes": 86,
+   "ejemplos": [
+    "Evaluar riesgos en proyectos, aplicaciones, nube e inteligencia artificial",
+    "Participar en iniciativas de inteligencia artificial",
+    "Certificarse en Copilot Studio",
+    "Procesar lenguaje natural",
+    "Validar código generado por IA",
+    "Hacer seguimiento a agentes de IA"
+   ]
+  }
+ ],
+ "ia_por_semana": [
+  {
+   "semana": "2026-10-12",
+   "vacantes": 57,
+   "pct": 0.67
+  },
+  {
+   "semana": "2026-10-19",
+   "vacantes": 83,
+   "pct": 0.78
+  },
+  {
+   "semana": "2026-10-26",
+   "vacantes": 52,
+   "pct": 0.65
+  },
+  {
+   "semana": "2026-11-02",
+   "vacantes": 63,
+   "pct": 0.53
+  },
+  {
+   "semana": "2026-11-09",
+   "vacantes": 70,
+   "pct": 0.51
+  },
+  {
+   "semana": "2026-11-16",
+   "vacantes": 54,
+   "pct": 0.57
+  },
+  {
+   "semana": "2026-11-23",
+   "vacantes": 55,
+   "pct": 0.49
+  },
+  {
+   "semana": "2026-11-30",
+   "vacantes": 63,
+   "pct": 0.48
+  },
+  {
+   "semana": "2026-12-07",
+   "vacantes": 9,
+   "pct": 0.37
+  }
+ ],
+ "lectura": [
+  "La demanda visible de IA es pequeña y es de uso, no de especialistas. De las 518 vacantes que la nombran, la mayoría pide usar herramientas de IA dentro de un cargo que ya existe (contabilidad, mercadeo y contenidos, formación, análisis); cerca de una de cada cinco pide construir o entrenar soluciones.",
+  "La IA entra como ventaja más que como requisito: aparece como «deseable» en el 14% de los casos, frente al 3% del conjunto de habilidades. Casi ningún aviso ofrece formarla en el cargo.",
+  "Va acompañada de habilidades concretas: crear contenido para redes sociales, programar en Python, Excel avanzado y mejora de procesos. Eso sugiere cursos de IA aplicada a un oficio (contenidos, oficina, análisis) antes que cursos de IA en general.",
+  "Power BI es la herramienta de datos más pedida, por encima de Python y de SQL, y llega también al nivel técnico y tecnológico. Es la puerta de entrada más ancha al trabajo con datos.",
+  "La automatización tiene dos públicos distintos: oficina (automatizar procesos y reportes, Power Automate, RPA) e industria (automatización industrial para técnicos de mantenimiento).",
+  "Por debajo del nivel técnico la IA casi no se pide: la nombra el 0,04% de las vacantes de educación media, que son la mayoría del mercado. La alfabetización masiva en IA que proponen los textos de prospectiva es una apuesta hacia adelante; las vacantes de hoy todavía no la piden.",
+  "Límite: se cuentan los avisos que nombran estas palabras. La descripción llega cortada a unos 1.000 caracteres y la ventana es de ocho semanas."
+ ]
+}

@@ -1,0 +1,232 @@
+[
+ {
+  "categoria": "Hablar y trabajar en otro idioma",
+  "definicion": "Usar una lengua distinta del español como medio de trabajo: atender, vender, dar soporte o llevar procesos en inglés u otro idioma, con el nivel que el aviso declara.",
+  "propiedades": [
+   "Idioma nombrado (inglés, portugués)",
+   "Nivel declarado (intermedio, avanzado, B2)",
+   "Uso: hablar, escribir, atender en el idioma",
+   "Condición del cargo (bilingüe) o saber añadido"
+  ],
+  "cita_ejemplar": "Requisitos: Inglés: Nivel avanzado B2",
+  "alias": [
+   "Comunicarse en otro idioma",
+   "Hablar y trabajar en inglés",
+   "Hablar y trabajar en un segundo idioma"
+  ]
+ },
+ {
+  "categoria": "Tramitar comercio exterior y aduanas",
+  "definicion": "Llevar el trámite de importar y exportar: preparar y revisar la documentación, elaborar declaraciones, coordinar la nacionalización de la mercancía y seguir la operación con aduana, agentes y transportadores.",
+  "propiedades": [
+   "Documentación de importación y exportación",
+   "Declaraciones y clasificación arancelaria",
+   "Nacionalización y zona franca",
+   "Seguimiento de la operación y de los embarques",
+   "Sistemas de la autoridad aduanera"
+  ],
+  "cita_ejemplar": "Coordinar procesos de nacionalización de mercancías.",
+  "alias": []
+ },
+ {
+  "categoria": "Cuidar y acompañar a niños y familias",
+  "definicion": "Acompañar a niños y niñas en su cuidado diario y su desarrollo, y orientar a sus familias, como tarea distinta de dictar una materia o de atender a un paciente.",
+  "propiedades": [
+   "Rutinas de cuidado",
+   "Seguimiento del desarrollo infantil",
+   "Orientación y seguimiento a familias",
+   "Conocimiento de la realidad infantil y juvenil"
+  ],
+  "cita_ejemplar": "Acompañar las rutinas de cuidado cualificado y actividades diarias.",
+  "alias": []
+ },
+ {
+  "categoria": "Trabajar en la línea de producción",
+  "definicion": "Hacer parte de una línea de producción sin oficio ni máquina con nombre propio: alimentar, ensamblar, empacar, etiquetar y revisar al ritmo de la línea, siguiendo la ficha técnica.",
+  "propiedades": [
+   "Proceso nombrado solo como producción o planta",
+   "Posición: apoyar la línea, operarla, balancearla o controlarla",
+   "Ficha técnica y estándar de calidad que se siguen",
+   "Tareas encadenadas (empaque, sellado, etiquetado, cargue)",
+   "Sector de la planta (alimentos, farmacéutico, cosméticos, autopartes)"
+  ],
+  "cita_ejemplar": "Apoyo en producción, empaque, etiquetado, cargue, descargue y organización de material.",
+  "alias": []
+ },
+ {
+  "categoria": "Coordinar transporte y flota",
+  "definicion": "Organizar desde la oficina o el patio el movimiento de carga y de vehículos: programar y despachar, negociar fletes, tramitar remesas, seguir los servicios y llevar el control de la flota propia o tercerizada.",
+  "propiedades": [
+   "Despacho y programación de servicios",
+   "Negociación de fletes con transportadoras",
+   "Remesas y documentos del transporte",
+   "Seguimiento del servicio en ruta",
+   "Control e inventario de la flota"
+  ],
+  "cita_ejemplar": "experiencia en la recepción y despacho de flota",
+  "alias": []
+ },
+ {
+  "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+  "definicion": "Entregar medicamentos según fórmula y llevar la operación técnica y administrativa de una droguería o farmacia: dispensar, asesorar al usuario, vender productos farmacéuticos y responder por el establecimiento.",
+  "propiedades": [
+   "Dispensación y verificación de la fórmula",
+   "Procesos técnicos y administrativos de la droguería",
+   "Lugar: droguería del canal comercial o farmacia hospitalaria",
+   "Posición: asistir, dispensar, dirigir técnicamente",
+   "Venta y asesoría al usuario junto a la dispensación"
+  ],
+  "cita_ejemplar": "seis meses de experiencia en, venta, dispensación y asesoría de medicamentos o productos farmacéuticos en droguerías del canal comercial",
+  "alias": [
+   "Dispensar medicamentos y manejar insumos de salud"
+  ]
+ },
+ {
+  "categoria": "Inspeccionar y controlar la calidad",
+  "definicion": "Revisar lo que otros o la línea producen para juzgar si cumple: inspeccionar materias primas, producto en proceso y producto terminado, pesar, verificar y hacer controles de calidad, como tarea añadida del operario o como cargo propio.",
+  "propiedades": [
+   "Momento: recibo de materia prima, proceso, producto terminado",
+   "Estándar o especificación contra la que se juzga",
+   "Posición: operario que verifica a inspector o analista de calidad",
+   "Reporte de la desviación"
+  ],
+  "cita_ejemplar": "Inspeccionar los productos para garantizar que cumplan con los estándares de calidad",
+  "alias": [
+   "Inspeccionar, medir y analizar la calidad"
+  ]
+ },
+ {
+  "categoria": "Cuidar y manejar animales",
+  "definicion": "Atender, cuidar, entrenar o manejar animales: consulta veterinaria, perros detectores, cuidado de mascotas y de aves.",
+  "propiedades": [
+   "Tipo de animal",
+   "Finalidad: salud, compañía, seguridad, producción",
+   "Bienestar animal",
+   "Entrenamiento continuo"
+  ],
+  "cita_ejemplar": "Supervisar el bienestar de los animales y asegurar su entrenamiento continuo.",
+  "alias": []
+ },
+ {
+  "categoria": "Monitorear alertas y responder a incidentes",
+  "definicion": "Estar atento a señales de que algo anda mal, reconocerlas y actuar según un procedimiento: detectar la alerta, analizarla, escalarla y dejar reporte. Vale para el guarda que observa, el operador de medios tecnológicos, el analista de seguridad informática y quien revisa transacciones en busca de fraude.",
+  "propiedades": [
+   "Señal que se vigila (alarma, signo de alarma, transacción inusual, vulnerabilidad)",
+   "Secuencia detectar, analizar, escalar y reportar",
+   "Medio de monitoreo (cámaras, sistemas, alertas transaccionales)",
+   "Campo: seguridad física, seguridad de la información, fraude financiero, salud"
+  ],
+  "cita_ejemplar": "Gestionar alertas de posibles transacciones fraudulentas.",
+  "alias": []
+ },
+ {
+  "categoria": "Organizar agendas, reuniones y eventos",
+  "definicion": "Organizar el tiempo y los encuentros de otros: llevar la agenda de la gerencia o de una sala, coordinar reuniones, preparar y apoyar la logística de eventos y ferias. Es trabajo de asistentes, recepcionistas y, como tarea añadida, de asesores comerciales.",
+  "propiedades": [
+   "Agenda de quién (gerencia, sala, equipo, la propia)",
+   "Reuniones y su preparación",
+   "Logística de eventos y ferias",
+   "Centralidad: oficio del asistente a apoyo añadido"
+  ],
+  "cita_ejemplar": "Manejar la agenda de la sala de juntas y sala auxiliar.",
+  "alias": []
+ },
+ {
+  "categoria": "Trabajar con comunidades y gestión social y ambiental",
+  "definicion": "Trabajar con comunidades, participantes y grupos de interés y llevar programas de responsabilidad social, bienestar, gestión ambiental y desarrollo sostenible: acompañar mesas y espacios comunitarios, sensibilizar, ejecutar programas con fin social o ambiental.",
+  "propiedades": [
+   "Interlocutor: comunidad, participantes, donantes, autoridades",
+   "Tipo de programa: social, ambiental, de bienestar, de sostenibilidad",
+   "Acompañamiento en terreno",
+   "Enfoque declarado (inclusión, derechos, sostenibilidad)"
+  ],
+  "cita_ejemplar": "Acompañar técnica y operativamente los espacios y mesas técnicas realizadas con las comunidades",
+  "alias": []
+ },
+ {
+  "categoria": "Habilidad numérica básica",
+  "definicion": "Saber de números pedido como base del cargo, sin título ni programa: matemáticas básicas, habilidad numérica, cuentas comerciales, estadística elemental, en operarios de producción y vendedores.",
+  "propiedades": [
+   "Nivel: básico casi siempre",
+   "Uso: contar y pesar en producción, hacer cuentas en la venta",
+   "Exigida como conocimiento, no como experiencia"
+  ],
+  "cita_ejemplar": "Conocimientos básicos en matemáticas.",
+  "alias": []
+ },
+ {
+  "categoria": "Dar soporte técnico a usuarios",
+  "definicion": "Resolver el problema técnico que tiene otra persona con un equipo, un programa o un servicio: recibir el caso, diagnosticarlo, solucionarlo o escalarlo, y dejarlo registrado hasta el cierre. Junta lo que el libro tenía separado en atender al cliente y en reparar equipos, y lo organiza por niveles.",
+  "propiedades": [
+   "Nivel de soporte (primer nivel, segundo nivel, básico)",
+   "Modalidad (telefónico, por chat, remoto, en sitio, en campo)",
+   "Destinatario (usuario interno, cliente)",
+   "Objeto del soporte (equipos de cómputo, conectividad, producto o servicio vendido)",
+   "Registro, seguimiento y cierre del caso por ticket"
+  ],
+  "cita_ejemplar": "Gestionar y resolver tickets de soporte, garantizando el seguimiento y cierre de los casos.",
+  "alias": []
+ },
+ {
+  "categoria": "Conocer la ciudad y sus rutas",
+  "definicion": "Saber moverse por el territorio donde se trabaja: zonas, direcciones, nomenclatura, vías y rutas de Bogotá y la Sabana. Se pide como conocimiento previo a quien conduce, reparte o acompaña una ruta, aparte de la licencia y de saber manejar.",
+  "propiedades": [
+   "Territorio nombrado (Bogotá, zonas, la Sabana)",
+   "Objeto del conocimiento (direcciones, nomenclatura, malla vial, rutas)",
+   "Grado pedido (básico a conocer las diferentes zonas)",
+   "Cargo que lo usa (conductor, mensajero motorizado, auxiliar de ruta)"
+  ],
+  "cita_ejemplar": "Conocimiento básico de rutas y direcciones en Bogotá",
+  "alias": []
+ },
+ {
+  "categoria": "Llevar asuntos jurídicos de la empresa",
+  "definicion": "Hacer el trabajo jurídico de la organización: elaborar y revisar contratos, redactar escritos y documentos legales, adelantar procesos disciplinarios y judiciales. A diferencia de «Dominar la norma y administrar sistemas de gestión», el aviso no pide conocer la ley ni administrar un sistema, sino producir el documento o llevar el proceso.",
+  "propiedades": [
+   "Tipo de documento (contrato, escrito, concepto)",
+   "Proceso que se lleva (disciplinario, judicial)",
+   "Rama del derecho (laboral, comercial, contractual)",
+   "Posición: apoyar, elaborar, revisar, coordinar",
+   "Volumen: caso a caso a procesos masivos"
+  ],
+  "cita_ejemplar": "Elaborar, revisar y gestionar contratos",
+  "alias": []
+ },
+ {
+  "categoria": "Leer, escribir y redactar con buena ortografía",
+  "definicion": "La lectura y la escritura mismas como requisito: en un extremo, saber leer y escribir para entrar a un puesto operativo; en el otro, redactar con buena ortografía y digitar con agilidad en cargos de oficina y de atención escrita.",
+  "propiedades": [
+   "Saber leer y escribir como piso",
+   "Ortografía y redacción",
+   "Comprensión de lectura",
+   "Agilidad al digitar"
+  ],
+  "cita_ejemplar": "Garantizar una comunicación clara con excelente ortografía, redacción y atención al detalle.",
+  "alias": []
+ },
+ {
+  "categoria": "Licitar y contratar con el Estado",
+  "definicion": "Preparar y presentar ofertas en procesos de licitación y conocer las reglas de la contratación pública para venderle al Estado o a clientes institucionales.",
+  "propiedades": [
+   "Análisis de pliegos",
+   "Estructuración de la oferta económica",
+   "Conocimiento de la contratación estatal",
+   "Identificación de oportunidades de contratación",
+   "Experiencia específica contada en años"
+  ],
+  "cita_ejemplar": "Preparar, analizar y estructurar ofertas económicas para procesos de licitación públicos y privados.",
+  "alias": []
+ },
+ {
+  "categoria": "Analizar en laboratorio con equipos e instrumentos",
+  "definicion": "Operar, verificar y calibrar equipos e instrumentos de laboratorio para obtener un resultado analítico sobre una muestra o un producto.",
+  "propiedades": [
+   "Equipo o técnica nombrada (UV, IR, Karl Fischer, cromatografía)",
+   "Verificación y calibración del equipo",
+   "Tipo de laboratorio (químico industrial, control de calidad, clínico)",
+   "Registro del resultado"
+  ],
+  "cita_ejemplar": "Manejar equipos de laboratorio: UV, IR, Karl Fischer y cromatografía.",
+  "alias": []
+ }
+]

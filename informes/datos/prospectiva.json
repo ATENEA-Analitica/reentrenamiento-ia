@@ -1,0 +1,151 @@
+{
+ "nota": "Resúmenes de lectura de los documentos de referencia del proyecto. Dicen hacia dónde va la demanda según encuestas y estudios; las vacantes dicen qué se está pidiendo hoy. Las dos cosas se leen juntas, sin que una reemplace a la otra.",
+ "textos": [
+  {
+   "titulo": "Future of Jobs Report 2027",
+   "autor": "Foro Económico Mundial, diciembre de 2026",
+   "tipo": "Encuesta a empleadores, mirada 2027 a 2032",
+   "que_es": "Encuesta a más de 1.500 grandes empleadores de 28 industrias y 55 economías, que suman más de 24 millones de trabajadores. Es la voz de las grandes empresas, no una medición del mercado laboral, y casi no representa a la microempresa.",
+   "cifras": [
+    [
+     "40%",
+     "de las habilidades base cambiará en cinco años según los empleadores; en Colombia, 45%"
+    ],
+    [
+     "53%",
+     "nombra la alfabetización en IA como habilidad base hoy; es la primera de la lista y la que más crece (82% espera más uso)"
+    ],
+    [
+     "63%",
+     "de los empleadores en Colombia ve la aplicación de IA, automatización y datos como habilidad base, frente a 52% global"
+    ],
+    [
+     "7 y 136 horas",
+     "toma formar alfabetización en IA a nivel inicial y aplicación de IA y datos a nivel inicial, respectivamente"
+    ],
+    [
+     "64 de 100",
+     "trabajadores necesitarán formación a 2032; 14 probablemente no la recibirán (12 en Colombia)"
+    ]
+   ],
+   "ideas": [
+    "Las habilidades de IA son también las más difíciles de contratar (33% de los empleadores), seguidas de pensamiento creativo, ciberseguridad, liderazgo y pensamiento analítico.",
+    "Siete de las diez habilidades base de hoy no son técnicas.",
+    "Caen los cargos de oficina rutinaria: digitadores, asistentes administrativos, auxiliares contables y de nómina, cajeros de banco, servicio al cliente y telemercadeo.",
+    "En Colombia el servicio al cliente es a la vez una de las cinco habilidades base y el rol con la mayor caída neta esperada (−24).",
+    "Solo 23% de los empleadores considera relevante el título universitario para evaluar habilidades."
+   ],
+   "para_el_proyecto": "Marca la dirección: IA como alfabetización general y como aplicación en el oficio. Los tiempos de formación que reporta (7 a 136 horas) son compatibles con cursos cortos."
+  },
+  {
+   "titulo": "Identificación de necesidades de formación en IA y temáticas propuestas para la ciudadanía de Bogotá",
+   "autor": "Borrador de Talento Capital Formación, 5 de diciembre de 2026",
+   "tipo": "Documento interno de trabajo",
+   "que_es": "Reúne cifras del Índice de Prospectiva Ocupacional 2026, Asocapitales, la Encuesta de Demanda Laboral de la Secretaría de Desarrollo Económico, el Servicio Público de Empleo y Fedesoft para sustentar la necesidad y proponer temáticas de educación informal y ciclo corto.",
+   "cifras": [
+    [
+     "28,7%",
+     "de los ocupados de Bogotá está en ocupaciones de alta exposición y baja complementariedad con la IA; la proporción más alta entre 23 ciudades"
+    ],
+    [
+     "87,9%",
+     "de las empresas de Bogotá implementó digitalización o automatización; el 97,8% de ellas no reemplazó trabajadores"
+    ],
+    [
+     "51,5%",
+     "de las empresas necesitará capacitar en servicio al cliente, la mayor necesidad técnica declarada"
+    ],
+    [
+     "63,0%",
+     "de las 35.002 vacantes del grupo «IA e Industria 4.0» pide solo educación media o técnica laboral"
+    ],
+    [
+     "3 de 39",
+     "programas de IA y ciencia de datos en Bogotá son de nivel tecnológico"
+    ]
+   ],
+   "ideas": [
+    "Las ocupaciones más expuestas son oficinistas, digitadores, auxiliares contables y de nómina, cajeros de banco, centros de llamadas y vendedores de tienda, con horizontes de ajuste entre 2027 y 2032.",
+    "La tecnología ya está en las empresas y todavía no desplaza personal: es el momento de actualizar a quienes ocupan esos puestos.",
+    "La Secretaría concluye que Bogotá demanda sobre todo habilidades asociadas con la productividad, más que competencias digitales avanzadas.",
+    "Propone ocho temáticas en tres niveles: alfabetización en IA para toda la ciudadanía, IA aplicada a los oficios con más empleo y rutas de entrada a ocupaciones digitales."
+   ],
+   "para_el_proyecto": "Es la hipótesis de trabajo que las vacantes pueden confirmar o matizar. Sus ocho temáticas son candidatas, no decisiones."
+  },
+  {
+   "titulo": "Competencias en inteligencia artificial y transformación digital para funcionarios públicos",
+   "autor": "Unesco y Comisión de la Banda Ancha, 2022",
+   "tipo": "Marco de competencias",
+   "que_es": "Marco pensado para servidores públicos, no para la ciudadanía que busca empleo. Propone cinco actitudes (confianza, creatividad, capacidad de adaptación, curiosidad y experimentación) y tres áreas de competencia.",
+   "cifras": [],
+   "ideas": [
+    "Planificación y diseño digital: pensamiento sistémico, identificación y resolución de problemas, visión estratégica.",
+    "Gobernanza y uso de los datos: alfabetización digital, decisiones basadas en datos, privacidad y seguridad, marcos jurídico y ético, fundamentos de la IA.",
+    "Gestión y ejecución digital: centralidad de las personas, iteración, ejecución ágil, liderazgo digital."
+   ],
+   "para_el_proyecto": "Academia Atenea ya usa estas tres áreas como las competencias que quiere promover. Sirven para organizar la oferta, pero no nacieron de la demanda laboral de Bogotá."
+  },
+  {
+   "titulo": "Guía de búsqueda y evaluación de recursos educativos abiertos en IA",
+   "autor": "Academia Atenea, 2026",
+   "tipo": "Guía interna de curaduría",
+   "que_es": "Instrucciones para encontrar y evaluar recursos abiertos de IA en español para jóvenes y adultos de 15 a 45 años, con la intención de integrar la IA en distintos oficios.",
+   "cifras": [],
+   "ideas": [
+    "Cuatro áreas temáticas: ciencia y análisis de datos, aprendizaje automático y modelado, programación y sistemas, y ciberseguridad y privacidad.",
+    "Exige fuentes institucionales verificables, acceso libre, publicación reciente y prioriza contenido interactivo.",
+    "Declara como propósito llevar la IA a los procesos de diferentes oficios laborales."
+   ],
+   "para_el_proyecto": "Las cuatro áreas temáticas son de perfil técnico. El propósito declarado (IA dentro de los oficios) está más cerca de lo que muestran las vacantes que las áreas mismas."
+  }
+ ],
+ "validacion": {
+  "nota": "Contraste con cifras externas, consultadas el 11 de diciembre de 2026. Miden cosas distintas entre sí y frente a este ejercicio, así que sirven para comparar el orden de magnitud, no para igualar números. No fue posible contar ofertas en Computrabajo (el sitio no permite lectura automática) ni en elempleo (la página de resultados no muestra el total).",
+  "columnas": [
+   "Fuente",
+   "Qué mide",
+   "Cifra",
+   "Frente a este ejercicio"
+  ],
+  "filas": [
+   [
+    "Este ejercicio: vacantes del SPE para Bogotá y Cundinamarca, vigentes el 10 de diciembre de 2026",
+    "Vacantes cuyo texto nombra la IA; y vacantes que nombran IA, automatización o trabajo con datos",
+    "0,6% y 2,7%",
+    "Referencia propia"
+   ],
+   [
+    "Observatorio Laboral de la Universidad del Rosario, declaración de Andrés García a El País (1 de mayo de 2026)",
+    "Vacantes con requerimientos asociados a la IA, en Colombia. La nota no dice de qué datos sale",
+    "2%",
+    "Mismo orden de magnitud. Queda entre nuestra cifra estricta y la amplia"
+   ],
+   [
+    "McKinsey Global Institute, «Agents, Robots, and Us», citado por Portafolio (4 de septiembre de 2026)",
+    "Ocupaciones que exigen habilidades de IA como parte del empleo ocupado en Colombia, cuarto trimestre de 2025. No son vacantes",
+    "2,3%",
+    "Mismo orden de magnitud. Es el nivel más bajo entre las cinco mayores economías de la región: Argentina 13%, Chile 6,4%, Brasil 4,9%, México 2,4%"
+   ],
+   [
+    "elempleo, primeras ofertas listadas para «inteligencia artificial» en Bogotá (11 de diciembre de 2026)",
+    "Títulos de los avisos; sin total",
+    "Sin cifra",
+    "Mismos perfiles que en el SPE: docentes de IA, ingenieros y desarrolladores, aprendices y analistas junior, y cargos de mercadeo con IA"
+   ]
+  ],
+  "fuentes": [
+   [
+    "El País, 1 de mayo de 2026",
+    "https://www.elpais.com.co/economia/que-tanto-la-ia-ha-reemplazado-las-ocupaciones-en-colombia-asi-esta-el-mercado-laboral-0130.html"
+   ],
+   [
+    "Portafolio, 4 de septiembre de 2026",
+    "https://www.portafolio.co/tecnologia/solo-el-2-3-del-empleo-en-colombia-exige-habilidades-de-ia-el-nivel-mas-bajo-de-la-region-segun-mckinsey-501881"
+   ],
+   [
+    "elempleo, ofertas de inteligencia artificial en Bogotá",
+    "https://www.elempleo.com/co/ofertas-empleo/bogota/trabajo-inteligencia-artificial"
+   ]
+  ]
+ }
+}

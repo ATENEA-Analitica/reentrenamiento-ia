@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse
 import sys
 
-from . import clasificar, config, correos, cualitativo, cursos, descriptivo, resumen, tablero, vacantes
+from . import clasificar, config, consolidar, correos, cualitativo, ia, cursos, descriptivo, extraer, lotes_api, resumen, tablero, vacantes
 
 
 def _insumos(_):
@@ -60,6 +60,34 @@ def _cualitativo(_):
     print(f"{r['n_vacantes']} vacantes, {r['n_codigos']} codigos, {len(r['categorias'])} categorias")
 
 
+def _extraer(a):
+    r = extraer.correr(modelo=a.modelo, hilos=a.hilos, limite=a.limite)
+    print(f"{r['hechos']:,} de {r['total_textos']:,} textos en {r['ruta']} ({r['errores']} errores, {r['seg_por_texto']} s por texto)")
+
+
+def _lotes(a):
+    if a.accion == "enviar":
+        nuevos = lotes_api.enviar(limite=a.limite)
+        print(f"{len(nuevos)} lotes creados con {sum(l['n'] for l in nuevos):,} textos: {', '.join(l['id'] for l in nuevos)}")
+    elif a.accion == "estado":
+        for f in lotes_api.estado():
+            print(f)
+        print(f"{len(lotes_api.pendientes()):,} textos sin enviar")
+    else:
+        r = lotes_api.recoger()
+        print(f"{r['textos']:,} textos recogidos, {r['fallidos']} fallidos; {r['entrada'] + r['cache_escritura'] + r['cache_lectura']:,} tokens de entrada, "
+              f"{r['salida']:,} de salida; {r['usd']} USD; a este ritmo el total costaria {r['usd_proyectado_total']} USD")
+
+
+def _conceptos(_):
+    print(consolidar.conceptos(k=1200))
+
+
+def _integrar(_):
+    ia.construir()
+    print(consolidar.integrar())
+
+
 def _tablero(_):
     print(tablero.construir())
 
@@ -83,6 +111,10 @@ PASOS = {
     "muestrear": (_muestrear, "saca lotes nuevos para la codificacion abierta"),
     "axial": (_axial, "reune los codigos abiertos para la codificacion axial"),
     "cualitativo": (_cualitativo, "exporta categorias, saturacion y libro de codigos"),
+    "extraer": (_extraer, "extraccion masiva de habilidades con un modelo local (Ollama); se reanuda sola"),
+    "lotes": (_lotes, "extraccion con Claude Haiku 5.5 por lotes: enviar, estado, recoger"),
+    "conceptos": (_conceptos, "agrupa los codigos de la extraccion masiva en conceptos y arma los tramos de lectura"),
+    "integrar": (_integrar, "une conceptos y decisiones de los agentes; escribe data/salida/habilidades.json"),
     "tablero": (_tablero, "arma informes/tablero.html"),
     "todo": (_todo, "corre la cadena completa"),
 }
@@ -99,6 +131,13 @@ def main(argv=None) -> int:
             sp.add_argument("--lotes", type=int, default=8)
             sp.add_argument("--por-lote", type=int, default=25, dest="por_lote")
             sp.add_argument("--filtro", default=None, help="expresion de pandas.query para muestreo teorico")
+        if nombre == "extraer":
+            sp.add_argument("--modelo", default=extraer.MODELO)
+            sp.add_argument("--hilos", type=int, default=4)
+            sp.add_argument("--limite", type=int, default=None, help="cuantos textos nuevos leer en esta corrida")
+        if nombre == "lotes":
+            sp.add_argument("accion", choices=["enviar", "estado", "recoger"])
+            sp.add_argument("--limite", type=int, default=None, help="cuantos textos enviar (sin limite: todos los que faltan)")
     a = p.parse_args(argv)
     return PASOS[a.paso][0](a) or 0
 
