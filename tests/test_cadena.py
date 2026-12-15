@@ -1,7 +1,7 @@
 """Pruebas sobre vacantes sinteticas: depuracion, clasificacion y alineacion."""
 import pandas as pd
 
-from reentrenamiento_ia import clasificar, cursos, resumen, vacantes
+from reentrenamiento_ia import clasificar, cursos, potencial, resumen, vacantes
 
 
 def _crudo():
@@ -28,6 +28,22 @@ def _crudo():
 
 def _clasificadas():
     return clasificar.clasificar(vacantes.depurar(_crudo()))
+
+
+def test_ventana_ia_arranca_en_la_primera_mencion_y_cuenta_avisos_por_fecha():
+    datos = pd.DataFrame({
+        "fecha_publicacion": pd.to_datetime(["2026-09-01", "2026-09-04", "2026-09-06", "2026-09-07"]),
+        "territorio": ["Bogotá", "Bogotá", "Cundinamarca", "Bogotá"],
+        "clave": ["a", "b", "a", "b"],
+    })
+    contexto = pd.DataFrame({"orden": [3, 3], "nombra_ia": [False, True]}, index=["a", "b"])
+    assert potencial._por_semana(datos, contexto) == [
+        {"inicio": "2026-09-04", "fin": "2026-09-06", "menciones": 1, "alto": 2,
+         "bogota": [1, 0, 0], "cundinamarca": [0, 0, 1]},
+        {"inicio": "2026-09-07", "fin": "2026-09-07", "menciones": 1, "alto": 1,
+         "bogota": [1], "cundinamarca": [0]},
+    ]
+    assert potencial._por_semana(datos, contexto.assign(nombra_ia=False)) == []
 
 
 def test_depurar_deja_una_fila_por_codigo():

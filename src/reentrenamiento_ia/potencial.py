@@ -42,6 +42,31 @@ def _nombre(ficha: dict) -> str:
     return re.sub(r"\s*\(\d+\)$", "", ficha["codigos"][0])
 
 
+def _por_semana(vacantes: pd.DataFrame, contexto: pd.DataFrame) -> list[dict]:
+    """Desde la primera mención observada, conserva las barras diarias y los totales semanales."""
+    filas = vacantes[["fecha_publicacion", "territorio", "clave"]].join(
+        contexto[["orden", "nombra_ia"]], on="clave", validate="m:1")
+    inicio = filas.loc[filas["nombra_ia"].eq(True), "fecha_publicacion"].min()
+    if pd.isna(inicio):
+        return []
+    filas = filas.loc[filas["fecha_publicacion"] >= inicio].copy()
+    filas["alto"] = filas["orden"].eq(ORDEN["alto"])
+    # Cada fila es un aviso, incluso si el texto se repite en fechas diferentes.
+    dias = pd.date_range(inicio, filas["fecha_publicacion"].max())
+    diarios = pd.crosstab(filas["fecha_publicacion"], filas["territorio"]).reindex(
+        index=dias, columns=["Bogotá", "Cundinamarca"], fill_value=0)
+    diarios[["alto", "menciones"]] = filas.groupby("fecha_publicacion")[["alto", "nombra_ia"]].sum().reindex(
+        dias, fill_value=0).to_numpy()
+    salida = []
+    for _, grupo in diarios.groupby(dias.to_period("W-SUN")):
+        salida.append({
+            "inicio": grupo.index[0].strftime("%Y-%m-%d"), "fin": grupo.index[-1].strftime("%Y-%m-%d"),
+            "menciones": int(grupo["menciones"].sum()), "alto": int(grupo["alto"].sum()),
+            "bogota": grupo["Bogotá"].tolist(), "cundinamarca": grupo["Cundinamarca"].tolist(),
+        })
+    return salida
+
+
 def construir() -> dict:
     lec = lectura()
     fichas = {int(f["id"].lstrip("c")): f
@@ -133,6 +158,7 @@ def construir() -> dict:
     salida = {
         "total_vacantes": total_v, "total_puestos": total_p,
         "conceptos_leidos": int(len(lec)), "conceptos_por_potencial": {k: int(conteo.get(k, 0)) for k in ORDEN},
+        "por_semana": _por_semana(ia._vacantes(), ctx),
         "resumen": resumen, "niveles": niveles, "temas": temas, "habilidades": habilidades,
         "nota": "El potencial es una estimación de lectura hecha concepto por concepto; no es una medición ni un pronóstico.",
     }

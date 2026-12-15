@@ -625,7 +625,12 @@ main>section.capitulo { padding-top:22px }
 #balance-ia { display:flex; align-items:center; gap:12px; padding:9px 14px; background:var(--acento-suave); border-radius:14px; font-size:15px }
 #balance-ia .pegatina { width:48px }
 #balance-ia b { color:var(--acento) }
-#g-ia-semanal { min-width:0; height:266px; margin-top:10px }
+#controles-serie { display:flex; flex-wrap:wrap; gap:8px }
+#g-diario { min-width:0; height:385px; margin-top:14px }
+#semanal-ia details { overflow:auto }
+#semanal-ia table { min-width:640px }
+#semanal-ia .cab-barras h3 { font-family:var(--titular) }
+#semanal-ia .alternar button { padding:8px 12px }
 #nota-semanas { color:var(--tinta2); font-size:14px; margin:6px 0 12px }
 #semanal-ia summary { color:var(--acento); cursor:pointer; font-size:14px; font-weight:700 }
 #semanal-ia table { margin-top:12px }

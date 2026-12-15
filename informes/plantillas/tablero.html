@@ -215,8 +215,8 @@ a{color:var(--acento)}
 <section id="potencial" class="capitulo"><div class="ancho">
   <div class="cab-capitulo">
     <div class="paso-n">01 &nbsp; / &nbsp; Vacantes</div>
-    <h2 id="pot-h">¿En qué tareas puede <em>ayudar la IA?</em></h2>
-    <p>Analizamos las habilidades que piden los empleadores de Bogotá y Cundinamarca. Los agentes estimaron el potencial de apoyo de la IA en cada tarea.</p>
+    <h2 id="pot-h">¿Qué revelan las vacantes <em>sobre la IA?</em></h2>
+    <p>Comparamos los avisos que mencionan la IA con los que piden tareas en las que podría ayudar. Los agentes estimaron el potencial de apoyo a partir de las habilidades solicitadas.</p>
   </div>
   <div id="pot-c"></div>
 </div></section>
@@ -269,26 +269,30 @@ a{color:var(--acento)}
 
 <section id="fechas"><div class="ancho">
   <div class="paso-n">Datos de apoyo</div>
-  <h2>Las fechas: qué ventana estamos mirando</h2>
-  <p class="bajada">Antes de leer cualquier cifra hay que saber de cuándo es. La descarga no es una serie histórica.</p>
+  <h2>¿Cuándo se publicaron los avisos?</h2>
   <div class="aviso" id="aviso-fechas"></div>
   <div class="rej">
-    <div class="tar c12"><h3>Vacantes publicadas por día</h3><div class="sub">Ofertas vigentes al corte, por fecha de publicación y territorio</div><div class="graf" id="g-diario"></div></div>
-    <div class="tar c12" id="semanal-ia" hidden>
+    <div class="tar c12" id="semanal-ia">
       <div class="cab-barras">
-        <h3>¿Cuántos avisos mencionan la IA cada semana?</h3>
-        <div id="unidad-ia" class="alternar" role="group" aria-label="Medida de las menciones semanales">
-          <button type="button" data-unidad="pct" aria-pressed="true">Porcentaje</button>
-          <button type="button" data-unidad="vacantes" aria-pressed="false">Avisos</button>
+        <h3 id="titulo-serie">Vacantes publicadas por día</h3>
+        <div id="controles-serie" hidden>
+          <div class="alternar" role="group" aria-label="Agrupar las barras de vacantes">
+            <button type="button" data-barras="dia" aria-pressed="true">Día</button>
+            <button type="button" data-barras="semana" aria-pressed="false">Semana</button>
+          </div>
+          <div class="alternar" role="group" aria-label="Unidad de las líneas semanales">
+            <button type="button" data-unidad="pct" aria-pressed="true">Porcentaje</button>
+            <button type="button" data-unidad="avisos" aria-pressed="false">Avisos</button>
+          </div>
         </div>
       </div>
-      <p class="sub">Por semana de publicación, sobre los avisos de Bogotá y Cundinamarca que seguían vigentes al corte.</p>
-      <div id="balance-ia"></div>
-      <div class="graf" id="g-ia-semanal" role="img" aria-label="Menciones explícitas de IA por semana. Los valores están en la tabla desplegable."></div>
+      <p class="sub" id="periodo-serie">Avisos vigentes al corte, por fecha de publicación y territorio.</p>
+      <div id="balance-ia" hidden></div>
+      <div class="graf" id="g-diario" role="img" aria-labelledby="titulo-serie" aria-describedby="periodo-serie nota-semanas"></div>
       <p id="nota-semanas"></p>
-      <details><summary>Ver cifras por semana</summary>
-        <table aria-label="Avisos con mención explícita de IA por semana">
-          <thead><tr><th>Semana</th><th class="n">Con IA</th><th class="n">Total</th><th class="n">% con IA</th></tr></thead>
+      <details hidden><summary>Ver cifras por semana</summary>
+        <table aria-label="Menciones y alto potencial de apoyo por semana">
+          <thead><tr><th>Semana</th><th class="n">Bogotá</th><th class="n">Cundinamarca</th><th class="n">Total</th><th class="n">Mencionan IA</th><th class="n">Alto potencial</th></tr></thead>
           <tbody id="tabla-semanas"></tbody>
         </table>
       </details>
@@ -430,7 +434,7 @@ $('kpis').innerHTML = [
   ['No exigen educación superior', k.sin_educacion_superior_pct.toLocaleString('es-CO')+'%', 'Piden primaria, secundaria o media'],
   ['Pagan hasta 2 millones', k.hasta_2_millones_pct.toLocaleString('es-CO')+'%', `De las que informan salario; ${p1(k.salario_a_convenir_pct)}% dice «a convenir»`],
 ].map(([e,v,t]) => `<div class="kpi"><div class="et">${e}</div><div class="val">${v}</div><div class="nota">${t}</div></div>`).join('');
-$('aviso-fechas').innerHTML = `<b>Vigencia de los avisos.</b> El archivo trae solo las vacantes que seguían abiertas el ${fecha(d.corte)}. El ${p1(k.vigencia_60_dias_pct)}% dura exactamente 60 días, así que casi todo lo que vemos se publicó entre el ${fecha(d.ventana[0])} y el ${fecha(d.ventana[1])}. Solo ${n(k.ofertas_antes_de_ventana)} vacantes son anteriores, con vigencias largas. Con estos datos se puede describir bien la demanda abierta en ese momento y comparar semanas dentro de la ventana; no se puede hablar de tendencias anuales ni de estacionalidad. A las vacantes les quedan en mediana ${k.mediana_dias_restantes} días de vigencia.`;
+$('aviso-fechas').innerHTML = `<b>Solo vemos los avisos vigentes al ${fecha(d.corte)}.</b> El ${p1(k.vigencia_60_dias_pct)}% dura 60 días, por eso la mayoría se concentra desde el ${fecha(d.ventana[0])}. Los ${n(k.ofertas_antes_de_ventana)} anteriores tienen vigencias más largas. Al corte, la mediana de días restantes era de ${n(k.mediana_dias_restantes)}.`;
 $('pie').innerHTML = `Fuente: Servicio Público de Empleo, descarga del ${fecha(d.corte)}. Una fila por código de vacante. La descripción llega cortada a unos 1.000 caracteres en el ${p1(k.descripcion_cortada_pct)}% de los avisos y el ${p1(k.texto_repetido_pct)}% repite el texto de otro aviso. El ${p1(k.primer_prestador_pct)}% llega por un solo prestador (${esc(k.primer_prestador)}).`;
 
 /* utilidades de gráficos */
@@ -459,72 +463,101 @@ function calor(id, filas, cols, valores, izq=130){
       emphasis:{itemStyle:{borderColor:css('--tinta'),borderWidth:1}}}] }]; }
 const orden5 = () => ['--o1','--o2','--o3','--o4','--o5'].map(css);
 
-// La serie de IA usa semanas que empiezan en lunes y tienen al menos 500 avisos.
-const porcentajeIA = valor => valor.toLocaleString('es-CO',{minimumFractionDigits:2,maximumFractionDigits:2}) + '%';
-const semanasIA = (D.ia?.ia_por_semana || [])
-  .filter(s => s.semana >= d.ventana[0] && s.semana <= d.ventana[1])
-  .map(s => {
-    const domingo = new Date(Date.parse(s.semana) + 6 * 86400000).toISOString().slice(0,10);
-    const parcial = domingo > d.ventana[1];
-    const fin = parcial ? d.ventana[1] : domingo;
-    const total = d.diario.filter(dia => dia.fecha >= s.semana && dia.fecha <= fin)
-      .reduce((suma,dia) => suma + dia.ofertas,0);
-    return {...s, total, parcial, periodo:fcorta(s.semana)+' – '+fcorta(fin)};
-  });
-let unidadIA = 'pct';
+// Las barras conservan la fecha real de cada aviso. Las dos líneas comparten el total semanal.
+const suma = valores => valores.reduce((a,v) => a+v,0);
+const porcentajeIA = (valor,total) => total ? (100*valor/total).toLocaleString('es-CO',
+  {minimumFractionDigits:2,maximumFractionDigits:2})+'%' : 'Sin avisos';
+const semanasIA = (D.potencial?.por_semana || []).map(s => {
+  const bog = suma(s.bogota), cun = suma(s.cundinamarca);
+  const parcial = s.bogota.length < 7;
+  const periodo = fcorta(s.inicio)+' – '+fcorta(s.fin)+(parcial?' (parcial)':'');
+  return {...s,bog,cun,total:bog+cun,periodo,parcial};
+});
+const diasIA = semanasIA.flatMap(s => s.bogota.map((bog,i) => ({
+  fecha:new Date(Date.parse(s.inicio)+i*86400000).toISOString().slice(0,10),
+  bog, cun:s.cundinamarca[i], semana:s, centro:i===Math.floor((s.bogota.length-1)/2)
+})));
+let unidadIA = 'pct', barrasIA = 'dia';
 if (semanasIA.length) {
-  $('semanal-ia').hidden = false;
-  const menciones = semanasIA.reduce((suma,s) => suma + s.vacantes,0);
-  const total = semanasIA.reduce((suma,s) => suma + s.total,0);
-  const fuera = D.ia.familias.find(f => f.familia==='IA nombrada')?.vacantes - menciones;
-  const ultima = semanasIA[semanasIA.length-1];
-  $('balance-ia').innerHTML = calcomania(5,'analisis') +
-    `<span><b>${n(menciones)} de ${n(total)} avisos (${porcentajeIA(100*menciones/total)})</b> mencionan la IA en las semanas representadas. ${fuera>0?`Otros ${n(fuera)} avisos con IA quedan fuera de la serie.`:''}</span>`;
-  $('nota-semanas').textContent = (ultima.parcial ? `La línea punteada marca una semana parcial (${ultima.periodo}). ` : '') +
-    'Se incluyen semanas con al menos 500 avisos. El periodo es demasiado corto para establecer una tendencia.';
+  const primera = semanasIA[0], ultima = semanasIA[semanasIA.length-1];
+  const total = suma(semanasIA.map(s=>s.total));
+  const texto = campo => {
+    const v = suma(semanasIA.map(s=>s[campo]));
+    return `${n(v)} (${porcentajeIA(v,total)})`;
+  };
+  $('controles-serie').hidden = $('balance-ia').hidden = $('semanal-ia').querySelector('details').hidden = false;
+  $('periodo-serie').textContent = `Del ${fecha(primera.inicio)}, fecha de la primera mención de IA, al ${fecha(ultima.fin)}. Las barras muestran avisos por territorio. Las líneas se calculan por semana sobre ambos territorios.`;
+  $('balance-ia').innerHTML = calcomania(5,'analisis') + `<span>De los <b>${n(total)} avisos</b> de este periodo,
+    <b>${texto('menciones')}</b> mencionan la IA y <b>${texto('alto')}</b> incluyen tareas con alto potencial de apoyo. Un aviso puede estar en ambos grupos.</span>`;
+  $('nota-semanas').textContent = `Para ver las menciones con mayor detalle, oculta «Alto potencial de apoyo» en la leyenda. Antes del ${fcorta(d.ventana[0])} hay pocos avisos vigentes. ${ultima.parcial ? 'El tramo punteado marca la semana incompleta ('+fcorta(ultima.inicio)+' – '+fcorta(ultima.fin)+'). ' : ''}La cobertura varía y limita la comparación entre semanas.`;
   $('tabla-semanas').innerHTML = semanasIA.map(s =>
-    `<tr><td>${s.periodo}${s.parcial?' (parcial)':''}</td><td class="n">${n(s.vacantes)}</td><td class="n">${n(s.total)}</td><td class="n">${porcentajeIA(s.pct)}</td></tr>`
+    `<tr><td>${s.periodo}</td><td class="n">${n(s.bog)}</td><td class="n">${n(s.cun)}</td><td class="n">${n(s.total)}</td>
+      ${['menciones','alto'].map(k=>`<td class="n">${n(s[k])} · ${porcentajeIA(s[k],s.total)}</td>`).join('')}</tr>`
   ).join('');
-  $('unidad-ia').addEventListener('click', evento => {
+  $('controles-serie').addEventListener('click', evento => {
     const boton = evento.target.closest('button');
-    if (!boton || boton.dataset.unidad === unidadIA) return;
-    unidadIA = boton.dataset.unidad;
-    for (const b of $('unidad-ia').children) b.setAttribute('aria-pressed', String(b===boton));
-    echarts.getInstanceByDom($('g-ia-semanal')).setOption(graficoSemanalIA(),true);
+    if (!boton) return;
+    if (boton.dataset.unidad) unidadIA = boton.dataset.unidad;
+    if (boton.dataset.barras) barrasIA = boton.dataset.barras;
+    for (const b of boton.parentElement.children) b.setAttribute('aria-pressed',String(b===boton));
+    const grafico = echarts.getInstanceByDom($('g-diario'));
+    const opcion = graficoSemanalIA();
+    opcion.legend.selected = grafico.getOption().legend[0].selected;
+    grafico.setOption(opcion,true);
   });
 }
 
 function graficoSemanalIA() {
-  const b = base(), pct = unidadIA === 'pct';
-  const valor = s => s[unidadIA], mostrar = pct ? porcentajeIA : n;
-  const azul = css('--acento'), naranja = css('--s2');
-  const ultimo = semanasIA.length-1;
-  const pico = semanasIA.map(valor).indexOf(Math.max(...semanasIA.map(valor)));
-  const linea = {
-    type:'line', symbol:'circle', symbolSize:10, itemStyle:{color:azul,borderWidth:2,borderColor:css('--sup')},
-    lineStyle:{width:3,color:azul},
-    label:{show:true,position:'top',color:css('--tinta'),fontWeight:700,
-      textBorderColor:css('--sup'),textBorderWidth:3,
-      formatter:q => $('g-ia-semanal').clientWidth >= 540 || q.dataIndex===pico || q.dataIndex===ultimo ? mostrar(q.value) : ''},
-    labelLayout:{hideOverlap:true}
-  };
-  const series = [{...linea, data:semanasIA.map(s => s.parcial ? null : valor(s))}];
-  if (semanasIA[ultimo].parcial) {
-    series.push({...linea, lineStyle:{width:3,color:naranja,type:'dashed'},
-      data:semanasIA.map((s,i) => i===ultimo ? {value:valor(s),itemStyle:{color:naranja}} :
-        i===ultimo-1 ? {value:valor(s),symbol:'none',label:{show:false}} : null)});
+  const b = base(), pct = unidadIA==='pct', diario = barrasIA==='dia';
+  const puntos = diario ? diasIA : semanasIA.map(s=>({...s,fecha:s.inicio,semana:s,centro:true}));
+  const color = css('--tinta2');
+  const nombres = ['Bogotá','Cundinamarca','Mención de IA','Alto potencial de apoyo'];
+  $('titulo-serie').textContent = 'Vacantes, menciones de IA y potencial de apoyo';
+  const series = ['bog','cun'].map((k,i)=>({
+    type:'bar', name:nombres[i], stack:'territorio', data:puntos.map(p=>p[k]),
+    itemStyle:{color:i?'#f4934f':'#5486ec',opacity:.78},barCategoryGap:'20%'
+  }));
+  for (const [i,k] of ['menciones','alto'].entries()) {
+    const tono = i ? css('--s3') : css('--s7');
+    const valor = s => s.total ? (pct ? 100*s[k]/s.total : s[k]) : null;
+    const linea = {
+      type:'line', name:nombres[i+2], yAxisIndex:1, z:5, showAllSymbol:true,
+      symbol:i?'diamond':'circle', symbolSize:i?11:9,
+      itemStyle:{color:tono,borderWidth:1.5,borderColor:css('--sup')},
+      lineStyle:{width:3,color:tono,shadowColor:css('--sup'),shadowBlur:3}
+    };
+    // El punto de cada semana va sobre su día central, incluso al cambiar la agrupación.
+    const datos = puntos.flatMap((p,x)=>p.centro?[[x,valor(p.semana)]]:[]);
+    const ultima = semanasIA[semanasIA.length-1];
+    if (ultima.parcial && datos.length>1) {
+      const fin = datos.pop();
+      series.push({...linea,lineStyle:{...linea.lineStyle,type:'dashed'},
+        data:[{value:datos[datos.length-1],symbol:'none'},fin]});
+    }
+    series.push({...linea,data:datos});
   }
   return {
     textStyle:b.textStyle, animation:!IMP && !matchMedia('(prefers-reduced-motion: reduce)').matches, animationDuration:300,
-    tooltip:{...b.tooltip,trigger:'axis',formatter:items=>{
-      const s = semanasIA[items[0].dataIndex];
-      return `<b>${s.periodo}${s.parcial?' (parcial)':''}</b><br>${n(s.vacantes)} de ${n(s.total)} avisos<br>Mencionan IA · <b>${porcentajeIA(s.pct)}</b>`;
+    legend:{data:nombres,top:0,itemWidth:16,itemHeight:11,itemGap:14,textStyle:{color:css('--tinta')}},
+    tooltip:{...b.tooltip,trigger:'axis',axisPointer:{type:'shadow'},formatter:items=>{
+      const p = puntos.find(p=>p.fecha===items[0].axisValue);
+      if (!p) return '';
+      const s = p.semana;
+      return `<b>${diario?fcorta(p.fecha):s.periodo}</b><br>Bogotá · ${n(p.bog)}<br>Cundinamarca · ${n(p.cun)}
+        <br><br><b>${diario?s.periodo+' · ':''}${n(s.total)} avisos</b>
+        <br>Mención de IA · ${n(s.menciones)} (${porcentajeIA(s.menciones,s.total)})
+        <br>Alto potencial · ${n(s.alto)} (${porcentajeIA(s.alto,s.total)})`;
     }},
-    grid:{left:pct?50:34,right:25,top:32,bottom:34},
-    xAxis:{...b._x,type:'category',boundaryGap:false,data:semanasIA.map(s=>fcorta(s.semana)),
-      axisLabel:{color:css('--tinta2'),showMinLabel:true,showMaxLabel:true,hideOverlap:true}},
-    yAxis:{...b._y,type:'value',min:0,splitNumber:4,minInterval:pct?0.01:1,
-      axisLabel:{color:css('--tinta2'),formatter:v=>pct?v.toLocaleString('es-CO')+'%':n(v)}},
+    grid:{left:48,right:48,top:104,bottom:34},
+    xAxis:{...b._x,type:'category',data:puntos.map(p=>p.fecha),
+      axisLabel:{color,formatter:fcorta,interval:diario?6:0,hideOverlap:true}},
+    yAxis:[
+      {...b._y,type:'value',name:diario?'Avisos/día':'Avisos/semana',nameTextStyle:{color,align:'left',padding:[0,0,0,-32]},
+        axisLabel:{color,formatter:comp},min:0,splitNumber:5},
+      {...b._y,type:'value',name:pct?'IA · % semanal':'IA · avisos/sem.',nameTextStyle:{color,align:'right',padding:[0,-32,0,0]},
+        axisLabel:{color,formatter:v=>pct?v.toLocaleString('es-CO')+'%':comp(v)},
+        min:0,minInterval:pct?0.01:1,splitNumber:5,splitLine:{show:false}}
+    ],
     series
   };
 }
@@ -557,14 +590,16 @@ function opciones(){
         data:H.filter(h=>h.grupo===g).map(h=>({value:[h.hoy_pct,h.neto_2032],h,label:{show:marca.has(h.habilidad),formatter:h.habilidad.replace(' (sin IA)','').replace(', automatización y datos',' y datos'),position:h.hoy_pct>24?'left':'right',color:css('--tinta'),fontSize:11.5}})),
         labelLayout:{hideOverlap:true}})) }]); }
   /* fechas */
-  const fechas = [...new Set(d.diario.map(x=>x.fecha))].sort();
-  const serie = t => fechas.map(f => (d.diario.find(x=>x.fecha===f && x.territorio===t)||{}).ofertas || 0);
-  o.push(['g-diario',{ tooltip:{...b.tooltip,trigger:'axis',valueFormatter:n}, legend:{top:0,right:0,textStyle:{color:css('--tinta2')},icon:'roundRect',itemWidth:12,itemHeight:12},
-    grid:{left:52,right:18,top:34,bottom:30},
-    xAxis:{type:'category',data:fechas,...b._x,axisLabel:{color:css('--tinta2'),formatter:fcorta,interval:6}},
-    yAxis:{type:'value',...b._y},
-    series:[['Bogotá','--s1'],['Cundinamarca','--s2']].map(([t,c])=>({name:t,type:'bar',stack:'t',data:serie(t),itemStyle:{color:css(c),borderColor:css('--sup'),borderWidth:.5},barCategoryGap:'18%'})) }]);
-  if (semanasIA.length) o.push(['g-ia-semanal',graficoSemanalIA()]);
+  if (semanasIA.length) o.push(['g-diario',graficoSemanalIA()]);
+  else {
+    const fechas = [...new Set(d.diario.map(x=>x.fecha))].sort();
+    const serie = t => fechas.map(f => (d.diario.find(x=>x.fecha===f && x.territorio===t)||{}).ofertas || 0);
+    o.push(['g-diario',{ tooltip:{...b.tooltip,trigger:'axis',valueFormatter:n}, legend:{top:0,right:0,textStyle:{color:css('--tinta2')},icon:'roundRect',itemWidth:12,itemHeight:12},
+      grid:{left:52,right:18,top:34,bottom:30},
+      xAxis:{type:'category',data:fechas,...b._x,axisLabel:{color:css('--tinta2'),formatter:fcorta,interval:6}},
+      yAxis:{type:'value',...b._y},
+      series:[['Bogotá','--s1'],['Cundinamarca','--s2']].map(([t,c])=>({name:t,type:'bar',stack:'t',data:serie(t),itemStyle:{color:css(c),borderColor:css('--sup'),borderWidth:.5},barCategoryGap:'18%'})) }]);
+  }
   o.push(['g-dia',{ tooltip:{...b.tooltip,trigger:'axis',valueFormatter:n}, grid:{left:46,right:8,top:14,bottom:26},
     xAxis:{type:'category',data:d.por_dia_semana.map(x=>x.dia.slice(0,3)),...b._x}, yAxis:{type:'value',...b._y},
     series:[{type:'bar',data:d.por_dia_semana.map(x=>x.promedio_ofertas),barMaxWidth:24,itemStyle:{color:css('--s1'),borderRadius:[4,4,0,0]}}] }]);
