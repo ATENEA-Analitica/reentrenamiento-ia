@@ -682,12 +682,18 @@ body:has(#detalle[open]) { overflow:hidden }
 .cab-catalogo { margin-bottom:22px }
 .cab-catalogo h2 { font-size:clamp(29px,2.7vw,38px); letter-spacing:-.045em; margin:4px 0; line-height:1.1 }
 #origen-recursos { margin:6px 0 0; max-width:460px; color:var(--tinta2); font-size:15px }
-#atajos { display:flex; flex-basis:55%; background:#082c5a; padding:18px 6px; border-radius:18px; align-items:stretch }
-#atajos a { flex:1; padding:0 20px; display:block; font-size:14px; text-decoration:none; font-weight:650; color:white; line-height:1.3 }
-#atajos a+a { border-left:1px solid #466289 }
-#atajos a:hover { text-decoration:underline }
+#atajos { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); flex-basis:55%; background:#082c5a; padding:6px; border-radius:18px; gap:4px }
+#atajos button { position:relative; background:none; border:0; border-radius:13px; padding:9px 14px 12px; text-align:left; font-size:14px; font-weight:650; color:white; line-height:1.3 }
+#atajos button:hover { background:#15457e }
 #atajos strong { display:block; font-size:32px; letter-spacing:-.05em; color:#69eee0 }
-#atajos a:last-child strong { color:#ffac67 }
+#atajos [data-seleccion=ia] strong { color:#ffac67 }
+#atajos [aria-pressed=true] { background:#164b85; box-shadow:inset 0 0 0 2px #69eee0 }
+#atajos [aria-pressed=true]::after { content:"✓" / ""; position:absolute; top:10px; right:10px; background:#69eee0; color:#082c5a; border-radius:50%; width:20px; line-height:20px; text-align:center }
+#atajos #ver-seleccion { grid-column:1/-1; text-align:center; padding:7px 4px; font-size:13px; color:#d7edff }
+#atajos #ver-seleccion:hover { text-decoration:underline }
+#atajos button:focus-visible { outline-offset:-3px }
+#conteo { scroll-margin-top:22px }
+.imp #ver-seleccion { display:none }
 #filtros { display:block }
 .buscador,#mas-filtros>div {
   display:grid;
@@ -786,7 +792,7 @@ body:has(#detalle[open]) { overflow:hidden }
   .cab-catalogo { align-items:stretch; flex-direction:column }
   #atajos { flex-basis:auto }
   #origen-recursos { max-width:none }
-  #atajos a { text-align:center }
+  #atajos button { text-align:center }
   .lectura-grupo { flex-wrap:wrap }
   .lectura-grupo dl { width:100% }
   .lectura-grupo dl>div:first-child { border-left:none; padding-left:0 }
@@ -799,8 +805,9 @@ body:has(#detalle[open]) { overflow:hidden }
   .resumen-resultados,.cab-grupos { gap:10px; flex-wrap:wrap }
 }
 @media(max-width:580px) {
-  #atajos { padding:14px 4px }
-  #atajos a { font-size:12px; padding:0 6px }
+  #atajos { padding:4px; gap:2px }
+  #atajos button { font-size:12px; padding:8px 5px }
+  #atajos [aria-pressed=true]::after { top:6px; right:5px; width:14px; line-height:14px; font-size:10px }
   #atajos strong { font-size:26px }
   .buscador { padding:14px; gap:12px }
   .consulta,.buscador>label:nth-child(2) { grid-column:1/-1 }
@@ -1032,7 +1039,7 @@ main>section.capitulo { padding-top:22px }
       <h2>¿Qué quieres aprender?</h2>
       <p id="origen-recursos"></p>
     </div>
-    <div id="atajos"></div>
+    <div id="atajos" role="group" aria-label="Filtrar por formato y enseñanza de IA"></div>
   </div>
   <form id="filtros">
     <div class="cab-grupos">
@@ -1339,6 +1346,16 @@ function coincideTema(recurso, tema) {
   });
 }
 
+/** @param {HTMLFormElement} formulario @param {string} seleccion */
+function aplicarTipoRecurso(formulario, seleccion) {
+  const formato = formulario.elements.namedItem('formato');
+  const ia = formulario.elements.namedItem('ia');
+  if (formato instanceof HTMLSelectElement && ia instanceof HTMLInputElement) {
+    formato.value = seleccion === 'cursos' || seleccion === 'ia' ? formatosCurso[0].nombre : '';
+    ia.checked = seleccion === 'ia' || seleccion === 'sin-pago';
+  }
+}
+
 /**
  * @param {Recurso[]} recursos
  * @param {(titulo:string, elemento:HTMLElement)=>void} mostrar
@@ -1352,10 +1369,10 @@ function prepararExplorador(recursos, mostrar) {
     if (!el) throw new Error('Falta el control ' + id);
     return el;
   }
-  const propios = recursos.filter(esAtenea);
   const etiquetaAtenea = elemento('solo-atenea');
-  etiquetaAtenea.hidden = !propios.length;
-  etiquetaAtenea.querySelector('span')?.replaceChildren(`Atenea (${propios.length})`);
+  etiquetaAtenea.hidden = !recursos.some(esAtenea);
+  const atajos = elemento('atajos').querySelectorAll('button[data-seleccion]');
+  const verSeleccion = elemento('ver-seleccion');
   const grupos = elemento('tipologias');
   const resumen = elemento('orientacion');
   const lista = elemento('resultados');
@@ -1446,8 +1463,12 @@ function prepararExplorador(recursos, mostrar) {
     const activos = resumen.querySelector('.activos');
     if (areaActiva) activos?.insertAdjacentHTML('beforeend',`<button type="button" data-quitar="area">${esc(areaActiva)} ×</button>`);
     for (const [campo, valor] of new FormData(formulario)) {
-      if (!valor || ['orden','buscar','ia','gratis','duracion','atenea'].includes(campo)) continue;
-      activos?.insertAdjacentHTML('beforeend',`<button type="button" data-quitar="${esc(campo)}">${esc(valor)} ×</button>`);
+      if (!valor || campo === 'orden' || campo === 'buscar') continue;
+      const control = formulario.elements.namedItem(campo);
+      const etiqueta = control instanceof HTMLSelectElement
+        ? control.selectedOptions[0].text
+        : control instanceof HTMLInputElement ? control.labels?.[0]?.textContent?.trim() : null;
+      activos?.insertAdjacentHTML('beforeend',`<button type="button" data-quitar="${esc(campo)}">${esc(etiqueta || valor)} ×</button>`);
     }
     if (new FormData(formulario).has('atenea')) {
       const convocatorias = visibles.filter(({r}) => r.acceso === 'convocatoria').length;
@@ -1484,21 +1505,43 @@ function prepararExplorador(recursos, mostrar) {
     const herramienta = String(filtros.get('herramienta') || '');
     /** @param {string} campo @param {string} valor */
     const coincide = (campo, valor) => !filtros.get(campo) || filtros.get(campo) === valor;
-    const base = indice.filter(({r, texto, tipo, area}) =>
+    const comunes = indice.filter(({r, texto}) =>
       palabras.every(palabra => texto.includes(palabra)) &&
       (!tema || coincideTema(r, tema)) &&
       (!herramienta || r.herramientas?.includes(herramienta)) &&
-      (vista==='area' || !areaActiva || area.nombre===areaActiva) &&
-      (vista==='formato' || coincide('formato',tipo.nombre)) &&
       coincide('nivel', r.nivel) && coincide('duracion',franja(r)) &&
       coincide('acceso',accesoCurso(r)) && coincide('certificado',certificadoCurso(r)) &&
       coincide('institucion',r.Institución) && coincide('pais',r.País) &&
-      (!filtros.has('gratis') || !r.pago_para_practicar) &&
-      (!filtros.has('atenea') || esAtenea(r)) &&
-      (!filtros.has('ia') || r.usa_ia)
+      (!filtros.has('gratis') || !r.pago_para_practicar)
     );
-    pintarGrupos(base);
-    const visibles = base.filter(({area,tipo}) => (!areaActiva || area.nombre===areaActiva) && coincide('formato',tipo.nombre));
+    // Cada control muestra cuántos resultados devolvería al cambiar solo su selección.
+    const propios = comunes.filter(item => esAtenea(item.r));
+    const base = filtros.has('atenea') ? propios : comunes;
+    const porArea = areaActiva ? base.filter(item => item.area.nombre === areaActiva) : base;
+    const soloIA = filtros.has('ia');
+    const todosLosFormatos = soloIA ? porArea.filter(item => item.r.usa_ia) : porArea;
+    /** @param {typeof indice[number]} item */
+    const coincideTipo = item => coincide('formato', item.tipo.nombre) && (!soloIA || item.r.usa_ia);
+    const visibles = porArea.filter(coincideTipo);
+    const totalAtenea = propios.filter(item => (!areaActiva || item.area.nombre === areaActiva) && coincideTipo(item)).length;
+    etiquetaAtenea.querySelector('span')?.replaceChildren(`Atenea (${totalAtenea})`);
+    pintarGrupos(vista === 'area' ? base.filter(coincideTipo) : todosLosFormatos);
+    const enLinea = porArea.filter(item => item.tipo.id === 0);
+    const totales = new Map([
+      ['todos', porArea.length], ['cursos', enLinea.length],
+      ['ia', enLinea.filter(item => item.r.usa_ia).length]
+    ]);
+    const activo = formato.value === formatosCurso[0].nombre ? (soloIA ? 'ia' : 'cursos')
+      : !formato.value && !soloIA ? 'todos' : '';
+    for (const boton of atajos) {
+      const clave = boton.getAttribute('data-seleccion') || '';
+      boton.setAttribute('aria-pressed',String(clave === activo));
+      boton.querySelector('strong')?.replaceChildren(String(totales.get(clave)));
+    }
+    const seleccion = [formato.value, soloIA ? 'Enseña IA' : ''].filter(Boolean).join(' · ');
+    verSeleccion.textContent = visibles.length
+      ? `${seleccion ? seleccion+' · ' : ''}Ver ${visibles.length} ${visibles.length===1?'resultado':'resultados'} ↓`
+      : 'Sin coincidencias · Revisar filtros ↓';
     pintarResumen(visibles);
     if (orden.value==='titulo') visibles.sort((a,b)=>a.r.Título.localeCompare(b.r.Título,'es'));
     if (orden.value==='menos' || orden.value==='mas') {
@@ -1520,6 +1563,21 @@ function prepararExplorador(recursos, mostrar) {
     vista = modo;
     elemento('agrupar').querySelectorAll('button').forEach(btn => btn.setAttribute('aria-pressed',String(btn.dataset.vista===vista)));
   };
+  for (const boton of atajos) {
+    boton.addEventListener('click', () => {
+      aplicarTipoRecurso(formulario, boton.getAttribute('data-seleccion') || '');
+      filtrar();
+    });
+  }
+  verSeleccion.addEventListener('click', () => {
+    if (!lista.childElementCount) {
+      elemento('filtros').querySelector('input[type=search]')?.scrollIntoView({block:'center'});
+      return;
+    }
+    conteo.tabIndex = -1;
+    conteo.focus({preventScroll:true});
+    conteo.scrollIntoView({block:'start'});
+  });
   formulario.addEventListener('input', filtrar);
   formulario.addEventListener('submit', evento => evento.preventDefault());
   formulario.addEventListener('reset', () => {
@@ -1546,6 +1604,7 @@ function prepararExplorador(recursos, mostrar) {
     else if (quitar || herramienta) {
       const selector = formulario.elements.namedItem(quitar || 'herramienta');
       if (selector instanceof HTMLSelectElement) selector.value = herramienta || '';
+      if (selector instanceof HTMLInputElement) selector.checked = false;
     } else return;
     filtrar();
     if (grupo !== undefined || herramienta) resumen.scrollIntoView({block:'start'});
@@ -1860,7 +1919,6 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     ? `Explora los recursos en español por área o formato. Selección del ${fecha(oferta.fecha_busqueda)}.`
     : 'La búsqueda de recursos está pendiente.';
   $('filtros').hidden = !oferta;
-  if (oferta && !IMP) prepararExplorador(oferta.recursos, abrirDetalle);
 
   if(M){ const dsc = D.descriptivo.kpi, dec = M.decisiones;
    const pasos = [
@@ -1892,7 +1950,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     $('cursos-c').textContent = 'El inventario de formación está pendiente.';
     return;
   }
-  const cursos = O.recursos.filter(r => r.tipo === 'Curso en línea');
+  const cursos = O.recursos.filter(r => formatoCurso(r).id === 0);
   const cursosIA = cursos.filter(r => r.usa_ia);
   const opciones = [
     ['todos', O.recursos.length, 'Todos los recursos', 'Cursos, módulos, guías y otros formatos'],
@@ -1905,8 +1963,9 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     </a>`
   ).join('');
   $('atajos').innerHTML = opciones.map(([tipo,total,titulo]) =>
-    `<a href="#recursos" data-s="recursos" data-seleccion="${tipo}"><strong>${n(total)}</strong>${titulo} →</a>`
-  ).join('');
+    `<button type="button" data-seleccion="${tipo}" aria-controls="tipologias resultados"><strong>${n(total)}</strong>${titulo}</button>`
+  ).join('') + '<button type="button" id="ver-seleccion" aria-controls="resultados"></button>';
+  if (!IMP) prepararExplorador(O.recursos, abrirDetalle);
   const lista = filas => `<ul>${filas.map(([titulo, texto]) =>
     `<li><b>${esc(titulo)}.</b> ${esc(texto)}</li>`).join('')}</ul>`;
   $('cursos-c').innerHTML = `
@@ -1955,7 +2014,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     const relacionados = O.recursos.filter(r => coincideTema(r, tema));
     const conIA = relacionados.filter(r => r.usa_ia);
     const sinPago = conIA.filter(r => !r.pago_para_practicar);
-    const cantidadCursos = conIA.filter(r => r.tipo === 'Curso en línea').length;
+    const cantidadCursos = conIA.filter(r => formatoCurso(r).id === 0).length;
     const ejemploRecurso = sinPago.find(r => r.nivel === 'inicial') || sinPago[0] || conIA[0] || relacionados[0];
     const buscar = (filtro, texto) =>
       `<a href="#recursos" data-s="recursos" data-tema="${esc(tema)}" data-seleccion="${filtro}">${texto} →</a>`;
@@ -2364,8 +2423,7 @@ function seleccionarRecursos(seleccion, tema) {
     if (![...selector.options].some(opcion => opcion.value === tema)) selector.add(new Option(tema, tema));
     selector.value = tema;
   }
-  if (seleccion === 'cursos' || seleccion === 'ia') $('formato').value = 'Curso en línea';
-  $('filtros').elements.ia.checked = seleccion === 'ia' || seleccion === 'sin-pago';
+  aplicarTipoRecurso($('filtros'), seleccion);
   $('filtros').elements.gratis.checked = seleccion === 'sin-pago';
 }
 
@@ -2390,10 +2448,7 @@ document.addEventListener('click', evento => {
     $('tarea').focus({preventScroll:true});
     $('tarea').closest('.comparador').scrollIntoView({block:'start'});
   }
-  if (seleccion) {
-    $('mas-filtros').open = Boolean(tema);
-    if (enlace.closest('#atajos')) $('tipologias').scrollIntoView({block:'start'});
-  }
+  if (seleccion) $('mas-filtros').open = Boolean(tema);
 });
 addEventListener('keydown', evento => {
   if (detalle.open || !indice.hidden || IMP || evento.target.closest('input,textarea,select,summary')) return;

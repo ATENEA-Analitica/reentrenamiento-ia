@@ -160,7 +160,7 @@ a{color:var(--acento)}
       <h2>¿Qué quieres aprender?</h2>
       <p id="origen-recursos"></p>
     </div>
-    <div id="atajos"></div>
+    <div id="atajos" role="group" aria-label="Filtrar por formato y enseñanza de IA"></div>
   </div>
   <form id="filtros">
     <div class="cab-grupos">
@@ -649,7 +649,6 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     ? `Explora los recursos en español por área o formato. Selección del ${fecha(oferta.fecha_busqueda)}.`
     : 'La búsqueda de recursos está pendiente.';
   $('filtros').hidden = !oferta;
-  if (oferta && !IMP) prepararExplorador(oferta.recursos, abrirDetalle);
 
   if(M){ const dsc = D.descriptivo.kpi, dec = M.decisiones;
    const pasos = [
@@ -681,7 +680,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     $('cursos-c').textContent = 'El inventario de formación está pendiente.';
     return;
   }
-  const cursos = O.recursos.filter(r => r.tipo === 'Curso en línea');
+  const cursos = O.recursos.filter(r => formatoCurso(r).id === 0);
   const cursosIA = cursos.filter(r => r.usa_ia);
   const opciones = [
     ['todos', O.recursos.length, 'Todos los recursos', 'Cursos, módulos, guías y otros formatos'],
@@ -694,8 +693,9 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     </a>`
   ).join('');
   $('atajos').innerHTML = opciones.map(([tipo,total,titulo]) =>
-    `<a href="#recursos" data-s="recursos" data-seleccion="${tipo}"><strong>${n(total)}</strong>${titulo} →</a>`
-  ).join('');
+    `<button type="button" data-seleccion="${tipo}" aria-controls="tipologias resultados"><strong>${n(total)}</strong>${titulo}</button>`
+  ).join('') + '<button type="button" id="ver-seleccion" aria-controls="resultados"></button>';
+  if (!IMP) prepararExplorador(O.recursos, abrirDetalle);
   const lista = filas => `<ul>${filas.map(([titulo, texto]) =>
     `<li><b>${esc(titulo)}.</b> ${esc(texto)}</li>`).join('')}</ul>`;
   $('cursos-c').innerHTML = `
@@ -744,7 +744,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     const relacionados = O.recursos.filter(r => coincideTema(r, tema));
     const conIA = relacionados.filter(r => r.usa_ia);
     const sinPago = conIA.filter(r => !r.pago_para_practicar);
-    const cantidadCursos = conIA.filter(r => r.tipo === 'Curso en línea').length;
+    const cantidadCursos = conIA.filter(r => formatoCurso(r).id === 0).length;
     const ejemploRecurso = sinPago.find(r => r.nivel === 'inicial') || sinPago[0] || conIA[0] || relacionados[0];
     const buscar = (filtro, texto) =>
       `<a href="#recursos" data-s="recursos" data-tema="${esc(tema)}" data-seleccion="${filtro}">${texto} →</a>`;
@@ -1153,8 +1153,7 @@ function seleccionarRecursos(seleccion, tema) {
     if (![...selector.options].some(opcion => opcion.value === tema)) selector.add(new Option(tema, tema));
     selector.value = tema;
   }
-  if (seleccion === 'cursos' || seleccion === 'ia') $('formato').value = 'Curso en línea';
-  $('filtros').elements.ia.checked = seleccion === 'ia' || seleccion === 'sin-pago';
+  aplicarTipoRecurso($('filtros'), seleccion);
   $('filtros').elements.gratis.checked = seleccion === 'sin-pago';
 }
 
@@ -1179,10 +1178,7 @@ document.addEventListener('click', evento => {
     $('tarea').focus({preventScroll:true});
     $('tarea').closest('.comparador').scrollIntoView({block:'start'});
   }
-  if (seleccion) {
-    $('mas-filtros').open = Boolean(tema);
-    if (enlace.closest('#atajos')) $('tipologias').scrollIntoView({block:'start'});
-  }
+  if (seleccion) $('mas-filtros').open = Boolean(tema);
 });
 addEventListener('keydown', evento => {
   if (detalle.open || !indice.hidden || IMP || evento.target.closest('input,textarea,select,summary')) return;
