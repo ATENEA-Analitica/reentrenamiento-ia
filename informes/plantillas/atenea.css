@@ -622,6 +622,18 @@ main>section.capitulo { padding-top:22px }
 
 .cab-barras,.origen,.fila>div { display:flex; gap:12px; justify-content:space-between; align-items:center; flex-wrap:wrap }
 .capitulo .panorama h3 { font-size:clamp(22px,2.1vw,29px) }
+#balance-ia { display:flex; align-items:center; gap:12px; padding:9px 14px; background:var(--acento-suave); border-radius:14px; font-size:15px }
+#balance-ia .pegatina { width:48px }
+#balance-ia b { color:var(--acento) }
+#g-ia-semanal { min-width:0; height:266px; margin-top:10px }
+#nota-semanas { color:var(--tinta2); font-size:14px; margin:6px 0 12px }
+#semanal-ia summary { color:var(--acento); cursor:pointer; font-size:14px; font-weight:700 }
+#semanal-ia table { margin-top:12px }
+@media (max-width:580px) {
+  #balance-ia { padding:10px; font-size:14px }
+  #balance-ia .pegatina { width:36px }
+  #semanal-ia :is(td,th) { padding:7px 3px; font-size:12px }
+}
 .alternar { background:var(--acento-suave); display:flex; padding:4px; border-radius:28px }
 .alternar button,.ampliar { font-size:14px; font-weight:750; border-radius:24px; border:0; padding:9px 16px; color:var(--acento); background:transparent }
 .alternar button[aria-pressed=true] { background:#124fc5; color:white }
