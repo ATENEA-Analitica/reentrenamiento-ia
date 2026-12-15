@@ -1,0 +1,764 @@
+﻿id_concepto,nombre,tema,potencial_ia,vacantes,pureza,peso
+c0558,Manejar bases de datos,"IA para hojas de cálculo, datos y reportes",alto,1346,1.0,1346.0
+c1145,Manejar Excel básico,"IA para hojas de cálculo, datos y reportes",alto,1276,1.0,1276.0
+c0301,Limpiar y desinfectar áreas,,bajo,1071,1.0,1071.0
+c0042,Ofrecer y promocionar productos,"IA para vender, mercadear y crear contenido",medio,1015,1.0,1015.0
+c0630,Asesorar al cliente sobre productos,IA para atender y responder a clientes,medio,952,0.9,856.8
+c0073,Negociar con proveedores,"IA para logística, compras e inventarios",medio,922,0.57,522.5
+c0645,Aplicar protocolos de seguridad y bioseguridad,,bajo,851,0.97,822.6
+c0315,Organizar y exhibir productos,,bajo,816,1.0,816.0
+c0983,Mantenimiento preventivo y correctivo,,bajo,799,1.0,799.0
+c0324,Dispensar medicamentos,,bajo,752,0.77,576.5
+c0567,Vender productos financieros,"IA para vender, mercadear y crear contenido",medio,743,0.97,718.2
+c0300,Supervisar personal operativo,"IA para planear, coordinar y hacer seguimiento",medio,712,1.0,712.0
+c0181,Seguir indicadores comerciales,"IA para hojas de cálculo, datos y reportes",alto,702,0.9,631.8
+c0703,Elaborar informes de gestión,"IA para hojas de cálculo, datos y reportes",alto,670,0.97,647.7
+c0605,Hacer picking y packing,,bajo,652,1.0,652.0
+c0500,Instalar redes y servicios de telecomunicaciones,,bajo,644,0.9,579.6
+c0942,Organizar la bodega,,bajo,635,0.9,571.5
+c0432,Manejar sistemas de información y POS,"IA para hojas de cálculo, datos y reportes",medio,623,0.83,519.2
+c0169,Aplicar normas de higiene e inocuidad de alimentos,,bajo,603,0.9,542.7
+c0596,Llevar procesos administrativos,"IA para planear, coordinar y hacer seguimiento",medio,597,0.6,358.2
+c0134,Tomar la orden y servir alimentos y bebidas,,bajo,587,0.73,430.5
+c0299,"Gestionar tesorería, activos fijos y el área contable","IA para contabilidad, nómina y gestión de personal",medio,583,0.7,408.1
+c0286,Conocer el producto y sus beneficios,"IA para vender, mercadear y crear contenido",medio,579,0.9,521.1
+c0501,Conocer electricidad y electrónica,"IA para diagnóstico, mantenimiento y diseño técnico",medio,573,0.53,305.6
+c0152,Mantenimiento de equipos y vehículos,,bajo,552,0.97,533.6
+c0306,Liderar y organizar la cocina,,bajo,550,0.63,348.3
+c0656,Gestión documental y archivo,"IA para redactar, resumir y manejar documentos",medio,545,0.93,508.7
+c0817,"Recibir, almacenar y entregar materiales",,bajo,537,0.7,375.9
+c0043,Conocer y cumplir normas de seguridad industrial,,bajo,532,0.9,478.8
+c0667,Liquidar y gestionar nómina,"IA para contabilidad, nómina y gestión de personal",medio,528,0.63,334.4
+c0123,"Diagnosticar fallas eléctricas, mecánicas y electrónicas","IA para diagnóstico, mantenimiento y diseño técnico",medio,524,1.0,524.0
+c0259,Conocer la legislación laboral,"IA para contabilidad, nómina y gestión de personal",medio,509,0.97,492.0
+c1186,Hacer inventarios de mercancía,"IA para logística, compras e inventarios",medio,505,0.93,471.3
+c0190,Verificar que el producto o el trabajo cumple la especificación,"IA para normas, calidad y cumplimiento",medio,500,0.8,400.0
+c0177,Cumplir protocolos de limpieza e higiene,,bajo,493,1.0,493.0
+c0390,Tener conocimientos contables,"IA para contabilidad, nómina y gestión de personal",medio,489,1.0,489.0
+c0734,"Cortar, pulir y ensamblar piezas metálicas",,bajo,485,0.67,323.3
+c0877,Seguir procedimientos establecidos,,bajo,481,0.9,432.9
+c0584,Tomar muestras,,bajo,474,0.43,205.4
+c0373,Ajustar y calibrar máquinas,,bajo,469,0.87,406.5
+c0370,Gestionar afiliaciones a seguridad social,"IA para contabilidad, nómina y gestión de personal",medio,465,0.6,279.0
+c0527,Manipular alimentos,,bajo,461,1.0,461.0
+c0705,Apoyar procesos logísticos,,bajo,458,1.0,458.0
+c0421,Cumplir políticas y procedimientos internos,"IA para normas, calidad y cumplimiento",medio,446,0.87,386.5
+c0659,Preparar y dosificar mezclas,,bajo,443,0.73,324.9
+c0285,Apoyar actividades de bienestar y ambiente de trabajo seguro,"IA para contabilidad, nómina y gestión de personal",medio,438,0.9,394.2
+c0398,Garantizar la exhibición y rotación del producto,,bajo,436,0.77,334.3
+c0542,Usar herramientas de inteligencia artificial,,alto,434,0.5,217.0
+c0410,Crear contenido para redes sociales,"IA para vender, mercadear y crear contenido",alto,430,0.33,143.3
+c0213,Gestionar pedidos,"IA para logística, compras e inventarios",medio,427,1.0,427.0
+c0976,Registrar y actualizar información de clientes,IA para atender y responder a clientes,medio,422,0.63,267.3
+c0326,Conocer motores y electricidad automotriz,"IA para diagnóstico, mantenimiento y diseño técnico",medio,418,0.8,334.4
+c0777,Hacer seguimiento al estado del paciente,IA en servicios de salud,medio,415,0.83,345.8
+c0091,Levantar y documentar procesos,"IA para redactar, resumir y manejar documentos",alto,410,0.8,328.0
+c0882,Cuidar el vehículo asignado,,bajo,406,0.97,392.5
+c0028,Alistar y despachar mercancía,,bajo,398,0.93,371.5
+c1119,Clasificar y seleccionar productos,,bajo,394,0.93,367.7
+c1192,Empacar producto terminado,,bajo,387,0.37,141.9
+c0771,Conocer el sector de plásticos,,bajo,377,0.9,339.3
+c0961,Verificar medidas y tolerancias,,bajo,370,0.33,123.3
+c0962,Hacer marketing y pauta digital,"IA para vender, mercadear y crear contenido",alto,366,0.67,244.0
+c0371,Preparar y presentar declaraciones tributarias,"IA para contabilidad, nómina y gestión de personal",medio,362,1.0,362.0
+c0096,Dar soporte a usuarios por llamada y chat,IA para atender y responder a clientes,medio,359,0.97,347.0
+c0919,Recibir y manejar dispositivos médicos e instrumental,,bajo,347,0.6,208.2
+c0680,Identificar y prevenir riesgos laborales,"IA para normas, calidad y cumplimiento",medio,343,0.9,308.7
+c0718,Instalar y soldar tuberías,,bajo,335,0.53,178.7
+c0049,Analizar datos para decidir,"IA para hojas de cálculo, datos y reportes",alto,329,1.0,329.0
+c0689,Aplicar normas de seguridad industrial,,bajo,324,1.0,324.0
+c0358,Soldar con proceso MIG y TIG,,bajo,320,1.0,320.0
+c1089,Hacer seguimiento a planes de acción,"IA para planear, coordinar y hacer seguimiento",medio,312,0.3,93.6
+c0330,Gestionar compras y logística internacional,"IA para logística, compras e inventarios",medio,302,0.9,271.8
+c0836,Aplicar recubrimientos e impermeabilizar,,bajo,294,0.5,147.0
+c0839,Cumplir obligaciones tributarias,"IA para contabilidad, nómina y gestión de personal",medio,285,0.87,247.0
+c0666,Hacer picking de mercancía,,bajo,281,0.77,215.4
+c1073,Manejar un ERP contable,"IA para contabilidad, nómina y gestión de personal",medio,277,0.9,249.3
+c0741,"Fabricar, ensamblar e instalar mobiliario",,bajo,274,0.8,219.2
+c0365,Hacer análisis fisicoquímicos,,bajo,267,0.9,240.3
+c0737,Construir tableros de control,"IA para hojas de cálculo, datos y reportes",alto,262,0.83,218.3
+c0289,Instrumentar y asistir en salas de cirugía,,bajo,258,0.7,180.6
+c0417,Garantizar la seguridad del paciente,,bajo,245,0.87,212.3
+c1142,Dominar Excel avanzado,"IA para hojas de cálculo, datos y reportes",alto,238,1.0,238.0
+c0774,Manejar sistema WMS,,bajo,224,0.93,209.1
+c0135,Aplicar la normatividad vigente,"IA para normas, calidad y cumplimiento",medio,220,1.0,220.0
+c1159,Publicar vacantes,"IA para contabilidad, nómina y gestión de personal",alto,216,0.83,180.0
+c1076,Conciliar diferencias de inventario,"IA para logística, compras e inventarios",medio,207,1.0,207.0
+c0050,Operar montacargas con seguridad,,bajo,198,0.7,138.6
+c0975,Hacer selección masiva,"IA para contabilidad, nómina y gestión de personal",medio,188,1.0,188.0
+c0436,Manejar fuentes de reclutamiento,"IA para contabilidad, nómina y gestión de personal",medio,160,0.43,69.3
+c1174,Hacer análisis microbiológicos,,bajo,145,0.83,120.8
+c0840,Conocer el sector de seguridad privada,,bajo,119,0.43,51.6
+c0464,Aplicar vacunas e inyecciones,,bajo,110,0.9,99.0
+c0566,Conocer y aplicar el Plan Estratégico de Seguridad Vial,"IA para normas, calidad y cumplimiento",medio,95,0.6,57.0
+c0040,Alistar pedidos (picking y packing),,bajo,1712,0.97,1654.9
+c1041,Negociar con clientes,"IA para vender, mercadear y crear contenido",medio,1527,1.0,1527.0
+c1039,Liderar equipos de trabajo,"IA para planear, coordinar y hacer seguimiento",medio,1193,1.0,1193.0
+c0033,Gestionar ventas y el ciclo comercial,"IA para vender, mercadear y crear contenido",medio,1032,0.87,894.4
+c0005,Hacer conciliaciones bancarias,"IA para contabilidad, nómina y gestión de personal",alto,989,0.93,923.1
+c1082,Hacer seguimiento a indicadores,"IA para hojas de cálculo, datos y reportes",alto,966,1.0,966.0
+c1087,Tomar y entregar pedidos de clientes,,bajo,920,0.93,858.7
+c0634,Atender y orientar usuarios,IA para atender y responder a clientes,medio,897,1.0,897.0
+c1057,"Reparar equipos, vehículos y locativas",,bajo,879,0.97,849.7
+c0974,Diagnosticar fallas,"IA para diagnóstico, mantenimiento y diseño técnico",medio,826,0.93,770.9
+c0277,Gestionar cobros y pagos,"IA para contabilidad, nómina y gestión de personal",medio,778,1.0,778.0
+c1099,Hacer y recibir llamadas (telemercadeo),"IA para vender, mercadear y crear contenido",medio,756,0.93,705.6
+c1129,Vender créditos y tarjetas,"IA para vender, mercadear y crear contenido",medio,752,0.87,651.7
+c0124,Manejar CRM,"IA para vender, mercadear y crear contenido",alto,742,1.0,742.0
+c0800,"Reportar condiciones inseguras, fallas y anomalías","IA para normas, calidad y cumplimiento",medio,721,1.0,721.0
+c0448,Representar y promocionar la marca en el punto de venta,,bajo,712,0.73,522.1
+c0932,Manejar dinero en efectivo,,bajo,700,0.83,583.3
+c0541,Hacer y atender auditorías,"IA para normas, calidad y cumplimiento",medio,676,0.97,653.5
+c0535,Conocer procesos de producción,,bajo,663,0.33,221.0
+c1033,Hacer trabajos de pintura,,bajo,644,0.83,536.7
+c0904,Conocer la normatividad en salud y otras,"IA para normas, calidad y cumplimiento",medio,633,0.97,611.9
+c0496,Liderar equipos de ventas o de tienda,"IA para planear, coordinar y hacer seguimiento",medio,623,0.8,498.4
+c0810,Gestionar PQRS,IA para atender y responder a clientes,alto,587,1.0,587.0
+c0109,Planear y organizar actividades,"IA para planear, coordinar y hacer seguimiento",medio,582,0.97,562.6
+c0072,Apoyar cierres contables,"IA para contabilidad, nómina y gestión de personal",medio,577,1.0,577.0
+c0347,Vender productos y servicios,"IA para vender, mercadear y crear contenido",medio,570,1.0,570.0
+c1024,Hacer entregas y mensajería,,bajo,563,0.93,525.5
+c0854,Promoción y prevención en salud,IA en servicios de salud,medio,552,0.93,515.2
+c0440,Gestionar cartera de clientes,"IA para vender, mercadear y crear contenido",medio,549,0.9,494.1
+c0156,Visitar puntos de venta en ruta,,bajo,543,0.8,434.4
+c0138,Hacer seguimiento a clientes,"IA para vender, mercadear y crear contenido",medio,532,0.9,478.8
+c1007,Operar máquinas de taller y de obra,,bajo,528,0.73,387.2
+c0244,Manejar ofimática básica,"IA para redactar, resumir y manejar documentos",alto,523,1.0,523.0
+c0862,Aplicar estándares de calidad,"IA para normas, calidad y cumplimiento",medio,519,0.6,311.4
+c0170,Manejar herramientas digitales,"IA para redactar, resumir y manejar documentos",medio,504,0.47,235.2
+c0099,Cobrar cartera,IA para atender y responder a clientes,medio,499,0.77,382.6
+c0949,Conocer redes de telecomunicaciones y fibra óptica,"IA para diagnóstico, mantenimiento y diseño técnico",medio,498,0.87,431.6
+c0683,Conocer la normativa tributaria,"IA para contabilidad, nómina y gestión de personal",medio,493,0.73,361.5
+c0743,Aplicar estrategias pedagógicas,IA para enseñar y formar,medio,489,0.57,277.1
+c0735,Gestionar y resolver incidentes,"IA para programar, automatizar y dar soporte técnico",medio,485,0.87,420.3
+c1158,Organizar y archivar documentos contables,"IA para contabilidad, nómina y gestión de personal",medio,481,1.0,481.0
+c1110,Cargar y descargar vehículos,,bajo,477,0.17,79.5
+c0251,Hablar inglés avanzado (u otro idioma),,medio,473,0.97,457.2
+c0965,Gestionar correspondencia y correo,"IA para redactar, resumir y manejar documentos",medio,469,0.63,297.0
+c0764,Capacitar al equipo y a clientes,IA para enseñar y formar,medio,458,0.93,427.5
+c0573,Diseñar estrategias de ventas y mercadeo,"IA para vender, mercadear y crear contenido",alto,454,0.87,393.5
+c1040,Hacer conteos físicos de inventario,,bajo,449,0.97,434.0
+c0428,Atender público y visitantes,,bajo,446,0.7,312.2
+c0337,Apoyar recepción y despacho de mercancía,,bajo,438,0.97,423.4
+c0010,Gestionar compras y abastecimiento,"IA para logística, compras e inventarios",medio,435,0.57,246.5
+c0070,"Hacer seguimiento a proveedores, cotizaciones y posventa","IA para planear, coordinar y hacer seguimiento",medio,426,0.73,312.4
+c1070,Coordinar con proveedores y contratistas,"IA para planear, coordinar y hacer seguimiento",medio,422,0.97,407.9
+c0911,Liderar estrategias e iniciativas,"IA para planear, coordinar y hacer seguimiento",medio,415,0.97,401.2
+c0160,Monitorear cámaras y sistemas CCTV,,bajo,410,0.7,287.0
+c0910,Verificar pedidos contra la orden,,bajo,403,0.6,241.8
+c1065,Ejecutar actividades promocionales,,bajo,398,0.8,318.4
+c0105,Cumplir normas de tránsito,,bajo,389,0.9,350.1
+c0887,Operar montacargas,,bajo,388,0.83,323.3
+c0380,"Controlar ingreso, salida y flujo de vehículos",,bajo,386,0.53,205.9
+c0498,Instalar sistemas y tableros eléctricos,,bajo,383,0.87,331.9
+c0816,Mantener limpio y ordenado el punto de venta,,bajo,381,0.8,304.8
+c0555,Apoyar la preparación de alimentos,,bajo,372,0.93,347.2
+c0967,Emitir facturación electrónica,"IA para contabilidad, nómina y gestión de personal",medio,370,0.63,234.3
+c1048,Conocer procesos logísticos,"IA para logística, compras e inventarios",medio,365,1.0,365.0
+c0484,Facturar y registrar ventas,,bajo,359,0.9,323.1
+c0935,Revisar soportes y comprobantes contables,"IA para contabilidad, nómina y gestión de personal",alto,349,0.9,314.1
+c0802,Acompañar el desarrollo y el cuidado de niños,IA para enseñar y formar,medio,337,0.73,247.1
+c0770,Gestionar documentación de comercio exterior,"IA para logística, compras e inventarios",alto,334,1.0,334.0
+c0053,Asistir en procedimientos médicos,,bajo,329,0.87,285.1
+c0740,Gestionar importaciones y exportaciones,"IA para logística, compras e inventarios",medio,327,1.0,327.0
+c1042,Verificar inventarios,"IA para logística, compras e inventarios",medio,311,1.0,311.0
+c0835,Consultar bases de datos con SQL,"IA para programar, automatizar y dar soporte técnico",alto,308,0.77,236.1
+c0876,"Elaborar pastelería, repostería y afines",,bajo,294,0.67,196.0
+c1134,Ensamblar y fabricar piezas mecánicas,,bajo,290,0.77,222.3
+c0724,Hacer seguimiento a la operación,"IA para logística, compras e inventarios",medio,284,0.9,255.6
+c0252,Administrar sistemas operativos,"IA para programar, automatizar y dar soporte técnico",alto,280,0.97,270.7
+c0045,Atención a víctimas de violencia sexual (curso),,bajo,276,0.97,266.8
+c0954,Trabajar en calle captando clientes,,bajo,274,0.97,264.9
+c0784,Elaborar productos de panadería,,bajo,262,0.53,139.7
+c0619,Comunicarse con persuasión,"IA para vender, mercadear y crear contenido",medio,258,0.93,240.8
+c1195,Negociar acuerdos de pago con deudores,IA para atender y responder a clientes,medio,245,0.73,179.7
+c0548,Preparar cocina fría y caliente,,bajo,237,0.97,229.1
+c0467,Planear y decidir estratégicamente,"IA para planear, coordinar y hacer seguimiento",medio,232,0.8,185.6
+c0657,Surtir productos en puntos de venta,,bajo,230,0.77,176.3
+c1146,Asesorar clientes en el punto de venta,"IA para vender, mercadear y crear contenido",medio,224,0.87,194.1
+c0191,Hacer trámites ante la DIAN,"IA para contabilidad, nómina y gestión de personal",medio,220,0.63,139.3
+c0201,"Cambiar aceite, filtros y fluidos",,bajo,212,0.47,98.9
+c0615,Orientar procesos de enseñanza y aprendizaje,IA para enseñar y formar,medio,206,0.47,96.1
+c0195,Vender y conocer consumo masivo,"IA para vender, mercadear y crear contenido",medio,202,1.0,202.0
+c0706,Hacer seguimiento a presupuestos,"IA para hojas de cálculo, datos y reportes",alto,198,0.93,184.8
+c0829,Apoyar la operación y el montaje de máquinas,,bajo,191,0.47,89.1
+c1187,Hacer mantenimiento preventivo y correctivo de vehículos,,bajo,188,1.0,188.0
+c0369,Manejar tablas dinámicas en Excel,"IA para hojas de cálculo, datos y reportes",alto,173,0.93,161.5
+c0140,Hacer labores de bodega,,bajo,167,1.0,167.0
+c0804,Controlar plagas y fumigar cultivos,,bajo,160,0.77,122.7
+c0987,Recomendar productos según la necesidad,"IA para vender, mercadear y crear contenido",medio,158,0.93,147.5
+c0397,Elaborar matrices de peligros y riesgos,"IA para normas, calidad y cumplimiento",alto,148,0.9,133.2
+c0957,Visitar clientes en campo,"IA para vender, mercadear y crear contenido",medio,144,1.0,144.0
+c0163,Tomar y registrar signos vitales,,bajo,134,0.9,120.6
+c0751,Elaborar informes de seguimiento,"IA para redactar, resumir y manejar documentos",alto,94,0.93,87.7
+c0458,Controlar inventarios,"IA para logística, compras e inventarios",medio,2306,1.0,2306.0
+c0101,Excel intermedio,"IA para hojas de cálculo, datos y reportes",alto,1904,0.87,1650.1
+c0416,Manejar herramientas ofimáticas,"IA para redactar, resumir y manejar documentos",alto,1448,1.0,1448.0
+c0061,Reportar novedades,"IA para redactar, resumir y manejar documentos",medio,1344,0.8,1075.2
+c0898,Preparar alimentos,,bajo,1257,0.7,879.9
+c0351,Asesorar al cliente de forma personalizada,"IA para vender, mercadear y crear contenido",medio,1187,1.0,1187.0
+c0019,Mantener orden y aseo del área,,bajo,1059,1.0,1059.0
+c0487,Atender clientes por chat y llamadas,IA para atender y responder a clientes,alto,1029,0.97,994.7
+c0441,Cumplir estándares de calidad y seguridad,,bajo,988,1.0,988.0
+c0861,Gestionar inventarios,"IA para logística, compras e inventarios",medio,963,1.0,963.0
+c1091,Atender pacientes,,bajo,948,0.83,790.0
+c0031,Gestionar la operación de transporte de carga,"IA para logística, compras e inventarios",medio,877,0.73,643.1
+c0753,Gestionar facturación,"IA para contabilidad, nómina y gestión de personal",medio,849,1.0,849.0
+c0074,Comunicarse en inglés,,medio,824,0.97,796.5
+c0097,Resolver dudas sobre productos o servicios,IA para atender y responder a clientes,medio,774,0.97,748.2
+c0385,Realizar inspecciones de seguridad,"IA para normas, calidad y cumplimiento",medio,751,1.0,751.0
+c0078,Entregar y distribuir mercancía,,bajo,741,0.9,666.9
+c0077,Analizar información comercial y de mercado,"IA para hojas de cálculo, datos y reportes",alto,730,1.0,730.0
+c0456,Trabajar en línea de producción,,bajo,720,0.83,600.0
+c0207,Manejar y controlar presupuestos,"IA para hojas de cálculo, datos y reportes",alto,711,1.0,711.0
+c0964,Limpiar y desinfectar equipos,,bajo,684,0.73,501.6
+c1029,Analizar información financiera,"IA para contabilidad, nómina y gestión de personal",alto,662,0.97,639.9
+c1176,Apoyar el control de inventarios,"IA para logística, compras e inventarios",medio,644,1.0,644.0
+c0425,Garantizar la confiabilidad de la información,"IA para hojas de cálculo, datos y reportes",medio,631,0.97,610.0
+c0583,Manejar procesos contables,"IA para contabilidad, nómina y gestión de personal",medio,603,0.9,542.7
+c0664,"Aplicar metodologías con nombre (ágiles, 5S, Lean, BIM)","IA para planear, coordinar y hacer seguimiento",medio,594,0.8,475.2
+c1050,Seguir órdenes de producción y de trabajo,,bajo,587,0.93,547.9
+c0339,Automatizar procesos,"IA para programar, automatizar y dar soporte técnico",alto,582,0.93,543.2
+c0565,Visitar clientes en ruta,,bajo,577,0.93,538.5
+c0179,Desarrollar negocios comerciales,"IA para vender, mercadear y crear contenido",medio,562,0.53,299.7
+c0017,Apoyar procesos de producción,,bajo,548,0.97,529.7
+c0231,Conocer electricidad básica,,bajo,543,0.83,452.5
+c0220,Mantener limpia el área de trabajo,,bajo,534,0.83,445.0
+c0879,Realizar conciliaciones contables,"IA para contabilidad, nómina y gestión de personal",alto,523,0.97,505.6
+c0905,Gestionar procesos de talento humano,"IA para contabilidad, nómina y gestión de personal",medio,519,0.8,415.2
+c0071,Inspeccionar equipos,,bajo,513,0.43,222.3
+c1133,Instalar y mantener sistemas de refrigeración,"IA para diagnóstico, mantenimiento y diseño técnico",medio,508,0.67,338.7
+c0203,Valorar y diagnosticar pacientes,IA en servicios de salud,medio,504,0.8,403.2
+c0216,Asegurar el cumplimiento de procesos,"IA para normas, calidad y cumplimiento",medio,499,1.0,499.0
+c1131,Gestionar novedades operativas,"IA para planear, coordinar y hacer seguimiento",medio,497,1.0,497.0
+c0423,Lavar menaje y utensilios de cocina,,bajo,492,0.8,393.6
+c0638,Conocer mecánica automotriz básica,,bajo,488,0.97,471.7
+c0334,Organizar información y documentación,"IA para redactar, resumir y manejar documentos",alto,484,1.0,484.0
+c0806,Dispensar medicamentos y operar la droguería,,bajo,473,0.93,441.5
+c1071,Reparar equipos y sistemas eléctricos,"IA para diagnóstico, mantenimiento y diseño técnico",medio,465,1.0,465.0
+c1077,Mantener instalaciones en orden y limpieza,,bajo,461,0.87,399.5
+c1098,Organizar y almacenar materiales,,bajo,458,0.83,381.7
+c0679,Manejar software contable,"IA para contabilidad, nómina y gestión de personal",medio,454,0.93,423.7
+c0154,Identificar oportunidades de mejora en procesos,"IA para planear, coordinar y hacer seguimiento",medio,451,0.9,405.9
+c1109,Diseñar y coordinar programas de capacitación,IA para enseñar y formar,alto,449,0.67,299.3
+c0579,Hacer trabajos de plomería,,bajo,446,0.97,431.1
+c0392,Ejecutar la estrategia comercial en el punto de venta,,bajo,442,0.8,353.6
+c0389,Hacer mantenimiento eléctrico y electromecánico,"IA para diagnóstico, mantenimiento y diseño técnico",medio,438,1.0,438.0
+c0773,Usar herramientas ofimáticas,"IA para redactar, resumir y manejar documentos",alto,433,1.0,433.0
+c0603,Liderar equipos comerciales,"IA para planear, coordinar y hacer seguimiento",medio,429,1.0,429.0
+c0531,Desarrollar software,"IA para programar, automatizar y dar soporte técnico",alto,426,0.83,355.0
+c1184,Ofrecer el portafolio de productos,"IA para vender, mercadear y crear contenido",medio,421,0.97,407.0
+c0435,"Operar máquinas de sellado, envasado e inyección",,bajo,412,0.83,343.3
+c0111,Gestionar compras,"IA para logística, compras e inventarios",medio,402,1.0,402.0
+c0412,Diligenciar historias clínicas,IA en servicios de salud,medio,397,0.77,304.4
+c0158,"Seguir recetas, protocolos y guías",,bajo,392,0.83,326.7
+c0672,Mantener la tienda organizada,,bajo,386,0.57,218.7
+c0928,Conocer el sector asegurador,"IA para vender, mercadear y crear contenido",medio,383,0.8,306.4
+c1046,Reparar carrocerías y piezas,,bajo,372,0.37,136.4
+c0357,Liquidar impuestos,"IA para contabilidad, nómina y gestión de personal",medio,369,0.7,258.3
+c0981,Trabajar con inmuebles y propiedad horizontal,"IA para vender, mercadear y crear contenido",medio,359,1.0,359.0
+c0644,Manejar programas de diseño asistido,"IA para diagnóstico, mantenimiento y diseño técnico",medio,357,1.0,357.0
+c0642,Manejar impuestos y retenciones,"IA para contabilidad, nómina y gestión de personal",medio,346,0.97,334.5
+c0239,Liderar y motivar equipos,"IA para planear, coordinar y hacer seguimiento",medio,341,0.83,284.2
+c0958,Facturar y auditar cuentas médicas,IA en servicios de salud,medio,337,0.9,303.3
+c0968,Administrar infraestructura en la nube,"IA para programar, automatizar y dar soporte técnico",alto,334,0.77,256.1
+c0320,Registrar movimientos de inventario,"IA para logística, compras e inventarios",medio,329,0.77,252.2
+c0193,Trabajar en cuartos fríos,,bajo,322,0.8,257.6
+c1084,Usar elementos de protección personal,,bajo,308,1.0,308.0
+c0895,Conocer normas de tránsito,,bajo,296,0.73,217.1
+c0381,Producir contenido audiovisual,"IA para vender, mercadear y crear contenido",alto,289,0.83,240.8
+c0157,Gestionar el sistema de seguridad y salud en el trabajo,"IA para normas, calidad y cumplimiento",medio,286,1.0,286.0
+c0268,Preparar y servir cafetería,,bajo,280,0.87,242.7
+c0650,Manejar Office básico,"IA para redactar, resumir y manejar documentos",alto,273,1.0,273.0
+c0675,Manejar herramientas ofimáticas y de gestión,"IA para redactar, resumir y manejar documentos",alto,258,0.8,206.4
+c0400,Promover cultura de seguridad y autocuidado,"IA para normas, calidad y cumplimiento",medio,251,0.47,117.1
+c0075,Reportar faltantes y pedir reposición,"IA para logística, compras e inventarios",medio,236,0.67,157.3
+c0785,Gestionar campañas de pauta digital,"IA para vender, mercadear y crear contenido",alto,223,1.0,223.0
+c0888,Operar montacargas de doble profundidad y pasillo angosto,,bajo,220,0.97,212.7
+c0637,Manejar paquete Office,"IA para redactar, resumir y manejar documentos",alto,212,1.0,212.0
+c1021,Preparar información exógena,"IA para contabilidad, nómina y gestión de personal",medio,191,1.0,191.0
+c0871,Atender la mesa de ayuda,"IA para programar, automatizar y dar soporte técnico",medio,182,0.93,169.9
+c0707,Liquidar nómina y prestaciones sociales,"IA para contabilidad, nómina y gestión de personal",medio,172,0.83,143.3
+c0763,Administrar la flota de vehículos,"IA para logística, compras e inventarios",medio,167,0.87,144.7
+c0194,Registrar operaciones en SAP,"IA para logística, compras e inventarios",medio,159,0.83,132.5
+c0852,"Gestionar recursos humanos, técnicos y materiales","IA para planear, coordinar y hacer seguimiento",medio,157,1.0,157.0
+c0833,Gestionar riesgos operativos,"IA para normas, calidad y cumplimiento",medio,143,0.93,133.5
+c0554,Aplicar retención en la fuente,"IA para contabilidad, nómina y gestión de personal",medio,106,0.8,84.8
+c1038,Hacer seguimiento a candidatos,"IA para contabilidad, nómina y gestión de personal",medio,61,1.0,61.0
+c0166,Atender y servir al cliente,IA para atender y responder a clientes,medio,2303,1.0,2303.0
+c0098,Inglés con nivel B2,,medio,1440,0.73,1056.0
+c0571,Empacar y sellar productos,,bajo,1112,1.0,1112.0
+c0504,Vender productos,"IA para vender, mercadear y crear contenido",medio,1003,0.83,835.8
+c1153,Hacer seguimiento a compromisos y actividades,"IA para planear, coordinar y hacer seguimiento",medio,984,0.73,721.6
+c0396,Conducir moto para entregas,,bajo,944,0.97,912.5
+c0283,Registrar información en sistemas,"IA para redactar, resumir y manejar documentos",medio,911,0.87,789.5
+c0671,Prospectar y captar clientes nuevos,"IA para vender, mercadear y crear contenido",medio,868,1.0,868.0
+c0188,Verificar la calidad del producto,,bajo,842,0.8,673.6
+c0333,Hacer labores de aseo,,bajo,821,0.9,738.9
+c0818,Atender clientes en tienda,,bajo,790,0.6,474.0
+c0329,Manejar herramientas del oficio,,bajo,774,0.9,696.6
+c0977,Identificar peligros y evaluar riesgos,"IA para normas, calidad y cumplimiento",medio,754,0.7,527.8
+c0263,Prospectar clientes,"IA para vender, mercadear y crear contenido",medio,747,0.87,647.4
+c0971,Cargue y descargue,,bajo,741,0.87,642.2
+c0143,Hacer control de calidad,"IA para normas, calidad y cumplimiento",medio,698,0.87,604.9
+c0547,Analizar datos,"IA para hojas de cálculo, datos y reportes",alto,683,0.87,591.9
+c0276,Limpiar áreas comunes,,bajo,667,0.63,422.4
+c0616,Fidelizar y retener clientes,"IA para vender, mercadear y crear contenido",medio,661,1.0,661.0
+c1126,Monitorear por plataformas,"IA para programar, automatizar y dar soporte técnico",medio,650,0.67,433.3
+c0183,Registrar facturas,"IA para contabilidad, nómina y gestión de personal",medio,629,0.97,608.0
+c0021,Persuadir al cliente,"IA para vender, mercadear y crear contenido",medio,616,0.93,574.9
+c0039,Almacenar y organizar productos,,bajo,602,0.93,561.9
+c0439,Elaborar propuestas comerciales,"IA para vender, mercadear y crear contenido",alto,593,0.67,395.3
+c0795,Manejar y cuidar herramientas y equipos,,bajo,582,0.87,504.4
+c0609,Soldar,,bajo,576,0.93,537.6
+c0266,Detectar desviaciones e inconsistencias,"IA para hojas de cálculo, datos y reportes",medio,569,0.7,398.3
+c0736,Venta consultiva,"IA para vender, mercadear y crear contenido",medio,562,1.0,562.0
+c0236,Crear alianzas y relaciones con aliados,"IA para vender, mercadear y crear contenido",medio,551,0.97,532.6
+c0379,Garantizar la calidad del servicio,,bajo,548,0.97,529.7
+c0167,Controlar operaciones financieras y activos fijos,"IA para contabilidad, nómina y gestión de personal",medio,526,1.0,526.0
+c0939,Recaudar y cobrar a clientes,"IA para contabilidad, nómina y gestión de personal",medio,523,0.67,348.7
+c1044,Gestionar despachos,"IA para logística, compras e inventarios",medio,518,0.93,483.5
+c0875,Analizar información,"IA para hojas de cálculo, datos y reportes",alto,512,0.87,443.7
+c1169,Manejar pacientes hospitalizados,,bajo,507,0.5,253.5
+c0217,Apoyar labores operativas,,bajo,499,0.87,432.5
+c0776,Registrar gestiones y hacer trámites,"IA para redactar, resumir y manejar documentos",medio,496,0.8,396.8
+c0651,Metrología y conversión de medidas,"IA para diagnóstico, mantenimiento y diseño técnico",medio,491,0.93,458.3
+c0798,Manejar radiofrecuencia en bodega,,bajo,488,0.7,341.6
+c0261,Aplicar BPM,"IA para normas, calidad y cumplimiento",medio,480,0.83,400.0
+c0384,Analizar costos y presupuestos,"IA para hojas de cálculo, datos y reportes",alto,475,1.0,475.0
+c0678,Ventas en frío,"IA para vender, mercadear y crear contenido",medio,460,0.97,444.7
+c0744,Garantizar la trazabilidad,"IA para logística, compras e inventarios",medio,454,1.0,454.0
+c0386,Drywall y mampostería,,bajo,451,0.7,315.7
+c0056,Operar equipos industriales,,bajo,447,0.6,268.2
+c0729,Manejar manifiestos y documentos de transporte,"IA para logística, compras e inventarios",medio,446,1.0,446.0
+c0145,Configurar y operar redes,"IA para programar, automatizar y dar soporte técnico",medio,432,0.97,417.6
+c1160,Actualizar bases de datos,"IA para hojas de cálculo, datos y reportes",alto,429,1.0,429.0
+c0543,Planear y programar el mantenimiento,"IA para diagnóstico, mantenimiento y diseño técnico",medio,425,0.93,396.7
+c0226,Manejar software del oficio,"IA para programar, automatizar y dar soporte técnico",medio,420,0.33,140.0
+c0248,Hacer auditorías internas,"IA para normas, calidad y cumplimiento",medio,417,0.8,333.6
+c0457,Diseñar e implementar soluciones tecnológicas,"IA para programar, automatizar y dar soporte técnico",alto,412,0.77,315.9
+c0150,Armar estructuras metálicas,,bajo,409,0.9,368.1
+c0639,Mantenimiento preventivo y correctivo de maquinaria,,bajo,402,0.77,308.2
+c0602,Recuperar cartera,"IA para contabilidad, nómina y gestión de personal",medio,397,1.0,397.0
+c0343,Enchapar y estucar,,bajo,392,0.63,248.3
+c0264,Conocer medicamentos y productos farmacéuticos,IA en servicios de salud,medio,387,0.67,258.0
+c0956,Atender por varios canales,IA para atender y responder a clientes,alto,386,0.8,308.8
+c0197,Gestionar riesgos,"IA para normas, calidad y cumplimiento",medio,382,0.93,356.5
+c1111,Analizar tendencias del mercado,"IA para vender, mercadear y crear contenido",medio,369,0.77,282.9
+c1164,Manejar productos e implementos de aseo,,bajo,364,1.0,364.0
+c1118,Vender y exhibir en punto de venta,,bajo,359,0.87,311.1
+c0728,Inglés básico o intermedio,,medio,356,0.53,189.9
+c1053,Garantizar el funcionamiento de los equipos,,bajo,349,0.93,325.7
+c1171,Administrar recursos,"IA para planear, coordinar y hacer seguimiento",medio,346,0.67,230.7
+c0517,Lavar y embellecer vehículos,,bajo,322,0.3,96.6
+c0493,Supervisar equipos de trabajo,"IA para planear, coordinar y hacer seguimiento",medio,314,0.97,303.5
+c1172,Suministrar combustible,,bajo,308,0.53,164.3
+c0901,Alistar y mover vehículos en patio,,bajo,301,0.67,200.7
+c1123,Apoyar selección y contratación,"IA para contabilidad, nómina y gestión de personal",medio,296,0.8,236.8
+c0826,Pesar e inspeccionar materias primas,,bajo,286,0.83,238.3
+c0245,Garantizar atención oportuna y de calidad,IA para atender y responder a clientes,medio,283,0.93,264.1
+c0338,Causar facturas,"IA para contabilidad, nómina y gestión de personal",alto,280,0.93,261.3
+c0281,Instalar sistemas de seguridad electrónica,"IA para diagnóstico, mantenimiento y diseño técnico",medio,275,0.4,110.0
+c0803,Organizar el trabajo administrativo,"IA para planear, coordinar y hacer seguimiento",medio,273,0.3,81.9
+c0869,Controlar la flota vehicular,"IA para logística, compras e inventarios",medio,266,0.83,221.7
+c0690,Cumplir la normativa ambiental y regulatoria,"IA para normas, calidad y cumplimiento",medio,248,0.9,223.2
+c0108,Procedimientos básicos de enfermería,,bajo,242,0.53,129.1
+c0906,Conocer decretos y resoluciones por número,"IA para normas, calidad y cumplimiento",medio,236,0.73,173.1
+c0780,Cuidar y manejar animales,,bajo,232,0.87,201.1
+c0713,Aplicar manuales tarifarios,IA en servicios de salud,medio,228,0.37,83.6
+c1125,Pesar y porcionar con báscula,,bajo,223,0.73,163.5
+c1191,Negociar acuerdos de pago,IA para atender y responder a clientes,medio,220,1.0,220.0
+c0926,Hacer inspecciones preoperacionales,,bajo,210,0.9,189.0
+c1054,Preparar y vaciar concreto,,bajo,191,0.43,82.8
+c0863,Hacer demostraciones de producto,"IA para vender, mercadear y crear contenido",medio,187,1.0,187.0
+c0661,Diagnosticar con equipos y software,"IA para diagnóstico, mantenimiento y diseño técnico",medio,181,1.0,181.0
+c0944,Asistir al paciente en su aseo,,bajo,159,0.9,143.1
+c1037,Comunicación interna y correspondencia,"IA para redactar, resumir y manejar documentos",alto,154,0.9,138.6
+c0931,Ventas externas,"IA para vender, mercadear y crear contenido",medio,143,0.83,119.2
+c1097,Construir e integrar APIs,"IA para programar, automatizar y dar soporte técnico",alto,134,1.0,134.0
+c0485,"Manejar plataformas del Estado (MIPRES, MUISCA)","IA para normas, calidad y cumplimiento",medio,87,0.53,46.4
+c0118,Cumplir metas comerciales,"IA para vender, mercadear y crear contenido",medio,1866,0.97,1803.8
+c0631,Atender al cliente con actitud de servicio,,bajo,1634,1.0,1634.0
+c0024,Manejar caja,,bajo,1335,1.0,1335.0
+c0893,Cumplir normas de seguridad industrial,,bajo,1099,1.0,1099.0
+c0636,Construir relaciones comerciales con clientes,"IA para vender, mercadear y crear contenido",medio,1052,0.97,1016.9
+c0014,Conducir vehículos de carga,,bajo,1002,0.87,868.4
+c0409,Operar máquinas de producción,,bajo,983,0.67,655.3
+c0253,Impulsar productos en punto de venta,,bajo,957,0.97,925.1
+c1122,Identificar oportunidades de negocio,"IA para vender, mercadear y crear contenido",medio,943,0.97,911.6
+c1103,Atender clientes en call center,IA para atender y responder a clientes,medio,911,0.63,577.0
+c0801,Recibir y verificar mercancía,,bajo,863,0.8,690.4
+c0126,Almacenar y organizar mercancía en bodega,,bajo,839,1.0,839.0
+c0849,Liderar equipos,"IA para planear, coordinar y hacer seguimiento",medio,790,0.97,763.7
+c0908,Gestionar clientes,"IA para vender, mercadear y crear contenido",medio,774,0.83,645.0
+c0325,Atender requerimientos de clientes,IA para atender y responder a clientes,medio,761,0.6,456.6
+c0512,Gestionar y autorizar citas y servicios médicos,IA en servicios de salud,medio,746,0.97,721.1
+c0322,Manejar herramientas manuales y eléctricas,,bajo,737,1.0,737.0
+c0129,Actualizar información en sistemas y registros,"IA para hojas de cálculo, datos y reportes",medio,704,1.0,704.0
+c0894,Atender y asesorar clientes,IA para atender y responder a clientes,medio,698,1.0,698.0
+c0574,Excel avanzado,"IA para hojas de cálculo, datos y reportes",alto,683,1.0,683.0
+c0090,Atender al cliente con excelencia,,bajo,673,0.87,583.3
+c0495,Coordinar con otras áreas,"IA para planear, coordinar y hacer seguimiento",medio,667,0.9,600.3
+c0486,Hacer rutas de entrega,"IA para logística, compras e inventarios",medio,658,0.87,570.3
+c0451,Participar en la mejora continua,"IA para normas, calidad y cumplimiento",medio,649,0.97,627.4
+c0161,Etiquetar productos,,bajo,639,0.83,532.5
+c0460,Gestionar alertas e incidentes,"IA para redactar, resumir y manejar documentos",medio,615,0.83,512.5
+c0604,Vender productos de tecnología,"IA para vender, mercadear y crear contenido",medio,585,0.97,565.5
+c0691,Administrar y dispensar medicamentos,,bajo,581,1.0,581.0
+c1072,Optimizar procesos,"IA para planear, coordinar y hacer seguimiento",medio,566,0.87,490.5
+c0561,Manejar Microsoft Office,"IA para redactar, resumir y manejar documentos",alto,559,0.97,540.4
+c0403,Hacer rondas y vigilar instalaciones,,bajo,551,1.0,551.0
+c1127,Atender clientes por teléfono,IA para atender y responder a clientes,medio,548,0.97,529.7
+c0783,Conocer la regulación del campo,"IA para normas, calidad y cumplimiento",medio,542,0.97,523.9
+c0997,"Integrar, modelar y migrar datos","IA para hojas de cálculo, datos y reportes",alto,521,0.5,260.5
+c0356,Controlar el acceso de personas y vehículos,,bajo,517,0.97,499.8
+c1180,Mantener equipos por tipo,,bajo,512,0.67,341.3
+c0374,Conducir el vehículo de reparto,,bajo,506,0.97,489.1
+c0533,Mantener organizada el área de trabajo,,bajo,503,0.83,419.2
+c0562,Atender clientes de forma presencial o por varios canales,IA para atender y responder a clientes,medio,499,0.93,465.7
+c0506,Verificar el cumplimiento de normas y procedimientos,"IA para normas, calidad y cumplimiento",medio,495,0.9,445.5
+c0847,Analizar asuntos jurídicos y seguir procesos,"IA para normas, calidad y cumplimiento",alto,491,0.9,441.9
+c0853,"Cortar, laminar y conformar materiales",,bajo,487,0.5,243.5
+c0476,Analizar y conciliar cuentas contables,"IA para contabilidad, nómina y gestión de personal",alto,483,0.83,402.5
+c0305,Ejecutar mampostería y obra,,bajo,480,0.77,368.0
+c0025,Tener habilidades comerciales,"IA para vender, mercadear y crear contenido",medio,472,1.0,472.0
+c0449,Leer e interpretar planos,,bajo,463,1.0,463.0
+c0750,Cumplir el presupuesto de ventas,"IA para vender, mercadear y crear contenido",medio,460,0.93,429.3
+c1068,Inspeccionar y verificar procesos productivos,"IA para normas, calidad y cumplimiento",medio,454,0.5,227.0
+c1154,Conocer servicio al cliente,IA para atender y responder a clientes,medio,451,0.7,315.7
+c0267,Manejar sistemas ERP,"IA para hojas de cálculo, datos y reportes",medio,447,1.0,447.0
+c0546,Conocer la normatividad de seguridad y salud en el trabajo,"IA para normas, calidad y cumplimiento",medio,444,0.43,192.4
+c0208,Operar montacargas eléctricos y de combustión,,bajo,437,1.0,437.0
+c0553,Operar maquinaria industrial,,bajo,432,0.73,316.8
+c0082,Conocer la normatividad contable y tributaria,"IA para contabilidad, nómina y gestión de personal",medio,428,1.0,428.0
+c0697,"Verificar cantidades, medidas y estado del material",,bajo,420,0.73,308.0
+c0505,Analizar rentabilidad y cifras financieras,"IA para hojas de cálculo, datos y reportes",alto,409,0.73,299.9
+c1027,Vender y asesorar en productos de belleza,,bajo,400,0.63,253.3
+c1062,Surtir góndolas y mover carga de alimentos,,bajo,397,1.0,397.0
+c0247,Tomar y procesar muestras de laboratorio,,bajo,391,0.5,195.5
+c0723,"Manejar Word, Excel y PowerPoint","IA para redactar, resumir y manejar documentos",alto,382,1.0,382.0
+c0214,Manejar insumos y suministros,,bajo,379,1.0,379.0
+c0046,Gestionar agendas y el tiempo,"IA para planear, coordinar y hacer seguimiento",medio,374,0.9,336.6
+c1178,Digitar y digitalizar información,"IA para redactar, resumir y manejar documentos",medio,372,0.97,359.6
+c0139,Atender clientes en el servicio,,bajo,363,1.0,363.0
+c0560,Generar confianza y fidelizar clientes,"IA para vender, mercadear y crear contenido",medio,360,0.9,324.0
+c1190,Manejar portales bancarios,"IA para contabilidad, nómina y gestión de personal",medio,359,0.33,119.7
+c0511,Manejar Excel y herramientas ofimáticas,"IA para hojas de cálculo, datos y reportes",alto,355,1.0,355.0
+c0881,Elaborar presupuestos y proyecciones,"IA para hojas de cálculo, datos y reportes",alto,352,0.97,340.3
+c0980,Hacer seguimiento a solicitudes y trámites,"IA para planear, coordinar y hacer seguimiento",medio,348,0.77,266.8
+c0288,"Conocer productos, precios y promociones","IA para vender, mercadear y crear contenido",medio,345,0.9,310.5
+c0302,Hacer causaciones contables,"IA para contabilidad, nómina y gestión de personal",medio,339,1.0,339.0
+c0146,Asegurar el abastecimiento,"IA para logística, compras e inventarios",medio,336,0.77,257.6
+c0711,Diligenciar formatos,"IA para redactar, resumir y manejar documentos",medio,329,0.8,263.2
+c0117,Supervisar y seguir el avance de obra,"IA para planear, coordinar y hacer seguimiento",medio,313,0.97,302.6
+c0868,Trabajar con comunidades y grupos de interés,"IA para planear, coordinar y hacer seguimiento",medio,310,0.57,175.7
+c0782,Diseñar planes de tratamiento,IA en servicios de salud,medio,305,0.6,183.0
+c0912,Diligenciar registros de producción y mantenimiento,"IA para redactar, resumir y manejar documentos",medio,301,0.63,190.6
+c0811,Conocer la normatividad farmacéutica,"IA para normas, calidad y cumplimiento",medio,295,0.97,285.2
+c0658,Mantener la exactitud del inventario,"IA para logística, compras e inventarios",medio,293,0.53,156.3
+c1080,Atender y registrar requerimientos de mantenimiento,"IA para diagnóstico, mantenimiento y diseño técnico",medio,289,1.0,289.0
+c0837,"Hacer resanes, estuco y remates",,bajo,286,0.83,238.3
+c0335,Coordinar al equipo y los servicios de salud,IA en servicios de salud,medio,283,1.0,283.0
+c0348,Gestionar proyectos tecnológicos,"IA para planear, coordinar y hacer seguimiento",medio,272,0.7,190.4
+c0006,Gestionar productos no conformes,"IA para normas, calidad y cumplimiento",medio,265,0.87,229.7
+c0916,Elaborar informes contables,"IA para contabilidad, nómina y gestión de personal",alto,247,0.57,140.0
+c0856,Analizar información e indicadores de la operación,"IA para hojas de cálculo, datos y reportes",alto,232,0.93,216.5
+c0825,Seguir y cumplir indicadores de calidad,"IA para hojas de cálculo, datos y reportes",medio,228,0.67,152.0
+c0618,Hacer aseo general,,bajo,218,0.87,188.9
+c0582,Detectar y prevenir fraude,"IA para normas, calidad y cumplimiento",medio,209,0.9,188.1
+c0716,Organizar la logística de eventos y reuniones,"IA para planear, coordinar y hacer seguimiento",medio,204,1.0,204.0
+c0820,Usar Excel avanzado,"IA para hojas de cálculo, datos y reportes",alto,186,1.0,186.0
+c0446,Controlar inventarios de medicamentos,"IA para logística, compras e inventarios",medio,177,0.93,165.2
+c1151,Apoyar auditorías,"IA para normas, calidad y cumplimiento",medio,164,0.87,142.1
+c0991,Elaborar informes de cartera,"IA para hojas de cálculo, datos y reportes",alto,159,0.73,116.6
+c0996,Manejar datáfono,,bajo,153,0.8,122.4
+c0866,Gestionar bases de datos de clientes,"IA para vender, mercadear y crear contenido",medio,142,0.97,137.3
+c0641,Hacer análisis de causa raíz,"IA para normas, calidad y cumplimiento",medio,130,1.0,130.0
+c0205,Manejar pistola de pintura,,bajo,121,0.83,100.8
+c0388,Controlar versiones con Git,"IA para programar, automatizar y dar soporte técnico",alto,112,0.93,104.5
+c0516,Zonificar y enrutar vehículos,"IA para logística, compras e inventarios",medio,54,1.0,54.0
+c0064,Vender por teléfono,"IA para vender, mercadear y crear contenido",medio,2026,0.67,1350.7
+c0489,Elaborar informes y reportes,"IA para hojas de cálculo, datos y reportes",alto,1417,0.97,1369.8
+c0303,Conducir vehículos de carga,,bajo,1331,1.0,1331.0
+c0164,Cerrar ventas,"IA para vender, mercadear y crear contenido",medio,1205,0.87,1044.3
+c0404,Mantenimiento preventivo y correctivo,"IA para diagnóstico, mantenimiento y diseño técnico",medio,1046,0.93,976.3
+c0282,Vender intangibles,"IA para vender, mercadear y crear contenido",medio,1018,0.9,916.2
+c0020,Liderar equipos operativos,"IA para planear, coordinar y hacer seguimiento",medio,996,0.3,298.8
+c1093,Diseñar y ejecutar estrategias comerciales,"IA para vender, mercadear y crear contenido",medio,955,0.97,923.2
+c0036,Asesorar al cliente en la compra,"IA para vender, mercadear y crear contenido",medio,937,1.0,937.0
+c0973,Brindar soporte técnico a usuarios,"IA para programar, automatizar y dar soporte técnico",medio,892,0.6,535.2
+c0466,Manejar SAP,"IA para hojas de cálculo, datos y reportes",medio,839,1.0,839.0
+c0141,Hacer instalaciones eléctricas,,bajo,806,1.0,806.0
+c0295,"Estibar, empacar y embalar mercancía",,bajo,772,0.5,386.0
+c0290,Implementar el SG-SST,"IA para normas, calidad y cumplimiento",medio,726,0.63,459.8
+c1025,Elaborar estados financieros,"IA para contabilidad, nómina y gestión de personal",alto,716,1.0,716.0
+c1058,Cargar y trasladar cargas pesadas,,bajo,681,0.87,590.2
+c1026,Negociar condiciones comerciales,"IA para vender, mercadear y crear contenido",medio,673,1.0,673.0
+c0822,Manejar inventarios,"IA para logística, compras e inventarios",medio,667,1.0,667.0
+c0029,Diagnosticar y solucionar fallas,"IA para diagnóstico, mantenimiento y diseño técnico",medio,656,1.0,656.0
+c1100,Resolver problemas técnicos,"IA para diagnóstico, mantenimiento y diseño técnico",medio,627,1.0,627.0
+c0685,Analizar y tramitar solicitudes de crédito,"IA para contabilidad, nómina y gestión de personal",medio,585,0.73,429.0
+c0198,"Abrir, cerrar y cuadrar la caja",,bajo,580,0.83,483.3
+c0791,Mantenimiento locativo,,bajo,574,1.0,574.0
+c1112,Diseñar estrategias de un área,"IA para planear, coordinar y hacer seguimiento",medio,566,0.6,339.6
+c1085,Jardinería y labores de cultivo,,bajo,557,0.9,501.3
+c0570,Acompañar al equipo de auxiliares de enfermería,IA en servicios de salud,medio,546,0.4,218.4
+c0914,Brindar atención integral al paciente,,bajo,542,0.87,469.7
+c1128,Controlar inventarios de materias primas e insumos,"IA para logística, compras e inventarios",medio,534,0.77,409.4
+c0312,Cumplir protocolos de bioseguridad y de servicio,,bajo,530,0.8,424.0
+c1049,Recibir y almacenar medicamentos,,bajo,520,0.7,364.0
+c0012,Gestionar cuentas por pagar y por cobrar,"IA para contabilidad, nómina y gestión de personal",alto,498,1.0,498.0
+c0221,Instalar y reparar sistemas hidráulicos,,bajo,494,0.6,296.4
+c0184,Aplicar el protocolo de servicio,,bajo,485,0.6,291.0
+c0523,Manejar medios de pago,,bajo,483,1.0,483.0
+c1011,Negociar y cerrar negocios,"IA para vender, mercadear y crear contenido",medio,475,0.73,348.3
+c0760,Hacer seguimiento a pagos y compromisos de pago,"IA para contabilidad, nómina y gestión de personal",medio,471,0.83,392.5
+c0845,Transportar la mercancía segura y a tiempo,,bajo,460,0.8,368.0
+c0621,Apoyar la operación de la tienda,,bajo,457,0.8,365.6
+c1179,Conocer las rutas y direcciones de Bogotá,,bajo,450,0.97,435.0
+c0786,Operar máquina plana de confección,,bajo,437,0.6,262.2
+c1141,Programar horarios y turnos del personal,"IA para planear, coordinar y hacer seguimiento",medio,435,0.37,159.5
+c0387,Realizar labores administrativas,"IA para redactar, resumir y manejar documentos",medio,431,1.0,431.0
+c0294,Elaborar facturas y comprobantes,"IA para contabilidad, nómina y gestión de personal",medio,428,0.87,370.9
+c0255,Atender y resolver novedades operativas,"IA para planear, coordinar y hacer seguimiento",medio,424,0.93,395.7
+c0128,Organizar y archivar documentos,"IA para redactar, resumir y manejar documentos",medio,419,0.83,349.2
+c1132,Atender clientes internos y externos,IA para atender y responder a clientes,medio,416,0.8,332.8
+c0948,Manejar productos químicos de limpieza,,bajo,412,0.77,315.9
+c0719,Conocer productos de tecnología,"IA para vender, mercadear y crear contenido",medio,409,0.57,231.8
+c0147,Identificar y gestionar oportunidades de venta,"IA para vender, mercadear y crear contenido",medio,390,0.77,299.0
+c0969,Apoyar procesos administrativos,"IA para redactar, resumir y manejar documentos",medio,389,1.0,389.0
+c0433,Promocionar y vender servicios,"IA para vender, mercadear y crear contenido",medio,387,0.83,322.5
+c0454,Verificar el funcionamiento de los equipos,,bajo,385,0.97,372.2
+c1022,Manejar residuos peligrosos y hospitalarios,,bajo,382,0.93,356.5
+c0769,Marcar y verificar precios,,bajo,379,0.8,303.2
+c0720,Dar soporte técnico en campo y remoto,"IA para programar, automatizar y dar soporte técnico",medio,371,0.6,222.6
+c0970,Atender pacientes en su domicilio,,bajo,360,0.9,324.0
+c0532,Conocer referencia y contrarreferencia,IA en servicios de salud,medio,355,1.0,355.0
+c0885,Contactar clientes potenciales,"IA para vender, mercadear y crear contenido",medio,352,0.83,293.3
+c1101,Operar y programar torno y máquinas CNC,,bajo,348,0.93,324.8
+c0376,Registrar y validar facturas de proveedores,"IA para contabilidad, nómina y gestión de personal",medio,344,1.0,344.0
+c0745,"Cocinar en parrilla, plancha y freidora",,bajo,338,0.83,281.7
+c0321,Cumplir metas y programas de producción,,bajo,336,0.8,268.8
+c0260,Investigar accidentes de trabajo,"IA para normas, calidad y cumplimiento",medio,330,0.6,198.0
+c0998,Sistemas integrados de gestión,"IA para normas, calidad y cumplimiento",medio,326,0.5,163.0
+c0660,Gestionar novedades de personal,"IA para contabilidad, nómina y gestión de personal",medio,321,0.67,214.0
+c0813,Reaccionar ante emergencias,"IA para normas, calidad y cumplimiento",medio,309,0.73,226.6
+c0789,Negociar con clientes,"IA para vender, mercadear y crear contenido",medio,304,0.9,273.6
+c0955,Apoyar actividades comerciales y promocionales,"IA para vender, mercadear y crear contenido",medio,300,0.9,270.0
+c0946,Seguridad de la información,"IA para programar, automatizar y dar soporte técnico",medio,295,0.97,285.2
+c0415,Aplicar buenas prácticas de almacenamiento,,bajo,288,0.73,211.2
+c0279,Manejar herramientas de análisis de datos,"IA para hojas de cálculo, datos y reportes",alto,285,0.77,218.5
+c0447,Hacer arqueos de caja,,bajo,283,0.97,273.6
+c0844,Surtir y organizar producto en tienda,,bajo,278,0.87,240.9
+c0086,Hacer visitas comerciales en campo,"IA para vender, mercadear y crear contenido",medio,274,0.87,237.5
+c0815,Atender por telemedicina y triage telefónico,IA en servicios de salud,medio,265,0.27,70.7
+c0674,"Conocer normas y marcos por sigla (NIIF, ITIL, Incoterms, Invima)","IA para normas, calidad y cumplimiento",medio,260,0.53,138.7
+c0994,Surtir y organizar estanterías,,bajo,256,0.57,145.1
+c1194,Preparar tintas y controlar el color,,bajo,247,0.83,205.8
+c0462,Servicio a la mesa,,bajo,240,0.93,224.0
+c1009,Gestionar relaciones laborales y asesorar en derecho laboral,"IA para contabilidad, nómina y gestión de personal",medio,234,0.97,226.2
+c0611,Manejar AutoCAD,"IA para diagnóstico, mantenimiento y diseño técnico",medio,226,0.93,210.9
+c0537,Conocer electricidad industrial,"IA para diagnóstico, mantenimiento y diseño técnico",medio,222,0.6,133.2
+c0407,"Atender peticiones, quejas y reclamos",IA para atender y responder a clientes,alto,216,1.0,216.0
+c0176,Articular áreas y actores,"IA para planear, coordinar y hacer seguimiento",medio,203,0.93,189.5
+c0318,Hacer seguimiento a proyectos,"IA para planear, coordinar y hacer seguimiento",medio,193,1.0,193.0
+c1083,Liderar la transformación digital y gestionar el cambio,"IA para programar, automatizar y dar soporte técnico",medio,185,0.9,166.5
+c1075,Elaborar certificados de retención y otros,"IA para contabilidad, nómina y gestión de personal",medio,177,0.8,141.6
+c0860,Manejar personal a cargo,"IA para planear, coordinar y hacer seguimiento",medio,171,0.77,131.1
+c0461,Gestionar tickets de soporte,"IA para programar, automatizar y dar soporte técnico",alto,163,0.9,146.7
+c0127,Operar fileteadora y collarín,,bajo,158,0.83,131.7
+c0352,Manejar Illustrator y Photoshop,"IA para vender, mercadear y crear contenido",alto,152,0.93,141.9
+c0730,Usar herramientas de medición,,bajo,145,0.93,135.3
+c0721,Embalar con vinipel,,bajo,130,0.87,112.7
+c0848,Manejar la cadena de frío,,bajo,112,0.87,97.1
+c0686,Definir la estrategia comercial,"IA para vender, mercadear y crear contenido",medio,103,0.83,85.8
+c0808,Administrar bases de datos Oracle,"IA para programar, automatizar y dar soporte técnico",alto,83,0.6,49.8
+c0838,Elaborar cuadros comparativos de cotizaciones,"IA para hojas de cálculo, datos y reportes",alto,50,0.93,46.7
+c0921,Cargar y descargar mercancía,,bajo,2749,1.0,2749.0
+c0995,"Atender clientes, también en inglés",IA para atender y responder a clientes,medio,2006,0.77,1537.9
+c0144,Buenas prácticas de manufactura (BPM),"IA para normas, calidad y cumplimiento",medio,1310,0.93,1222.7
+c0159,Gestionar documentación,"IA para redactar, resumir y manejar documentos",medio,1148,0.93,1071.5
+c0360,Identificar necesidades del cliente,"IA para vender, mercadear y crear contenido",medio,1044,0.93,974.4
+c0521,Validar y verificar documentos,"IA para redactar, resumir y manejar documentos",alto,901,0.87,780.9
+c0830,Alistar y dosificar materias primas,,bajo,858,0.5,429.0
+c0925,Manejar caja y medios de pago,,bajo,836,1.0,836.0
+c0652,Gestionar personal a cargo,"IA para planear, coordinar y hacer seguimiento",medio,817,1.0,817.0
+c0873,Garantizar la calidad del trabajo,,bajo,806,0.83,671.7
+c0551,Mantenimiento básico de equipos e instalaciones,,bajo,783,1.0,783.0
+c1107,Cumplir indicadores de desempeño,"IA para planear, coordinar y hacer seguimiento",medio,753,1.0,753.0
+c0008,Fidelizar clientes,"IA para vender, mercadear y crear contenido",medio,736,1.0,736.0
+c0402,Resolver problemas del cliente,IA para atender y responder a clientes,medio,726,0.5,363.0
+c0682,Agendar citas en sistemas,IA para atender y responder a clientes,medio,714,0.97,690.2
+c0933,Vender seguros y pólizas,"IA para vender, mercadear y crear contenido",medio,704,0.73,516.3
+c1147,Cumplir estándares de calidad,,bajo,693,0.93,646.8
+c0518,Clasificar y disponer residuos,,bajo,678,0.87,587.6
+c0366,Elaborar y revisar contratos,"IA para redactar, resumir y manejar documentos",alto,671,0.2,134.2
+c0148,Atender clientes,,bajo,666,1.0,666.0
+c0178,Normas y licencia de seguridad y salud en el trabajo,"IA para normas, calidad y cumplimiento",medio,654,0.97,632.2
+c0200,Organizar y atender eventos,"IA para planear, coordinar y hacer seguimiento",medio,648,0.8,518.4
+c1105,Retener clientes que quieren cancelar,IA para atender y responder a clientes,medio,637,0.87,552.1
+c0662,Seguimiento comercial hasta el cierre,"IA para vender, mercadear y crear contenido",medio,626,1.0,626.0
+c0812,Conocer el sector y los productos financieros,"IA para vender, mercadear y crear contenido",medio,600,1.0,600.0
+c0550,Servicio al cliente,IA para atender y responder a clientes,medio,590,1.0,590.0
+c0694,Surtir y organizar productos,,bajo,585,0.73,429.0
+c0271,Optimizar recursos y costos,"IA para planear, coordinar y hacer seguimiento",medio,580,0.8,464.0
+c0119,Trabajar en alturas,,bajo,573,1.0,573.0
+c0614,Registrar entradas y salidas,"IA para logística, compras e inventarios",medio,555,0.67,370.0
+c0758,Elaborar cotizaciones,"IA para vender, mercadear y crear contenido",alto,546,0.87,473.2
+c0695,Gestionar proyectos,"IA para planear, coordinar y hacer seguimiento",medio,540,0.73,396.0
+c0508,Preparar y manipular alimentos,,bajo,533,0.93,497.5
+c0087,"Gestionar devoluciones, cambios y garantías","IA para logística, compras e inventarios",medio,519,0.5,259.5
+c0280,Redactar documentos jurídicos y papeles de trabajo,"IA para redactar, resumir y manejar documentos",alto,515,0.37,188.8
+c0405,Trabajar con equipos multidisciplinarios,"IA para planear, coordinar y hacer seguimiento",medio,505,0.97,488.2
+c1130,Coordinar personal operativo,"IA para planear, coordinar y hacer seguimiento",medio,503,0.53,268.3
+c0494,"Seguir, escalar y cerrar casos",IA para atender y responder a clientes,medio,498,0.67,332.0
+c0038,Controlar entradas y salidas de mercancía,"IA para logística, compras e inventarios",medio,493,0.57,279.4
+c0106,Abrir nuevos negocios,"IA para vender, mercadear y crear contenido",medio,479,0.9,431.1
+c0153,Procesos de reclutamiento y selección,"IA para contabilidad, nómina y gestión de personal",medio,474,1.0,474.0
+c0923,Labores y supervisión de bodega,,bajo,471,1.0,471.0
+c0229,Elaborar y seguir órdenes de compra,"IA para logística, compras e inventarios",medio,466,0.87,403.9
+c0575,Seguimiento a pedidos y entregas,"IA para logística, compras e inventarios",medio,463,0.87,401.3
+c0529,Prevenir y gestionar riesgos,"IA para normas, calidad y cumplimiento",medio,459,0.9,413.1
+c0237,Desarrollar campañas,"IA para vender, mercadear y crear contenido",medio,453,0.7,317.1
+c0883,Elaborar informes e indicadores,"IA para hojas de cálculo, datos y reportes",alto,447,1.0,447.0
+c0589,Conocer la regulación y la administración en salud,IA en servicios de salud,medio,444,0.63,281.2
+c0413,Controlar costos y presupuestos,"IA para hojas de cálculo, datos y reportes",medio,431,0.93,402.3
+c1013,"Conocer sistemas mecánicos, hidráulicos y neumáticos","IA para diagnóstico, mantenimiento y diseño técnico",medio,428,0.9,385.2
+c0442,Elaborar informes de auditoría y de evaluación,"IA para redactar, resumir y manejar documentos",alto,419,0.17,69.8
+c0209,Acabados de calidad,,bajo,407,0.77,312.0
+c0084,Coordinar la producción,"IA para planear, coordinar y hacer seguimiento",medio,399,0.63,252.7
+c0701,Conocer el sector automotor y vender vehículos,"IA para vender, mercadear y crear contenido",medio,395,1.0,395.0
+c0311,Atención personalizada,IA para atender y responder a clientes,medio,390,1.0,390.0
+c0076,Planear contenidos y currículo,IA para enseñar y formar,alto,388,1.0,388.0
+c0480,Pintar y preparar superficies,,bajo,385,1.0,385.0
+c0065,Hacer seguimiento a procesos,"IA para planear, coordinar y hacer seguimiento",medio,373,1.0,373.0
+c0966,Programar y ejecutar pagos,"IA para contabilidad, nómina y gestión de personal",medio,371,0.7,259.7
+c0340,Atender mesas,,bajo,362,0.9,325.8
+c1108,Elaborar y presentar propuestas,"IA para vender, mercadear y crear contenido",alto,360,0.8,288.0
+c0438,Cortar y porcionar carnes,,bajo,358,0.6,214.8
+c0327,Mantenimiento de maquinaria industrial,"IA para diagnóstico, mantenimiento y diseño técnico",medio,351,0.87,304.2
+c1000,"Reclutar y contratar personal, a veces masivo","IA para contabilidad, nómina y gestión de personal",medio,338,0.77,259.1
+c0920,"Programar en Python, Java y otros lenguajes","IA para programar, automatizar y dar soporte técnico",alto,336,1.0,336.0
+c0979,Preparar bebidas,,bajo,330,0.97,319.0
+c0851,Normas NIIF,"IA para contabilidad, nómina y gestión de personal",medio,328,1.0,328.0
+c0515,Normas ISO,"IA para normas, calidad y cumplimiento",medio,325,0.97,314.2
+c0985,Enseñar en primaria y bachillerato,IA para enseñar y formar,medio,321,0.77,246.1
+c0708,Obra civil,,bajo,303,1.0,303.0
+c0240,Estudios de tiempos y análisis del trabajo,"IA para hojas de cálculo, datos y reportes",medio,294,0.37,107.8
+c1116,Programar turnos del personal,"IA para planear, coordinar y hacer seguimiento",medio,292,0.73,214.1
+c1181,Abordar clientes en frío,"IA para vender, mercadear y crear contenido",medio,288,1.0,288.0
+c1090,"Conducir camiones por referencia (NHR, NPR)",,bajo,283,0.73,207.5
+c0062,Carpintería,,bajo,277,0.97,267.8
+c0613,Pruebas de funcionamiento y ensayos eléctricos,,bajo,274,0.97,264.9
+c0291,Manipular alimentos con higiene,,bajo,270,1.0,270.0
+c0492,Manejar el flujo de caja,"IA para contabilidad, nómina y gestión de personal",alto,259,1.0,259.0
+c0759,Instalar material POP,,bajo,254,1.0,254.0
+c0345,Calcular cantidades de obra y materiales,"IA para diagnóstico, mantenimiento y diseño técnico",medio,246,0.47,114.8
+c0471,Atender consulta externa,IA en servicios de salud,medio,233,0.83,194.2
+c0130,Controlar inventarios de farmacia,"IA para logística, compras e inventarios",medio,231,0.53,123.2
+c0206,Llevar procesos disciplinarios laborales,"IA para contabilidad, nómina y gestión de personal",medio,225,1.0,225.0
+c0702,Diseñar e integrar APIs y microservicios,"IA para programar, automatizar y dar soporte técnico",alto,216,0.93,201.6
+c0482,Montar redes eléctricas de baja y media tensión,,bajo,203,0.7,142.1
+c0922,Supervisar puntos de venta,"IA para planear, coordinar y hacer seguimiento",medio,192,0.93,179.2
+c1074,Planificar y optimizar rutas,"IA para logística, compras e inventarios",medio,190,0.97,183.7
+c0513,Procesos de nómina,"IA para contabilidad, nómina y gestión de personal",medio,184,1.0,184.0
+c0953,Editar video y contenido audiovisual,"IA para vender, mercadear y crear contenido",alto,170,0.8,136.0
+c0544,Procedimientos odontológicos,,bajo,162,0.97,156.6
+c0950,Manejar personal,"IA para planear, coordinar y hacer seguimiento",medio,145,1.0,145.0
+c0307,Mantener al día el conocimiento del producto,"IA para vender, mercadear y crear contenido",medio,138,1.0,138.0
+c1152,Sistemas de gestión HSEQ,"IA para normas, calidad y cumplimiento",medio,120,1.0,120.0
+c0317,Manejar portales y plataformas de reclutamiento,"IA para contabilidad, nómina y gestión de personal",medio,111,1.0,111.0
+c1196,Incentivar la compra,,bajo,103,0.83,85.8
+c0233,Construir modelos financieros,"IA para hojas de cálculo, datos y reportes",alto,97,0.57,55.0
+c0308,Atender llamadas de clientes,IA para atender y responder a clientes,medio,1715,0.9,1543.5
+c0015,Resolver consultas e inquietudes de clientes,IA para atender y responder a clientes,medio,1358,0.83,1131.7
+c0646,Manejar indicadores de gestión,"IA para hojas de cálculo, datos y reportes",alto,1200,0.9,1080.0
+c0058,Interpretar planos técnicos,"IA para diagnóstico, mantenimiento y diseño técnico",medio,1136,0.9,1022.4
+c0192,Empacar y hacer packing,,bajo,1043,0.9,938.7
+c0552,Hacer venta cruzada,"IA para vender, mercadear y crear contenido",medio,994,1.0,994.0
+c0576,"Surtir, rotar y rotular productos",,bajo,975,0.93,910.0
+c0443,Coordinar operaciones logísticas,"IA para logística, compras e inventarios",medio,899,0.77,689.2
+c0270,Inspeccionar y monitorear vehículos,,bajo,887,0.9,798.3
+c0223,Seguir y conocer rutas,,bajo,853,0.87,739.3
+c0104,"Leer, escribir y redactar con buena ortografía","IA para redactar, resumir y manejar documentos",alto,833,1.0,833.0
+c0100,Recibir y almacenar mercancía,,bajo,816,0.77,625.6
+c0469,"Gestionar peticiones, quejas y reclamos",IA para atender y responder a clientes,alto,781,0.67,520.7
+c0275,Coordinar equipos de trabajo,"IA para planear, coordinar y hacer seguimiento",medio,769,1.0,769.0
+c1163,Administrar y ordenar el punto de venta,"IA para planear, coordinar y hacer seguimiento",medio,753,0.7,527.1
+c0382,Almacenar y organizar mercancía,,bajo,744,0.97,719.2
+c0211,Gestionar cartera y recaudo,"IA para contabilidad, nómina y gestión de personal",medio,723,0.87,626.6
+c0344,Registrar operaciones contables,"IA para contabilidad, nómina y gestión de personal",medio,703,1.0,703.0
+c0896,Hacer inventarios y conteos,"IA para logística, compras e inventarios",medio,678,1.0,678.0
+c0399,Mantenimiento preventivo de equipos,,bajo,670,0.93,625.3
+c0514,Garantizar el cumplimiento normativo,"IA para normas, calidad y cumplimiento",medio,653,0.93,609.5
+c0859,Cerrar ventas,"IA para vender, mercadear y crear contenido",medio,648,1.0,648.0
+c0069,Cumplir rutas y tiempos de entrega,,bajo,625,0.93,583.3
+c0732,Ofrecer el portafolio,"IA para vender, mercadear y crear contenido",medio,604,0.73,442.9
+c0878,"Atender por chat, WhatsApp y voz",IA para atender y responder a clientes,alto,600,0.93,560.0
+c0710,Atender clientes en punto de venta,,bajo,584,0.97,564.5
+c0235,Alistar y ensamblar piezas,,bajo,550,0.83,458.3
+c0787,Conciliar cuentas,"IA para contabilidad, nómina y gestión de personal",alto,533,0.9,479.7
+c0725,Conducir buses de pasajeros y ambulancias,,bajo,529,0.97,511.4
+c0257,Cargar y descargar materiales,,bajo,525,0.97,507.5
+c0478,Elaborar informes y documentación técnica,"IA para redactar, resumir y manejar documentos",alto,515,0.8,412.0
+c0988,Hacer visitas comerciales,"IA para vender, mercadear y crear contenido",medio,505,0.73,370.3
+c0855,Gestionar reservas y viajes,IA para atender y responder a clientes,medio,498,1.0,498.0
+c0047,Inspeccionar la calidad de piezas y producto,,bajo,493,0.67,328.7
+c1124,Manejar Power BI,"IA para hojas de cálculo, datos y reportes",alto,490,1.0,490.0
+c0699,Manejar y acompañar grupos de estudiantes,IA para enseñar y formar,medio,479,0.3,143.7
+c0250,Gestionar llamadas entrantes y salientes,IA para atender y responder a clientes,medio,469,1.0,469.0
+c0089,Brindar apoyo administrativo,"IA para redactar, resumir y manejar documentos",medio,465,0.8,372.0
+c0756,Proponer acciones de mejora,"IA para planear, coordinar y hacer seguimiento",medio,456,0.8,364.8
+c0342,Manejar repuestos,"IA para logística, compras e inventarios",medio,449,0.9,404.1
+c1028,Manejar Siigo y otros programas contables,"IA para contabilidad, nómina y gestión de personal",medio,447,1.0,447.0
+c1138,Dirigir proyectos y obras,"IA para planear, coordinar y hacer seguimiento",medio,444,0.83,370.0
+c0934,Elaborar informes de resultados,"IA para hojas de cálculo, datos y reportes",alto,437,0.53,233.1
+c0378,"Vender de forma presencial, tienda a tienda y puerta a puerta","IA para vender, mercadear y crear contenido",medio,434,0.87,376.1
+c0726,Conducir con seguridad vial,,bajo,431,0.97,416.6
+c0004,"Programar PLC, CNC y lenguajes de software","IA para programar, automatizar y dar soporte técnico",alto,427,0.73,313.1
+c0292,Primeros auxilios y atención de urgencias,,bajo,415,0.9,373.5
+c0431,Dominar el inglés,,medio,411,0.73,301.4
+c0026,Aplicar técnicas de venta,"IA para vender, mercadear y crear contenido",medio,398,1.0,398.0
+c0681,Vender moda y calzado en tienda,,bajo,390,0.5,195.0
+c0199,Cumplir calidad e inocuidad de alimentos,"IA para normas, calidad y cumplimiento",medio,388,1.0,388.0
+c0629,Gestionar novedades de nómina,"IA para contabilidad, nómina y gestión de personal",alto,385,0.97,372.2
+c0712,Mantener orden y aseo de la cocina,,bajo,373,0.9,335.7
+c0799,Abrir clientes y mercados nuevos,"IA para vender, mercadear y crear contenido",medio,370,1.0,370.0
+c0892,Operar máquinas de impresión,,bajo,366,0.8,292.8
+c0346,Conocer sistemas de gestión de calidad,"IA para normas, calidad y cumplimiento",medio,362,0.93,337.9
+c0095,Hacer entrevistas por competencias,"IA para contabilidad, nómina y gestión de personal",medio,359,0.83,299.2
+c1117,Construir relaciones con clientes estratégicos,"IA para vender, mercadear y crear contenido",medio,358,0.77,274.5
+c0606,Controlar inventarios de bodega,"IA para logística, compras e inventarios",medio,354,0.97,342.2
+c0633,Manejar instrumentos de medición,,bajo,347,1.0,347.0
+c0805,Controlar fechas de vencimiento,,bajo,344,0.97,332.5
+c0168,Elaborar informes comerciales,"IA para hojas de cálculo, datos y reportes",alto,337,1.0,337.0
+c0972,Liquidar nómina,"IA para contabilidad, nómina y gestión de personal",alto,336,0.9,302.4
+c0173,Buscar y citar candidatos,"IA para contabilidad, nómina y gestión de personal",medio,327,0.47,152.6
+c0122,Organizar archivo físico y digital,"IA para redactar, resumir y manejar documentos",medio,324,0.9,291.6
+c1067,Administrar infraestructura tecnológica,"IA para programar, automatizar y dar soporte técnico",medio,321,0.6,192.6
+c0945,"Archivar, foliar y clasificar documentos",,bajo,312,0.73,228.8
+c1170,Diseñar piezas gráficas,"IA para vender, mercadear y crear contenido",alto,309,0.63,195.7
+c0136,Planear y programar la producción,"IA para planear, coordinar y hacer seguimiento",medio,298,0.77,228.5
+c0393,Cotizar y evaluar proveedores,"IA para logística, compras e inventarios",alto,294,1.0,294.0
+c1137,Conocer la normativa aduanera,"IA para normas, calidad y cumplimiento",medio,292,0.53,155.7
+c0265,Hacer inventarios cíclicos,"IA para logística, compras e inventarios",medio,287,0.97,277.4
+c0420,Conocer la ciudad y sus direcciones,,bajo,285,0.67,190.0
+c0336,Participar en licitaciones y contratación estatal,"IA para redactar, resumir y manejar documentos",alto,277,0.97,267.8
+c0693,Operar montacargas,,bajo,274,1.0,274.0
+c0715,Manejar hornos y controlar la cocción,,bajo,262,0.9,235.8
+c0350,Manejar herramientas tecnológicas,"IA para programar, automatizar y dar soporte técnico",medio,246,0.93,229.6
+c0909,Hacer degustaciones y demostraciones,,bajo,239,0.83,199.2
+c0714,Exámenes médicos y de optometría ocupacionales,IA en servicios de salud,medio,233,0.77,178.6
+c0479,Despachar mercancía,,bajo,231,1.0,231.0
+c0059,Conocer seguridad social,"IA para contabilidad, nómina y gestión de personal",medio,224,1.0,224.0
+c0709,Gestionar y recobrar incapacidades,"IA para contabilidad, nómina y gestión de personal",medio,216,0.9,194.4
+c0915,Liderar el sistema de gestión de calidad,"IA para normas, calidad y cumplimiento",medio,203,0.73,148.9
+c0864,Administrar directorio activo y sitios web,"IA para programar, automatizar y dar soporte técnico",medio,199,0.7,139.3
+c0256,Gestionar equipos de trabajo,"IA para planear, coordinar y hacer seguimiento",medio,191,0.87,165.5
+c0717,Manejar equipos de laboratorio,,bajo,188,0.37,68.9
+c1078,Elaborar actas e informes,"IA para redactar, resumir y manejar documentos",alto,145,0.97,140.2
+c0696,Filtrar hojas de vida,"IA para contabilidad, nómina y gestión de personal",alto,138,1.0,138.0
+c0262,Elaborar y seguir planes anuales,"IA para planear, coordinar y hacer seguimiento",medio,119,0.77,91.2
+c1113,Hacer arreglos locativos,,bajo,102,1.0,102.0
+c1167,Manejar Office avanzado,"IA para hojas de cálculo, datos y reportes",alto,96,0.97,92.8
+c0225,"Conocer las normas ISO 9001, 14001 y 45001","IA para normas, calidad y cumplimiento",medio,73,0.83,60.8

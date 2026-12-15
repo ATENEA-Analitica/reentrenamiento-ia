@@ -23,7 +23,7 @@ def _datos() -> dict:
     for b, archivo in (("descriptivo", "descriptivo"), ("ia", "ia"), ("masivo", "masivo"),
                        ("prospectiva", "prospectiva"), ("potencial", "potencial_ia")):
         d[b] = json.loads((INFORMES / "datos" / f"{archivo}.json").read_text(encoding="utf-8"))
-    for b in ("futuro", "oferta"):  # bloques que pueden no existir todavia
+    for b in ("futuro", "oferta", "pertinencia"):  # bloques que pueden no existir todavia
         ruta = INFORMES / "datos" / f"{b}.json"
         d[b] = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else None
     return d
@@ -214,6 +214,30 @@ PREAMBULO = r"""\documentclass[11pt,a4paper]{article}
 \newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
 \begin{document}
 """
+
+
+def _pertinencia(w, R: dict) -> None:
+    """Lo que enseña cada curso frente a lo que piden los avisos."""
+    w(r"\subsection{Qué tan pertinente es cada curso}")
+    w("Contar cursos por tema no dice si enseñan lo que se pide. Por eso se leyó qué enseña cada curso con la misma pregunta abierta que se usó con los avisos, con una cita de su página por cada habilidad, y se compararon las dos listas habilidad por habilidad. Se pudieron evaluar %s de los %s cursos, con %s habilidades. Los otros %s no publican lo suficiente y quedan sin porcentaje." % (n(R["evaluados"]), n(R["cursos"]), n(R["habilidades"]), n(R["sin_evidencia"])))
+    w(r"\begin{itemize}\item \textbf{Match:} qué parte de lo que enseña el curso piden los avisos en ese tema.\item \textbf{Cobertura:} cuánto de lo más pedido en el tema cubre, frente al máximo posible para un curso con ese número de habilidades.\item \textbf{Pertinencia:} la media armónica de las dos; solo es alta si ambas lo son.\end{itemize}")
+    if R["confianza"]:
+        w(r"\textbf{Qué tan confiable es.} " + tex(R["confianza"]["texto"]))
+    w("La tabla muestra, por tema, qué parte de lo pedido (en vacantes) corresponde a habilidades que al menos dos cursos enseñan por completo, qué parte se enseña además con IA, y cuántos cursos llegan a 50\\,\\%% de pertinencia. Solo cuenta cursos con al menos %s habilidades leídas." % R["min_lista"])
+    w(r"\begin{center}\small\begin{tabularx}{\textwidth}{@{}X R{0.14\textwidth} R{0.14\textwidth} R{0.14\textwidth} R{0.14\textwidth}@{}}\toprule")
+    w(r"\textbf{Tema de formación} & \textbf{Pedido que enseñan dos cursos o más} & \textbf{Pedido que se enseña con IA} & \textbf{Cursos de IA desde 50\,\%} & \textbf{Cursos de base desde 50\,\%} \\ \midrule")
+    for t in R["temas"]:
+        w(r"%s & %s\,\%% & %s\,\%% & %s & %s \\[2pt]" % (tex(corto(t["tema"])), p(t["pct_peso_igual"], 0), p(t["pct_peso_igual_ia"], 0), n(t["ia"]["desde_50"]), n(t["base"]["desde_50"])))
+    w(r"\bottomrule\end{tabularx}\end{center}")
+    for clave, titulo in (("ia", "El curso de IA más pertinente en cada tema"), ("base", "El curso de habilidades de base más pertinente en cada tema")):
+        w(r"\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.25\textwidth} X R{0.08\textwidth} R{0.10\textwidth} R{0.12\textwidth}@{}}\multicolumn{5}{@{}l}{\textbf{%s}} \\[4pt] \toprule" % titulo)
+        w(r"\textbf{Tema} & \textbf{Curso} & \textbf{Match} & \textbf{Cobertura} & \textbf{Pertinencia} \\ \midrule")
+        for t in R["temas"]:
+            c = next(iter(t[clave]["primeros"]), None)
+            if c:
+                w(r"%s & %s. \textit{%s} & %s\,\%% & %s\,\%% & %s\,\%% \\[2pt]" % (tex(corto(t["tema"])), tex(c["titulo"]), tex(c["institucion"]), p(c["match"], 0), p(c["cobertura"], 0), p(c["pertinencia"], 0)))
+        w(r"\bottomrule\end{tabularx}\end{center}")
+    w("Los porcentajes ordenan qué revisar primero. Se basan en lo que la página del curso dice que enseña, no en haberlo tomado: por eso los cursos con descripciones detalladas y cercanas al oficio, como los de Edutin, quedan arriba. No miden la calidad del curso ni reemplazan la revisión del equipo pedagógico. Las tablas completas, con cada pareja y su cita, están en \\texttt{oferta/rea/pertinencia}.")
 
 
 def construir(compilar: bool = True):
@@ -577,6 +601,8 @@ Vacantes del Servicio Público de Empleo leídas completas, cruce con el Future 
             if c:
                 w(r"%s & %s\,\%% & %s & %s & %s & \textit{\color{atgris}por levantar} \\[2pt]" % (tex(corto(t["tema"])), p(t["pct_alto"]), c["con_ia"], c["con_ia_sin_pago"], tex(c["estado"])))
         w(r"\bottomrule\end{tabularx}\end{center}")
+        if D.get("pertinencia"):
+            _pertinencia(w, D["pertinencia"])
         if O.get("lectura"):
             w(r"\subsection{Qué deja ver la búsqueda}")
             w("Las siguientes lecturas se proponen para discutir con el equipo pedagógico. No son decisiones.")

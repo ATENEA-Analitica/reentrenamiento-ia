@@ -92,6 +92,48 @@ todos al inicio de sesión del proveedor), uno bloquea la consulta automática
 y seis no respondieron. En 242 la página responde con un título genérico y
 pide revisión con navegador.
 
+## Pertinencia: lo que enseñan los cursos frente a lo que piden los avisos (15 de diciembre de 2026)
+
+La extracción de habilidades y la decisión de parejas no las hacen agentes: las
+hace Claude Haiku 5.5 llamado por el programa (`reia pertinencia`), con las
+instrucciones que están en `src/reentrenamiento_ia/pertinencia.py` (`ENSENA`,
+`DECIDE` y `PUREZA`). Los agentes revisan su trabajo. Todos reciben la orden de
+no abrir más archivos que los suyos y de no lanzar otros agentes.
+
+### Primera ronda: encontró que la decisión de parejas no servía
+
+| Agente | Encargo | Resultado |
+|---|---|---|
+| `validador-de-parejas`, instancia 1 | Juzgar a ciegas 200 parejas, de la 1 a la 200 | 52 iguales, 72 en parte, 76 sin relación |
+| `validador-de-parejas`, instancia 2 | Las mismas 200, de la 200 a la 1 | 54 iguales, 78 en parte, 68 sin relación |
+| `arbitro-de-parejas` | Resolver los 16 desacuerdos, con los motivos barajados | 1 igual, 7 en parte, 8 sin relación |
+| `auditor-de-extraccion`, revisión A | Comparar 228 habilidades de 30 cursos con el texto de cada curso | 211 correctas, 17 exageradas, ninguna ajena; 23 omitidas |
+| `auditor-de-extraccion`, revisión B | Decir si 200 códigos de los avisos pertenecen a su concepto | 170 sí, 30 no |
+
+Los dos validadores coincidieron en el 92 % de las parejas; con el modelo,
+solo en el 63 %. Se cambió la instrucción: una habilidad por llamada, con la cita
+a la vista y el motivo antes del grado. Sobre esas mismas 200 parejas el acuerdo
+subió a 76 %. Los porcentajes de la primera corrida se descartaron.
+
+### Segunda ronda: 200 parejas nuevas, sobre el cruce corregido
+
+| Agente | Encargo | Resultado |
+|---|---|---|
+| `validador-de-parejas`, instancia 1 | Juzgar a ciegas las 200, de la 1 a la 200 | 55 iguales, 77 en parte, 68 sin relación |
+| `validador-de-parejas`, instancia 2 | Las mismas, de la 200 a la 1 | 41 iguales, 81 en parte, 78 sin relación |
+| `arbitro-de-parejas` | Resolver los 26 desacuerdos | 4 iguales, 13 en parte, 9 sin relación |
+
+Los validadores coincidieron en el 87 % y el modelo con su decisión final en el
+71,5 %, sin errores graves (ningún 0 por 1 ni al revés). Se equivoca más por
+encima (44) que por debajo (13). `reia medir` calcula cuánto mueve eso los
+puntajes: están entre 2 y 6 puntos altos, con un margen de 5 a 7, y el orden de
+los cursos casi no cambia. Los datos están en
+`informes/datos/pertinencia_confianza.json`.
+
+Pendiente que dejó el árbitro: aclarar en la instrucción que, si cambia la
+acción, el grado es 0 aunque el objeto sea el mismo. De esta ronda salió también
+quitar de la comparación los 37 grupos de la demanda marcados como mezcla.
+
 ## Visión de futuro
 
 Agente `extractor-prospectiva`, una instancia sobre

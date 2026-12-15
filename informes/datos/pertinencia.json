@@ -1,0 +1,3864 @@
+{
+ "cursos": 1339,
+ "evaluados": 1204,
+ "sin_evidencia": 135,
+ "habilidades": 8895,
+ "conceptos": 763,
+ "conceptos_con_tema": 492,
+ "min_lista": 4,
+ "min_pertinencia": 20,
+ "demandado": {
+  "ia": 50.0,
+  "base": 50.0
+ },
+ "evaluados_por_lista": {
+  "ia": 601,
+  "base": 603
+ },
+ "sin_pareja": 1396,
+ "temas": [
+  {
+   "tema": "IA en servicios de salud",
+   "conceptos": 16,
+   "pct_peso_igual": 0.0,
+   "pct_peso_igual_ia": 0.0,
+   "pct_peso_algo": 14.9,
+   "ia": {
+    "cursos": 0,
+    "desde_50": 0,
+    "primeros": []
+   },
+   "base": {
+    "cursos": 0,
+    "desde_50": 0,
+    "primeros": []
+   },
+   "sin_curso": [
+    {
+     "concepto": "Gestionar y autorizar citas y servicios médicos",
+     "vacantes": 746,
+     "parcial": false
+    },
+    {
+     "concepto": "Promoción y prevención en salud",
+     "vacantes": 552,
+     "parcial": true
+    },
+    {
+     "concepto": "Valorar y diagnosticar pacientes",
+     "vacantes": 504,
+     "parcial": false
+    },
+    {
+     "concepto": "Conocer referencia y contrarreferencia",
+     "vacantes": 355,
+     "parcial": false
+    },
+    {
+     "concepto": "Hacer seguimiento al estado del paciente",
+     "vacantes": 415,
+     "parcial": false
+    },
+    {
+     "concepto": "Diligenciar historias clínicas",
+     "vacantes": 397,
+     "parcial": false
+    }
+   ]
+  },
+  {
+   "tema": "IA para atender y responder a clientes",
+   "conceptos": 34,
+   "pct_peso_igual": 58.7,
+   "pct_peso_igual_ia": 16.3,
+   "pct_peso_algo": 90.2,
+   "ia": {
+    "cursos": 10,
+    "desde_50": 1,
+    "primeros": [
+     {
+      "titulo": "Curso de IA para agentes de servicio al cliente",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-agentes-servicio-al-cliente",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 58.3,
+      "cobertura": 61.8,
+      "pertinencia": 60.0,
+      "parejas": [
+       [
+        "Atender consultas con apoyo de IA",
+        "Resolver consultas e inquietudes de clientes",
+        1.0
+       ],
+       [
+        "Dar seguimiento a casos",
+        "Seguir, escalar y cerrar casos",
+        1.0
+       ],
+       [
+        "Gestionar solicitudes con IA",
+        "Atender requerimientos de clientes",
+        0.5
+       ],
+       [
+        "Documentar casos con IA",
+        "Registrar y actualizar información de clientes",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Amplía tu asistencia con el agente de clientes",
+      "institucion": "HubSpot (HubSpot Academy)",
+      "url": "https://academy.hubspot.com/es/courses/scaling-support-with-customer-agent",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 40.0,
+      "cobertura": 45.6,
+      "pertinencia": 42.6,
+      "parejas": [
+       [
+        "Configurar un agente de IA para atención al cliente",
+        "Conocer servicio al cliente",
+        0.5
+       ],
+       [
+        "Ampliar la operación de asistencia al cliente",
+        "Servicio al cliente",
+        0.5
+       ],
+       [
+        "Analizar el rendimiento del agente de clientes",
+        "Conocer servicio al cliente",
+        0.5
+       ],
+       [
+        "Comprender en qué se basa el agente de clientes",
+        "Atender y asesorar clientes",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Marketing digital y finanzas con enfoque en inteligencia artificial (Talento Capital Formación 10.1, curso 1)",
+      "institucion": "Agencia Distrital para la Educación Superior, la Ciencia y la Tecnología (Atenea)",
+      "url": "https://www.agenciaatenea.gov.co/convocatorias/talento-capital-formacion-101",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 25.0,
+      "cobertura": 76.9,
+      "pertinencia": 37.7,
+      "parejas": [
+       [
+        "Atender y servir al cliente",
+        "Atender y servir al cliente",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Centro de contacto como servicio (CCaaS)",
+      "institucion": "Google",
+      "url": "https://www.skills.google/paths/708",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 25.0,
+      "cobertura": 52.8,
+      "pertinencia": 33.9,
+      "parejas": [
+       [
+        "Gestionar interacciones con clientes por chat y llamadas",
+        "Atender clientes por chat y llamadas",
+        1.0
+       ],
+       [
+        "Solucionar problemas de la plataforma CCaaS",
+        "Dar soporte a usuarios por llamada y chat",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Productividad Profesional Optimizada con IA: ChatGPT",
+      "institucion": "Universidad Anáhuac",
+      "url": "https://www.edx.org/learn/business-administration/universidades-anahuac-productividad-empresarial-con-ia-chatgpt",
+      "nivel": "inicial",
+      "gratuidad": "sin confirmar",
+      "habilidades": 8,
+      "match": 25.0,
+      "cobertura": 38.9,
+      "pertinencia": 30.5,
+      "parejas": [
+       [
+        "Mejorar la atención al cliente con ChatGPT",
+        "Atender y servir al cliente",
+        1.0
+       ],
+       [
+        "Automatizar respuestas empresariales con ChatGPT",
+        "Atender requerimientos de clientes",
+        0.5
+       ],
+       [
+        "Desarrollar diálogos personalizados con ChatGPT",
+        "Resolver consultas e inquietudes de clientes",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "base": {
+    "cursos": 12,
+    "desde_50": 6,
+    "primeros": [
+     {
+      "titulo": "Servicio al cliente",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/servicio-al-cliente?programId=155814&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 75.0,
+      "cobertura": 100.0,
+      "pertinencia": 85.7,
+      "parejas": [
+       [
+        "Responder a la demanda de servicio",
+        "Atender requerimientos de clientes",
+        1.0
+       ],
+       [
+        "Atender clientes según procedimiento y normativa",
+        "Atender y servir al cliente",
+        1.0
+       ],
+       [
+        "Identificar quién es el cliente",
+        "Conocer servicio al cliente",
+        0.5
+       ],
+       [
+        "Aplicar protocolo en la comunicación con clientes",
+        "Atender clientes por teléfono",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Servicio al cliente: un reto personal",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/servicio-al-cliente-un-reto-personal?programId=65618&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 70.0,
+      "cobertura": 84.3,
+      "pertinencia": 76.5,
+      "parejas": [
+       [
+        "Facilitar el servicio a clientes según políticas",
+        "Atender y servir al cliente",
+        1.0
+       ],
+       [
+        "Aplicar atención al cliente en la era del servicio",
+        "Servicio al cliente",
+        1.0
+       ],
+       [
+        "Lograr conexión exitosa con el cliente",
+        "Atender clientes de forma presencial o por varios canales",
+        0.5
+       ],
+       [
+        "Gestionar la interacción con el cliente",
+        "Resolver consultas e inquietudes de clientes",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Servicio al cliente mediante la comunicación telefónica",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/servicio-al-cliente-mediante-la-comunicacion-telefonica?programId=71639&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 75.0,
+      "cobertura": 76.3,
+      "pertinencia": 75.6,
+      "parejas": [
+       [
+        "Comunicarse de forma efectiva por teléfono",
+        "Atender clientes por teléfono",
+        1.0
+       ],
+       [
+        "Aplicar técnicas de atención al cliente",
+        "Conocer servicio al cliente",
+        1.0
+       ],
+       [
+        "Gestionar quejas y reclamos de clientes",
+        "Atender peticiones, quejas y reclamos",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Atención al cliente",
+      "institucion": "Fundación Accenture",
+      "url": "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/atencion-al-cliente-y-ventas/tec/atencion-al-cliente?p=12345&locale=es-ES&content-lang=es-ES",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 58.3,
+      "cobertura": 99.9,
+      "pertinencia": 73.7,
+      "parejas": [
+       [
+        "Gestionar quejas y reclamaciones",
+        "Atender peticiones, quejas y reclamos",
+        1.0
+       ],
+       [
+        "Atender clientes por teléfono, email, chat y redes sociales",
+        "Atender clientes por teléfono",
+        1.0
+       ],
+       [
+        "Comprender la labor de atención al cliente",
+        "Atender y servir al cliente",
+        0.5
+       ],
+       [
+        "Adecuar el discurso según el tipo de cliente",
+        "Atención personalizada",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Atención al cliente por medios tecnológicos",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/atencion-al-cliente-por-medios-tecnologicos?programId=171454&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 75.0,
+      "cobertura": 58.0,
+      "pertinencia": 65.4,
+      "parejas": [
+       [
+        "Utilizar herramientas tecnológicas para atender clientes",
+        "Atender y asesorar clientes",
+        1.0
+       ],
+       [
+        "Responder necesidades de clientes según protocolos",
+        "Atender requerimientos de clientes",
+        1.0
+       ],
+       [
+        "Comprender factores de la atención al cliente",
+        "Conocer servicio al cliente",
+        0.5
+       ],
+       [
+        "Reconocer criterios de evaluación del servicio",
+        "Conocer servicio al cliente",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "sin_curso": [
+    {
+     "concepto": "Asesorar al cliente sobre productos",
+     "vacantes": 952,
+     "parcial": true
+    },
+    {
+     "concepto": "Resolver dudas sobre productos o servicios",
+     "vacantes": 774,
+     "parcial": true
+    },
+    {
+     "concepto": "Agendar citas en sistemas",
+     "vacantes": 714,
+     "parcial": true
+    },
+    {
+     "concepto": "Gestionar PQRS",
+     "vacantes": 587,
+     "parcial": false
+    },
+    {
+     "concepto": "Atender clientes en call center",
+     "vacantes": 911,
+     "parcial": false
+    },
+    {
+     "concepto": "Atender por chat, WhatsApp y voz",
+     "vacantes": 600,
+     "parcial": true
+    }
+   ]
+  },
+  {
+   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "conceptos": 71,
+   "pct_peso_igual": 21.0,
+   "pct_peso_igual_ia": 12.4,
+   "pct_peso_algo": 83.6,
+   "ia": {
+    "cursos": 16,
+    "desde_50": 5,
+    "primeros": [
+     {
+      "titulo": "Curso de IA para registro financiero",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-registro-financiero",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 87.5,
+      "cobertura": 100.0,
+      "pertinencia": 93.3,
+      "parejas": [
+       [
+        "Registrar y clasificar transacciones con IA",
+        "Registrar operaciones contables",
+        1.0
+       ],
+       [
+        "Conciliar y controlar cuentas con IA",
+        "Analizar y conciliar cuentas contables",
+        1.0
+       ],
+       [
+        "Elaborar reportes contables con IA",
+        "Elaborar informes contables",
+        1.0
+       ],
+       [
+        "Dejar trazabilidad contable para auditoría",
+        "Manejar procesos contables",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para registro y control contable",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-registro-y-control-contable",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 75.0,
+      "cobertura": 100.0,
+      "pertinencia": 85.7,
+      "parejas": [
+       [
+        "Conciliar cuentas con apoyo de IA",
+        "Conciliar cuentas",
+        1.0
+       ],
+       [
+        "Generar reportes contables con IA",
+        "Elaborar informes contables",
+        1.0
+       ],
+       [
+        "Clasificar y validar registros contables con IA",
+        "Revisar soportes y comprobantes contables",
+        0.5
+       ],
+       [
+        "Aplicar asistentes de IA a operaciones contables",
+        "Manejar procesos contables",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para informes contables y estados financieros",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-informes-contables-y-estados-financieros",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 75.0,
+      "cobertura": 57.5,
+      "pertinencia": 65.1,
+      "parejas": [
+       [
+        "Elaborar balance, estado de resultados y flujo de efectivo",
+        "Elaborar estados financieros",
+        1.0
+       ],
+       [
+        "Realizar consolidación de estados financieros",
+        "Elaborar estados financieros",
+        1.0
+       ],
+       [
+        "Realizar análisis horizontal y vertical",
+        "Analizar información financiera",
+        1.0
+       ],
+       [
+        "Analizar y explicar estados financieros",
+        "Analizar información financiera",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para impuestos y cumplimiento fiscal",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-impuestos-y-cumplimiento-fiscal",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 62.5,
+      "cobertura": 54.5,
+      "pertinencia": 58.2,
+      "parejas": [
+       [
+        "Calcular IVA, retenciones y renta",
+        "Liquidar impuestos",
+        1.0
+       ],
+       [
+        "Preparar declaraciones tributarias y soportes",
+        "Preparar y presentar declaraciones tributarias",
+        1.0
+       ],
+       [
+        "Revisar cumplimiento fiscal y documentarlo",
+        "Revisar soportes y comprobantes contables",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para contabilidad",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-contabilidad",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 50.0,
+      "cobertura": 59.9,
+      "pertinencia": 54.5,
+      "parejas": [
+       [
+        "Agilizar la preparación de informes financieros",
+        "Elaborar estados financieros",
+        1.0
+       ],
+       [
+        "Crear flujos de instrucciones para el proceso contable",
+        "Manejar procesos contables",
+        0.5
+       ],
+       [
+        "Mejorar la precisión de los registros contables",
+        "Registrar operaciones contables",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "base": {
+    "cursos": 16,
+    "desde_50": 7,
+    "primeros": [
+     {
+      "titulo": "Cuentas contables",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/cuentas-contables?programId=68792&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 80.0,
+      "cobertura": 100.0,
+      "pertinencia": 88.9,
+      "parejas": [
+       [
+        "Generar información contable, financiera y fiscal",
+        "Elaborar informes contables",
+        1.0
+       ],
+       [
+        "Realizar registros contables",
+        "Registrar operaciones contables",
+        1.0
+       ],
+       [
+        "Aplicar normas contables legales",
+        "Conocer la normatividad contable y tributaria",
+        1.0
+       ],
+       [
+        "Analizar la situación actual de las cuentas contables",
+        "Analizar y conciliar cuentas contables",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Contabilidad en las organizaciones",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/contabilidad-en-las-organizaciones?programId=70838&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 75.0,
+      "cobertura": 81.1,
+      "pertinencia": 77.9,
+      "parejas": [
+       [
+        "Contabilizar recursos de operación, inversión y financiación",
+        "Registrar operaciones contables",
+        1.0
+       ],
+       [
+        "Generar información contable, financiera y fiscal",
+        "Elaborar estados financieros",
+        1.0
+       ],
+       [
+        "Comprender la contabilidad en las organizaciones",
+        "Tener conocimientos contables",
+        1.0
+       ],
+       [
+        "Elaborar estados financieros",
+        "Elaborar estados financieros",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Registro contable de operaciones comerciales",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/registro-contable-de-operaciones-comerciales?programId=228684&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 75.0,
+      "cobertura": 79.4,
+      "pertinencia": 77.1,
+      "parejas": [
+       [
+        "Realizar registros contables",
+        "Registrar operaciones contables",
+        1.0
+       ],
+       [
+        "Aplicar fundamentos contables",
+        "Tener conocimientos contables",
+        1.0
+       ],
+       [
+        "Clasificar documentos contables",
+        "Manejar procesos contables",
+        0.5
+       ],
+       [
+        "Reconocer recursos financieros según normativa contable",
+        "Conocer la normatividad contable y tributaria",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Administración de recursos humanos",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/administracion-de-recursos-humanos?programId=63743&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 83.3,
+      "cobertura": 60.4,
+      "pertinencia": 70.0,
+      "parejas": [
+       [
+        "Gestionar procesos de contratación",
+        "Procesos de reclutamiento y selección",
+        1.0
+       ],
+       [
+        "Gestionar la nómina",
+        "Liquidar nómina",
+        1.0
+       ],
+       [
+        "Seleccionar personal",
+        "Hacer selección masiva",
+        1.0
+       ],
+       [
+        "Dirigir el talento humano según políticas organizacionales",
+        "Gestionar procesos de talento humano",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Contabilidad: reconocimiento de recursos financieros",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/contabilidad-reconocimiento-de-recursos-financieros?programId=171815&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 75.0,
+      "cobertura": 53.7,
+      "pertinencia": 62.6,
+      "parejas": [
+       [
+        "Contabilizar operaciones según normas de reconocimiento",
+        "Registrar operaciones contables",
+        1.0
+       ],
+       [
+        "Generar reportes contables de hechos económicos",
+        "Elaborar informes contables",
+        1.0
+       ],
+       [
+        "Identificar hechos económicos según normativa",
+        "Conocer la normativa tributaria",
+        0.5
+       ],
+       [
+        "Verificar registros contables según normas",
+        "Revisar soportes y comprobantes contables",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "sin_curso": [
+    {
+     "concepto": "Hacer conciliaciones bancarias",
+     "vacantes": 989,
+     "parcial": true
+    },
+    {
+     "concepto": "Gestionar facturación",
+     "vacantes": 849,
+     "parcial": true
+    },
+    {
+     "concepto": "Gestionar cobros y pagos",
+     "vacantes": 778,
+     "parcial": true
+    },
+    {
+     "concepto": "Gestionar cartera y recaudo",
+     "vacantes": 723,
+     "parcial": false
+    },
+    {
+     "concepto": "Registrar facturas",
+     "vacantes": 629,
+     "parcial": true
+    },
+    {
+     "concepto": "Apoyar cierres contables",
+     "vacantes": 577,
+     "parcial": false
+    }
+   ]
+  },
+  {
+   "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+   "conceptos": 23,
+   "pct_peso_igual": 14.9,
+   "pct_peso_igual_ia": 13.1,
+   "pct_peso_algo": 70.5,
+   "ia": {
+    "cursos": 5,
+    "desde_50": 0,
+    "primeros": [
+     {
+      "titulo": "Curso de IA para soporte e infraestructura",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-soporte-e-infraestructura",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 7,
+      "match": 28.6,
+      "cobertura": 35.4,
+      "pertinencia": 31.6,
+      "parejas": [
+       [
+        "Diagnosticar incidencias técnicas con apoyo de IA",
+        "Diagnosticar con equipos y software",
+        1.0
+       ],
+       [
+        "Resolver incidencias técnicas con IA",
+        "Resolver problemas técnicos",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Trabaja de forma más inteligente con indicaciones de Copilot para profesionales de TI",
+      "institucion": "Microsoft (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/es-es/training/modules/work-smarter-copilot-it/",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 25.0,
+      "cobertura": 27.9,
+      "pertinencia": 26.4,
+      "parejas": [
+       [
+        "Solucionar problemas de sistemas con Copilot",
+        "Resolver problemas técnicos",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para tecnología",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-tecnologia",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 20.0,
+      "cobertura": 34.0,
+      "pertinencia": 25.2,
+      "parejas": [
+       [
+        "Diseñar cadenas de instrucciones para tareas técnicas",
+        "Resolver problemas técnicos",
+        0.5
+       ],
+       [
+        "Aplicar cadenas de instrucciones al diagnóstico técnico",
+        "Resolver problemas técnicos",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Crea tu propia Inteligencia Artificial (IA)",
+      "institucion": "Agencia de Educación Postsecundaria de Medellín (Sapiencia), @Medellín; contenido de @Medellín",
+      "url": "https://arrobamedellin.edu.co/index.php/programas-academicos/educacion-continua/crea-tu-propia-inteligencia-artificial",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 25.0,
+      "cobertura": 18.3,
+      "pertinencia": 21.1,
+      "parejas": [
+       [
+        "Plantear un proceso para resolver un problema",
+        "Resolver problemas técnicos",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Centro de contacto como servicio (CCaaS)",
+      "institucion": "Google",
+      "url": "https://www.skills.google/paths/708",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 16.7,
+      "cobertura": 28.0,
+      "pertinencia": 20.9,
+      "parejas": [
+       [
+        "Solucionar problemas de la plataforma CCaaS",
+        "Resolver problemas técnicos",
+        1.0
+       ]
+      ]
+     }
+    ]
+   },
+   "base": {
+    "cursos": 1,
+    "desde_50": 1,
+    "primeros": [
+     {
+      "titulo": "Procesos de soporte técnico para el mantenimiento de equipos de cómputo",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/procesos-de-soporte-tecnico-para-el-mantenimiento-de-equipos-de-computo?programId=90925&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 7,
+      "match": 71.4,
+      "cobertura": 44.9,
+      "pertinencia": 55.2,
+      "parejas": [
+       [
+        "Gestionar incidentes de soporte técnico",
+        "Resolver problemas técnicos",
+        1.0
+       ],
+       [
+        "Utilizar herramientas para mantenimiento de equipos de cómputo",
+        "Diagnosticar con equipos y software",
+        1.0
+       ],
+       [
+        "Utilizar herramientas para diagnóstico de equipos de cómputo",
+        "Diagnosticar con equipos y software",
+        1.0
+       ],
+       [
+        "Aplicar el procedimiento de mantenimiento de equipos de cómputo",
+        "Mantenimiento preventivo y correctivo",
+        1.0
+       ]
+      ]
+     }
+    ]
+   },
+   "sin_curso": [
+    {
+     "concepto": "Interpretar planos técnicos",
+     "vacantes": 1136,
+     "parcial": true
+    },
+    {
+     "concepto": "Mantenimiento preventivo y correctivo",
+     "vacantes": 1046,
+     "parcial": true
+    },
+    {
+     "concepto": "Diagnosticar fallas",
+     "vacantes": 826,
+     "parcial": true
+    },
+    {
+     "concepto": "Diagnosticar fallas eléctricas, mecánicas y electrónicas",
+     "vacantes": 524,
+     "parcial": true
+    },
+    {
+     "concepto": "Reparar equipos y sistemas eléctricos",
+     "vacantes": 465,
+     "parcial": false
+    },
+    {
+     "concepto": "Metrología y conversión de medidas",
+     "vacantes": 491,
+     "parcial": true
+    }
+   ]
+  },
+  {
+   "tema": "IA para enseñar y formar",
+   "conceptos": 8,
+   "pct_peso_igual": 55.9,
+   "pct_peso_igual_ia": 35.8,
+   "pct_peso_algo": 100.0,
+   "ia": {
+    "cursos": 29,
+    "desde_50": 1,
+    "primeros": [
+     {
+      "titulo": "II. Uso Crítico y Creativo de TICCAD e IA en la enseñanza",
+      "institucion": "Universidades Anáhuac (Coursera)",
+      "url": "https://www.coursera.org/learn/uso-crtico-y-creativo-de-ticcad-e-ia-en-la-enseanza",
+      "nivel": "inicial",
+      "gratuidad": "sin confirmar",
+      "habilidades": 16,
+      "match": 53.1,
+      "cobertura": 52.9,
+      "pertinencia": 53.0,
+      "parejas": [
+       [
+        "Aplicar modelos TPACK, ADDIE y ASSURE",
+        "Aplicar estrategias pedagógicas",
+        1.0
+       ],
+       [
+        "Diseñar lecciones colaborativas con wikis",
+        "Planear contenidos y currículo",
+        1.0
+       ],
+       [
+        "Implementar tutoría personalizada con IA",
+        "Orientar procesos de enseñanza y aprendizaje",
+        1.0
+       ],
+       [
+        "Diseñar lección STEAM con chatbot educativo",
+        "Aplicar estrategias pedagógicas",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Un cuadro de herramientas de IA para instructores",
+      "institucion": "Microsoft (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/es-es/training/paths/ai-toolbox-for-trainers/",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 8,
+      "match": 50.0,
+      "cobertura": 47.5,
+      "pertinencia": 48.7,
+      "parejas": [
+       [
+        "Crear experiencias educativas inclusivas con inteligencia artificial",
+        "Planear contenidos y currículo",
+        1.0
+       ],
+       [
+        "Diseñar sesiones de aprendizaje y desarrollo profesional",
+        "Planear contenidos y currículo",
+        1.0
+       ],
+       [
+        "Optimizar planes de entrenamiento con inteligencia artificial",
+        "Planear contenidos y currículo",
+        0.5
+       ],
+       [
+        "Aplicar herramientas de inteligencia artificial en sesiones de entrenamiento",
+        "Aplicar estrategias pedagógicas",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Inteligencia artificial aplicada al aprendizaje",
+      "institucion": "Secretaría de Educación Pública de México (Dirección General @prende.mx)",
+      "url": "https://cursos.aprende.gob.mx/courses/course-v1:aprendemx+IAAA26084X+2026_08/about",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 50.0,
+      "cobertura": 39.7,
+      "pertinencia": 44.2,
+      "parejas": [
+       [
+        "Mediar el aprendizaje de estudiantes",
+        "Orientar procesos de enseñanza y aprendizaje",
+        1.0
+       ],
+       [
+        "Diseñar retos educativos con inteligencia artificial",
+        "Planear contenidos y currículo",
+        0.5
+       ],
+       [
+        "Construir retos educativos con inteligencia artificial",
+        "Aplicar estrategias pedagógicas",
+        0.5
+       ],
+       [
+        "Aplicar herramientas de IA en metodología de proyectos",
+        "Aplicar estrategias pedagógicas",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Aplicación de la IA en el aula: Aspectos generales",
+      "institucion": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+      "url": "https://libros.catedu.es/books/aplicacion-de-la-ia-en-el-aula-aspectos-generales",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 37.5,
+      "cobertura": 52.0,
+      "pertinencia": 43.6,
+      "parejas": [
+       [
+        "Diseñar actividades que no sustituyan el esfuerzo",
+        "Planear contenidos y currículo",
+        1.0
+       ],
+       [
+        "Decidir cuándo usar IA con estudiantes",
+        "Orientar procesos de enseñanza y aprendizaje",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Enseñar con IA: herramientas",
+      "institucion": "Università di Napoli Federico II (Coursera)",
+      "url": "https://www.coursera.org/learn/ensear-con-ia-herramientas",
+      "nivel": "inicial",
+      "gratuidad": "sin confirmar",
+      "habilidades": 4,
+      "match": 50.0,
+      "cobertura": 37.3,
+      "pertinencia": 42.7,
+      "parejas": [
+       [
+        "Implementar estrategias innovadoras en el aula",
+        "Aplicar estrategias pedagógicas",
+        1.0
+       ],
+       [
+        "Comprender fundamentos de la IA generativa",
+        "Orientar procesos de enseñanza y aprendizaje",
+        0.5
+       ],
+       [
+        "Explorar herramientas de IA para la enseñanza",
+        "Aplicar estrategias pedagógicas",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "base": {
+    "cursos": 1,
+    "desde_50": 0,
+    "primeros": [
+     {
+      "titulo": "Planeación de contenidos digitales basados en storytelling",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/planeacion-de-contenidos-digitales-basados-en-storytelling?programId=228723&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 9,
+      "match": 22.2,
+      "cobertura": 18.3,
+      "pertinencia": 20.0,
+      "parejas": [
+       [
+        "Planificar contenidos digitales",
+        "Planear contenidos y currículo",
+        1.0
+       ],
+       [
+        "Elaborar un brief de contenidos",
+        "Planear contenidos y currículo",
+        0.5
+       ],
+       [
+        "Diseñar estrategias de contenidos con storytelling",
+        "Planear contenidos y currículo",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "sin_curso": [
+    {
+     "concepto": "Diseñar y coordinar programas de capacitación",
+     "vacantes": 449,
+     "parcial": true
+    },
+    {
+     "concepto": "Acompañar el desarrollo y el cuidado de niños",
+     "vacantes": 337,
+     "parcial": true
+    },
+    {
+     "concepto": "Enseñar en primaria y bachillerato",
+     "vacantes": 321,
+     "parcial": true
+    },
+    {
+     "concepto": "Manejar y acompañar grupos de estudiantes",
+     "vacantes": 479,
+     "parcial": true
+    }
+   ]
+  },
+  {
+   "tema": "IA para hojas de cálculo, datos y reportes",
+   "conceptos": 44,
+   "pct_peso_igual": 77.0,
+   "pct_peso_igual_ia": 42.9,
+   "pct_peso_algo": 100.0,
+   "ia": {
+    "cursos": 103,
+    "desde_50": 13,
+    "primeros": [
+     {
+      "titulo": "Curso de IA para análisis de datos",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-analisis-de-datos",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 70.0,
+      "cobertura": 87.2,
+      "pertinencia": 77.6,
+      "parejas": [
+       [
+        "Realizar análisis exploratorio de datos",
+        "Analizar datos para decidir",
+        1.0
+       ],
+       [
+        "Generar reportes y alertas para decidir",
+        "Elaborar informes de gestión",
+        1.0
+       ],
+       [
+        "Detectar tendencias y anomalías en datos",
+        "Detectar desviaciones e inconsistencias",
+        1.0
+       ],
+       [
+        "Redactar instrucciones para recopilar y limpiar datos",
+        "Analizar datos",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Descubra nuevos conocimientos de datos con inteligencia artificial (Copilot en Excel)",
+      "institucion": "Microsoft (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/es-es/training/modules/uncover-new-data-insights-ai/",
+      "nivel": "intermedio",
+      "gratuidad": "confirmada",
+      "habilidades": 8,
+      "match": 62.5,
+      "cobertura": 55.0,
+      "pertinencia": 58.5,
+      "parejas": [
+       [
+        "Analizar datos de Excel con Copilot",
+        "Analizar datos",
+        1.0
+       ],
+       [
+        "Generar fórmulas con Copilot en Excel",
+        "Manejar tablas dinámicas en Excel",
+        1.0
+       ],
+       [
+        "Crear tablas dinámicas con Copilot en Excel",
+        "Manejar tablas dinámicas en Excel",
+        1.0
+       ],
+       [
+        "Reestructurar libros con Editar con Copilot",
+        "Manejar Excel básico",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Trabajar de forma más inteligente en Excel con Copilot Chat",
+      "institucion": "Microsoft (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/es-es/training/modules/work-smarter-excel/",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 50.0,
+      "cobertura": 69.6,
+      "pertinencia": 58.2,
+      "parejas": [
+       [
+        "Generar fórmulas de Excel con Copilot Chat",
+        "Manejar Excel básico",
+        0.5
+       ],
+       [
+        "Resumir datos de Excel con Copilot Chat",
+        "Analizar datos",
+        0.5
+       ],
+       [
+        "Crear visualizaciones de datos con Copilot Chat",
+        "Analizar datos",
+        0.5
+       ],
+       [
+        "Automatizar tareas rutinarias de Excel",
+        "Manejar Excel básico",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Resumir datos de ventas con Copilot en Excel",
+      "institucion": "Microsoft (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/es-es/training/modules/summarize-sales-data/",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 75.0,
+      "cobertura": 42.2,
+      "pertinencia": 54.0,
+      "parejas": [
+       [
+        "Resumir datos de ventas con Copilot",
+        "Analizar datos",
+        1.0
+       ],
+       [
+        "Comparar datos de ventas con avisos",
+        "Elaborar informes comerciales",
+        1.0
+       ],
+       [
+        "Ampliar análisis con tablas dinámicas sugeridas",
+        "Manejar tablas dinámicas en Excel",
+        1.0
+       ],
+       [
+        "Describir interpretación de datos por Copilot",
+        "Analizar información e indicadores de la operación",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para finanzas",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-finanzas",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 60.0,
+      "cobertura": 48.6,
+      "pertinencia": 53.7,
+      "parejas": [
+       [
+        "Elaborar reportes e indicadores financieros",
+        "Elaborar informes e indicadores",
+        1.0
+       ],
+       [
+        "Apoyar el análisis financiero para decisiones",
+        "Analizar rentabilidad y cifras financieras",
+        1.0
+       ],
+       [
+        "Aplicar controles de seguridad en datos financieros",
+        "Garantizar la confiabilidad de la información",
+        0.5
+       ],
+       [
+        "Automatizar tareas repetitivas de finanzas",
+        "Elaborar informes de cartera",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "base": {
+    "cursos": 202,
+    "desde_50": 30,
+    "primeros": [
+     {
+      "titulo": "Conceptos básicos de análisis de datos de Google Cloud",
+      "institucion": "Google (Google Cloud)",
+      "url": "https://www.skills.google/course_templates/578?locale=es",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 75.0,
+      "cobertura": 72.8,
+      "pertinencia": 73.9,
+      "parejas": [
+       [
+        "Explorar datos en Looker",
+        "Manejar herramientas de análisis de datos",
+        1.0
+       ],
+       [
+        "Crear y compartir un informe en Data Studio",
+        "Elaborar informes y reportes",
+        1.0
+       ],
+       [
+        "Hacer consultas básicas en BigQuery",
+        "Actualizar bases de datos",
+        0.5
+       ],
+       [
+        "Describir el ciclo de vida del análisis de datos",
+        "Analizar datos",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Google Sheets - Advanced Topics - Español",
+      "institucion": "Google (Google Cloud)",
+      "url": "https://www.skills.google/course_templates/293?locale=es",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 66.7,
+      "cobertura": 79.3,
+      "pertinencia": 72.5,
+      "parejas": [
+       [
+        "Usar funciones IF e IFS para analizar datos",
+        "Analizar información",
+        1.0
+       ],
+       [
+        "Analizar datos y generar informes",
+        "Elaborar informes y reportes",
+        1.0
+       ],
+       [
+        "Aplicar formato condicional a celdas",
+        "Manejar Excel y herramientas ofimáticas",
+        0.5
+       ],
+       [
+        "Validar datos en una hoja de cálculo",
+        "Garantizar la confiabilidad de la información",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Excel avanzado para la optimización y gestión de datos",
+      "institucion": "Agencia de Educación Postsecundaria de Medellín (Sapiencia), @Medellín; contenido de IU Pascual Bravo",
+      "url": "https://arrobamedellin.edu.co/index.php/programas-academicos/educacion-continua/excel-avanzado-para-la-optimizacion-y-gestion-de-datos",
+      "nivel": "avanzado",
+      "gratuidad": "confirmada",
+      "habilidades": 9,
+      "match": 77.8,
+      "cobertura": 63.3,
+      "pertinencia": 69.8,
+      "parejas": [
+       [
+        "Dominar funciones avanzadas de Excel para análisis de datos",
+        "Analizar datos",
+        1.0
+       ],
+       [
+        "Crear tablas dinámicas",
+        "Manejar tablas dinámicas en Excel",
+        1.0
+       ],
+       [
+        "Construir gráficos interactivos",
+        "Construir tableros de control",
+        1.0
+       ],
+       [
+        "Diseñar tableros y reportes interactivos",
+        "Construir tableros de control",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Inteligencia de Negocios (BI)",
+      "institucion": "Agencia de Educación Postsecundaria de Medellín (Sapiencia), @Medellín; contenido de ITM",
+      "url": "https://arrobamedellin.edu.co/index.php/programas-academicos/educacion-continua/inteligencia-de-negocios-bi",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 70.0,
+      "cobertura": 66.9,
+      "pertinencia": 68.4,
+      "parejas": [
+       [
+        "Manejar herramientas básicas de BI para reportes",
+        "Construir tableros de control",
+        1.0
+       ],
+       [
+        "Implementar procesos de análisis de datos para la mejora continua",
+        "Analizar datos",
+        1.0
+       ],
+       [
+        "Aplicar metodologías para transformar grandes volúmenes de datos",
+        "Integrar, modelar y migrar datos",
+        0.5
+       ],
+       [
+        "Comprender conceptos, alcances y beneficios de la inteligencia de negocios",
+        "Manejar herramientas de análisis de datos",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso Avanzado de Excel, Análisis y Visualización de Datos",
+      "institucion": "Código Facilito",
+      "url": "https://codigofacilito.com/cursos/excel-analisis",
+      "nivel": "intermedio",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 70.0,
+      "cobertura": 65.3,
+      "pertinencia": 67.6,
+      "parejas": [
+       [
+        "Usar funciones avanzadas de Excel",
+        "Usar Excel avanzado",
+        1.0
+       ],
+       [
+        "Crear tablas dinámicas",
+        "Manejar tablas dinámicas en Excel",
+        1.0
+       ],
+       [
+        "Crear visualizaciones de datos",
+        "Manejar herramientas de análisis de datos",
+        0.5
+       ],
+       [
+        "Transformar datos",
+        "Integrar, modelar y migrar datos",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "sin_curso": [
+    {
+     "concepto": "Excel intermedio",
+     "vacantes": 1904,
+     "parcial": true
+    },
+    {
+     "concepto": "Manejar SAP",
+     "vacantes": 839,
+     "parcial": true
+    },
+    {
+     "concepto": "Manejar y controlar presupuestos",
+     "vacantes": 711,
+     "parcial": true
+    },
+    {
+     "concepto": "Manejar sistemas de información y POS",
+     "vacantes": 623,
+     "parcial": true
+    },
+    {
+     "concepto": "Analizar costos y presupuestos",
+     "vacantes": 475,
+     "parcial": true
+    },
+    {
+     "concepto": "Controlar costos y presupuestos",
+     "vacantes": 431,
+     "parcial": true
+    }
+   ]
+  },
+  {
+   "tema": "IA para logística, compras e inventarios",
+   "conceptos": 44,
+   "pct_peso_igual": 47.0,
+   "pct_peso_igual_ia": 3.3,
+   "pct_peso_algo": 93.3,
+   "ia": {
+    "cursos": 5,
+    "desde_50": 2,
+    "primeros": [
+     {
+      "titulo": "Curso de IA para logística",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-logistica",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 9,
+      "match": 77.8,
+      "cobertura": 100.0,
+      "pertinencia": 87.5,
+      "parejas": [
+       [
+        "Optimizar rutas con IA",
+        "Planificar y optimizar rutas",
+        1.0
+       ],
+       [
+        "Controlar inventarios con IA",
+        "Manejar inventarios",
+        1.0
+       ],
+       [
+        "Monitorear entregas e indicadores",
+        "Seguimiento a pedidos y entregas",
+        1.0
+       ],
+       [
+        "Coordinar áreas logísticas",
+        "Coordinar operaciones logísticas",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para control de inventarios y almacén",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-control-de-inventarios-y-almacen",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 10,
+      "match": 55.0,
+      "cobertura": 50.3,
+      "pertinencia": 52.5,
+      "parejas": [
+       [
+        "Registrar movimientos de entradas y salidas",
+        "Registrar entradas y salidas",
+        1.0
+       ],
+       [
+        "Actualizar existencias de inventario",
+        "Registrar movimientos de inventario",
+        1.0
+       ],
+       [
+        "Realizar auditorías de inventario",
+        "Verificar inventarios",
+        1.0
+       ],
+       [
+        "Anticipar faltantes de mercancía",
+        "Reportar faltantes y pedir reposición",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para abastecimiento y compra",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-abastecimiento-y-compras",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 7,
+      "match": 64.3,
+      "cobertura": 25.7,
+      "pertinencia": 36.8,
+      "parejas": [
+       [
+        "Preparar solicitudes de cotización con IA",
+        "Cotizar y evaluar proveedores",
+        1.0
+       ],
+       [
+        "Comparar ofertas de proveedores con IA",
+        "Cotizar y evaluar proveedores",
+        1.0
+       ],
+       [
+        "Dar seguimiento a pedidos",
+        "Seguimiento a pedidos y entregas",
+        1.0
+       ],
+       [
+        "Evaluar el desempeño de proveedores",
+        "Cotizar y evaluar proveedores",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Inteligencia Artificial en la Logística",
+      "institucion": "LOGYCA (logycaX)",
+      "url": "https://www.edx.org/learn/engineering/logyca-inteligencia-artificial-en-la-logistica",
+      "nivel": "inicial",
+      "gratuidad": "sin confirmar",
+      "habilidades": 7,
+      "match": 28.6,
+      "cobertura": 50.6,
+      "pertinencia": 36.5,
+      "parejas": [
+       [
+        "Reconocer usos de IA en logística",
+        "Manejar inventarios",
+        0.5
+       ],
+       [
+        "Conocer la automatización de almacenes",
+        "Conocer procesos logísticos",
+        0.5
+       ],
+       [
+        "Conocer la optimización del transporte",
+        "Planificar y optimizar rutas",
+        0.5
+       ],
+       [
+        "Conocer la gestión de inventarios",
+        "Gestionar inventarios",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para transporte y distribución",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-transporte-y-distribucion",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 41.7,
+      "cobertura": 28.6,
+      "pertinencia": 33.9,
+      "parejas": [
+       [
+        "Planear rutas y asignar vehículos",
+        "Planificar y optimizar rutas",
+        1.0
+       ],
+       [
+        "Monitorear entregas de mercancías",
+        "Seguimiento a pedidos y entregas",
+        1.0
+       ],
+       [
+        "Coordinar comunicaciones logísticas",
+        "Coordinar operaciones logísticas",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "base": {
+    "cursos": 11,
+    "desde_50": 4,
+    "primeros": [
+     {
+      "titulo": "Administración y control de inventarios",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/administracion-y-control-de-inventarios?programId=6634&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 70.0,
+      "cobertura": 100.0,
+      "pertinencia": 82.4,
+      "parejas": [
+       [
+        "Aplicar modelos de control de inventarios",
+        "Controlar inventarios",
+        1.0
+       ],
+       [
+        "Controlar inventarios según lineamientos establecidos",
+        "Manejar inventarios",
+        1.0
+       ],
+       [
+        "Calcular costos de los inventarios",
+        "Gestionar inventarios",
+        0.5
+       ],
+       [
+        "Explicar generalidades de los inventarios",
+        "Gestionar inventarios",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Conoce los beneficios y herramientas de contar con tus inventarios automatizados",
+      "institucion": "Cámara de Comercio de Bogotá (Campus Virtual CCB)",
+      "url": "https://catalogocampus.ccb.org.co/courses/e3b28474-0a0d-4f91-8901-2b752b35d320",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 8,
+      "match": 68.8,
+      "cobertura": 95.7,
+      "pertinencia": 80.0,
+      "parejas": [
+       [
+        "Llevar gestión eficiente de inventarios",
+        "Controlar inventarios",
+        1.0
+       ],
+       [
+        "Usar funciones de gestión de inventarios",
+        "Controlar inventarios",
+        1.0
+       ],
+       [
+        "Seguir y controlar inventario con indicadores",
+        "Apoyar el control de inventarios",
+        1.0
+       ],
+       [
+        "Elegir software de gestión de inventarios",
+        "Gestionar inventarios",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Maneja eficientemente tus inventarios a través de la sistematización",
+      "institucion": "Cámara de Comercio de Bogotá (Campus Virtual CCB)",
+      "url": "https://catalogocampus.ccb.org.co/courses/e0741da7-116b-4fe2-b6b9-71454871370c",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 10,
+      "match": 65.0,
+      "cobertura": 90.5,
+      "pertinencia": 75.6,
+      "parejas": [
+       [
+        "Realizar seguimiento preciso de inventario",
+        "Controlar inventarios",
+        1.0
+       ],
+       [
+        "Realizar conteo físico periódico de inventario",
+        "Hacer inventarios y conteos",
+        1.0
+       ],
+       [
+        "Organizar un sistema de control de inventarios",
+        "Manejar inventarios",
+        1.0
+       ],
+       [
+        "Usar aplicaciones y ofimática para inventario",
+        "Gestionar inventarios",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Aplicación de sistema de trazabilidad en la operación del transporte",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/aplicacion-de-sistema-de-trazabilidad-en-la-operacion-del-transporte?programId=227359&modality=V",
+      "nivel": "intermedio",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 75.0,
+      "cobertura": 41.8,
+      "pertinencia": 53.7,
+      "parejas": [
+       [
+        "Coordinar operaciones de transporte según normativa",
+        "Gestionar la operación de transporte de carga",
+        1.0
+       ],
+       [
+        "Aplicar el rastreo en la operación del transporte",
+        "Hacer seguimiento a la operación",
+        1.0
+       ],
+       [
+        "Identificar características técnicas de la carga",
+        "Conocer procesos logísticos",
+        0.5
+       ],
+       [
+        "Registrar información de la carga para su seguimiento",
+        "Registrar movimientos de inventario",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Medición del desempeño de las operaciones logísticas en almacén",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/medicion-del-desempeno-de-las-operaciones-logisticas-en-almacen?programId=228264&modality=V",
+      "nivel": "intermedio",
+      "gratuidad": "confirmada",
+      "habilidades": 7,
+      "match": 42.9,
+      "cobertura": 18.6,
+      "pertinencia": 25.9,
+      "parejas": [
+       [
+        "Monitorear la operación del almacén",
+        "Hacer seguimiento a la operación",
+        1.0
+       ],
+       [
+        "Coordinar el flujo de bienes según plan maestro",
+        "Controlar entradas y salidas de mercancía",
+        1.0
+       ],
+       [
+        "Analizar resultados de la operación de almacén",
+        "Hacer seguimiento a la operación",
+        0.5
+       ],
+       [
+        "Evaluar operaciones en almacén",
+        "Hacer seguimiento a la operación",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "sin_curso": [
+    {
+     "concepto": "Hacer rutas de entrega",
+     "vacantes": 658,
+     "parcial": true
+    },
+    {
+     "concepto": "Negociar con proveedores",
+     "vacantes": 922,
+     "parcial": true
+    },
+    {
+     "concepto": "Gestionar despachos",
+     "vacantes": 518,
+     "parcial": true
+    },
+    {
+     "concepto": "Garantizar la trazabilidad",
+     "vacantes": 454,
+     "parcial": true
+    },
+    {
+     "concepto": "Manejar manifiestos y documentos de transporte",
+     "vacantes": 446,
+     "parcial": true
+    },
+    {
+     "concepto": "Gestionar pedidos",
+     "vacantes": 427,
+     "parcial": true
+    }
+   ]
+  },
+  {
+   "tema": "IA para normas, calidad y cumplimiento",
+   "conceptos": 50,
+   "pct_peso_igual": 15.7,
+   "pct_peso_igual_ia": 5.7,
+   "pct_peso_algo": 81.9,
+   "ia": {
+    "cursos": 17,
+    "desde_50": 0,
+    "primeros": [
+     {
+      "titulo": "Curso de IA para auditoría y análisis contable",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-auditoria-y-analisis-contable",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 33.3,
+      "cobertura": 44.8,
+      "pertinencia": 38.2,
+      "parejas": [
+       [
+        "Comprobar cumplimiento normativo y controles internos",
+        "Verificar el cumplimiento de normas y procedimientos",
+        1.0
+       ],
+       [
+        "Analizar riesgos en auditoría contable",
+        "Gestionar riesgos operativos",
+        0.5
+       ],
+       [
+        "Realizar seguimiento de auditorías",
+        "Hacer y atender auditorías",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "5. Seguridad digital, género y uso ético de la IA (1ed. 2026)",
+      "institucion": "Universidad Nacional de Educación a Distancia (UNED)",
+      "url": "https://iedra.uned.es/courses/course-v1:UNED+MujerRural_Seguridad_001+2026/about",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 40.0,
+      "cobertura": 33.5,
+      "pertinencia": 36.5,
+      "parejas": [
+       [
+        "Reconocer fraudes digitales y suplantación de identidad",
+        "Detectar y prevenir fraude",
+        1.0
+       ],
+       [
+        "Comprender fundamentos legales de privacidad con IA",
+        "Conocer la regulación del campo",
+        0.5
+       ],
+       [
+        "Identificar riesgos y sesgos en sistemas de IA",
+        "Identificar peligros y evaluar riesgos",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Pensamiento crítico: identificando los riesgos de la IA",
+      "institucion": "Fundación Accenture",
+      "url": "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/inteligencia-artificial/digitalknowledge/critical-thinking-identifying-ai-risks-es?p=12345&locale=es-ES&content-lang=es-ES",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 37.5,
+      "cobertura": 28.8,
+      "pertinencia": 32.6,
+      "parejas": [
+       [
+        "Identificar riesgos de depender excesivamente de la IA",
+        "Identificar peligros y evaluar riesgos",
+        0.5
+       ],
+       [
+        "Reconocer phishing y deepfakes",
+        "Detectar y prevenir fraude",
+        0.5
+       ],
+       [
+        "Detectar y verificar actividades sospechosas",
+        "Detectar y prevenir fraude",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Criterio y ética ante la IA Generativa",
+      "institucion": "Universidad del Rosario",
+      "url": "https://www.edx.org/learn/artificial-intelligence/universidad-del-rosario-criterio-y-etica-ante-la-ia-generativa",
+      "nivel": "inicial",
+      "gratuidad": "sin confirmar",
+      "habilidades": 8,
+      "match": 31.2,
+      "cobertura": 34.0,
+      "pertinencia": 32.6,
+      "parejas": [
+       [
+        "Detectar alucinaciones en resultados generados",
+        "Detectar y prevenir fraude",
+        0.5
+       ],
+       [
+        "Auditar resultados generados por IA",
+        "Hacer y atender auditorías",
+        0.5
+       ],
+       [
+        "Diseñar protocolos de uso responsable de IA",
+        "Cumplir políticas y procedimientos internos",
+        0.5
+       ],
+       [
+        "Analizar marcos regulatorios y éticos de la IA",
+        "Conocer la regulación del campo",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Introducción a la seguridad en el mundo de la IA",
+      "institucion": "Google (Google Cloud)",
+      "url": "https://www.skills.google/course_templates/1147?locale=es",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 7,
+      "match": 35.7,
+      "cobertura": 29.0,
+      "pertinencia": 32.0,
+      "parejas": [
+       [
+        "Explicar riesgos de seguridad nuevos de la IA",
+        "Identificar peligros y evaluar riesgos",
+        0.5
+       ],
+       [
+        "Describir los seis elementos del marco SAIF",
+        "Conocer normas y marcos por sigla (NIIF, ITIL, Incoterms, Invima)",
+        0.5
+       ],
+       [
+        "Identificar riesgos de seguridad de la IA",
+        "Prevenir y gestionar riesgos",
+        0.5
+       ],
+       [
+        "Reducir riesgos de seguridad de la IA",
+        "Prevenir y gestionar riesgos",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "base": {
+    "cursos": 27,
+    "desde_50": 0,
+    "primeros": [
+     {
+      "titulo": "Implementación de seguridad en internet de las cosas",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/implementacion-de-seguridad-en-internet-de-las-cosas?programId=179016&modality=V",
+      "nivel": "intermedio",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 50.0,
+      "cobertura": 48.3,
+      "pertinencia": 49.1,
+      "parejas": [
+       [
+        "Identificar riesgos en dispositivos conectados",
+        "Identificar peligros y evaluar riesgos",
+        0.5
+       ],
+       [
+        "Clasificar tipos y niveles de impacto de riesgos",
+        "Identificar peligros y evaluar riesgos",
+        0.5
+       ],
+       [
+        "Aplicar técnicas de tratamiento de riesgos",
+        "Prevenir y gestionar riesgos",
+        0.5
+       ],
+       [
+        "Evaluar controles de seguridad",
+        "Realizar inspecciones de seguridad",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Auditoría informática: conceptualización",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/auditoria-informatica-conceptualizacion?programId=6584&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 50.0,
+      "cobertura": 37.1,
+      "pertinencia": 42.6,
+      "parejas": [
+       [
+        "Conceptualizar la auditoría informática",
+        "Apoyar auditorías",
+        0.5
+       ],
+       [
+        "Identificar objetivos de la auditoría informática",
+        "Hacer y atender auditorías",
+        0.5
+       ],
+       [
+        "Conocer normas de auditoría informática",
+        "Normas ISO",
+        0.5
+       ],
+       [
+        "Aplicar métodos de auditoría informática",
+        "Hacer y atender auditorías",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Protección de datos y privacidad para todos",
+      "institucion": "Banco Santander (Santander Open Academy)",
+      "url": "https://app.santanderopenacademy.com/es/course/data-protection-and-privacy-for-all",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 30.0,
+      "cobertura": 41.0,
+      "pertinencia": 34.7,
+      "parejas": [
+       [
+        "Aplicar normativas RGPD, CCPA y LGPD",
+        "Aplicar la normatividad vigente",
+        0.5
+       ],
+       [
+        "Identificar riesgos para datos personales",
+        "Prevenir y gestionar riesgos",
+        0.5
+       ],
+       [
+        "Crear procesos seguros en organizaciones",
+        "Asegurar el cumplimiento de procesos",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Administración de Amenazas Cibernéticas",
+      "institucion": "Cisco (Cisco Networking Academy)",
+      "url": "https://www.netacad.com/courses/cyber-threat-management?courseLang=es-XL",
+      "nivel": "avanzado",
+      "gratuidad": "confirmada",
+      "habilidades": 11,
+      "match": 36.4,
+      "cobertura": 31.4,
+      "pertinencia": 33.7,
+      "parejas": [
+       [
+        "Aplicar marcos legales y regulatorios de ciberseguridad",
+        "Aplicar la normatividad vigente",
+        1.0
+       ],
+       [
+        "Gestionar riesgos de seguridad",
+        "Gestionar riesgos",
+        1.0
+       ],
+       [
+        "Desarrollar políticas de seguridad cibernética",
+        "Cumplir políticas y procedimientos internos",
+        0.5
+       ],
+       [
+        "Evaluar una red en busca de vulnerabilidades",
+        "Realizar inspecciones de seguridad",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de leyes de protección de datos",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-leyes-de-proteccion-de-datos",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 8,
+      "match": 31.2,
+      "cobertura": 30.2,
+      "pertinencia": 30.7,
+      "parejas": [
+       [
+        "Interpretar normas de protección de datos",
+        "Aplicar la normatividad vigente",
+        0.5
+       ],
+       [
+        "Conocer marco legal en América Latina",
+        "Analizar asuntos jurídicos y seguir procesos",
+        0.5
+       ],
+       [
+        "Conocer marco legal en Estados Unidos",
+        "Conocer la regulación del campo",
+        0.5
+       ],
+       [
+        "Conocer marco legal en Europa",
+        "Conocer la regulación del campo",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "sin_curso": [
+    {
+     "concepto": "Buenas prácticas de manufactura (BPM)",
+     "vacantes": 1310,
+     "parcial": false
+    },
+    {
+     "concepto": "Realizar inspecciones de seguridad",
+     "vacantes": 751,
+     "parcial": true
+    },
+    {
+     "concepto": "Reportar condiciones inseguras, fallas y anomalías",
+     "vacantes": 721,
+     "parcial": true
+    },
+    {
+     "concepto": "Hacer y atender auditorías",
+     "vacantes": 676,
+     "parcial": true
+    },
+    {
+     "concepto": "Conocer la normatividad en salud y otras",
+     "vacantes": 633,
+     "parcial": true
+    },
+    {
+     "concepto": "Garantizar el cumplimiento normativo",
+     "vacantes": 653,
+     "parcial": true
+    }
+   ]
+  },
+  {
+   "tema": "IA para planear, coordinar y hacer seguimiento",
+   "conceptos": 55,
+   "pct_peso_igual": 40.9,
+   "pct_peso_igual_ia": 15.5,
+   "pct_peso_algo": 95.8,
+   "ia": {
+    "cursos": 31,
+    "desde_50": 1,
+    "primeros": [
+     {
+      "titulo": "Curso de IA para planeación y control administrativo",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-planeacion-y-control-administrativo",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 66.7,
+      "cobertura": 44.2,
+      "pertinencia": 53.2,
+      "parejas": [
+       [
+        "Planear tareas administrativas con asistentes de IA",
+        "Organizar el trabajo administrativo",
+        1.0
+       ],
+       [
+        "Controlar recursos administrativos con IA",
+        "Administrar recursos",
+        1.0
+       ],
+       [
+        "Proponer mejoras continuas en resultados",
+        "Proponer acciones de mejora",
+        1.0
+       ],
+       [
+        "Alinear tareas con objetivos mediante IA",
+        "Planear y decidir estratégicamente",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para administración",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-administracion",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 50.0,
+      "cobertura": 46.9,
+      "pertinencia": 48.4,
+      "parejas": [
+       [
+        "Organizar agendas con IA",
+        "Gestionar agendas y el tiempo",
+        1.0
+       ],
+       [
+        "Dar seguimiento a procesos administrativos",
+        "Hacer seguimiento a procesos",
+        1.0
+       ],
+       [
+        "Preparar reuniones con IA",
+        "Gestionar agendas y el tiempo",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para gestión de proyectos tecnológicos",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-gestion-de-proyectos-tecnologicos",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 66.7,
+      "cobertura": 32.2,
+      "pertinencia": 43.4,
+      "parejas": [
+       [
+        "Dar seguimiento a proyectos con IA",
+        "Hacer seguimiento a proyectos",
+        1.0
+       ],
+       [
+        "Proponer mejoras a proyectos",
+        "Proponer acciones de mejora",
+        1.0
+       ],
+       [
+        "Planear proyectos tecnológicos con apoyo de IA",
+        "Gestionar proyectos",
+        0.5
+       ],
+       [
+        "Redactar reportes de seguimiento de proyectos",
+        "Hacer seguimiento a proyectos",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para producción",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-produccion",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 8,
+      "match": 43.8,
+      "cobertura": 39.4,
+      "pertinencia": 41.5,
+      "parejas": [
+       [
+        "Coordinar equipos de rodaje con IA",
+        "Coordinar equipos de trabajo",
+        1.0
+       ],
+       [
+        "Controlar recursos y contingencias en rodaje",
+        "Administrar recursos",
+        1.0
+       ],
+       [
+        "Preparar hojas de rodaje con IA",
+        "Programar turnos del personal",
+        0.5
+       ],
+       [
+        "Planificar transporte y alimentación del rodaje",
+        "Planear y programar la producción",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Amazon Quick for Operations Professionals (Español LATAM)",
+      "institucion": "Amazon Web Services (AWS Training and Certification)",
+      "url": "https://skillbuilder.aws/learn/49K2ZUFHB7/amazon-quick-for-operations-professionals-espaol-latam/D67B1G725U",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 7,
+      "match": 28.6,
+      "cobertura": 51.4,
+      "pertinencia": 36.7,
+      "parejas": [
+       [
+        "Guiar equipos en procedimientos estándar",
+        "Liderar equipos operativos",
+        1.0
+       ],
+       [
+        "Responder consultas de operaciones con Chat Agents",
+        "Atender y resolver novedades operativas",
+        0.5
+       ],
+       [
+        "Evaluar comparativamente procesos con Quick Research",
+        "Optimizar procesos",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "base": {
+    "cursos": 14,
+    "desde_50": 0,
+    "primeros": [
+     {
+      "titulo": "Herramientas para la gestión del talento humano",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/herramientas-para-la-gestion-del-talento-humano?programId=148534&modality=V",
+      "nivel": "intermedio",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 41.7,
+      "cobertura": 42.1,
+      "pertinencia": 41.9,
+      "parejas": [
+       [
+        "Utilizar herramientas gerenciales para dirigir personal",
+        "Gestionar personal a cargo",
+        1.0
+       ],
+       [
+        "Reconocer conceptos del proceso administrativo",
+        "Llevar procesos administrativos",
+        0.5
+       ],
+       [
+        "Aplicar técnicas de comunicación en la dirección de personal",
+        "Gestionar personal a cargo",
+        0.5
+       ],
+       [
+        "Establecer planes de acción para el talento humano",
+        "Diseñar estrategias de un área",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Habilitación de ventas",
+      "institucion": "HubSpot (HubSpot Academy)",
+      "url": "https://academy.hubspot.com/es/courses/sales-enablement",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 10,
+      "match": 30.0,
+      "cobertura": 52.9,
+      "pertinencia": 38.3,
+      "parejas": [
+       [
+        "Aplicar la teoría de trabajos por realizar",
+        "Aplicar metodologías con nombre (ágiles, 5S, Lean, BIM)",
+        1.0
+       ],
+       [
+        "Coordinar equipos con reuniones de smarketing",
+        "Coordinar con otras áreas",
+        1.0
+       ],
+       [
+        "Alinear equipos hacia una meta de ingresos",
+        "Gestionar equipos de trabajo",
+        0.5
+       ],
+       [
+        "Diseñar un marco de calificación de leads",
+        "Diseñar estrategias de un área",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Usa la tecnología para optimizar el trabajo en equipo",
+      "institucion": "Cámara de Comercio de Bogotá (Campus Virtual CCB)",
+      "url": "https://catalogocampus.ccb.org.co/courses/68c7ede9-0b1a-4f57-bfb8-52ebcb140d75",
+      "nivel": "intermedio",
+      "gratuidad": "confirmada",
+      "habilidades": 14,
+      "match": 35.7,
+      "cobertura": 39.9,
+      "pertinencia": 37.7,
+      "parejas": [
+       [
+        "Gestionar el personal con software especializado",
+        "Gestionar personal a cargo",
+        1.0
+       ],
+       [
+        "Aplicar metodologías de colaboración en equipos remotos",
+        "Aplicar metodologías con nombre (ágiles, 5S, Lean, BIM)",
+        1.0
+       ],
+       [
+        "Automatizar tareas rutinarias con chatbots y robots",
+        "Optimizar procesos",
+        0.5
+       ],
+       [
+        "Realizar retrospectivas para ajustar el ritmo del equipo",
+        "Supervisar equipos de trabajo",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Automatiza los procesos tu empresa: conoce cómo",
+      "institucion": "Cámara de Comercio de Bogotá (Campus Virtual CCB)",
+      "url": "https://catalogocampus.ccb.org.co/courses/9f4293c0-7d3a-4e5c-b251-1264606dbbd6",
+      "nivel": "intermedio",
+      "gratuidad": "confirmada",
+      "habilidades": 8,
+      "match": 43.8,
+      "cobertura": 30.8,
+      "pertinencia": 36.1,
+      "parejas": [
+       [
+        "Identificar procesos empresariales para automatizar",
+        "Identificar oportunidades de mejora en procesos",
+        1.0
+       ],
+       [
+        "Identificar áreas ineficientes en procesos",
+        "Identificar oportunidades de mejora en procesos",
+        1.0
+       ],
+       [
+        "Simular y evaluar procesos automatizados",
+        "Optimizar procesos",
+        0.5
+       ],
+       [
+        "Integrar equipos de trabajo al cambio",
+        "Gestionar equipos de trabajo",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Introducción a la minería de procesos en Power Automate",
+      "institucion": "Microsoft (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/es-es/training/paths/introduction-process-advisor/",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 9,
+      "match": 44.4,
+      "cobertura": 24.5,
+      "pertinencia": 31.6,
+      "parejas": [
+       [
+        "Descubrir elementos ineficaces en procesos",
+        "Identificar oportunidades de mejora en procesos",
+        1.0
+       ],
+       [
+        "Identificar cuellos de botella en procesos",
+        "Identificar oportunidades de mejora en procesos",
+        1.0
+       ],
+       [
+        "Estandarizar y optimizar operaciones",
+        "Identificar oportunidades de mejora en procesos",
+        1.0
+       ],
+       [
+        "Usar la minería de procesos en el portal web",
+        "Optimizar procesos",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "sin_curso": [
+    {
+     "concepto": "Liderar equipos de trabajo",
+     "vacantes": 1193,
+     "parcial": true
+    },
+    {
+     "concepto": "Liderar equipos",
+     "vacantes": 790,
+     "parcial": true
+    },
+    {
+     "concepto": "Cumplir indicadores de desempeño",
+     "vacantes": 753,
+     "parcial": true
+    },
+    {
+     "concepto": "Hacer seguimiento a compromisos y actividades",
+     "vacantes": 984,
+     "parcial": true
+    },
+    {
+     "concepto": "Supervisar personal operativo",
+     "vacantes": 712,
+     "parcial": true
+    },
+    {
+     "concepto": "Administrar y ordenar el punto de venta",
+     "vacantes": 753,
+     "parcial": true
+    }
+   ]
+  },
+  {
+   "tema": "IA para programar, automatizar y dar soporte técnico",
+   "conceptos": 25,
+   "pct_peso_igual": 64.2,
+   "pct_peso_igual_ia": 33.9,
+   "pct_peso_algo": 100.0,
+   "ia": {
+    "cursos": 82,
+    "desde_50": 3,
+    "primeros": [
+     {
+      "titulo": "Desarrollo de Software con IBM Granite (¡Gana una credencial digital!)",
+      "institucion": "IBM (IBM SkillsBuild)",
+      "url": "https://skills.yourlearning.ibm.com/activity/PLAN-0434949A76FD",
+      "nivel": "avanzado",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 75.0,
+      "cobertura": 53.7,
+      "pertinencia": 62.6,
+      "parejas": [
+       [
+        "Generar código con modelos de lenguaje",
+        "Programar en Python, Java y otros lenguajes",
+        1.0
+       ],
+       [
+        "Usar modelos Granite para programar",
+        "Programar en Python, Java y otros lenguajes",
+        1.0
+       ],
+       [
+        "Solucionar problemas de código con IA",
+        "Gestionar y resolver incidentes",
+        0.5
+       ],
+       [
+        "Optimizar código generado por IA",
+        "Desarrollar software",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Cursor con Python: desarrollo inteligente con IA",
+      "institucion": "Banco Santander (Santander Open Academy)",
+      "url": "https://app.santanderopenacademy.com/es/course/python-cursor-smarter-development-with-ai",
+      "nivel": "avanzado",
+      "gratuidad": "confirmada",
+      "habilidades": 7,
+      "match": 71.4,
+      "cobertura": 42.5,
+      "pertinencia": 53.3,
+      "parejas": [
+       [
+        "Escribir código con asistente de IA",
+        "Desarrollar software",
+        1.0
+       ],
+       [
+        "Desarrollar aplicaciones web con Flask y Django",
+        "Desarrollar software",
+        1.0
+       ],
+       [
+        "Completar un proyecto práctico de programación",
+        "Programar en Python, Java y otros lenguajes",
+        1.0
+       ],
+       [
+        "Integrar Cursor con Git y Docker",
+        "Controlar versiones con Git",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Codex",
+      "institucion": "OpenAI (OpenAI Academy)",
+      "url": "https://openai.com/es-419/academy/codex/",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 58.3,
+      "cobertura": 47.8,
+      "pertinencia": 52.5,
+      "parejas": [
+       [
+        "Configurar Codex para programar",
+        "Desarrollar software",
+        1.0
+       ],
+       [
+        "Automatizar procesos de varios pasos de programación",
+        "Automatizar procesos",
+        1.0
+       ],
+       [
+        "Ejecutar tareas de programación con Codex",
+        "Programar PLC, CNC y lenguajes de software",
+        0.5
+       ],
+       [
+        "Usar Codex en el trabajo diario de desarrollo de software",
+        "Desarrollar software",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de Visual Studio Code y GitHub Copilot",
+      "institucion": "Código Facilito",
+      "url": "https://codigofacilito.com/cursos/vscode-github-copilot",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 60.0,
+      "cobertura": 38.3,
+      "pertinencia": 46.8,
+      "parejas": [
+       [
+        "Programar con ayuda de GitHub Copilot",
+        "Programar en Python, Java y otros lenguajes",
+        1.0
+       ],
+       [
+        "Ejecutar código en el editor",
+        "Programar PLC, CNC y lenguajes de software",
+        0.5
+       ],
+       [
+        "Configurar y usar Visual Studio Code",
+        "Programar PLC, CNC y lenguajes de software",
+        0.5
+       ],
+       [
+        "Depurar código",
+        "Desarrollar software",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Proyecto de desafío: compilación de un minijuego con GitHub Copilot y Python",
+      "institucion": "Microsoft (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/es-es/training/modules/challenge-project-create-mini-game-with-copilot/",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 62.5,
+      "cobertura": 36.7,
+      "pertinencia": 46.3,
+      "parejas": [
+       [
+        "Construir un minijuego de consola en Python",
+        "Desarrollar software",
+        1.0
+       ],
+       [
+        "Usar GitHub Codespaces como entorno de desarrollo",
+        "Administrar infraestructura en la nube",
+        0.5
+       ],
+       [
+        "Desarrollar rutinas de entrada y salida en Python",
+        "Programar PLC, CNC y lenguajes de software",
+        0.5
+       ],
+       [
+        "Usar GitHub Copilot como asistente de programación",
+        "Programar PLC, CNC y lenguajes de software",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "base": {
+    "cursos": 112,
+    "desde_50": 4,
+    "primeros": [
+     {
+      "titulo": "Certificación de Bases de Datos Relacionales (plan de estudios v9)",
+      "institucion": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/espanol/learn/relational-databases-v9/",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 7,
+      "match": 78.6,
+      "cobertura": 45.3,
+      "pertinencia": 57.5,
+      "parejas": [
+       [
+        "Crear y consultar bases de datos con SQL",
+        "Consultar bases de datos con SQL",
+        1.0
+       ],
+       [
+        "Automatizar tareas con scripts de Bash",
+        "Automatizar procesos",
+        1.0
+       ],
+       [
+        "Usar la línea de comandos",
+        "Controlar versiones con Git",
+        1.0
+       ],
+       [
+        "Versionar proyectos con Git",
+        "Controlar versiones con Git",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Introducción a Power Automate aplicación de escritorio",
+      "institucion": "Microsoft (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/es-es/training/paths/pad-get-started/",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 75.0,
+      "cobertura": 44.9,
+      "pertinencia": 56.2,
+      "parejas": [
+       [
+        "Crear y gestionar flujos en la consola de aplicaciones de escritorio",
+        "Automatizar procesos",
+        1.0
+       ],
+       [
+        "Crear pasos automatizados en un flujo",
+        "Automatizar procesos",
+        1.0
+       ],
+       [
+        "Usar el diseñador de flujos de Power Automate",
+        "Automatizar procesos",
+        0.5
+       ],
+       [
+        "Programar acciones, variables, condicionales y bucles",
+        "Programar PLC, CNC y lenguajes de software",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Introducción a Microsoft Powershell",
+      "institucion": "Universitat Politècnica de València",
+      "url": "https://www.edx.org/learn/computer-science/universitat-politecnica-de-valencia-introduccion-a-microsoft-powershell",
+      "nivel": "intermedio",
+      "gratuidad": "sin confirmar",
+      "habilidades": 6,
+      "match": 58.3,
+      "cobertura": 47.4,
+      "pertinencia": 52.3,
+      "parejas": [
+       [
+        "Crear scripts para automatizar tareas recurrentes",
+        "Automatizar procesos",
+        1.0
+       ],
+       [
+        "Identificar conceptos fundamentales de PowerShell",
+        "Programar PLC, CNC y lenguajes de software",
+        0.5
+       ],
+       [
+        "Comprender sintaxis de cmdlets y parámetros",
+        "Programar PLC, CNC y lenguajes de software",
+        0.5
+       ],
+       [
+        "Ejecutar cmdlets para administrar el sistema",
+        "Administrar directorio activo y sitios web",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Programación con Python",
+      "institucion": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF), Ministerio de Educación, Formación Profesional y Deportes",
+      "url": "https://formacion.intef.es/aulaenabierto/course/view.php?id=87",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 60.0,
+      "cobertura": 42.8,
+      "pertinencia": 50.0,
+      "parejas": [
+       [
+        "Escribir programas con variables, condicionales y bucles",
+        "Programar en Python, Java y otros lenguajes",
+        1.0
+       ],
+       [
+        "Escribir programas con funciones y listas",
+        "Programar en Python, Java y otros lenguajes",
+        1.0
+       ],
+       [
+        "Crear clases y objetos en Python",
+        "Programar en Python, Java y otros lenguajes",
+        0.5
+       ],
+       [
+        "Desarrollar aplicaciones que se relacionen con la web",
+        "Desarrollar software",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Python 4 A.I. (Python para inteligencia artificial, desde cero)",
+      "institucion": "Saturdays.AI",
+      "url": "https://cursos.saturdays.ai/courses/pythonbasic",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 62.5,
+      "cobertura": 34.7,
+      "pertinencia": 44.6,
+      "parejas": [
+       [
+        "Escribir programas básicos en Python",
+        "Programar en Python, Java y otros lenguajes",
+        1.0
+       ],
+       [
+        "Programar con funciones, bucles y clases",
+        "Programar en Python, Java y otros lenguajes",
+        1.0
+       ],
+       [
+        "Usar cuadernos Jupyter o Google Colab",
+        "Programar en Python, Java y otros lenguajes",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "sin_curso": [
+    {
+     "concepto": "Brindar soporte técnico a usuarios",
+     "vacantes": 892,
+     "parcial": true
+    },
+    {
+     "concepto": "Programar PLC, CNC y lenguajes de software",
+     "vacantes": 427,
+     "parcial": true
+    },
+    {
+     "concepto": "Administrar sistemas operativos",
+     "vacantes": 280,
+     "parcial": true
+    },
+    {
+     "concepto": "Dar soporte técnico en campo y remoto",
+     "vacantes": 371,
+     "parcial": true
+    },
+    {
+     "concepto": "Diseñar e integrar APIs y microservicios",
+     "vacantes": 216,
+     "parcial": true
+    },
+    {
+     "concepto": "Administrar infraestructura tecnológica",
+     "vacantes": 321,
+     "parcial": true
+    }
+   ]
+  },
+  {
+   "tema": "IA para redactar, resumir y manejar documentos",
+   "conceptos": 36,
+   "pct_peso_igual": 78.2,
+   "pct_peso_igual_ia": 49.6,
+   "pct_peso_algo": 100.0,
+   "ia": {
+    "cursos": 42,
+    "desde_50": 1,
+    "primeros": [
+     {
+      "titulo": "Curso de IA para gestión documental",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-gestion-documental",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 7,
+      "match": 78.6,
+      "cobertura": 53.5,
+      "pertinencia": 63.6,
+      "parejas": [
+       [
+        "Crear y revisar documentos con IA",
+        "Validar y verificar documentos",
+        1.0
+       ],
+       [
+        "Clasificar información documental",
+        "Organizar y archivar documentos",
+        1.0
+       ],
+       [
+        "Gestionar el ciclo de vida documental",
+        "Gestión documental y archivo",
+        1.0
+       ],
+       [
+        "Redactar comunicaciones institucionales",
+        "Comunicación interna y correspondencia",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "IA para ayuntamientos",
+      "institucion": "Google (Google Cloud)",
+      "url": "https://www.skills.google/paths/4243?locale=es",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 8,
+      "match": 43.8,
+      "cobertura": 56.3,
+      "pertinencia": 49.2,
+      "parejas": [
+       [
+        "Usar Gemini en aplicaciones de oficina",
+        "Usar herramientas ofimáticas",
+        1.0
+       ],
+       [
+        "Controlar la bandeja de entrada con IA",
+        "Gestionar correspondencia y correo",
+        1.0
+       ],
+       [
+        "Resumir y consultar documentos con Gemini Notebook",
+        "Gestionar documentación",
+        0.5
+       ],
+       [
+        "Resumir documentos en Documentos y Drive",
+        "Gestionar documentación",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Copilot: Domina la IA en Microsoft 365",
+      "institucion": "Banco Santander (Santander Open Academy)",
+      "url": "https://app.santanderopenacademy.com/es/course/copilot-master-ai-microsoft-365",
+      "nivel": "intermedio",
+      "gratuidad": "confirmada",
+      "habilidades": 7,
+      "match": 50.0,
+      "cobertura": 45.5,
+      "pertinencia": 47.7,
+      "parejas": [
+       [
+        "Usar Copilot en Microsoft 365",
+        "Manejar Microsoft Office",
+        1.0
+       ],
+       [
+        "Redactar textos con Copilot en Word",
+        "Leer, escribir y redactar con buena ortografía",
+        1.0
+       ],
+       [
+        "Mejorar la productividad en Outlook",
+        "Gestionar correspondencia y correo",
+        1.0
+       ],
+       [
+        "Usar funcionalidades de Microsoft Forms",
+        "Registrar gestiones y hacer trámites",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Trabajar de forma más inteligente con Copilot en las aplicaciones de Microsoft 365",
+      "institucion": "Microsoft (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/es-es/training/modules/copilot-office-applications/",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 8,
+      "match": 43.8,
+      "cobertura": 34.8,
+      "pertinencia": 38.7,
+      "parejas": [
+       [
+        "Administrar correo y calendario en Outlook con Copilot",
+        "Gestionar correspondencia y correo",
+        1.0
+       ],
+       [
+        "Organizar notas en OneNote con Copilot",
+        "Organizar información y documentación",
+        1.0
+       ],
+       [
+        "Habilitar Microsoft 365 Copilot en las aplicaciones",
+        "Manejar paquete Office",
+        0.5
+       ],
+       [
+        "Generar, resumir y editar documentos en Word con Copilot",
+        "Redactar documentos jurídicos y papeles de trabajo",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Gemini en Documentos de Google",
+      "institucion": "Google (Google Cloud)",
+      "url": "https://www.skills.google/course_templates/914?locale=es",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 7,
+      "match": 35.7,
+      "cobertura": 39.5,
+      "pertinencia": 37.5,
+      "parejas": [
+       [
+        "Generar borrador de documento con Gemini",
+        "Redactar documentos jurídicos y papeles de trabajo",
+        0.5
+       ],
+       [
+        "Ajustar tono y claridad de textos",
+        "Leer, escribir y redactar con buena ortografía",
+        0.5
+       ],
+       [
+        "Transformar textos en recursos para otras aplicaciones",
+        "Manejar Word, Excel y PowerPoint",
+        0.5
+       ],
+       [
+        "Generar ideas para la creación de documentos",
+        "Redactar documentos jurídicos y papeles de trabajo",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "base": {
+    "cursos": 31,
+    "desde_50": 2,
+    "primeros": [
+     {
+      "titulo": "Manejo de suite Microsoft 365 en entornos empresariales",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/manejo-de-suite-microsoft-365-en-entornos-empresariales?programId=229236&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 70.0,
+      "cobertura": 94.6,
+      "pertinencia": 80.4,
+      "parejas": [
+       [
+        "Operar herramientas informáticas y digitales",
+        "Manejar herramientas digitales",
+        1.0
+       ],
+       [
+        "Usar aplicaciones de Microsoft 365 en el trabajo",
+        "Manejar Microsoft Office",
+        1.0
+       ],
+       [
+        "Gestionar correo con Outlook",
+        "Gestionar correspondencia y correo",
+        1.0
+       ],
+       [
+        "Gestionar archivos en OneDrive",
+        "Organizar y archivar documentos",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Crear contenido digital, comunicarse y colaborar en línea",
+      "institucion": "Presidencia del Consejo de Ministros del Perú (Plataforma de Talento Digital) con Cisco",
+      "url": "https://www.gob.pe/talentodigital/cursos/12-crear-contenido-digital-comunicarse-y-colaborar-en-linea",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 60.0,
+      "cobertura": 79.4,
+      "pertinencia": 68.4,
+      "parejas": [
+       [
+        "Crear, editar y gestionar documentos digitales",
+        "Gestionar documentación",
+        1.0
+       ],
+       [
+        "Utilizar correo electrónico con buenas prácticas",
+        "Gestionar correspondencia y correo",
+        1.0
+       ],
+       [
+        "Usar herramientas de colaboración remota",
+        "Manejar herramientas digitales",
+        0.5
+       ],
+       [
+        "Aplicar herramientas de procesamiento de textos",
+        "Manejar herramientas ofimáticas",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Crea tus propios documentos",
+      "institucion": "Fundación Accenture",
+      "url": "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/hablemos-de-comunicacion-digital/digitalknowledge/crea-documentos?p=12345&locale=es-ES&content-lang=es-ES",
+      "nivel": "intermedio",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 50.0,
+      "cobertura": 42.0,
+      "pertinencia": 45.7,
+      "parejas": [
+       [
+        "Crear documentos con procesadores de texto en la red",
+        "Redactar documentos jurídicos y papeles de trabajo",
+        0.5
+       ],
+       [
+        "Modificar documentos desde cualquier dispositivo",
+        "Gestionar documentación",
+        0.5
+       ],
+       [
+        "Conocer qué es un procesador de texto",
+        "Usar herramientas ofimáticas",
+        0.5
+       ],
+       [
+        "Conocer procesadores de texto del mercado",
+        "Usar herramientas ofimáticas",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Contratación y afiliación a seguridad social en el entorno laboral",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/contratacion-y-afiliacion-a-seguridad-social-en-el-entorno-laboral?programId=184894&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 50.0,
+      "cobertura": 34.1,
+      "pertinencia": 40.6,
+      "parejas": [
+       [
+        "Validar documentación requerida para vinculación",
+        "Validar y verificar documentos",
+        1.0
+       ],
+       [
+        "Alistar documentación para vinculación de personal",
+        "Gestionar documentación",
+        0.5
+       ],
+       [
+        "Aplicar proceso administrativo de vinculación de candidatos",
+        "Apoyar procesos administrativos",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Competencias digitales. Búsqueda y gestión de información y datos. Básico 2 (A2)",
+      "institucion": "Universidad Nacional de Educación a Distancia (UNED)",
+      "url": "https://iedra.uned.es/courses/course-v1:UNED-DigitAll+43562_CD_BusquedaA2+2025/about",
+      "nivel": "inicial",
+      "gratuidad": "sin confirmar",
+      "habilidades": 6,
+      "match": 58.3,
+      "cobertura": 30.8,
+      "pertinencia": 40.3,
+      "parejas": [
+       [
+        "Gestionar datos, información y contenidos digitales",
+        "Organizar información y documentación",
+        1.0
+       ],
+       [
+        "Navegar, buscar y filtrar información digital",
+        "Manejar herramientas digitales",
+        0.5
+       ],
+       [
+        "Evaluar contenidos digitales de forma ética",
+        "Validar y verificar documentos",
+        0.5
+       ],
+       [
+        "Evaluar datos y contenidos digitales",
+        "Validar y verificar documentos",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "sin_curso": [
+    {
+     "concepto": "Reportar novedades",
+     "vacantes": 1344,
+     "parcial": true
+    },
+    {
+     "concepto": "Registrar gestiones y hacer trámites",
+     "vacantes": 496,
+     "parcial": true
+    },
+    {
+     "concepto": "Apoyar procesos administrativos",
+     "vacantes": 389,
+     "parcial": true
+    },
+    {
+     "concepto": "Organizar archivo físico y digital",
+     "vacantes": 324,
+     "parcial": true
+    },
+    {
+     "concepto": "Participar en licitaciones y contratación estatal",
+     "vacantes": 277,
+     "parcial": true
+    },
+    {
+     "concepto": "Diligenciar formatos",
+     "vacantes": 329,
+     "parcial": true
+    }
+   ]
+  },
+  {
+   "tema": "IA para vender, mercadear y crear contenido",
+   "conceptos": 86,
+   "pct_peso_igual": 45.4,
+   "pct_peso_igual_ia": 11.4,
+   "pct_peso_algo": 85.0,
+   "ia": {
+    "cursos": 31,
+    "desde_50": 2,
+    "primeros": [
+     {
+      "titulo": "Curso de IA para negociación de ventas",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-negociacion-de-ventas",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 9,
+      "match": 61.1,
+      "cobertura": 64.5,
+      "pertinencia": 62.8,
+      "parejas": [
+       [
+        "Preparar presentaciones comerciales con IA",
+        "Elaborar propuestas comerciales",
+        1.0
+       ],
+       [
+        "Preparar propuestas comerciales con IA",
+        "Elaborar propuestas comerciales",
+        1.0
+       ],
+       [
+        "Negociar y cerrar ventas con IA",
+        "Negociar y cerrar negocios",
+        1.0
+       ],
+       [
+        "Aplicar persuasión en comunicación comercial con IA",
+        "Comunicarse con persuasión",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para generación de leads",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-generacion-de-leads",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 75.0,
+      "cobertura": 47.1,
+      "pertinencia": 57.9,
+      "parejas": [
+       [
+        "Segmentar el mercado para buscar clientes potenciales",
+        "Prospectar clientes",
+        1.0
+       ],
+       [
+        "Calificar prospectos",
+        "Identificar y gestionar oportunidades de venta",
+        1.0
+       ],
+       [
+        "Gestionar prospectos",
+        "Gestionar clientes",
+        1.0
+       ],
+       [
+        "Completar datos de contacto de prospectos",
+        "Identificar y gestionar oportunidades de venta",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Crecer mejor con las herramientas gratuitas de la plataforma de clientes de HubSpot",
+      "institucion": "HubSpot (HubSpot Academy)",
+      "url": "https://academy.hubspot.com/es/courses/setting-up-hubspots-free-crm-features-for-growth",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 6,
+      "match": 58.3,
+      "cobertura": 39.1,
+      "pertinencia": 46.8,
+      "parejas": [
+       [
+        "Centralizar la información de los clientes",
+        "Gestionar bases de datos de clientes",
+        1.0
+       ],
+       [
+        "Maximizar el uso del Smart CRM",
+        "Manejar CRM",
+        1.0
+       ],
+       [
+        "Comprender el rol del CRM",
+        "Manejar CRM",
+        0.5
+       ],
+       [
+        "Aplicar estrategias efectivas de CRM",
+        "Manejar CRM",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para marketing audiovisual",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-marketing-audiovisual",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 70.0,
+      "cobertura": 32.5,
+      "pertinencia": 44.3,
+      "parejas": [
+       [
+        "Crear textos y piezas promocionales con IA",
+        "Crear contenido para redes sociales",
+        1.0
+       ],
+       [
+        "Ajustar estrategias de promoción",
+        "Gestionar campañas de pauta digital",
+        1.0
+       ],
+       [
+        "Planear campañas promocionales asistido con IA",
+        "Diseñar estrategias de ventas y mercadeo",
+        0.5
+       ],
+       [
+        "Publicar campañas en varias plataformas",
+        "Desarrollar campañas",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Curso de IA para cierre de ventas",
+      "institucion": "Edutin Academy (Edutin Inc.)",
+      "url": "https://edutin.com/curso-de-ia-para-cierre-de-ventas",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 40.0,
+      "cobertura": 42.7,
+      "pertinencia": 41.3,
+      "parejas": [
+       [
+        "Redactar mensajes de seguimiento comercial",
+        "Seguimiento comercial hasta el cierre",
+        0.5
+       ],
+       [
+        "Redactar mensajes de reactivación de clientes",
+        "Contactar clientes potenciales",
+        0.5
+       ],
+       [
+        "Priorizar clientes según señales de compra",
+        "Prospectar clientes",
+        0.5
+       ],
+       [
+        "Planear acciones de cierre de ventas",
+        "Cerrar ventas",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "base": {
+    "cursos": 47,
+    "desde_50": 13,
+    "primeros": [
+     {
+      "titulo": "Venta estratégica de productos y servicios",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/venta-estrategica-de-productos-y-servicios?programId=226914&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 7,
+      "match": 71.4,
+      "cobertura": 85.4,
+      "pertinencia": 77.8,
+      "parejas": [
+       [
+        "Vender productos y servicios según necesidades del cliente",
+        "Vender productos y servicios",
+        1.0
+       ],
+       [
+        "Fidelizar clientes",
+        "Fidelizar clientes",
+        1.0
+       ],
+       [
+        "Aplicar estrategias y técnicas de venta",
+        "Aplicar técnicas de venta",
+        1.0
+       ],
+       [
+        "Seguir el proceso de venta",
+        "Seguimiento comercial hasta el cierre",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Potencia tus ventas con Sales Hub Starter",
+      "institucion": "HubSpot (HubSpot Academy)",
+      "url": "https://academy.hubspot.com/es/courses/building-your-business-with-sales-hub-starter-es",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 70.0,
+      "cobertura": 83.7,
+      "pertinencia": 76.2,
+      "parejas": [
+       [
+        "Cerrar ventas en HubSpot",
+        "Cerrar ventas",
+        1.0
+       ],
+       [
+        "Buscar prospectos en HubSpot",
+        "Prospectar clientes",
+        1.0
+       ],
+       [
+        "Administrar negocios en HubSpot",
+        "Identificar y gestionar oportunidades de venta",
+        1.0
+       ],
+       [
+        "Identificar leads en HubSpot",
+        "Identificar y gestionar oportunidades de venta",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Desarrollo de propuestas comerciales en marketing digital",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/desarrollo-de-propuestas-comerciales-en-marketing-digital?programId=227279&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 8,
+      "match": 68.8,
+      "cobertura": 73.1,
+      "pertinencia": 70.9,
+      "parejas": [
+       [
+        "Prospectar clientes según segmentos objetivo",
+        "Prospectar clientes",
+        1.0
+       ],
+       [
+        "Elaborar propuestas comerciales digitales",
+        "Elaborar propuestas comerciales",
+        1.0
+       ],
+       [
+        "Negociar estratégicamente con clientes",
+        "Negociar con clientes",
+        1.0
+       ],
+       [
+        "Presentar propuestas comerciales de forma persuasiva",
+        "Comunicarse con persuasión",
+        1.0
+       ]
+      ]
+     },
+     {
+      "titulo": "Técnicas en ventas",
+      "institucion": "Servicio Nacional de Aprendizaje (SENA)",
+      "url": "https://betowa.sena.edu.co/oferta/tecnicas-en-ventas?programId=96250&modality=V",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 5,
+      "match": 60.0,
+      "cobertura": 70.5,
+      "pertinencia": 64.8,
+      "parejas": [
+       [
+        "Aplicar las etapas del proceso de venta",
+        "Gestionar ventas y el ciclo comercial",
+        1.0
+       ],
+       [
+        "Aplicar técnicas de cierre de ventas",
+        "Cerrar ventas",
+        1.0
+       ],
+       [
+        "Utilizar herramientas de negociación",
+        "Negociar con clientes",
+        0.5
+       ],
+       [
+        "Negociar productos o servicios según objetivos estratégicos",
+        "Construir relaciones con clientes estratégicos",
+        0.5
+       ]
+      ]
+     },
+     {
+      "titulo": "Certificación del software de ventas de HubSpot",
+      "institucion": "HubSpot (HubSpot Academy)",
+      "url": "https://academy.hubspot.com/es/courses/hubspot-sales-hub-software-es",
+      "nivel": "inicial",
+      "gratuidad": "confirmada",
+      "habilidades": 4,
+      "match": 62.5,
+      "cobertura": 65.4,
+      "pertinencia": 63.9,
+      "parejas": [
+       [
+        "Identificar prospectos calificados con HubSpot",
+        "Identificar y gestionar oportunidades de venta",
+        1.0
+       ],
+       [
+        "Cerrar negocios con Sales Hub",
+        "Cerrar ventas",
+        1.0
+       ],
+       [
+        "Conectar con clientes potenciales usando HubSpot",
+        "Contactar clientes potenciales",
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "sin_curso": [
+    {
+     "concepto": "Cumplir metas comerciales",
+     "vacantes": 1866,
+     "parcial": true
+    },
+    {
+     "concepto": "Vender por teléfono",
+     "vacantes": 2026,
+     "parcial": true
+    },
+    {
+     "concepto": "Asesorar al cliente de forma personalizada",
+     "vacantes": 1187,
+     "parcial": true
+    },
+    {
+     "concepto": "Construir relaciones comerciales con clientes",
+     "vacantes": 1052,
+     "parcial": true
+    },
+    {
+     "concepto": "Ofrecer y promocionar productos",
+     "vacantes": 1015,
+     "parcial": true
+    },
+    {
+     "concepto": "Asesorar al cliente en la compra",
+     "vacantes": 937,
+     "parcial": true
+    }
+   ]
+  }
+ ],
+ "confianza": {
+  "texto": "Dos agentes revisaron a ciegas 200 parejas que no se habían usado antes y un tercero resolvió sus desacuerdos. Entre ellos coincidieron en el 87% y el programa coincidió con su decisión final en el 71,5%. No dio por iguales habilidades sin relación, pero tiende a contar como relación parcial algunas que no lo son. Por eso los porcentajes salen algo altos (entre 2 y 6 puntos) y tienen un margen de 5 a 7 puntos. El orden de los cursos se mantiene casi igual al corregir esos errores, y el tema principal no cambia en el 93% de los casos. La validación la hicieron agentes, que son modelos de la misma familia que el programa; falta la revisión de personas.",
+  "ronda": 2,
+  "medicion": {
+   "parejas": 200,
+   "validadores_coinciden": 87.0,
+   "kappa_validadores": 0.8,
+   "modelo_acierta": 71.5,
+   "kappa_modelo": 0.57,
+   "modelo_acierta_ponderado": 74.0,
+   "acierto_por_grado": {
+    "0.5": 63.7,
+    "0.0": 86.7,
+    "1.0": 66.7
+   },
+   "errores_graves": 0,
+   "modelo_por_encima": 44,
+   "modelo_por_debajo": 13,
+   "cruce": {
+    "modelo 0 referencia 0": 52,
+    "modelo 0 referencia 0.5": 8,
+    "modelo 0.5 referencia 0": 24,
+    "modelo 0.5 referencia 0.5": 51,
+    "modelo 0.5 referencia 1": 5,
+    "modelo 1 referencia 0.5": 20,
+    "modelo 1 referencia 1": 40
+   }
+  },
+  "sensibilidad": {
+   "cursos": 1104,
+   "orden": 0.9,
+   "tema_principal_igual": 92.6,
+   "tramos": [
+    {
+     "desde": 20,
+     "cursos": 423,
+     "publicado": 26.6,
+     "corregido": 24.6,
+     "margen": 5.3
+    },
+    {
+     "desde": 35,
+     "cursos": 169,
+     "publicado": 41.4,
+     "corregido": 38.2,
+     "margen": 6.0
+    },
+    {
+     "desde": 50,
+     "cursos": 96,
+     "publicado": 61.7,
+     "corregido": 56.3,
+     "margen": 6.8
+    }
+   ]
+  }
+ }
+}

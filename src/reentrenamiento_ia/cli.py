@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse
 import sys
 
-from . import informe, clasificar, config, consolidar, correos, cualitativo, ia, cursos, descriptivo, extraer, lotes_api, potencial, prospectiva, rea, resumen, tablero, vacantes
+from . import informe, clasificar, config, consolidar, correos, cualitativo, ia, cursos, descriptivo, extraer, lotes_api, pertinencia, potencial, prospectiva, rea, resumen, tablero, temarios, vacantes
 
 
 def _insumos(_):
@@ -113,6 +113,27 @@ def _validar(_):
     _oferta(_)
 
 
+def _temarios(_):
+    print("páginas de cursos:", temarios.completar())
+
+
+def _pertinencia(_):
+    print("pertinencia:", pertinencia.puntuar())
+    pertinencia.resumen()
+
+
+def _muestras(a):
+    print("muestras ciegas:", pertinencia.muestras(ronda=a.ronda))
+
+
+def _medir(a):
+    r = pertinencia.medir(ronda=a.ronda)
+    if "falta" not in r:
+        r["sensibilidad"] = pertinencia.sensibilidad(ronda=a.ronda)
+    for k, v in r.items():
+        print(f"  {k}: {v}")
+
+
 def _verificar(_):
     errores = rea.verificar()
     for e in errores:
@@ -148,6 +169,10 @@ PASOS = {
     "prospectiva": (_prospectiva, "cruza las vacantes con el Future of Jobs Report 2027: que crece y que cae a 2032"),
     "oferta": (_oferta, "une las busquedas de recursos educativos abiertos y las cruza con la demanda"),
     "validar": (_validar, "vuelve a pedir la direccion de cada curso y anota si responde; despues rehace la oferta"),
+    "temarios": (_temarios, "lee la pagina publica de los cursos sin temario completo; el texto queda solo en data/"),
+    "pertinencia": (_pertinencia, "extrae lo que ensena cada curso y lo cruza con la demanda; usa la API de Claude"),
+    "muestras": (_muestras, "saca las parejas que juzgan a ciegas los agentes validadores"),
+    "medir": (_medir, "compara al modelo con los validadores; si hay desacuerdos los deja listos para el arbitro"),
     "verificar": (_verificar, "comprueba que los datos publicados se leen y que el CSV de recursos cumple la guia"),
     "tablero": (_tablero, "arma informes/tablero.html"),
     "todo": (_todo, "corre la cadena completa"),
@@ -165,6 +190,8 @@ def main(argv=None) -> int:
             sp.add_argument("--lotes", type=int, default=8)
             sp.add_argument("--por-lote", type=int, default=25, dest="por_lote")
             sp.add_argument("--filtro", default=None, help="expresion de pandas.query para muestreo teorico")
+        if nombre in ("muestras", "medir"):
+            sp.add_argument("--ronda", type=int, default=2, help="numero de la ronda de validacion; usar uno nuevo cada vez que cambie la instruccion")
         if nombre == "extraer":
             sp.add_argument("--modelo", default=extraer.MODELO)
             sp.add_argument("--hilos", type=int, default=4)

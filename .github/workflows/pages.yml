@@ -42,6 +42,7 @@ jobs:
           cp informes/compartir/tablero_reentrenamiento_ia.html _site/index.html
           cp informes/compartir/informe_reentrenamiento_ia.pdf _site/informe.pdf
           cp oferta/rea/cursos.csv oferta/rea/cursos.json oferta/rea/cursos_metadatos.json oferta/rea/DICCIONARIO.md oferta/rea/rea_inteligencia_artificial.csv oferta/rea/rea_habilidades_de_base.csv oferta/rea/rea_clasificacion.csv oferta/rea/documento_ejecutivo.txt _site/oferta/
+          cp -r oferta/rea/pertinencia _site/oferta/
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

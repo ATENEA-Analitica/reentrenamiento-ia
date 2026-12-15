@@ -1,0 +1,96 @@
+{
+ "modelo": "claude-haiku-5-5",
+ "cursos": 1339,
+ "evaluados": 1204,
+ "tablas": {
+  "conceptos": {
+   "renglon": "una habilidad que piden los avisos y que se puede formar",
+   "filas": 763,
+   "clave_primaria": [
+    "id_concepto"
+   ],
+   "claves_foraneas": {},
+   "campos": {
+    "id_concepto": "identificador del concepto en cualitativo/masivo/conceptos.json",
+    "nombre": "nombre que le dio el agente que leyó el grupo",
+    "tema": "tema de formación; vacío si el concepto no tiene tema asignado",
+    "potencial_ia": "alto, medio o bajo",
+    "vacantes": "vacantes en las que aparece el grupo",
+    "pureza": "parte del grupo que es de verdad ese concepto, de 0 a 1, estimada en una muestra",
+    "peso": "vacantes por pureza; es lo que pesa el concepto en la cobertura"
+   }
+  },
+  "evaluacion": {
+   "renglon": "un curso del catálogo",
+   "filas": 1339,
+   "clave_primaria": [
+    "id_curso"
+   ],
+   "claves_foraneas": {
+    "id_curso": "cursos.id"
+   },
+   "campos": {
+    "id_curso": "identificador del curso en oferta/rea/cursos.csv",
+    "estado": "evaluado, o sin evidencia suficiente si su página no deja saber qué enseña",
+    "habilidades": "habilidades con cita comprobada",
+    "pct_demandado": "parte de lo que enseña que piden los avisos, con o sin tema, de 0 a 100; vacío si no se evaluó"
+   }
+  },
+  "habilidades": {
+   "renglon": "una habilidad que enseña un curso",
+   "filas": 8895,
+   "clave_primaria": [
+    "id_habilidad"
+   ],
+   "claves_foraneas": {
+    "id_curso": "evaluacion.id_curso"
+   },
+   "campos": {
+    "id_habilidad": "identificador del curso y posición de la habilidad",
+    "id_curso": "curso que la enseña",
+    "habilidad": "código libre, en infinitivo",
+    "tarea": "la misma habilidad sin nombrar la inteligencia artificial; vacía si trata de ella",
+    "tipo": "saber_hacer, saber_usar, saber o saber_ser",
+    "con_ia": "sí o no: se enseña con inteligencia artificial o trata de ella",
+    "herramienta": "programa que nombra el curso",
+    "cita": "fragmento literal de la página del curso"
+   }
+  },
+  "correspondencias": {
+   "renglon": "una pareja de habilidad enseñada y habilidad pedida",
+   "filas": 20130,
+   "clave_primaria": [
+    "id_habilidad",
+    "id_concepto"
+   ],
+   "claves_foraneas": {
+    "id_habilidad": "habilidades.id_habilidad",
+    "id_concepto": "conceptos.id_concepto"
+   },
+   "campos": {
+    "id_habilidad": "lo que enseña el curso",
+    "id_concepto": "lo que piden los avisos",
+    "grado": "1 si es la misma habilidad, 0.5 si corresponde en parte; las que no corresponden no se guardan"
+   }
+  },
+  "puntajes": {
+   "renglon": "un curso en un tema de formación",
+   "filas": 4175,
+   "clave_primaria": [
+    "id_curso",
+    "tema"
+   ],
+   "claves_foraneas": {
+    "id_curso": "evaluacion.id_curso"
+   },
+   "campos": {
+    "id_curso": "curso",
+    "tema": "tema de formación",
+    "match": "suma de los grados sobre las habilidades que enseña el curso, de 0 a 100",
+    "cobertura": "peso demandado que cubre sobre el máximo posible con ese número de habilidades, de 0 a 100",
+    "pertinencia": "media armónica de match y cobertura, de 0 a 100",
+    "puesto": "orden del tema dentro del curso; 1 es su tema principal"
+   }
+  }
+ }
+}

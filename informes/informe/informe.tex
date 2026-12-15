@@ -974,6 +974,104 @@ Programar, automatizar y dar soporte técnico & 2,7\,\% & 168 & 129 & con cobert
 
 \bottomrule\end{tabularx}\end{center}
 
+\subsection{Qué tan pertinente es cada curso}
+
+Contar cursos por tema no dice si enseñan lo que se pide. Por eso se leyó qué enseña cada curso con la misma pregunta abierta que se usó con los avisos, con una cita de su página por cada habilidad, y se compararon las dos listas habilidad por habilidad. Se pudieron evaluar 1.204 de los 1.339 cursos, con 8.895 habilidades. Los otros 135 no publican lo suficiente y quedan sin porcentaje.
+
+\begin{itemize}\item \textbf{Match:} qué parte de lo que enseña el curso piden los avisos en ese tema.\item \textbf{Cobertura:} cuánto de lo más pedido en el tema cubre, frente al máximo posible para un curso con ese número de habilidades.\item \textbf{Pertinencia:} la media armónica de las dos; solo es alta si ambas lo son.\end{itemize}
+
+\textbf{Qué tan confiable es.} Dos agentes revisaron a ciegas 200 parejas que no se habían usado antes y un tercero resolvió sus desacuerdos. Entre ellos coincidieron en el 87\% y el programa coincidió con su decisión final en el 71,5\%. No dio por iguales habilidades sin relación, pero tiende a contar como relación parcial algunas que no lo son. Por eso los porcentajes salen algo altos (entre 2 y 6 puntos) y tienen un margen de 5 a 7 puntos. El orden de los cursos se mantiene casi igual al corregir esos errores, y el tema principal no cambia en el 93\% de los casos. La validación la hicieron agentes, que son modelos de la misma familia que el programa; falta la revisión de personas.
+
+La tabla muestra, por tema, qué parte de lo pedido (en vacantes) corresponde a habilidades que al menos dos cursos enseñan por completo, qué parte se enseña además con IA, y cuántos cursos llegan a 50\,\% de pertinencia. Solo cuenta cursos con al menos 4 habilidades leídas.
+
+\begin{center}\small\begin{tabularx}{\textwidth}{@{}X R{0.14\textwidth} R{0.14\textwidth} R{0.14\textwidth} R{0.14\textwidth}@{}}\toprule
+
+\textbf{Tema de formación} & \textbf{Pedido que enseñan dos cursos o más} & \textbf{Pedido que se enseña con IA} & \textbf{Cursos de IA desde 50\,\%} & \textbf{Cursos de base desde 50\,\%} \\ \midrule
+
+Servicios de salud & 0\,\% & 0\,\% & 0 & 0 \\[2pt]
+
+Atender y responder a clientes & 59\,\% & 16\,\% & 1 & 6 \\[2pt]
+
+Contabilidad, nómina y gestión de personal & 21\,\% & 12\,\% & 5 & 7 \\[2pt]
+
+Diagnóstico, mantenimiento y diseño técnico & 15\,\% & 13\,\% & 0 & 1 \\[2pt]
+
+Enseñar y formar & 56\,\% & 36\,\% & 1 & 0 \\[2pt]
+
+Hojas de cálculo, datos y reportes & 77\,\% & 43\,\% & 13 & 30 \\[2pt]
+
+Logística, compras e inventarios & 47\,\% & 3\,\% & 2 & 4 \\[2pt]
+
+Normas, calidad y cumplimiento & 16\,\% & 6\,\% & 0 & 0 \\[2pt]
+
+Planear, coordinar y hacer seguimiento & 41\,\% & 16\,\% & 1 & 0 \\[2pt]
+
+Programar, automatizar y dar soporte técnico & 64\,\% & 34\,\% & 3 & 4 \\[2pt]
+
+Redactar, resumir y manejar documentos & 78\,\% & 50\,\% & 1 & 2 \\[2pt]
+
+Vender, mercadear y crear contenido & 45\,\% & 11\,\% & 2 & 13 \\[2pt]
+
+\bottomrule\end{tabularx}\end{center}
+
+\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.25\textwidth} X R{0.08\textwidth} R{0.10\textwidth} R{0.12\textwidth}@{}}\multicolumn{5}{@{}l}{\textbf{El curso de IA más pertinente en cada tema}} \\[4pt] \toprule
+
+\textbf{Tema} & \textbf{Curso} & \textbf{Match} & \textbf{Cobertura} & \textbf{Pertinencia} \\ \midrule
+
+Atender y responder a clientes & Curso de IA para agentes de servicio al cliente. \textit{Edutin Academy (Edutin Inc.)} & 58\,\% & 62\,\% & 60\,\% \\[2pt]
+
+Contabilidad, nómina y gestión de personal & Curso de IA para registro financiero. \textit{Edutin Academy (Edutin Inc.)} & 88\,\% & 100\,\% & 93\,\% \\[2pt]
+
+Diagnóstico, mantenimiento y diseño técnico & Curso de IA para soporte e infraestructura. \textit{Edutin Academy (Edutin Inc.)} & 29\,\% & 35\,\% & 32\,\% \\[2pt]
+
+Enseñar y formar & II. Uso Crítico y Creativo de TICCAD e IA en la enseñanza. \textit{Universidades Anáhuac (Coursera)} & 53\,\% & 53\,\% & 53\,\% \\[2pt]
+
+Hojas de cálculo, datos y reportes & Curso de IA para análisis de datos. \textit{Edutin Academy (Edutin Inc.)} & 70\,\% & 87\,\% & 78\,\% \\[2pt]
+
+Logística, compras e inventarios & Curso de IA para logística. \textit{Edutin Academy (Edutin Inc.)} & 78\,\% & 100\,\% & 88\,\% \\[2pt]
+
+Normas, calidad y cumplimiento & Curso de IA para auditoría y análisis contable. \textit{Edutin Academy (Edutin Inc.)} & 33\,\% & 45\,\% & 38\,\% \\[2pt]
+
+Planear, coordinar y hacer seguimiento & Curso de IA para planeación y control administrativo. \textit{Edutin Academy (Edutin Inc.)} & 67\,\% & 44\,\% & 53\,\% \\[2pt]
+
+Programar, automatizar y dar soporte técnico & Desarrollo de Software con IBM Granite (¡Gana una credencial digital!). \textit{IBM (IBM SkillsBuild)} & 75\,\% & 54\,\% & 63\,\% \\[2pt]
+
+Redactar, resumir y manejar documentos & Curso de IA para gestión documental. \textit{Edutin Academy (Edutin Inc.)} & 79\,\% & 54\,\% & 64\,\% \\[2pt]
+
+Vender, mercadear y crear contenido & Curso de IA para negociación de ventas. \textit{Edutin Academy (Edutin Inc.)} & 61\,\% & 64\,\% & 63\,\% \\[2pt]
+
+\bottomrule\end{tabularx}\end{center}
+
+\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.25\textwidth} X R{0.08\textwidth} R{0.10\textwidth} R{0.12\textwidth}@{}}\multicolumn{5}{@{}l}{\textbf{El curso de habilidades de base más pertinente en cada tema}} \\[4pt] \toprule
+
+\textbf{Tema} & \textbf{Curso} & \textbf{Match} & \textbf{Cobertura} & \textbf{Pertinencia} \\ \midrule
+
+Atender y responder a clientes & Servicio al cliente. \textit{Servicio Nacional de Aprendizaje (SENA)} & 75\,\% & 100\,\% & 86\,\% \\[2pt]
+
+Contabilidad, nómina y gestión de personal & Cuentas contables. \textit{Servicio Nacional de Aprendizaje (SENA)} & 80\,\% & 100\,\% & 89\,\% \\[2pt]
+
+Diagnóstico, mantenimiento y diseño técnico & Procesos de soporte técnico para el mantenimiento de equipos de cómputo. \textit{Servicio Nacional de Aprendizaje (SENA)} & 71\,\% & 45\,\% & 55\,\% \\[2pt]
+
+Enseñar y formar & Planeación de contenidos digitales basados en storytelling. \textit{Servicio Nacional de Aprendizaje (SENA)} & 22\,\% & 18\,\% & 20\,\% \\[2pt]
+
+Hojas de cálculo, datos y reportes & Conceptos básicos de análisis de datos de Google Cloud. \textit{Google (Google Cloud)} & 75\,\% & 73\,\% & 74\,\% \\[2pt]
+
+Logística, compras e inventarios & Administración y control de inventarios. \textit{Servicio Nacional de Aprendizaje (SENA)} & 70\,\% & 100\,\% & 82\,\% \\[2pt]
+
+Normas, calidad y cumplimiento & Implementación de seguridad en internet de las cosas. \textit{Servicio Nacional de Aprendizaje (SENA)} & 50\,\% & 48\,\% & 49\,\% \\[2pt]
+
+Planear, coordinar y hacer seguimiento & Herramientas para la gestión del talento humano. \textit{Servicio Nacional de Aprendizaje (SENA)} & 42\,\% & 42\,\% & 42\,\% \\[2pt]
+
+Programar, automatizar y dar soporte técnico & Certificación de Bases de Datos Relacionales (plan de estudios v9). \textit{freeCodeCamp} & 79\,\% & 45\,\% & 58\,\% \\[2pt]
+
+Redactar, resumir y manejar documentos & Manejo de suite Microsoft 365 en entornos empresariales. \textit{Servicio Nacional de Aprendizaje (SENA)} & 70\,\% & 95\,\% & 80\,\% \\[2pt]
+
+Vender, mercadear y crear contenido & Venta estratégica de productos y servicios. \textit{Servicio Nacional de Aprendizaje (SENA)} & 71\,\% & 85\,\% & 78\,\% \\[2pt]
+
+\bottomrule\end{tabularx}\end{center}
+
+Los porcentajes ordenan qué revisar primero. Se basan en lo que la página del curso dice que enseña, no en haberlo tomado: por eso los cursos con descripciones detalladas y cercanas al oficio, como los de Edutin, quedan arriba. No miden la calidad del curso ni reemplazan la revisión del equipo pedagógico. Las tablas completas, con cada pareja y su cita, están en \texttt{oferta/rea/pertinencia}.
+
 \subsection{Qué deja ver la búsqueda}
 
 Las siguientes lecturas se proponen para discutir con el equipo pedagógico. No son decisiones.

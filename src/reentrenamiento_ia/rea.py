@@ -675,4 +675,6 @@ def verificar() -> list[str]:
         for c in json.loads(ruta.read_text(encoding="utf-8"))["campos"]:
             if c.get("fuera_de_lista"):
                 errores.append(f"cursos.csv, campo {c['campo']}: valores fuera de la lista {c['fuera_de_lista'][:5]}")
-    return errores
+    from . import pertinencia
+
+    return errores + pertinencia.verificar()

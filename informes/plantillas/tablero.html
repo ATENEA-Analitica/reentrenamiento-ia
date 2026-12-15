@@ -844,6 +844,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
       <td class="n">${n(t.con_ia)}</td><td class="n">${n(t.con_ia_sin_pago)}</td>
     </tr>`).join('')}</tbody></table></div>
     <p class="nota-inicio">Un cero indica que la búsqueda no identificó opciones con ese criterio. La cobertura real de cada tarea requiere revisar los ejercicios del recurso.</p>
+    <div id="pertinencia-c"></div>
     <details class="cat respaldo">
       <summary><b>Cómo se seleccionaron los recursos y de dónde vienen</b><span>Ver gráficos y criterios</span></summary>
       <p>En la búsqueda inicial se seleccionaron ${n(O.primera_pasada ?? O.total)} recursos de ${n(O.revisados)} revisados. ${O.segunda_pasada ? `Se añadieron ${n(O.segunda_pasada)} al recorrer catálogos. Cada ficha indica si solo se consultó el listado del proveedor.` : ''}</p>
@@ -860,6 +861,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
       <p>Para decidir si hace falta un curso propio, falta contrastar contenidos, requisitos, duración y cupos con la oferta institucional.</p>
       ${enlacesDatos('perfil','habilidades','metodo')}
     </div>`;
+  mostrarPertinencia();
   if (!O.cruce.length) return;
 
   function comparar() {
@@ -910,6 +912,44 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
   });
   if (IMP) respaldo.open = true;
 })();
+
+/* lo que enseña cada curso frente a lo que piden los avisos */
+function mostrarPertinencia() {
+  const R = D.pertinencia;
+  if (!R) return;
+  const pc = v => `${n(v)}%`, C = R.confianza,
+    corto = t => t.replace(/^IA (para|en) /,'').replace(/^./,m=>m.toUpperCase());
+  const lista = (titulo, l) => `<h3>${titulo}</h3>
+    <p class="sub">${n(l.cursos)} cursos con 20% o más de pertinencia en este tema; ${n(l.desde_50)} llegan a 50%.</p>
+    ${l.primeros.length ? `<div class="desl" style="max-height:none;margin-bottom:28px"><table><thead><tr><th>Curso</th><th class="n">Match</th><th class="n">Cobertura</th><th class="n">Pertinencia</th></tr></thead>
+    <tbody>${l.primeros.map(c => `<tr><td><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.titulo)}</a><br><small>${esc(c.institucion)} · ${esc(c.nivel)} · ${n(c.habilidades)} habilidades leídas${c.gratuidad==='confirmada'?'':' · gratuidad por confirmar'}</small>
+      <br><small>${c.parejas.map(([a,b,g]) => `${esc(a)} → ${esc(b)}${g<1?' (en parte)':''}`).join('<br>')}</small></td>
+      <td class="n">${pc(c.match)}</td><td class="n">${pc(c.cobertura)}</td><td class="n"><b>${pc(c.pertinencia)}</b></td></tr>`).join('')}</tbody></table></div>` : '<p>Ningún curso evaluado llega a 20% de pertinencia en este tema.</p>'}`;
+  $('pertinencia-c').innerHTML = `
+    <div class="cab-datos"><h2>Qué tan pertinente es cada curso</h2></div>
+    <p>Se leyó qué enseña cada curso con la misma pregunta abierta que se usó con los avisos y se compararon las dos listas, habilidad por habilidad. Se pudieron evaluar ${n(R.evaluados)} de ${n(R.cursos)} cursos, con ${n(R.habilidades)} habilidades. Los otros ${n(R.sin_evidencia)} no publican lo suficiente para saber qué enseñan y quedan sin porcentaje.</p>
+    <ul>
+      <li><b>Match:</b> qué parte de lo que enseña el curso piden los avisos en ese tema.</li>
+      <li><b>Cobertura:</b> cuánto de lo más pedido en el tema alcanza a cubrir, para un curso de su tamaño.</li>
+      <li><b>Pertinencia:</b> combina las dos. Solo es alta si ambas lo son.</li>
+    </ul>
+    ${C ? `<p class="nota-inicio"><b>Qué tan confiable es.</b> ${esc(C.texto)}</p>` : ''}
+    <div class="comparador"><div class="elegir"><label for="tema-pert">Tema de formación</label>
+      <select id="tema-pert">${R.temas.map((t,i) => `<option value="${i}">${esc(corto(t.tema))}</option>`).join('')}</select></div></div>
+    <div class="tar" id="pert-tema" aria-live="polite"></div>
+    <p class="nota-inicio">Las listas muestran cursos con al menos ${R.min_lista} habilidades leídas. El porcentaje se basa en lo que la página del curso dice que enseña, no en haberlo tomado. Sirve para decidir qué revisar primero; no es una recomendación ni una evaluación de la calidad del curso.</p>`;
+  const mostrar = () => {
+    const t = R.temas[$('tema-pert').value];
+    $('pert-tema').innerHTML = `
+      <p>Al menos dos cursos enseñan por completo las habilidades que reúnen el <b>${pc(t.pct_peso_igual)}</b> de lo pedido en este tema. Si se cuentan solo las que se enseñan con IA, el <b>${pc(t.pct_peso_igual_ia)}</b>.</p>
+      ${lista('Cursos que enseñan IA', t.ia)}
+      ${lista('Habilidades de base, sin IA', t.base)}
+      ${t.sin_curso.length ? `<h3>Lo más pedido que casi ningún curso enseña por completo</h3>
+        <ul>${t.sin_curso.map(x => `<li>${esc(x.concepto)} · ${n(x.vacantes)} vacantes${x.parcial?' · hay cursos que lo tocan en parte':''}</li>`).join('')}</ul>` : ''}`;
+  };
+  $('tema-pert').addEventListener('change', mostrar);
+  mostrar();
+}
 
 /* habilidades que la IA puede mejorar */
 function indicadores(filas) {
