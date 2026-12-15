@@ -1,0 +1,60 @@
+name: Publicar tablero
+
+# Publica el tablero y el informe en GitHub Pages. El sitio es público.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "informes/**"
+      - "oferta/**"
+      - "src/reentrenamiento_ia/tablero.py"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  armar:
+    name: Armar el sitio
+    runs-on: ubuntu-latest
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar
+        run: pip install -e .
+      - name: Armar el tablero desde informes/datos
+        run: reia tablero
+      - name: Reunir el sitio
+        run: |
+          mkdir -p _site/oferta
+          cp informes/compartir/tablero_reentrenamiento_ia.html _site/index.html
+          cp informes/compartir/informe_reentrenamiento_ia.pdf _site/informe.pdf
+          cp oferta/rea/rea_inteligencia_artificial.csv oferta/rea/rea_clasificacion.csv oferta/rea/documento_ejecutivo.txt _site/oferta/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  publicar:
+    name: Publicar
+    needs: armar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4
