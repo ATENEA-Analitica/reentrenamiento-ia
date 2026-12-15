@@ -6,6 +6,7 @@ Cada bloque es un JSON en informes/datos/. Si un bloque no existe todavia
 from __future__ import annotations
 
 import json
+from base64 import b64encode
 
 from . import descriptivo
 
@@ -22,6 +23,20 @@ def construir():
     if datos["descriptivo"] is None:
         datos["descriptivo"] = descriptivo.construir()
     html = (INFORMES / "plantillas" / "tablero.html").read_text(encoding="utf-8")
+    plantillas = INFORMES / "plantillas"
+    html = html.replace("/*ESTILO*/", (plantillas / "atenea.css").read_text(encoding="utf-8"))
+    html = html.replace("/*EXPLORADOR*/", (plantillas / "explorador.js").read_text(encoding="utf-8"))
+    # Ambas versiones conservan los recursos visuales para lectura sin conexión.
+    for ruta, mime in [
+        ("plantillas/bogota.webp", "image/webp"),
+        ("plantillas/stickers.webp", "image/webp"),
+        ("plantillas/atenea.png", "image/png"),
+        ("vendor/dm-sans.woff2", "font/woff2"),
+    ]:
+        contenido = b64encode((INFORMES / ruta).read_bytes()).decode("ascii")
+        html = html.replace("{{" + ruta + "}}", f"data:{mime};base64,{contenido}")
+    licencia = (INFORMES / "vendor/dm-sans-LICENSE.txt").read_text(encoding="utf-8")
+    html = html.replace("/*LICENCIA*/", f"/* {licencia} */")
     incrustado = json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")
     salida = INFORMES / "tablero.html"
     salida.write_text(html.replace("/*DATOS*/null", incrustado), encoding="utf-8")
