@@ -43,7 +43,7 @@ function areaCurso(r) {
   if (areasCurso[6].patron.test(area)) return areasCurso[6];
   if (areasCurso[5].patron.test(area)) return areasCurso[5];
   return areasCurso.find(grupo => grupo.patron.test(area)) ||
-    {id:8, nombre:'Área por revisar', ejemplo:'El área registrada requiere revisión.'};
+    {id:8, nombre:'Sin área definida', ejemplo:'La descripción disponible no permite identificar una sola área temática.'};
 }
 
 /** @param {Recurso} r */
@@ -129,6 +129,7 @@ function aplicarTipoRecurso(formulario, seleccion) {
  * @param {(titulo:string, elemento:HTMLElement)=>void} mostrar
  */
 function prepararExplorador(recursos, mostrar) {
+  const numero = new Intl.NumberFormat('es-CO').format;
   const formulario = document.querySelector('#filtros');
   if (!(formulario instanceof HTMLFormElement)) return;
   /** @param {string} id */
@@ -196,7 +197,7 @@ function prepararExplorador(recursos, mostrar) {
       const valor = grupo === primero ? '' : grupo.nombre;
       const total = valor ? resultados.filter(item => (porArea ? item.area : item.tipo).nombre === valor).length : resultados.length;
       return `<button type="button" class="color-${grupo.id}" data-grupo="${esc(valor)}" aria-pressed="${elegido === valor}">
-        ${calcomania(grupo.id, vista)}<span><b>${esc(grupo.nombre)}</b><small>${total} ${total === 1 ? 'recurso' : 'recursos'}</small></span>
+        ${calcomania(grupo.id, vista)}<span><b>${esc(grupo.nombre)}</b><small>${numero(total)} ${total === 1 ? 'recurso' : 'recursos'}</small></span>
       </button>`;
     }).join('');
     if (foco != null) [...grupos.querySelectorAll('button')].find(b=>b.dataset.grupo===foco)?.focus({preventScroll:true});
@@ -312,11 +313,11 @@ function prepararExplorador(recursos, mostrar) {
     for (const boton of atajos) {
       const clave = boton.getAttribute('data-seleccion') || '';
       boton.setAttribute('aria-pressed',String(clave === activo));
-      boton.querySelector('strong')?.replaceChildren(String(totales.get(clave)));
+      boton.querySelector('strong')?.replaceChildren(numero(totales.get(clave) ?? 0));
     }
     const seleccion = [formato.value, soloIA ? 'Enseña IA' : ''].filter(Boolean).join(' · ');
     verSeleccion.textContent = visibles.length
-      ? `${seleccion ? seleccion+' · ' : ''}Ver ${visibles.length} ${visibles.length===1?'resultado':'resultados'} ↓`
+      ? `${seleccion ? seleccion+' · ' : ''}Ver ${numero(visibles.length)} ${visibles.length===1?'resultado':'resultados'} ↓`
       : 'Sin coincidencias · Revisar filtros ↓';
     pintarResumen(visibles);
     if (orden.value==='titulo') visibles.sort((a,b)=>a.r.Título.localeCompare(b.r.Título,'es'));
@@ -326,7 +327,7 @@ function prepararExplorador(recursos, mostrar) {
     }
     const cursos = visibles.filter(item => item.tipo.id===0).length;
     conteo.textContent = visibles.length
-      ? `Mostrando ${Math.min(cantidad, visibles.length)} de ${visibles.length} resultados · Cursos en línea en esta selección (${cursos})`
+      ? `Mostrando ${numero(Math.min(cantidad, visibles.length))} de ${numero(visibles.length)} resultados · Cursos en línea en esta selección (${numero(cursos)})`
       : 'Sin coincidencias. Cambia de grupo o limpia los filtros.';
     siguientes.hidden = visibles.length <= cantidad;
     lista.innerHTML = visibles.slice(0,cantidad).map(tarjeta).join('');

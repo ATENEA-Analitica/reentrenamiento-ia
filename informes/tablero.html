@@ -405,10 +405,13 @@ button,select { cursor:pointer }
 .tema { margin-top:12px }
 main>section#inicio header.cab {
   color:white;
-  background:#052858;
+  background:radial-gradient(ellipse at 83% 46%,#164fbd,transparent 54%),linear-gradient(110deg,#04234c,#082f6b);
+  position:relative;
+  isolation:isolate;
   padding:0;
   overflow:hidden;
 }
+.cab::before { content:""; position:absolute; inset:0; z-index:-1; background:radial-gradient(#8fefff48 1.3px,transparent 1.5px) 0 0/17px 17px; mask-image:linear-gradient(110deg,transparent 45%,#000 100%) }
 .portada {
   display:grid;
   grid-template-columns:1fr 49%;
@@ -532,10 +535,10 @@ main>section>.ancho>h2 { margin-block:8px 14px }
   .portada>div { padding-block:0 }
   .portada img { width:min(100%,370px); margin:auto }
   .cab .sobre { font-size:11px }
-  .cab h1 { font-size:clamp(34px,10vw,49px); margin:14px 0 }
+  .cab h1 { font-size:clamp(30px,9.8vw,49px); margin:14px 0 }
   .cab p { font-size:16px }
   .acciones { gap:9px; margin-top:18px }
-  .acciones a { padding:11px 13px }
+  .acciones a { padding:11px 13px; font-size:14px }
   .cab-datos { margin:26px 0 14px }
   .cifras,#resultados,.rutas { grid-template-columns:minmax(0,1fr) }
   .sticker { width:58px; right:22px }
@@ -882,7 +885,7 @@ main>section.capitulo { padding-top:22px }
 .cab-capitulo .paso-n { display:flex; align-items:center; color:#fff; font-size:12px; gap:10px }
 .cab-capitulo .paso-n::before { content:""; width:32px; height:5px; border-radius:3px; background:#ff9145 }
 .cab-capitulo h2 { font:800 clamp(30px,3.45vw,47px)/1.06 var(--titular); letter-spacing:-.045em; margin:7px 0 10px }
-.cab-capitulo h2:focus,h1[tabindex="-1"]:focus { outline:none }
+main :is(h1,h2)[tabindex="-1"]:focus { outline:none }
 .cab-capitulo em { font-style:normal; color:#68f5d5 }
 .cab-capitulo p { max-width:82ch; margin:0; font-size:16px; color:#eff6ff }
 .cab-capitulo .pegatina { width:min(18%,163px); position:absolute; right:4%; top:50%; transform:translateY(-50%) rotate(7deg); filter:drop-shadow(2px 7px 0 #0823546b) }
@@ -1024,7 +1027,14 @@ main>section.capitulo { padding-top:22px }
 }
 /* Match e informes */
 .accesos-portada { display:flex; gap:10px 24px; flex-wrap:wrap; margin-top:19px }
-.accesos-portada a { color:#98ffeb; text-underline-offset:4px; font-size:15px; font-weight:700 }
+.accesos-portada a { color:#98ffeb; text-decoration:none; text-underline-offset:4px; font-size:15px; font-weight:700 }
+.accesos-portada a:hover { text-decoration:underline }
+@media(max-width:420px) {
+  .accesos-portada { gap:14px; margin-top:15px }
+  .accesos-portada a { font-size:13px }
+  .acciones a { padding:10px 12px }
+  .acciones span { margin-left:3px }
+}
 #comparacion a.ir-match { background:#75f2d1; border-radius:24px; padding:10px 17px; text-decoration:none; color:#082953 }
 #comparacion a.ir-match:hover { text-decoration:underline }
 .claves-match,.biblioteca,.panel-match,#lista-match { display:grid; gap:16px }
@@ -1036,7 +1046,7 @@ main>section.capitulo { padding-top:22px }
 .biblioteca a:hover { box-shadow:inset 0 0 0 2px #1656cf }
 .biblioteca p { margin:0 0 20px }
 .biblioteca b { color:#0c419f; margin-top:auto; border-bottom:1px solid }
-.panel-match { margin-top:16px; grid-template-columns:1.7fr 1.3fr 1fr 1fr 1.2fr; padding:20px; border:1px solid var(--borde); background:var(--sup); border-radius:18px }
+.panel-match { margin-top:16px; grid-template-columns:1.8fr 1fr 1fr 1.2fr; padding:20px; border:1px solid var(--borde); background:var(--sup); border-radius:18px }
 .panel-match label { font-size:14px; font-weight:700; min-width:0 }
 .panel-match select,.panel-match input { background:var(--plano); color:var(--tinta); border:1px solid var(--borde); padding:12px; font-size:15px; border-radius:12px; margin-top:6px; width:100%; display:block }
 .resumen-match,.resultados-match,.tarjeta-match header { display:flex; align-items:center; gap:18px }
@@ -1045,10 +1055,28 @@ main>section.capitulo { padding-top:22px }
 .brechas { margin:12px 0 0; font-size:14px }
 .brechas summary,.tarjeta-match summary,.ficha-completa summary { color:var(--acento); cursor:pointer; font-weight:700 }
 .resultados-match { margin:20px 0 10px }
-.guia-match { margin-top:18px }
-.guia-match:not([open]) { float:right; margin-top:20px }
+.alcance-puntajes { display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:8px 20px; margin:14px 0 18px }
+.alcance-puntajes p { font-size:14px; margin:0; flex:1 1 500px; color:var(--tinta2) }
+.guia-match { order:1 }
+.guia-match[open] { flex-basis:100% }
 .guia-match summary { cursor:pointer; color:var(--acento); font-size:15px; font-weight:700 }
-#lista-match { clear:both }
+.ofertas-match { display:flex; gap:8px; flex-wrap:wrap }
+.ofertas-match button { display:flex; align-items:center; justify-content:center; gap:10px; font-size:15px; font-weight:700; padding:9px 16px; border:1px solid var(--borde); border-radius:30px; color:var(--tinta); background:var(--sup) }
+.ofertas-match b { padding:2px 8px; font-size:13px; background:var(--acento-suave); border-radius:18px; color:var(--acento) }
+.ofertas-match button[aria-pressed=true],.ofertas-match button:hover { background:#1249ba; color:white; border-color:#1249ba }
+.ofertas-match button[aria-pressed=true] b { color:#032758; background:#76f4d7 }
+.destacados-academia { background:var(--lavanda); margin-top:12px; border:0; border-radius:14px; padding:0 18px }
+.destacados-academia summary { font-size:14px; color:var(--violeta); padding:10px 0; gap:18px }
+.destacados-academia .logo-academia { width:115px }
+.destacados-academia summary:after { margin-left:auto; flex:none }
+.destacados-academia ol { padding:0 0 12px; margin:0 }
+.destacados-academia li { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 0; border-top:1px solid #957bd448; font-size:14px }
+.resultados-match { justify-content:space-between; flex-wrap:wrap; gap:6px }
+#restaurar-match { border:0; background:none; color:var(--acento); font-size:14px; font-weight:700; padding:6px 0 }
+.puesto-match { float:right; display:grid; place-items:center; width:32px; height:32px; margin-left:8px; border-radius:50%; background:var(--acento-suave); color:var(--acento); font-weight:800; font-size:14px }
+.tarjeta-match:focus-within,.tarjeta-match:hover { box-shadow:0 5px 22px #08429412; border-color:var(--acento) }
+#lista-match[data-orden=match] .m-match,#lista-match[data-orden=cobertura] .m-cobertura,#lista-match[data-orden=pertinencia] .m-pertinencia { font-weight:800; color:var(--acento) }
+#lista-match>p { grid-column:1/-1; margin:0; border-radius:14px; padding:16px; background:var(--acento-suave) }
 #lista-match { grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start }
 .tarjeta-match { background:var(--sup); border-radius:19px; border:1px solid var(--borde); padding:22px }
 .tarjeta-match header { align-items:start; gap:14px; min-height:110px }
@@ -1095,7 +1123,16 @@ main>section.capitulo { padding-top:22px }
   .biblioteca,.claves-match,#lista-match { grid-template-columns:minmax(0,1fr) }
   .claves-match b { display:inline; font-size:17px; margin-right:7px }
   .claves-match>div { font-size:14px; padding:12px 16px }
-  .guia-match:not([open]) { float:none; margin-top:12px }
+  .ofertas-match { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px }
+  .ofertas-match button { padding:10px 3px; font-size:13px; line-height:1.15; border-radius:14px; flex-direction:column-reverse; gap:4px; justify-content:start; text-wrap:balance }
+  .ofertas-match b { font-size:16px }
+  .destacados-academia { padding:0 12px }
+  .destacados-academia summary { font-size:13px; gap:10px; text-wrap:balance }
+  .destacados-academia .logo-academia { width:80px }
+  .alcance-puntajes p { font-size:13px }
+  .puesto-match { width:25px; height:25px; font-size:12px }
+  .tarjeta-match .sello-academia { flex-wrap:wrap }
+  .guia-match summary { font-size:14px }
   .resultados-match h3 { font-size:20px }
   .panel-match { padding:13px; gap:9px }
   .panel-match select,.panel-match input { font-size:14px; padding:10px 5px }
@@ -1106,55 +1143,102 @@ main>section.capitulo { padding-top:22px }
   .biblioteca a { display:block }
   .biblioteca .pegatina { width:66px; float:right; margin:0 0 5px 12px }
 }
-.imp :is(.guia-match,#mas-match,.panel-match,.accesos-portada) { display:none }
+.imp :is(.ofertas-match,.guia-match,#mas-match,.panel-match,.accesos-portada) { display:none }
 .imp :is(.tarjeta-match,.biblioteca a) { break-inside:avoid; print-color-adjust:exact }
-/* Academia Atenea: los cursos de la casa */
-.logo-academia { display:inline-block; width:150px; aspect-ratio:300/74; background:url("data:image/png;base64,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") center/contain no-repeat; flex:none }
-.academia,.franja-academia { background:#fff; color:#17135c; border:2px solid #17135c; border-radius:20px }
-.academia { padding:26px 28px; margin:20px 0 30px }
-.academia header { display:flex; align-items:center; gap:28px }
-.academia .logo-academia { width:210px }
-.academia h3 { margin:0; font:780 27px/1.12 var(--titular); letter-spacing:-.03em; color:inherit }
-.academia h4 { margin:22px 0 8px; font:750 18px/1.2 var(--titular); color:inherit }
-.academia p,.franja-academia p { margin:6px 0 0; font-size:15px; color:#3b3870 }
-.academia a,.franja-academia a { color:#7a12b8; font-weight:700; font-size:14px }
-.cifras-academia { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-top:20px }
-.cifras-academia>div { background:#f3edff; border-radius:15px; padding:15px 17px; display:flex; flex-direction:column; align-items:start; gap:4px }
-.cifras-academia strong { font:800 38px/1 var(--titular); letter-spacing:-.05em; color:#17135c }
+/* Academia Atenea */
+.logo-academia { display:inline-block; width:145px; aspect-ratio:300/74; background:url("data:image/png;base64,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") center/contain no-repeat; flex:none }
+.academia,.franja-academia,.destacados-academia {
+  --violeta:#5626ac; --lavanda:#f1ebff;
+  background:var(--sup); color:var(--tinta); border:1px solid var(--borde); border-radius:20px; box-shadow:var(--sombra)
+}
+:root[data-theme=dark] :is(.academia,.franja-academia,.destacados-academia) { --violeta:#d0b7ff; --lavanda:#302d57 }
+:root[data-theme=dark] .logo-academia { background-color:white; border-radius:9px; background-size:90% }
+.academia { padding:24px 26px 16px; margin:18px 0 30px }
+.academia header,.franja-academia { display:flex; align-items:center; gap:24px }
+.academia header .logo-academia { width:175px }
+.academia h3,.academia h4 { margin:0; font:780 25px/1.12 var(--titular); letter-spacing:-.03em; color:inherit }
+.academia h4 { font-size:21px; margin:20px 0 12px }
+.academia p,.franja-academia p { margin:5px 0 0; color:var(--tinta2); font-size:15px }
+.academia p.nota-inicio { font-size:13px; margin:12px 0 0 }
+.academia a,.franja-academia a,.destacados-academia button,.detalle-academia button { color:var(--violeta); font-weight:700; font-size:14px; text-underline-offset:3px }
+.cifras-academia { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); row-gap:18px; margin-top:18px; padding:18px 0; border-radius:16px; background:var(--lavanda) }
+.cifras-academia>div { padding:0 21px; display:flex; flex-direction:column; align-items:start; gap:4px }
+.cifras-academia>div+div { border-inline-start:1px solid #8364bc50 }
+.cifras-academia strong { font:800 36px/1 var(--titular); letter-spacing:-.05em; color:var(--violeta) }
 .cifras-academia b { font-size:15px; line-height:1.25 }
-.cifras-academia small { font-size:13px; color:#3b3870 }
+.cifras-academia small { font-size:13px; color:var(--tinta2) }
+.rutas-academia { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); align-items:start; gap:12px; margin-bottom:18px }
+.ruta-academia { border-radius:16px; background:var(--papel); color:#0a2955 }
+.ruta-academia summary { position:relative; list-style:none; cursor:pointer; display:grid; grid-template-columns:auto 1fr; align-items:center; gap:5px 10px; padding:16px }
+.ruta-academia summary::-webkit-details-marker,.detalle-academia summary::-webkit-details-marker,.destacados-academia summary::-webkit-details-marker { display:none }
+.ruta-academia summary:after,.detalle-academia summary:after,.destacados-academia summary:after { content:'+'; display:grid; place-items:center; background:#ffffffbf; color:#153c81; font:700 20px/1 var(--titular); border-radius:50%; width:30px; height:30px }
+.ruta-academia summary:after { position:absolute; top:16px; right:14px }
+.ruta-academia[open] summary:after,.detalle-academia[open] summary:after,.destacados-academia[open] summary:after { content:'−' }
+.ruta-academia .pegatina { width:55px }
+.ruta-academia small { font-size:13px; font-weight:700 }
+.ruta-academia summary b { grid-column:1/-1; min-height:3.48em; font:760 18px/1.16 var(--titular); letter-spacing:-.02em }
+.ruta-academia summary span:last-child { grid-column:1/-1; font-size:13px }
+.ruta-academia ol { margin:0 14px; padding:0 0 10px; list-style:none; counter-reset:curso; font-size:14px }
+.ruta-academia li { display:flex; gap:8px; align-items:baseline; counter-increment:curso; border-top:1px solid #10265424; padding:9px 0 }
+.ruta-academia li:before { content:counter(curso); font-size:12px; font-weight:800; color:#174ba0; min-width:16px; text-align:center }
+.ruta-academia button,.detalle-academia button,.destacados-academia button { border:0; padding:0; background:none; cursor:pointer; text-align:left }
+.ruta-academia button { color:inherit; font:inherit; line-height:1.4; font-weight:650; overflow-wrap:anywhere }
+.academia button:hover,.destacados-academia button:hover { text-decoration:underline }
+.ruta-academia:hover,.ruta-academia[open] { box-shadow:inset 0 0 0 2px #1555c5 }
+.detalle-academia { border-block-start:1px solid var(--borde) }
+.detalle-academia summary,.destacados-academia summary { cursor:pointer; display:flex; align-items:center; gap:12px; list-style:none; padding:12px 0; font-weight:700; line-height:1.3 }
+.detalle-academia summary span { margin-left:auto; font-size:14px; color:var(--violeta); white-space:nowrap }
+.detalle-academia summary:after { background:var(--lavanda); color:var(--violeta); flex:none }
+.areas-tic { margin:10px 0 24px; padding:0; list-style:none; display:grid; grid-template-columns:repeat(2,1fr); gap:12px 38px; font-size:15px }
+.areas-tic strong { float:right; color:var(--violeta) }
+.areas-tic meter { display:block; width:100%; height:14px }
+.areas-tic meter::-webkit-meter-optimum-value { background:#7a54db }
 .ejes { display:flex; flex-wrap:wrap; gap:8px; padding:0; margin:0; list-style:none }
-.ejes li { border:1px solid #cfc3ee; border-radius:20px; padding:6px 13px; font-size:14px }
-.temas-avisos li { padding:0; border-color:var(--borde) }
+.ejes li { border:1px solid var(--borde); border-radius:20px; font-size:14px }
 .temas-avisos a { display:block; padding:6px 13px; color:var(--tinta); text-decoration:none }
 .temas-avisos a:hover { text-decoration:underline }
 .temas-avisos b { color:var(--acento); margin-left:4px }
-.academia table { color:#17135c; font-size:14px }
-.academia th,.academia td { color:inherit; background:none; border-color:#ddd5f3 }
-.academia button,.franja-academia button { background:none; border:0; padding:0; font:inherit; font-weight:700; color:#17135c; text-align:left; text-decoration:underline; text-underline-offset:3px; cursor:pointer }
-.marca-tic,.sello-academia b { display:inline-block; background:#17135c; color:#fff; border-radius:12px; padding:3px 9px; font-size:12px; font-weight:700; white-space:nowrap }
-.franja-academia { display:flex; align-items:center; gap:22px; padding:16px 20px; margin:18px 0 }
-.franja-academia p { margin:0; flex:1 }
-.franja-academia>div:last-child:not(.casa-tema) { display:flex; gap:8px 16px; flex-wrap:wrap }
-.casa-tema { flex:1; font-size:15px }
-.casa-tema ul { margin:6px 0 0; padding-left:18px }
-.casa-tema details { margin-top:8px; font-size:14px }
-.casa-tema summary { cursor:pointer; color:#7a12b8; font-weight:700 }
-#casa-match { clear:both }
+.academia table { font-size:14px; margin-bottom:16px }
+.marca-tic,.sello-academia b { display:inline-block; background:#271965; color:white; border-radius:12px; padding:3px 9px; font-size:12px; font-weight:700; white-space:nowrap }
+.franja-academia { padding:16px 22px; margin:18px 0; background:linear-gradient(105deg,var(--sup),var(--lavanda)) }
+.franja-academia p { margin:0; flex:1; font-size:14px }
+.franja-academia p b { font:750 18px/1.5 var(--titular); color:var(--tinta) }
+.franja-academia>div { display:flex; gap:8px; flex-wrap:wrap }
+.franja-academia a { text-decoration:none; padding:10px 15px; border-radius:26px; border:1px solid var(--violeta) }
+.franja-academia a:first-child { background:var(--violeta); color:var(--sup) }
+.franja-academia a:hover { text-decoration:underline }
 .sello-academia { display:inline-flex; align-items:center; gap:9px; background:#fff; border-radius:9px; padding:5px 8px; margin-bottom:9px }
 .sello-academia .logo-academia { width:104px }
-#resultados article.de-academia,.tarjeta-match.de-academia { border:2px solid #7a12b8 }
-:root[data-theme=dark] :is(#resultados article.de-academia,.tarjeta-match.de-academia) { border-color:#c99bff }
-.imp :is(.academia,.franja-academia) { break-inside:avoid; print-color-adjust:exact }
-@media(max-width:980px) { .cifras-academia { grid-template-columns:repeat(2,minmax(0,1fr)) } }
+#resultados article.de-academia,.tarjeta-match.de-academia { border-color:#9d7ad9 }
+.imp :is(.ruta-academia,.franja-academia) { break-inside:avoid; print-color-adjust:exact }
+@media(max-width:1050px) {
+  .cifras-academia,.rutas-academia { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .cifras-academia>div:nth-child(3) { border:0 }
+  .ruta-academia summary b { min-height:2.32em }
+  .franja-academia { flex-wrap:wrap; gap:14px }
+  .franja-academia>div { width:100% }
+}
 @media(max-width:760px) {
-  .academia { padding:18px 16px }
+  .academia,.franja-academia { padding:16px }
   .academia header,.franja-academia { flex-direction:column; align-items:start; gap:12px }
-  .academia .logo-academia { width:170px }
+  .academia header .logo-academia { width:145px }
+  .academia h3,.franja-academia p b { text-wrap:balance }
   .academia h3 { font-size:22px }
-  .cifras-academia { gap:9px }
-  .cifras-academia>div { padding:12px }
+  .cifras-academia>div { padding:0 12px }
   .cifras-academia strong { font-size:30px }
+  .cifras-academia b,.cifras-academia a,.franja-academia a { font-size:13px }
+  .franja-academia a { padding:10px }
+  .areas-tic { grid-template-columns:1fr }
+  .detalle-academia summary { gap:6px; font-size:14px }
+  .detalle-academia summary span { font-size:12px }
+}
+@media(max-width:600px) {
+  .rutas-academia { grid-template-columns:1fr; gap:9px }
+  .ruta-academia summary { grid-template-columns:auto 1fr; gap:3px 12px; padding:12px 48px 12px 12px }
+  .ruta-academia summary b { min-height:0; grid-area:1/2; font-size:16px }
+  .ruta-academia summary span:last-child { grid-column:2; font-size:12px; color:#38506a }
+  .ruta-academia .pegatina { grid-row:1/4; width:45px }
+  .ruta-academia summary:after { right:10px; top:calc(50% - 15px) }
 }
 @media(prefers-reduced-motion:reduce) {
   html { scroll-behavior:auto }
@@ -1184,7 +1268,7 @@ main>section.capitulo { padding-top:22px }
   </div>
   <nav id="indice" aria-label="Índice del estudio" hidden>
     <div id="nav"></div>
-    <div class="pie-menu"><a href="#informes" data-s="informes">Informes y datos →</a><button class="tema" id="tema">Modo oscuro</button></div>
+    <div class="pie-menu"><a href="https://atenea-analitica.github.io/reentrenamiento-ia/informe.pdf" target="_blank" rel="noopener">Abrir informe · PDF ↗</a><button class="tema" id="tema">Modo oscuro</button></div>
   </nav>
 </header>
 <main>
@@ -1194,13 +1278,13 @@ main>section.capitulo { padding-top:22px }
       <div>
         <div class="sobre">Bogotá y Cundinamarca</div>
         <h1>¿En qué tareas<br>puede ayudar <em>la IA?</em></h1>
-        <p>Los avisos piden manejar Excel y preparar informes. ¿Qué podría hacer la IA, qué tendría que verificar la persona y dónde podría aprenderlo?</p>
+        <p>De analizar una hoja de cálculo a preparar un informe, descubre qué tareas piden los empleadores, cómo puede apoyarlas la IA y dónde aprender a usarla.</p>
         <div class="acciones">
-          <a href="#potencial" data-s="potencial">Seguir el análisis <span aria-hidden="true">→</span></a>
-          <a href="#recursos" data-s="recursos">Ver cursos y recursos</a>
+          <a href="#potencial" data-s="potencial">Ver análisis <span aria-hidden="true">→</span></a>
+          <a href="#recursos" data-s="recursos">Ver catálogo</a>
         </div>
         <div class="accesos-portada">
-          <a href="#match" data-s="match">Explorar el Match →</a>
+          <a href="#match" data-s="match">Explorar Match →</a>
           <a href="#informes" data-s="informes">Informes y datos →</a>
         </div>
       </div>
@@ -1513,7 +1597,7 @@ function areaCurso(r) {
   if (areasCurso[6].patron.test(area)) return areasCurso[6];
   if (areasCurso[5].patron.test(area)) return areasCurso[5];
   return areasCurso.find(grupo => grupo.patron.test(area)) ||
-    {id:8, nombre:'Área por revisar', ejemplo:'El área registrada requiere revisión.'};
+    {id:8, nombre:'Sin área definida', ejemplo:'La descripción disponible no permite identificar una sola área temática.'};
 }
 
 /** @param {Recurso} r */
@@ -1599,6 +1683,7 @@ function aplicarTipoRecurso(formulario, seleccion) {
  * @param {(titulo:string, elemento:HTMLElement)=>void} mostrar
  */
 function prepararExplorador(recursos, mostrar) {
+  const numero = new Intl.NumberFormat('es-CO').format;
   const formulario = document.querySelector('#filtros');
   if (!(formulario instanceof HTMLFormElement)) return;
   /** @param {string} id */
@@ -1666,7 +1751,7 @@ function prepararExplorador(recursos, mostrar) {
       const valor = grupo === primero ? '' : grupo.nombre;
       const total = valor ? resultados.filter(item => (porArea ? item.area : item.tipo).nombre === valor).length : resultados.length;
       return `<button type="button" class="color-${grupo.id}" data-grupo="${esc(valor)}" aria-pressed="${elegido === valor}">
-        ${calcomania(grupo.id, vista)}<span><b>${esc(grupo.nombre)}</b><small>${total} ${total === 1 ? 'recurso' : 'recursos'}</small></span>
+        ${calcomania(grupo.id, vista)}<span><b>${esc(grupo.nombre)}</b><small>${numero(total)} ${total === 1 ? 'recurso' : 'recursos'}</small></span>
       </button>`;
     }).join('');
     if (foco != null) [...grupos.querySelectorAll('button')].find(b=>b.dataset.grupo===foco)?.focus({preventScroll:true});
@@ -1782,11 +1867,11 @@ function prepararExplorador(recursos, mostrar) {
     for (const boton of atajos) {
       const clave = boton.getAttribute('data-seleccion') || '';
       boton.setAttribute('aria-pressed',String(clave === activo));
-      boton.querySelector('strong')?.replaceChildren(String(totales.get(clave)));
+      boton.querySelector('strong')?.replaceChildren(numero(totales.get(clave) ?? 0));
     }
     const seleccion = [formato.value, soloIA ? 'Enseña IA' : ''].filter(Boolean).join(' · ');
     verSeleccion.textContent = visibles.length
-      ? `${seleccion ? seleccion+' · ' : ''}Ver ${visibles.length} ${visibles.length===1?'resultado':'resultados'} ↓`
+      ? `${seleccion ? seleccion+' · ' : ''}Ver ${numero(visibles.length)} ${visibles.length===1?'resultado':'resultados'} ↓`
       : 'Sin coincidencias · Revisar filtros ↓';
     pintarResumen(visibles);
     if (orden.value==='titulo') visibles.sort((a,b)=>a.r.Título.localeCompare(b.r.Título,'es'));
@@ -1796,7 +1881,7 @@ function prepararExplorador(recursos, mostrar) {
     }
     const cursos = visibles.filter(item => item.tipo.id===0).length;
     conteo.textContent = visibles.length
-      ? `Mostrando ${Math.min(cantidad, visibles.length)} de ${visibles.length} resultados · Cursos en línea en esta selección (${cursos})`
+      ? `Mostrando ${numero(Math.min(cantidad, visibles.length))} de ${numero(visibles.length)} resultados · Cursos en línea en esta selección (${numero(cursos)})`
       : 'Sin coincidencias. Cambia de grupo o limpia los filtros.';
     siguientes.hidden = visibles.length <= cantidad;
     lista.innerHTML = visibles.slice(0,cantidad).map(tarjeta).join('');
@@ -2422,7 +2507,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
 
 /* los cursos de la casa: la selección TIC que curó Academia Atenea va primero */
 function irAcademia(filtro, texto, tema = '') {
-  return `<a href="#recursos" data-s="recursos" data-seleccion="todos" data-academia="${filtro}"${tema ? ` data-tema="${esc(tema)}"` : ''}>${texto} →</a>`;
+  return `<a href="#recursos" data-s="recursos" data-seleccion="todos" data-academia="${filtro}"${tema ? ` data-tema="${esc(tema)}"` : ''}>${texto}&nbsp;→</a>`;
 }
 
 function mostrarAcademia(O) {
@@ -2432,33 +2517,41 @@ function mostrarAcademia(O) {
   const publicados = casa.filter(r => r.en_catalogo === 'sí').length;
   const logo = '<i class="logo-academia" role="img" aria-label="Academia Atenea"></i>';
   $('academia-catalogo').innerHTML = `<div class="franja-academia">${logo}
-    <p><b>Los cursos de la casa van primero.</b> Academia Atenea seleccionó ${n(tic.length)} cursos TIC. Con el resto de su oferta suman ${n(casa.length)}.</p>
-    <div>${irAcademia('seleccion',`Selección TIC (${n(tic.length)})`)}${irAcademia('atenea',`Toda Academia (${n(casa.length)})`)}</div></div>`;
+    <p><b>Explora la oferta de Academia Atenea</b><br>La selección TIC forma parte del catálogo de ${n(casa.length)} cursos de la Academia.</p>
+    <div>${irAcademia('seleccion',`Selección TIC · ${n(tic.length)}`)}${irAcademia('atenea','Ver todos')}</div></div>`;
   const G = D.pertinencia?.academia;
   const rutas = A.rutas.map(([ruta]) => ({ruta, cursos:casa.filter(r => r.ruta === ruta)}));
   const portada = casa.filter(r => r.enlace_a_portada).length;
   const temas = (D.pertinencia?.temas || []).filter(t => t.academia?.cursos).sort((a,b) => b.academia.cursos - a.academia.cursos);
   $('academia-c').innerHTML = `<div class="academia">
-    <header>${logo}<div><h3>La selección de Academia Atenea</h3>
-      <p>Academia Atenea es la curadora de esta parte: su oferta actual son ${n(tic.length)} cursos TIC y ${n(rutas.length)} rutas de IA, datos y sostenibilidad. También están los demás cursos que ha catalogado.</p></div></header>
+    <header>${logo}<div><h3>Formación de Academia Atenea</h3>
+      <p>Explora las rutas de aprendizaje o consulta qué cursos cubren las tareas de las vacantes.</p></div></header>
     <div class="cifras-academia">
-      <div><strong>${n(tic.length)}</strong><b>Selección TIC</b>${irAcademia('seleccion','Ver los cursos')}</div>
-      <div><strong>${n(casa.length)}</strong><b>Cursos de la casa en total</b>${irAcademia('atenea','Ver los cursos')}</div>
-      <div><strong>${n(publicados)}</strong><b>En su catálogo público</b><small>Consulta del ${fecha(O.academia.consulta)}</small></div>
-      ${G ? `<div><strong>${n(G.total.pertinentes)}</strong><b>Responden a lo que piden los avisos</b><small>${n(G.seleccion.pertinentes)} son de la selección TIC</small></div>` : ''}
+      <div><strong>${n(casa.length)}</strong><b>Cursos registrados</b>${irAcademia('atenea','Ver todos')}</div>
+      <div><strong>${n(publicados)}</strong><b>En el catálogo público</b><small>Al ${fecha(A.consulta)}</small></div>
+      <div><strong>${n(tic.length)}</strong><b>Selección TIC</b>${irAcademia('seleccion','Ver selección')}</div>
+      ${G ? `<div><strong>${n(G.total.pertinentes)}</strong><b>Con Match en vacantes</b><small>${n(G.seleccion.pertinentes)} de la selección TIC</small></div>` : ''}
     </div>
-    <h4>De qué tratan los ${n(tic.length)} cursos de la selección</h4>
-    <ul class="ejes">${A.seleccion_por_eje.map(([eje,total]) => `<li><b>${n(total)}</b> ${esc(eje)}</li>`).join('')}</ul>
-    <h4>Las ${n(rutas.length)} rutas de la oferta actual</h4>
-    ${rutas.map(({ruta,cursos}) => `<details class="cat"><summary><b>${esc(ruta)}</b><span>${esc(cursos[0].aliado)} · ${n(cursos.length)} cursos</span></summary>
-      <ul>${cursos.map(r => `<li><button type="button" data-ficha="${O.recursos.indexOf(r)}" aria-haspopup="dialog">${esc(r.Título)}</button></li>`).join('')}</ul></details>`).join('')}
-    <p class="nota-inicio">Figurar aquí no acredita vigencia ni un convenio con el aliado.${portada ? ` El enlace de ${n(portada)} cursos lleva hoy a la portada del proveedor; hay que confirmar si siguen abiertos.` : ''}</p>
-    ${temas.length ? `<h4>El curso de la casa que mejor responde a cada tarea</h4>
-    <div class="desl"><table><thead><tr><th>Tarea que piden los avisos</th><th>Curso de Academia Atenea</th><th class="n">Pertinencia</th><th class="n">Cursos de la casa</th></tr></thead>
+    <h4>Rutas de aprendizaje</h4>
+    <div class="rutas-academia">${rutas.map(({ruta,cursos}) => {
+      const [icono,color] = /sostenibilidad/i.test(ruta) ? [6,2] : /datos/i.test(ruta) ? [2,3] : /generativa/i.test(ruta) ? [1,1] : [0,0];
+      return `<details class="ruta-academia color-${color}" ${IMP?'open':''}>
+        <summary>${calcomania(icono,'area')}<small>${n(cursos.length)} cursos</small>
+          <b>${esc(ruta)}</b><span>${esc(cursos[0]?.aliado || '')}</span></summary>
+        <ol>${cursos.map(r => `<li><button type="button" data-ficha="${O.recursos.indexOf(r)}" aria-haspopup="dialog">${esc(r.Título)}</button></li>`).join('')}</ol>
+      </details>`;
+    }).join('')}</div>
+    <details class="detalle-academia" ${IMP?'open':''}><summary>Selección TIC por área <span>${n(A.seleccion_por_eje.length)} áreas</span></summary>
+      <ul class="areas-tic">${A.seleccion_por_eje.map(([eje,total]) => `<li>${esc(eje)}<strong>${n(total)}</strong>
+        <meter min="0" max="${tic.length}" value="${total}" aria-label="${esc(eje)}"></meter></li>`).join('')}</ul>
+    </details>
+    ${temas.length ? `<details class="detalle-academia" ${IMP?'open':''}><summary>Cursos con mayor pertinencia por tarea <span>${n(temas.length)} tareas</span></summary>
+    <div class="desl"><table><thead><tr><th>Tarea que piden los avisos</th><th>Curso de Academia Atenea</th><th class="n">Pertinencia</th><th class="n">Cursos de la Academia</th></tr></thead>
     <tbody>${temas.map(t => { const c = t.academia.primeros[0], i = O.recursos.findIndex(r => r.URL === c.url && r.Título === c.titulo);
-      return `<tr><td><a href="#match" data-s="match" data-match="${esc(t.tema)}">${esc(t.tema.replace(/^IA (para|en) /,'').replace(/^./,m=>m.toUpperCase()))}</a></td>
+      return `<tr><td><a href="#match" data-s="match" data-institucion="casa" data-match="${esc(t.tema)}">${esc(t.tema.replace(/^IA (para|en) /,'').replace(/^./,m=>m.toUpperCase()))}</a></td>
       <td><button type="button" data-ficha="${i}" aria-haspopup="dialog">${esc(c.titulo)}</button>${c.grupo === 'selección TIC' ? ' <span class="marca-tic">Selección TIC</span>' : ''}</td>
-      <td class="n">${p1(c.pertinencia)}%</td><td class="n">${n(t.academia.cursos)}</td></tr>`; }).join('')}</tbody></table></div>` : ''}
+      <td class="n">${p1(c.pertinencia)}%</td><td class="n">${n(t.academia.cursos)}</td></tr>`; }).join('')}</tbody></table></div></details>` : ''}
+    <p class="nota-inicio">La inclusión de un curso no acredita su vigencia ni un convenio con el aliado.${portada ? ` En ${n(portada)} casos el enlace dirige a la portada del proveedor y la disponibilidad se desconoce.` : ''}</p>
   </div>`;
 }
 
@@ -2491,14 +2584,14 @@ function mostrarPertinencia() {
     .sort((a,b)=>b.avisos-a.avisos);
   $('alcance-match').textContent = `Comparamos ${n(R.habilidades)} habilidades de ${n(R.evaluados)} recursos con las tareas de las vacantes. Otros ${n(R.sin_evidencia)} recursos no publican suficiente información para asignarles puntaje.`;
   destino.innerHTML = `
-    <div class="panel-match">
+    <div class="panel-match" role="group" aria-label="Buscar y ordenar cursos">
       <label>Tarea laboral<select id="tema-pert">${[['Con más tareas que la IA apoya',temas.slice(0,10)],['Los demás temas, de la A a la Z',temas.slice(10).sort((a,b)=>corto(a.tema).localeCompare(corto(b.tema),'es'))]].map(([g,v])=>`<optgroup label="${g}">${v.map(t=>`<option value="${esc(t.tema)}">${esc(corto(t.tema))}</option>`).join('')}</optgroup>`).join('')}</select></label>
-      <label>Oferta<select id="casa-pert"><option value="todos">Todas las instituciones</option><option value="casa">Academia Atenea</option><option value="tic">Selección TIC de Academia</option></select></label>
-      <label>Formación<select id="tipo-pert"><option value="todos">Toda la oferta</option><option value="ia">Enseña IA</option><option value="base">Habilidades de base</option></select></label>
+      <label>Formación<select id="tipo-pert"><option value="todos">Todas</option><option value="ia">Enseña IA</option><option value="base">Habilidades de base</option></select></label>
       <label>Ordenar por<select id="orden-pert"><option value="pertinencia">Pertinencia</option><option value="match">Match</option><option value="cobertura">Cobertura</option></select></label>
       <label>Buscar<input id="buscar-match" type="search" placeholder="Curso o institución"></label>
     </div>
-    <details class="guia-match">
+    <div class="alcance-puntajes">
+      <details class="guia-match">
       <summary>¿Qué significan los puntajes?</summary>
       <div class="claves-match">
         <div class="color-0"><b>Match</b>¿Qué parte de lo que enseña el curso aparece en los avisos del tema?</div>
@@ -2506,9 +2599,14 @@ function mostrarPertinencia() {
         <div class="color-3"><b>Pertinencia</b>Combina Match y cobertura mediante la media armónica. Un valor alto requiere que ambos sean altos.</div>
       </div>
     </details>
-    ${R.confianza?.corto ? `<p class="nota-inicio"><b>${esc(R.confianza.corto)}</b> <a href="#criterios-match" onclick="event.preventDefault();event.stopPropagation();const c=document.getElementById('criterios-match');c.open=true;c.scrollIntoView()">Por qué</a></p>` : ''}
+      ${R.confianza?.corto ? `<p>${esc(R.confianza.corto.replace('Los porcentajes son provisionales y salen altos, entre 7 y 10 puntos. Sirven para ordenar cursos, no como medida exacta.', 'Usa los puntajes para comparar cursos. La revisión estima que pueden estar entre 7 y 10 puntos por encima del valor real.'))} <a href="#criterios-match" id="ver-criterios">Ver método</a></p>` : ''}
+    </div>
+    <div class="ofertas-match" id="casa-pert" role="group" aria-label="Filtrar por oferta">
+      ${[['todos','Toda la oferta'],['casa','Academia Atenea'],['tic','Selección TIC']].map(([k,t])=>
+        `<button type="button" data-oferta="${k}" aria-pressed="${k==='todos'}" aria-controls="lista-match">${t} <b></b></button>`).join('')}
+    </div>
     <div id="casa-match"></div>
-    <div class="resultados-match"><h3 id="cuenta-match" role="status"></h3></div>
+    <div class="resultados-match"><h3 id="cuenta-match" role="status"></h3><button id="restaurar-match" type="button" hidden>Limpiar filtros ×</button></div>
     <div id="lista-match"></div>
     <button class="ampliar" id="mas-match" type="button">Ver más resultados ↓</button>
     <div id="pert-tema"></div>
@@ -2518,11 +2616,27 @@ function mostrarPertinencia() {
       ${R.confianza ? `<p>${esc(R.confianza.texto)}</p>` : ''}
       <p><a data-s="informes" href="#informes">Consultar el informe y descargar puntajes →</a></p>
     </details>`;
-  let resultados = [], limite = 6;
-  function tarjeta({r,p,pos}) {
+  let resultados = [], limite = 6, oferta = 'todos';
+  const filtros = [...$('casa-pert').querySelectorAll('button')];
+  $('ver-criterios')?.addEventListener('click',e=>{
+    e.preventDefault();
+    const c = $('criterios-match');
+    c.open = true;
+    c.querySelector('summary').focus({preventScroll:true});
+    c.scrollIntoView({block:'center'});
+  });
+  for (const boton of filtros) boton.addEventListener('click',()=>{
+    oferta = boton.dataset.oferta;
+    listar();
+  });
+  $('restaurar-match').addEventListener('click',()=>{
+    cambiarTema();
+    filtros[0].focus({preventScroll:true});
+  });
+  function tarjeta({r,p,pos},ranking) {
     const grupo = areaCurso(r);
     return `<article class="tarjeta-match${esAtenea(r)?' de-academia':''}">
-      ${selloAcademia(r)}
+      <span class="puesto-match" aria-label="Posición ${ranking}">${ranking}</span>${selloAcademia(r)}
       <header>${calcomania(grupo.id,'area')}<div><small>${r.usa_ia?'Enseña IA':'Habilidades de base'} · ${esc(r.nivel)}</small>
       <h4><button type="button" data-ficha="${pos}" aria-haspopup="dialog">${esc(r.Título)} ↗</button></h4>
       <p>${esc(proveedorCurso(r))} · ${n(r.habilidades_leidas)} habilidades${r.gratuidad==='confirmada'?'':' · Gratuidad por confirmar'}</p></div></header>
@@ -2533,42 +2647,53 @@ function mostrarPertinencia() {
   }
   function listar(mas=false) {
     const busqueda = normalizarTexto($('buscar-match').value).split(/\s+/);
-    const tipo = $('tipo-pert').value, orden = $('orden-pert').value, oferta = $('casa-pert').value;
-    const filas = resultados.filter(({r}) => (oferta==='todos'||(oferta==='tic'?esSeleccion(r):esAtenea(r))) && (tipo==='todos'||r.usa_ia===(tipo==='ia')) &&
-      busqueda.every(p=>normalizarTexto(r.Título+' '+proveedorCurso(r)).includes(p)))
+    const tipo = $('tipo-pert').value, orden = $('orden-pert').value;
+    const base = resultados.filter(({r}) => (tipo==='todos'||r.usa_ia===(tipo==='ia')) &&
+      busqueda.every(p=>normalizarTexto(r.Título+' '+proveedorCurso(r)).includes(p)));
+    const grupos = {todos:base,casa:base.filter(({r})=>esAtenea(r)),tic:base.filter(({r})=>esSeleccion(r))};
+    for (const b of filtros) {
+      const k=b.dataset.oferta;
+      b.setAttribute('aria-pressed',String(k===oferta));
+      b.querySelector('b').textContent = n(grupos[k].length);
+    }
+    $('restaurar-match').hidden = oferta==='todos' && tipo==='todos' && !$('buscar-match').value;
+    $('casa-match').hidden = !grupos.casa.length || oferta!=='todos' || base.length!==resultados.length;
+    const filas = grupos[oferta]
       .sort((a,b)=>b.p[orden]-a.p[orden] || b.p.pertinencia-a.p.pertinencia);
     const lista = $('lista-match');
+    lista.dataset.orden = orden;
     if (!mas) {limite = 6; lista.replaceChildren()}
     const desde = mas ? limite : 0;
     if (mas) limite += 6;
-    $('cuenta-match').textContent = filas.length ? `Mostrando ${n(Math.min(limite,filas.length))} de ${n(filas.length)} ${filas.length===1?'recurso':'recursos'}` : 'Sin resultados';
-    lista.insertAdjacentHTML('beforeend',filas.slice(desde,limite).map(tarjeta).join(''));
+    $('cuenta-match').textContent = filas.length ? `${filas.length>limite ? `Mostrando ${n(limite)} de ` : ''}${n(filas.length)} ${filas.length===1?'recurso':'recursos'}` : 'Sin resultados';
+    lista.insertAdjacentHTML('beforeend',filas.slice(desde,limite).map((fila,i)=>tarjeta(fila,desde+i+1)).join(''));
     if (!filas.length) lista.innerHTML = resultados.length
-      ? '<p>Sin coincidencias con estos filtros. Cambia la formación o la búsqueda.</p>'
+      ? '<p>Sin coincidencias con estos filtros. Prueba otra institución, formación o búsqueda.</p>'
       : `<p>Ningún recurso alcanza los criterios de la lista para este tema. <a href="#cursos" data-s="cursos" data-ruta="${esc($('tema-pert').value)}">Ver la oferta relacionada →</a></p>`;
     $('mas-match').hidden = limite >= filas.length;
     if (mas) lista.children[desde]?.querySelector('button')?.focus({preventScroll:true});
   }
-  function cambiarTema() {
+  function cambiarTema(institucion = 'todos') {
+    oferta = institucion;
     const t = temas.find(x=>x.tema===$('tema-pert').value);
     resultados = catalogo.map((r,pos)=>({r,pos,p:r.puntajes?.[t.i]})).filter(({r,p})=>p?.parejas && !r.enlace_a_portada);
     $('tipo-pert').value = 'todos';
     const casa = resultados.filter(({r})=>esAtenea(r)).sort((a,b)=>b.p.pertinencia-a.p.pertinencia);
-    const tic = casa.filter(({r})=>esSeleccion(r)).length;
-    $('casa-match').innerHTML = `<div class="franja-academia"><i class="logo-academia" role="img" aria-label="Academia Atenea"></i>
-      <div class="casa-tema">${casa.length ? `<p><b>${n(casa.length)} ${casa.length===1?'curso de la casa responde':'cursos de la casa responden'} a esta tarea</b>${tic?`, ${n(tic)} de la selección TIC`:''}. ${casa.length===1?'Es':'Los más pertinentes:'}</p>
-        <ul>${casa.slice(0,3).map(({r,p,pos})=>`<li><button type="button" data-ficha="${pos}" aria-haspopup="dialog">${esc(r.Título)}</button> ${p1(p.pertinencia)}%</li>`).join('')}</ul>`
-        : '<p><b>Ningún curso de la casa alcanza los criterios de la lista para esta tarea.</b></p>'}
-      ${t.academia?.solo_en_otros.length ? `<details><summary>Lo que enseñan otras instituciones y no encontramos en la casa</summary><p>Son candidatos para conversar, no una recomendación cerrada: ${t.academia.solo_en_otros.map(x=>esc(x.concepto)).join('; ')}.</p></details>` : ''}</div></div>`;
+    $('casa-match').innerHTML = `<details class="destacados-academia">
+      <summary><i class="logo-academia" role="img" aria-label="Academia Atenea"></i>
+        <span>Ver ${casa.length === 1 ? 'el curso con mayor pertinencia' : 'los cursos con mayor pertinencia'}</span></summary>
+      <ol>${casa.slice(0,3).map(({r,p,pos})=>`<li><button type="button" data-ficha="${pos}" aria-haspopup="dialog">${esc(r.Título)} ↗</button> <b>${p1(p.pertinencia)}%</b></li>`).join('')}</ol>
+    </details>`;
     $('buscar-match').value = '';
     $('pert-tema').innerHTML = `<div class="resumen-match">
       <div><b>${p1(t.pct_peso_igual)}%</b> de la demanda ponderada corresponde a habilidades que al menos dos recursos enseñan por completo. La proporción es del <b>${p1(t.pct_peso_igual_ia)}%</b> al considerar solo habilidades que se enseñan con IA.</div>
       <span>${n(t.ia.cursos)} enseñan IA · ${n(t.base.cursos)} de base<br>${n(t.ia.desde_50+t.base.desde_50)} alcanzan el 50% de pertinencia</span></div>
       ${t.sin_curso.length?`<details class="brechas"><summary>Habilidades con menor cobertura (${t.sin_curso.length})</summary><ul>${t.sin_curso.map(x=>`<li>${esc(x.concepto)} · ${n(x.vacantes)} vacantes${x.parcial?' · cobertura parcial':''}</li>`).join('')}</ul></details>`:''}`;
+    if (t.academia?.solo_en_otros.length) $('pert-tema').insertAdjacentHTML('beforeend',`<details class="brechas"><summary>Habilidades que solo aparecen en otras instituciones</summary><ul>${t.academia.solo_en_otros.map(x=>`<li>${esc(x.concepto)}</li>`).join('')}</ul></details>`);
     listar();
   }
-  $('tema-pert').addEventListener('change',cambiarTema);
-  for (const id of ['casa-pert','tipo-pert','orden-pert','buscar-match']) $(id).addEventListener('input',()=>listar());
+  $('tema-pert').addEventListener('change',e=>cambiarTema(e.detail?.institucion==='casa'?'casa':'todos'));
+  for (const id of ['tipo-pert','orden-pert','buscar-match']) $(id).addEventListener('input',()=>listar());
   $('mas-match').addEventListener('click',()=>listar(true));
   cambiarTema();
 }
@@ -2970,7 +3095,7 @@ document.addEventListener('click', evento => {
   }
   if (enlace.dataset.match && $('tema-pert')) {
     $('tema-pert').value = enlace.dataset.match;
-    $('tema-pert').dispatchEvent(new Event('change'));
+    $('tema-pert').dispatchEvent(new CustomEvent('change',{detail:{institucion:enlace.dataset.institucion}}));
   }
   if (seleccion) seleccionarRecursos(seleccion, tema);
   if (enlace.dataset.academia) {
