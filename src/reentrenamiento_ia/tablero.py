@@ -30,6 +30,8 @@ def construir():
     for ruta, mime in [
         ("plantillas/bogota.webp", "image/webp"),
         ("plantillas/stickers.webp", "image/webp"),
+        ("plantillas/areas.webp", "image/webp"),
+        ("plantillas/formatos.webp", "image/webp"),
         ("plantillas/atenea.png", "image/png"),
         ("vendor/dm-sans.woff2", "font/woff2"),
     ]:

@@ -154,22 +154,58 @@ a{color:var(--acento)}
 </section>
 
 <section id="recursos"><div class="ancho">
-  <div class="paso-n">Catálogo externo</div>
-  <h2>Cursos y materiales para aprender</h2>
-  <p class="bajada" id="origen-recursos"></p>
-  <div id="atajos"></div>
-  <form id="filtros" class="tar">
-    <label>Buscar<input type="search" name="buscar" placeholder="Excel, escritura, Microsoft…"></label>
-    <label>Tema<select id="filtro-tema"><option value="">Todos los temas</option></select></label>
-    <label>Formato<select id="formato" name="formato"><option value="">Todos los formatos</option></select></label>
-    <label>Nivel<select id="filtro-nivel"><option value="">Todos los niveles</option></select></label>
-    <div class="opciones">
-      <label><input type="checkbox" name="ia"> Enseña IA</label>
-      <label><input type="checkbox" name="gratis"> Práctica sin herramienta de pago</label>
-      <button type="reset">Limpiar filtros</button>
+  <div class="cab-catalogo">
+    <div>
+      <div class="paso-n">Catálogo de formación</div>
+      <h2>¿Qué quieres aprender?</h2>
+      <p id="origen-recursos"></p>
+    </div>
+    <div id="atajos"></div>
+  </div>
+  <form id="filtros">
+    <div class="cab-grupos">
+      <div class="conm" id="agrupar" aria-label="Agrupar el catálogo" role="group">
+        <button type="button" data-vista="area" aria-pressed="true">Por área</button>
+        <button type="button" data-vista="formato" aria-pressed="false">Por formato</button>
+      </div>
+      <button type="button" id="metadatos" aria-haspopup="dialog">Cómo se agruparon los recursos ↗</button>
+    </div>
+    <div id="tipologias" aria-label="Grupos de formación" role="group"></div>
+    <div class="buscador">
+      <label class="consulta">Buscar en el catálogo
+        <input type="search" name="buscar" placeholder="Curso, herramienta, institución o habilidad">
+      </label>
+      <label>Formato<select id="formato" name="formato"><option value="">Todos los formatos</option></select></label>
+      <label>Nivel<select id="filtro-nivel" name="nivel"><option value="">Todos</option></select></label>
+      <label>Duración<select name="duracion">
+        <option value="">Cualquiera</option><option value="corta">Hasta 4 horas</option>
+        <option value="media">Más de 4 y hasta 20 h</option><option value="larga">Más de 20 horas</option>
+        <option value="pendiente">Sin duración informada</option>
+      </select></label>
+      <details id="mas-filtros">
+        <summary>Más filtros</summary>
+        <div>
+          <label>Tarea laboral<select id="filtro-tema" name="tema"><option value="">Todas las tareas</option></select></label>
+          <label>Acceso<select name="acceso"><option value="">Cualquier acceso</option></select></label>
+          <label>Certificado<select name="certificado"><option value="">Todos</option></select></label>
+          <label>Herramienta<select name="herramienta"><option value="">Todas las herramientas</option></select></label>
+          <label>Institución<select name="institucion"><option value="">Todas las instituciones</option></select></label>
+          <label>País de la institución<select name="pais"><option value="">Todos los países</option></select></label>
+        </div>
+      </details>
+      <div class="opciones">
+        <label id="solo-atenea" hidden><input type="checkbox" name="atenea"> <span></span></label>
+        <label><input type="checkbox" name="ia"> Enseña IA</label>
+        <label><input type="checkbox" name="gratis"> Práctica sin herramienta de pago</label>
+        <button type="reset">Limpiar filtros</button>
+      </div>
+    </div>
+    <div id="orientacion"></div>
+    <div class="resumen-resultados">
+      <p id="conteo" role="status"></p>
+      <label>Ordenar por <select name="orden"><option value="">Orden del catálogo</option><option value="menos">Menor duración</option><option value="mas">Mayor duración</option><option value="titulo">Título A–Z</option></select></label>
     </div>
   </form>
-  <p id="conteo" role="status"></p>
   <div id="resultados"></div>
   <button id="mostrar-mas" hidden>Ver más recursos</button>
   <a href="#cursos" data-s="cursos" class="cruce">Comparar la oferta con las tareas de los avisos →</a>
@@ -218,9 +254,9 @@ a{color:var(--acento)}
 </div></section>
 
 <section id="cursos"><div class="ancho">
-  <div class="paso-n">Oferta formativa externa</div>
+  <div class="paso-n">Oferta formativa</div>
   <h2>¿Dónde se puede aprender a hacer estas tareas?</h2>
-  <p class="bajada">El equipo identificó opciones de otras instituciones que Academia Atenea puede evaluar. Aún falta contrastarlas con su catálogo propio para saber qué conviene adaptar, crear o recomendar.</p>
+  <p class="bajada">El inventario reúne recursos de distintas instituciones. Cada ficha identifica al proveedor y las condiciones de acceso. Falta contrastar esta selección con el catálogo completo de Academia Atenea.</p>
   <div id="cursos-c"></div>
 </div></section>
 
@@ -317,7 +353,6 @@ const fecha = s => new Date(s+'T00:00:00').toLocaleDateString('es-CO',{day:'nume
 const fcorta = s => new Date(s+'T00:00:00').toLocaleDateString('es-CO',{day:'numeric',month:'short'});
 const $ = id => document.getElementById(id);
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
-const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let medida = 'ofertas'; const graficos = [];
 /* las categorías se construyeron leyendo 200 avisos; aquí se miden en todas las vacantes */
 function catsMercado(){ const q = D.cualitativo, M = {}; if(!q) return []; (D.masivo?.categorias||[]).forEach(c=>M[c.categoria]=c);
@@ -600,10 +635,10 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     </div>`).join('')}</div>` : ''}`;
   const oferta = D.oferta;
   $('origen-recursos').textContent = oferta
-    ? `Esta selección reúne recursos externos en español al ${fecha(oferta.fecha_busqueda)}. Consulta la ficha para revisar contenidos y condiciones. La inscripción se realiza en el sitio del proveedor.`
+    ? `Explora los recursos en español por área o formato. Selección del ${fecha(oferta.fecha_busqueda)}.`
     : 'La búsqueda de recursos está pendiente.';
   $('filtros').hidden = !oferta;
-  if (oferta && !IMP) prepararExplorador(oferta.recursos);
+  if (oferta && !IMP) prepararExplorador(oferta.recursos, abrirDetalle);
 
   if(M){ const dsc = D.descriptivo.kpi, dec = M.decisiones;
    const pasos = [
@@ -638,14 +673,16 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
   const cursos = O.recursos.filter(r => r.tipo === 'Curso en línea');
   const cursosIA = cursos.filter(r => r.usa_ia);
   const opciones = [
-    ['todos', O.recursos.length, 'Recursos externos', 'Cursos, módulos, guías y otros formatos'],
+    ['todos', O.recursos.length, 'Todos los recursos', 'Cursos, módulos, guías y otros formatos'],
     ['cursos', cursos.length, 'Cursos en línea', 'Registros clasificados en este formato'],
     ['ia', cursosIA.length, 'Cursos que enseñan IA', 'Incluidos en el total de cursos en línea']
   ];
   const accesos = opciones.map(([tipo,total,titulo,nota]) =>
     `<a href="#recursos" data-s="recursos" data-seleccion="${tipo}"><strong>${n(total)}</strong><b>${titulo} →</b><small>${nota}</small></a>`
   ).join('');
-  $('atajos').innerHTML = accesos;
+  $('atajos').innerHTML = opciones.map(([tipo,total,titulo]) =>
+    `<a href="#recursos" data-s="recursos" data-seleccion="${tipo}"><strong>${n(total)}</strong>${titulo} →</a>`
+  ).join('');
   const lista = filas => `<ul>${filas.map(([titulo, texto]) =>
     `<li><b>${esc(titulo)}.</b> ${esc(texto)}</li>`).join('')}</ul>`;
   $('cursos-c').innerHTML = `
@@ -675,7 +712,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
    <div class="tar c4"><h3>Áreas de la búsqueda inicial</h3><div class="sub">Recursos incluidos al aplicar la guía y explorar la IA en los oficios</div><div class="graf" id="g-oarea" style="height:230px"></div></div>
    <div class="tar c4"><h3>Qué competencia desarrollan</h3><div class="sub">Las tres áreas del marco de Unesco que usa Academia Atenea</div><div class="graf" id="g-ocomp" style="height:230px"></div></div>
    <div class="tar c4"><h3>De dónde vienen</h3><div class="sub">Recursos incluidos por origen</div><div class="graf" id="g-oreg" style="height:230px"></div></div>
-      ${O.lectura ? `<div class="tar c12 lect"><h3>Hallazgos de la primera búsqueda</h3>${lista(O.lectura.lecturas)}</div>
+      ${O.lectura ? `<div class="tar c12 lect"><h3>Hallazgos del inventario de formación</h3>${lista(O.lectura.lecturas)}</div>
         <div class="tar c12 lect"><h3>Preguntas para la revisión pedagógica</h3><ul>${O.lectura.preguntas.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>` : ''}
       </div>
     </details>
@@ -709,7 +746,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
         <h3>Lo que se puede estudiar</h3>
         <p>Recursos relacionados <b>${n(relacionados.length)}</b> · Con IA <b>${n(conIA.length)}</b> · Cursos en línea con IA <b>${n(cantidadCursos)}</b></p>
         ${ejemploRecurso ? `<button type="button" class="muestra" data-ficha="${O.recursos.indexOf(ejemploRecurso)}">
-          <small>${esc(ejemploRecurso.tipo)} · ${esc(ejemploRecurso.nivel)}</small>
+          <small>${esc(formatoCurso(ejemploRecurso).nombre)} · ${esc(ejemploRecurso.nivel)}</small>
           <b>${esc(ejemploRecurso.Título)} ↗</b>
           <span>${esc(ejemploRecurso.Institución)}</span></button>` : '<p>La búsqueda dejó este tema sin recursos identificados.</p>'}
         ${cantidadCursos ? buscar('ia', `Ver cursos en línea con IA (${n(cantidadCursos)})`) : ''}
@@ -918,26 +955,36 @@ function abrirDetalle(nombre, elemento) {
 function mostrarFicha(recurso) {
   const articulo = document.createElement('article');
   articulo.className = 'ficha-completa';
+  const area = areaCurso(recurso);
+  const formato = formatoCurso(recurso);
   const campos = [
-    ['Formato', recurso.tipo], ['Nivel', recurso.nivel],
+    ['Plataforma', recurso.plataforma], ['Idioma', recurso.Idioma],
+    ['Formato', formato.nombre], ['Nivel', recurso.nivel],
     ['Duración', recurso.horas ? `${p1(recurso.horas)} h` : 'Sin dato'],
     ['Uso de IA', recurso.usa_ia ? 'Enseña IA' : 'Formación complementaria'],
     ['Práctica', recurso.pago_para_practicar ? 'Requiere herramienta de pago' : 'Sin herramienta de pago identificada'],
-    ['Acceso', recurso.acceso], ['Modalidad', recurso.modalidad],
-    ['Certificado', typeof recurso.certificado === 'boolean' ? (recurso.certificado ? 'Disponible' : 'Sin certificado registrado') : recurso.certificado],
+    ['Acceso', accesoCurso(recurso)], ['Modalidad', recurso.modalidad],
+    ['Certificado', certificadoCurso(recurso)], ['Licencia', recurso.licencia],
     ['Dirigido a', recurso.publico], ['Requisitos', recurso.requisitos],
     ['Herramientas', recurso.herramientas?.join(', ')],
     ['Temas relacionados', recurso.temas_demanda.join(' · ')],
-    ['Calidad según la guía', recurso.Calidad]
+    ['Clasificación de origen', recurso.area], ['Formato de origen', recurso.Tipo_Recurso],
+    ['Fecha de consulta', recurso.Fecha_Búsqueda], ['Calidad según la guía', recurso.Calidad]
   ];
-  const contenidos = recurso.contenidos?.length ? recurso.contenidos.join(' · ') : recurso.Temas_Específicos;
+  const contenidos = recurso.Temas_Específicos;
   articulo.innerHTML = `
-    <h2>${esc(recurso.Título)}</h2>
+    <div class="encabezado-ficha color-${area.id}">
+      ${calcomania(area.id, 'area')}
+      <div><b>${esc(area.nombre)}</b><h2>${esc(recurso.Título)}</h2></div>
+    </div>
     <p>${esc(recurso.Institución)} · ${esc(recurso.País)}</p>
-    <h3>Qué se estudia</h3><p>${esc(contenidos || recurso.descripcion || 'Contenido pendiente de verificar.')}</p>
+    ${recurso.descripcion ? `<p>${esc(recurso.descripcion)}</p>` : ''}
+    <h3>Qué se estudia</h3>
+    ${recurso.contenidos?.length ? `<ol>${recurso.contenidos.map(t=>`<li>${esc(t)}</li>`).join('')}</ol>` : `<p>${esc(contenidos || 'Contenido pendiente de verificar.')}</p>`}
     ${recurso.resultados_aprendizaje?.length ? `<h3>Resultados de aprendizaje</h3><ul>${recurso.resultados_aprendizaje.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
     <dl>${campos.filter(([,valor]) => valor).map(([nombre,valor]) =>
       `<div><dt>${nombre}</dt><dd>${esc(valor)}</dd></div>`).join('')}</dl>
+    <h3>Fuente y condiciones</h3>
     <p>${recurso.verificacion === 'catalogo' ? 'Información tomada del listado del proveedor.' : 'Se consultó la página del recurso.'} ${esc(recurso.Observaciones)}</p>
     ${/^https?:\/\//i.test(recurso.URL) ? `<a class="avanzar" href="${esc(recurso.URL)}" target="_blank" rel="noopener">Abrir en el sitio del proveedor ↗</a>` : ''}`;
   abrirDetalle('Ficha de formación', articulo);
@@ -1032,7 +1079,10 @@ document.addEventListener('click', evento => {
   }
   if (seleccion) seleccionarRecursos(seleccion, tema);
   ir(s || destino);
-  if (seleccion && enlace.closest('#atajos')) $('filtros').scrollIntoView({block:'start'});
+  if (seleccion) {
+    $('mas-filtros').open = Boolean(tema);
+    if (enlace.closest('#atajos')) $('tipologias').scrollIntoView({block:'start'});
+  }
 });
 addEventListener('keydown', evento => {
   if (detalle.open || !indice.hidden || IMP || evento.target.closest('input,textarea,select,summary')) return;
