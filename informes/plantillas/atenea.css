@@ -518,6 +518,163 @@ body:has(#detalle[open]) { overflow:hidden }
   .encabezado-ficha { flex-direction:column; align-items:start; padding:14px }
 }
 
+/* Recorrido del análisis */
+@font-face {
+  font-family:"Bricolage Grotesque";
+  src:url("{{vendor/bricolage.woff2}}") format("woff2");
+  font-weight:200 800;
+  font-display:swap;
+}
+:root { --titular:"Bricolage Grotesque","DM Sans",sans-serif }
+.pegatina.analisis { background-image:url("{{plantillas/analisis.webp}}") }
+main>section.capitulo { padding-top:22px }
+.cab-capitulo {
+  background:linear-gradient(105deg,#06275c 45%,#134eb9);
+  border-radius:24px;
+  padding:25px 23% 25px 32px;
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  color:white;
+}
+.cab-capitulo::before {
+  content:"";
+  position:absolute;
+  right:-3%;
+  top:-22%;
+  width:40%;
+  height:150%;
+  z-index:-1;
+  background:radial-gradient(#88ceff80 1.4px, transparent 1.6px) 0 0/12px 12px;
+  mask-image:radial-gradient(ellipse,#000,transparent 75%);
+  transform:rotate(-9deg);
+}
+.cab-capitulo .paso-n { display:flex; align-items:center; color:#fff; font-size:12px; gap:10px }
+.cab-capitulo .paso-n::before { content:""; width:32px; height:5px; border-radius:3px; background:#ff9145 }
+.cab-capitulo h2 { font:800 clamp(30px,3.45vw,47px)/1.06 var(--titular); letter-spacing:-.045em; margin:7px 0 10px }
+.cab-capitulo h2:focus { outline:none }
+.cab-capitulo em { font-style:normal; color:#68f5d5 }
+.cab-capitulo p { max-width:82ch; margin:0; font-size:16px; color:#eff6ff }
+.cab-capitulo .pegatina { width:min(18%,163px); position:absolute; right:4%; top:50%; transform:translateY(-50%) rotate(7deg); filter:drop-shadow(2px 7px 0 #0823546b) }
+.indicadores,.accesos { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); margin:16px 0; gap:16px }
+.indicadores .dato,.accesos .dato {
+  position:relative;
+  display:block;
+  padding:18px 22px;
+  background:var(--papel);
+  border-radius:20px;
+  border:0;
+  color:#082550;
+}
+.dato .pegatina { width:78px; position:absolute; right:12px; top:5px; transform:rotate(6deg) }
+.accesos .dato strong { grid-row:auto }
+.dato:nth-child(2) .pegatina { transform:rotate(-6deg) }
+.dato strong { font:800 clamp(37px,3.7vw,53px)/1 var(--titular); letter-spacing:-.055em; color:#103fa3 }
+.dato b { font:750 19px/1.12 var(--titular); letter-spacing:-.02em; display:block; margin:6px 48px 0 0 }
+.dato small { display:block; margin-top:7px; font-size:14px; color:#274461; line-height:1.4 }
+.accesos .dato:hover { box-shadow:inset 0 0 0 2px #1251bf }
+:is(.capitulo,#contenido-detalle) .tar { padding:22px 24px; border-radius:20px }
+:is(.capitulo,#contenido-detalle) .tar h3,.elegir label,.comparador h3,.cab-datos h2,#contenido-detalle h2 {
+  font-family:var(--titular);
+  font-weight:760;
+  letter-spacing:-.028em;
+  line-height:1.12;
+}
+:is(.capitulo,#contenido-detalle) .tar h3 { font-size:22px }
+:is(.capitulo,#contenido-detalle) .sub { font-size:14.5px; margin:7px 0 16px; line-height:1.45 }
+.tar.ejemplo,.tar.lect { background:var(--acento-suave); border:0 }
+.tar.ejemplo .pegatina,.sugerencia .pegatina { float:right; margin:0 0 6px 12px }
+.ejemplo p { font-size:15px; max-width:94ch }
+.ejemplo .datos-contexto a { background:var(--sup) }
+.tar.sugerencia { background:var(--papel); border:0; color:#092550 }
+.tar.sugerencia :is(p,.k) { color:#254766 }
+.capitulo .cat summary { flex-wrap:wrap; gap:6px }
+.capitulo .cat summary span { white-space:normal }
+.capitulo .cat summary b::before { content:"+ "; color:var(--acento) }
+.capitulo .cat[open] summary b::before { content:"− " }
+.capitulo .cat[open] { border-color:var(--acento) }
+:is(.capitulo,#contenido-detalle) th { color:var(--tinta); font-size:13px; font-weight:750; background:var(--acento-suave); padding-block:12px }
+:is(.capitulo,#contenido-detalle) tbody tr:hover { background:var(--plano) }
+#contenido-detalle h2 { display:flex; align-items:center; gap:18px; margin-top:0 }
+#contenido-detalle h2 .pegatina { width:92px }
+#contenido-detalle .kpi { background:var(--acento-suave); border:0 }
+#contenido-detalle .kpi .val,#contenido-detalle .grande { font-family:var(--titular); color:var(--acento); font-weight:800 }
+#contenido-detalle .kpi .et { color:var(--tinta); font-weight:700 }
+#contenido-detalle .conm button { font-size:15px; padding:8px 18px; font-weight:650 }
+.panorama,.comparador { scroll-margin-top:14px }
+.cifras a { background:var(--papel); border-color:transparent; color:#092550 }
+.cifras a strong { font-family:var(--titular); color:#103fa3 }
+.cifras a p { color:#274461 }
+.rutas b { display:flex; align-items:center; gap:12px; font:740 18px/1.17 var(--titular); letter-spacing:-.02em; margin-bottom:10px }
+.rutas b .pegatina { width:60px }
+.rutas>div { grid-template-rows:1fr auto auto }
+.rutas>div:focus-within,.rutas>div:hover { border-color:var(--acento) }
+.rutas a::after { content:""; position:absolute; inset:0 }
+.panorama .hallazgo { padding:10px 14px; background:var(--acento-suave); margin:0 0 9px; border-radius:10px; font-size:15px; font-weight:650 }
+.panorama .hallazgo:empty { display:none }
+
+.cab-barras,.origen,.fila>div { display:flex; gap:12px; justify-content:space-between; align-items:center; flex-wrap:wrap }
+.capitulo .panorama h3 { font-size:clamp(22px,2.1vw,29px) }
+.alternar { background:var(--acento-suave); display:flex; padding:4px; border-radius:28px }
+.alternar button,.ampliar { font-size:14px; font-weight:750; border-radius:24px; border:0; padding:9px 16px; color:var(--acento); background:transparent }
+.alternar button[aria-pressed=true] { background:#124fc5; color:white }
+.fila { border-top:1px solid var(--borde) }
+.fila summary { list-style:none; cursor:pointer; display:grid; grid-template-columns:minmax(250px,4fr) 5fr 72px 112px 26px; align-items:center; gap:14px; padding:11px 4px; font-weight:650; font-size:15px }
+.fila summary::-webkit-details-marker { display:none }
+.fila summary::after { content:"+"; background:var(--acento-suave); color:var(--acento); font:700 19px/25px var(--titular); text-align:center; border-radius:50% }
+.fila[open] summary::after { content:"−" }
+.fila[open] summary,.fila summary:hover { color:var(--acento) }
+.fila>div { font-size:14px; background:var(--acento-suave); border-radius:12px; padding:16px; margin:0 0 12px }
+.fila>div span { flex:1 1 520px }
+.fila small,.fila b { text-align:right; font-variant-numeric:tabular-nums }
+.fila small { font-weight:500; font-size:14px; color:var(--tinta2) }
+.fila summary b { color:var(--acento); font:750 18px var(--titular) }
+.pista { position:relative; height:12px; border-radius:12px; background:var(--acento-suave) }
+.pista i { position:absolute; height:100%; border-radius:inherit; background:#2862e5 }
+.bipolar .pista::before { content:""; position:absolute; width:1px; left:50%; inset-block:-4px; background:var(--tinta2) }
+.bipolar .pista i { left:50%; border-radius:0 8px 8px 0 }
+.negativa .pista i { left:auto; right:50%; background:#f37521; border-radius:8px 0 0 8px }
+.negativa summary b { color:#b44609 }
+:root[data-theme=dark] .negativa summary b { color:#ffa566 }
+.ampliar { background:var(--acento-suave); margin:8px 0 0 }
+.ampliar:hover,.alternar button:hover { text-decoration:underline }
+.origen { font-size:13px; color:var(--tinta2); margin-top:16px }
+.origen a,.fila a { color:var(--acento); font-weight:700 }
+.imp .cab-capitulo,.imp .dato,.imp .panorama { print-color-adjust:exact }
+.imp .panorama { break-inside:auto }
+.imp .fila { break-inside:avoid }
+.imp .fila summary::after,.imp .alternar [aria-pressed=false] { display:none }
+@media(max-width:1050px) {
+  .dato .pegatina { width:64px; right:8px }
+  .dato b { margin-right:0; font-size:17px }
+  .indicadores .dato,.accesos .dato { padding:16px }
+  .fila summary { grid-template-columns:4fr 3fr 65px 100px 24px; gap:9px }
+}
+@media(max-width:760px) {
+  main>section.capitulo { padding-top:12px }
+  .cab-capitulo { padding:20px; border-radius:18px }
+  .cab-capitulo h2 { max-width:75%; font-size:clamp(25px,6vw,33px); margin:10px 0 16px }
+  .cab-capitulo .pegatina { width:24%; max-width:104px; top:16px; right:2%; transform:rotate(6deg) }
+  .cab-capitulo p { font-size:14px }
+  .cab-capitulo .paso-n { font-size:10.5px }
+  .indicadores,.accesos { grid-template-columns:1fr; gap:8px; margin:10px 0 }
+  .indicadores .dato,.accesos .dato { display:grid; grid-template-columns:1fr 60px; padding:13px 16px; border-radius:15px }
+  .dato b,.dato strong { margin:0; grid-column:1 }
+  .dato .pegatina { position:static; grid-column:2; grid-row:1/3; width:60px; align-self:center }
+  .dato small { grid-column:1/-1; font-size:13px; margin-top:5px }
+  .dato strong { font-size:33px }
+  :is(.capitulo,#contenido-detalle) .tar { padding:17px 14px; border-radius:16px }
+  .capitulo .panorama h3 { font-size:23px }
+  .alternar button { padding:8px 11px; font-size:13px }
+  .fila summary { grid-template-columns:1fr auto 23px; gap:6px; font-size:14px; padding-inline:0 }
+  .fila summary::after { grid-column:3; grid-row:1; line-height:23px }
+  .fila summary b { grid-column:2; grid-row:1; font-size:16px }
+  .pista { grid-row:2; height:9px }
+  .fila small { grid-column:2/-1; font-size:12px }
+  #contenido-detalle h2 { font-size:22px; gap:10px }
+  #contenido-detalle h2 .pegatina { width:56px }
+  #contenido-detalle .kpi { padding:12px }
+}
 @media(prefers-reduced-motion:reduce) {
   html { scroll-behavior:auto }
   .acciones a,.cifras a { transition:none }

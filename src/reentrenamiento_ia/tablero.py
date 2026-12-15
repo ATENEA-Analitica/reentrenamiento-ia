@@ -32,12 +32,17 @@ def construir():
         ("plantillas/stickers.webp", "image/webp"),
         ("plantillas/areas.webp", "image/webp"),
         ("plantillas/formatos.webp", "image/webp"),
+        ("plantillas/analisis.webp", "image/webp"),
         ("plantillas/atenea.png", "image/png"),
         ("vendor/dm-sans.woff2", "font/woff2"),
+        ("vendor/bricolage.woff2", "font/woff2"),
     ]:
         contenido = b64encode((INFORMES / ruta).read_bytes()).decode("ascii")
         html = html.replace("{{" + ruta + "}}", f"data:{mime};base64,{contenido}")
-    licencia = (INFORMES / "vendor/dm-sans-LICENSE.txt").read_text(encoding="utf-8")
+    licencia = "\n".join(
+        (INFORMES / f"vendor/{fuente}-LICENSE.txt").read_text(encoding="utf-8")
+        for fuente in ("dm-sans", "bricolage")
+    )
     html = html.replace("/*LICENCIA*/", f"/* {licencia} */")
     incrustado = json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")
     salida = INFORMES / "tablero.html"
