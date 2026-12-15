@@ -1,0 +1,2512 @@
+{
+ "catalogo": "España: entidades públicas y fundaciones (CATEDU, INTEF, INCIBE, datos.gob.es, AESIA, Fundación Orange con EOI)",
+ "como_se_recorrio": "CATEDU: listado de estantes de libros.catedu.es y página de cada libro. INTEF: categorías de Aula en Abierto (Moodle con acceso de invitado) y página de cada curso. INCIBE: secciones de formación de empresas, ciudadanía y menores. datos.gob.es: primera página del listado de ejercicios de datos y ficha de cinco. Orange Digital Center: listado paginado de cursos y ficha de siete. Cibernàrium: el listado JSON que usa su propia página (113 cursos de autoaprendizaje) y la ficha de los 113 para leer el idioma. AESIA: página de guías. El resto, con buscador web.",
+ "cursos_en_el_catalogo": null,
+ "busquedas": [
+  "Fundae Digitalízate cursos gratuitos inteligencia artificial catálogo",
+  "INCIBE formación cursos online gratuitos ciberseguridad MOOC ciudadanos micropymes autónomos",
+  "INTEF MOOC NOOC inteligencia artificial educación 2026",
+  "EOI cursos gratuitos online MOOC inteligencia artificial datos",
+  "Barcelona Activa Cibernàrium cursos online gratuitos inteligencia artificial castellano autoformación",
+  "CATEDU libros.catedu.es inteligencia artificial hoja de cálculo programación",
+  "Andalucía Vuela formación digital MOOC gratuito inteligencia artificial inscripción requisitos",
+  "INAP aprendizaje abierto MOOC inteligencia artificial administración pública gratuito",
+  "INTEF aprende.intef.es NOOC MOOC SPOOC inteligencia artificial 2026",
+  "AEPD curso online gratuito protección de datos autónomos pymes",
+  "EOI Generación Digital MOOC requisitos residir en España",
+  "Fundación ONCE Por Talento Digital cursos online gratuitos requisitos",
+  "Fundación Mapfre curso online gratuito inteligencia artificial ciberseguridad competencias digitales",
+  "Fundación Telefónica Conecta Empleo cursos online gratuitos autoaprendizaje 2026",
+  "Xunta de Galicia CeMIT aula virtual cursos autoformación requisitos",
+  "Fundación Orange cursos online gratuitos inteligencia artificial competencias digitales 2026",
+  "Aula Mentor matrícula precio 2026",
+  "SEPE cursos gratuitos online requisitos DNI o NIE desde el extranjero",
+  "Generalitat Valenciana cursos online gratuitos inteligencia artificial ciudadanía requisitos",
+  "Fundación Cotec curso gratuito online inteligencia artificial datos",
+  "Comunidad de Madrid cursos online gratuitos competencias digitales requisitos residir",
+  "https://libros.catedu.es/shelves (y 15 estantes)",
+  "https://formacion.intef.es/aulaenabierto/ (categorías 2, 8, 17, 20, 22, 25)",
+  "https://www.incibe.es/incibe/formacion, /empresas/formacion, /ciudadania/formacion, /menores/educadores/formacion",
+  "https://datos.gob.es/es/ejercicios-de-datos",
+  "https://online.orangedigitalcenter.es/courses (páginas 1 a 5)",
+  "https://cibernarium.barcelonactiva.cat/es/formacions",
+  "https://aesia.digital.gob.es/es/guias",
+  "https://www.aepd.es/guias-y-herramientas/herramientas",
+  "https://www.fundaciontelefonica.com/cursos-formacion/",
+  "https://experienciafundae.es/"
+ ],
+ "minutos": 150,
+ "cursos": [
+  {
+   "URL": "https://libros.catedu.es/books/ia-en-educacion-etica-y-responsabilidad-en-la-practica-docente",
+   "Título": "IA en Educación: Ética y Responsabilidad en la práctica docente",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Alfabetización en IA; sesgos, alucinaciones y ultrafalsos; propiedad intelectual; privacidad; Reglamento europeo de IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "2026 (última actualización)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Primer módulo del itinerario de IA de CATEDU, actualizado en diciembre de 2026. El marco legal que explica es europeo y español (Reglamento de IA de la UE, RGPD, LOPDGDD): hay que contrastarlo con la Ley 1581 de 2012 de Colombia.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Sitúa a quien enseña frente a la IA generativa: qué cambia, qué riesgos trae y qué exige la ética. Repasa veracidad, autoría, impacto ambiental y vínculos afectivos, y termina con privacidad y marco legal.",
+   "contenidos": [
+    "1. Usted está aquí",
+    "2. Consideraciones éticas",
+    "3. Privacidad",
+    "4. Marco legal",
+    "5. Retos y Oportunidades"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar qué son sesgos, alucinaciones y ultrafalsos y cómo afectan al trabajo con IA",
+    "Reconocer los datos personales que no deben entregarse a un asistente de IA",
+    "Aplicar directrices éticas al usar IA con estudiantes"
+   ],
+   "herramientas": [],
+   "publico": "Docentes de todas las etapas; útil para cualquier persona que forme a otros",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "enseñar y formar",
+    "normas, calidad y cumplimiento",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/ia-en-el-diseno-curricular",
+   "Título": "IA en el Diseño Curricular",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Fundamentos de IA; aprendizaje automático y redes neuronales; modelos de lenguaje; agentes; redacción de instrucciones; recursos didácticos con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "2026 (última actualización)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Segundo módulo del itinerario de IA de CATEDU (2026). Combina fundamentos técnicos explicados para no técnicos con técnicas de redacción de instrucciones aplicadas a planear clases. Los ejemplos curriculares son de la LOMLOE española.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "IA aplicada al trabajo: docencia",
+   "descripcion": "Explica cómo aprenden las máquinas y cómo funcionan los modelos de lenguaje y los agentes, y enseña a redactar instrucciones, de las básicas a las avanzadas, para diseñar situaciones de aprendizaje y recursos de texto e imagen.",
+   "contenidos": [
+    "1.Fundamentos de Inteligencia Artificial para docentes",
+    "2. Ingeniería de prompting para el diseño curricular",
+    "3. Recursos didácticos",
+    "4. Bonus track"
+   ],
+   "resultados_aprendizaje": [
+    "Distinguir aprendizaje automático, aprendizaje profundo y modelos de lenguaje",
+    "Redactar instrucciones estructuradas para planear una unidad o una clase",
+    "Generar recursos didácticos de texto e imagen con asistentes de IA"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "Docentes de todas las etapas; útil para cualquier persona que forme a otros",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "enseñar y formar",
+    "redactar, resumir y manejar documentos",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/aplicacion-de-la-ia-en-el-aula-aspectos-generales",
+   "Título": "Aplicación de la IA en el aula: Aspectos generales",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "IA generativa y tutores inteligentes; cuándo ayuda y cuándo perjudica la IA al aprendizaje; pensamiento crítico; dependencia",
+   "Idioma": "español",
+   "Fecha_Publicación": "2026 (última actualización)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Tercer módulo del itinerario (marzo de 2026). Se apoya en evidencia sobre cuándo la IA mejora el aprendizaje y cuándo crea dependencia; sirve a cualquier formador.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "IA aplicada al trabajo: docencia",
+   "descripcion": "Resume qué se sabe del efecto de la IA sobre el aprendizaje: retroalimentación inmediata, aprendizaje adaptativo, riesgo de delegar el pensamiento. Propone el criterio de pensar primero y usar la IA después.",
+   "contenidos": [
+    "1. Introducción",
+    "2 Cuándo y Cómo Usar la IA: Mecanismos de Potenciación del Aprendizaje",
+    "3 Impacto Cognitivo de la IA: Fomento de Habilidades Esenciales",
+    "4 Cuándo y Cómo la IA es Perjudicial: Evidencia de Riesgos y Dependencia"
+   ],
+   "resultados_aprendizaje": [
+    "Decidir en qué tareas conviene usar IA con estudiantes y en cuáles no",
+    "Diseñar actividades que usen la IA sin sustituir el esfuerzo de quien aprende",
+    "Reconocer señales de dependencia excesiva"
+   ],
+   "herramientas": [],
+   "publico": "Docentes de todas las etapas; útil para cualquier persona que forme a otros",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "enseñar y formar",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/aplicacion-de-la-ia-en-el-aula-educacion-infantil-y-primaria-O34",
+   "Título": "Aplicación de la IA en el aula: Educación Infantil y Primaria",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Creación de materiales con IA; conceptos de algoritmo, datos, modelo y sesgo para niños; actividades de aula",
+   "Idioma": "español",
+   "Fecha_Publicación": "2026 (última actualización)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Módulo de especialidad del itinerario, actualizado en diciembre de 2026. Muy práctico, pero dirigido a docentes de preescolar y primaria, lejos del público de 15 a 45 años salvo que sean docentes.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "IA aplicada al trabajo: docencia",
+   "descripcion": "Enseña a crear materiales de aula con ayuda de IA, del objetivo al recurso, y propone actividades para que niñas y niños entiendan qué es un algoritmo, un dato, un modelo y un sesgo.",
+   "contenidos": [
+    "1.Ámbito docente: Materiales educativos",
+    "2. Enfoque pedagógico de la IA en Infantil y Primaria",
+    "3. Conceptos fundamentales de IA adaptados a Infantil y Primaria",
+    "4. Iniciarse en la IA desde los primeros cursos. Infantil y primer ciclo.",
+    "5. Comprender la IA desenchufados. ¿Cómo trabajarlo en el aula? Segundo y tercer ciclo",
+    "6. Experimentar con herramientas de IA. Propuestas didácticas. Segundo y tercer ciclo"
+   ],
+   "resultados_aprendizaje": [
+    "Elaborar materiales didácticos con apoyo de IA",
+    "Explicar conceptos básicos de IA a estudiantes de primeros grados"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "Docentes de preescolar y primaria",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "enseñar y formar"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/aplicacion-de-la-ia-en-el-aula-idiomas",
+   "Título": "Aplicación de la IA en el aula. Idiomas",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "IA en la enseñanza de lenguas; metodología bilingüe; materiales multimodales por niveles; ética y privacidad",
+   "Idioma": "español",
+   "Fecha_Publicación": "2026 (última actualización)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Módulo de especialidad (actualizado en noviembre de 2026). Útil para docentes de inglés y otras lenguas; cita normativa española de aulas bilingües.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "IA aplicada al trabajo: docencia",
+   "descripcion": "Muestra cómo usar asistentes de IA para preparar textos, audios, videos e infografías adaptados por nivel en la clase de idiomas, con casos prácticos y cuidado de sesgos y privacidad.",
+   "contenidos": [
+    "1. Introducción a la Inteligencia Artificial en la enseñanza de idiomas",
+    "2. Introducción a la metodología bilingüe con IA",
+    "3. Asistentes, generación y adaptación de materiales multimodales (inclusión y DUA)",
+    "4. Herramientas de IA para las destrezas y modos de comunicación",
+    "5. Aprendizaje autónomo y asistido por IA",
+    "6. Bibliografía y referencias."
+   ],
+   "resultados_aprendizaje": [
+    "Generar y adaptar materiales de idiomas por nivel con IA",
+    "Combinar herramientas de IA con metodologías activas"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "Docentes de idiomas",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "enseñar y formar",
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/aplicacion-de-la-ia-en-el-aula-artes-plasticas",
+   "Título": "Aplicación de la IA en el aula: Artes Plásticas",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "IA generativa de imagen, video, 3D, diseño gráfico y sonido; procesos creativos híbridos; impacto en profesiones de diseño",
+   "Idioma": "español",
+   "Fecha_Publicación": "2026 (última actualización)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Módulo de especialidad (2026). Sirve también a quien trabaja en diseño y contenido visual, por su repaso de herramientas.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "IA aplicada al trabajo: docencia",
+   "descripcion": "Recorre las herramientas de IA para generar y editar imagen, video, animación, diseño gráfico y sonido, y discute el papel de quien crea cuando trabaja con IA.",
+   "contenidos": [
+    "Te presento a la IA: terminología, historia y panorama actual",
+    "Herramientas de IA para Artes Plásticas y Diseño",
+    "Procesos creativos híbridos"
+   ],
+   "resultados_aprendizaje": [
+    "Elegir herramientas de IA para generar o editar imagen, video y diseño",
+    "Plantear un proceso creativo que combine trabajo propio e IA"
+   ],
+   "herramientas": [
+    "generadores de imagen y video con IA"
+   ],
+   "publico": "Docentes de artes y diseño; personas que crean contenido visual",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "enseñar y formar",
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/aplicacion-de-la-ia-en-el-aula-cientificotecnologico",
+   "Título": "Aplicación de la IA en el aula: Cientificotecnológico",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "IA generativa, modelos y agentes; aprendizaje automático; modelos de lenguaje; RAG, ajuste fino y automatización con agentes",
+   "Idioma": "español",
+   "Fecha_Publicación": "2026 (última actualización)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Módulo de especialidad (abril de 2026) con el contenido técnico más completo del itinerario: buena introducción en español a modelos de lenguaje, recuperación de documentos y agentes.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Da un panorama de las tecnologías de IA actuales, explica tipos de aprendizaje y modelos de lenguaje, y presenta técnicas como instrucciones, RAG, ajuste fino y agentes, con su efecto en ciencias y tecnología.",
+   "contenidos": [
+    "1.Panorámica tecnologías de IA",
+    "2. Aprendizaje automático y Modelos de Lenguaje",
+    "3. Tecnologías avanzadas de IA Generativa",
+    "4. Influencia de la IA en el desarrollo científico y tecnológico",
+    "5. Aplicaciones educativas de IA en el ámbito científico"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar cómo funcionan los modelos de lenguaje y en qué se diferencian aprendizaje automático y profundo",
+    "Describir para qué sirven RAG, ajuste fino y agentes",
+    "Ubicar plataformas y herramientas para ejecutar modelos"
+   ],
+   "herramientas": [
+    "modelos de lenguaje",
+    "plataformas de IA"
+   ],
+   "publico": "Docentes de ciencias y tecnología; personas con base técnica",
+   "requisitos": "Ninguno",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "enseñar y formar",
+    "programar, automatizar y dar soporte técnico",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/aplicacion-de-la-ia-en-el-aula-sociolinguistico",
+   "Título": "Aplicación de la IA en el aula: Sociolingüístico",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Qué son los modelos de lenguaje; sesgos y alucinaciones; redacción de instrucciones con ejemplos; análisis crítico de textos con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "2026 (última actualización)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Módulo de especialidad (marzo de 2026). Su capítulo de redacción de instrucciones, con modelos y ejemplos, sirve a cualquier persona que escribe o resume textos con IA.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Alfabetización en IA",
+   "descripcion": "Explica en lenguaje llano qué es un modelo de lenguaje y sus fallos, enseña a construir buenas instrucciones con varios modelos y ejemplos, y aplica la IA al análisis crítico de textos y discursos.",
+   "contenidos": [
+    "1. Impacto social, lingüístico y literario de la irrupción de la IA",
+    "2. Prompting en el área sociolingüistica",
+    "3. Análisis crítico de textos y discursos con IA",
+    "4. Uso de IA en el aula: Integración práctica, herramientas y proyectos docentes",
+    "5. Interlocutores históricos, escenarios hipotéticos y chatbots",
+    "6. Corrección, modelos de corrección y verificación de originalidad"
+   ],
+   "resultados_aprendizaje": [
+    "Construir instrucciones claras siguiendo un modelo",
+    "Detectar sesgos y alucinaciones en una respuesta",
+    "Usar IA para analizar y comparar textos"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "Docentes de todas las etapas; útil para cualquier persona que forme a otros",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "enseñar y formar",
+    "redactar, resumir y manejar documentos",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/ia4-evaluacion-en-tiempos-de-ia",
+   "Título": "IA4. Evaluación en tiempos de IA",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Evaluación con apoyo de IA; anonimización de trabajos; flujo seguro de datos; rúbricas e instrumentos con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "2026 (última actualización)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Cuarto módulo del itinerario (junio de 2026). Destaca por enseñar a anonimizar trabajos antes de llevarlos a una herramienta de IA. Cita normativa española de protección de datos.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "IA aplicada al trabajo: docencia",
+   "descripcion": "Plantea qué puede y qué no debe hacer la IA al evaluar, enseña técnicas sencillas para anonimizar tareas y propone un flujo seguro del aula a la herramienta, con casos de corrección.",
+   "contenidos": [
+    "1. Introducción: La evaluación en la era de la inteligencia artificial",
+    "2. Anonimización de trabajos y evidencias de aprendizaje",
+    "3. Creación de instrumentos de evaluación",
+    "4. Corrección asistida por IA sin vulnerar datos personales",
+    "5. Generación de analíticas e informes con apoyo de IA",
+    "6. Conclusión final: evaluación con IA al servicio del aprendizaje"
+   ],
+   "resultados_aprendizaje": [
+    "Anonimizar textos y evidencias antes de usar IA",
+    "Crear rúbricas e instrumentos de evaluación con apoyo de IA",
+    "Mantener el control y la decisión de quien evalúa"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "Docentes de todas las etapas; útil para cualquier persona que forme a otros",
+   "requisitos": "Ninguno",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "enseñar y formar",
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/ia-para-la-accesibilidad-y-la-inclusion",
+   "Título": "IA para la accesibilidad y la inclusión",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Accesibilidad digital; diseño universal para el aprendizaje; materiales accesibles con IA; riesgos éticos",
+   "Idioma": "español",
+   "Fecha_Publicación": "2026 (última actualización)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Módulo del itinerario (julio de 2026). El marco normativo de accesibilidad que cita es español y europeo.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "IA aplicada al trabajo: docencia",
+   "descripcion": "Relaciona IA, accesibilidad e inclusión: principios del diseño universal, generación de materiales accesibles con IA y riesgos de usarla con población diversa.",
+   "contenidos": [
+    "1. Introducción. IA, accesibilidad e inclusión",
+    "2. Marco pedagógico. DUA, atención a la diversidad y diseño accesible",
+    "3. Diseño accesible de materiales y experiencias de aprendizaje con IA",
+    "4. Funciones accesibles de la IA",
+    "5. Barreras y perfiles. Apoyos específicos según necesidad educativa",
+    "6. Selección crítica de herramientas"
+   ],
+   "resultados_aprendizaje": [
+    "Adaptar materiales a distintas necesidades con ayuda de IA",
+    "Aplicar principios de diseño universal al usar IA"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "Docentes de todas las etapas; útil para cualquier persona que forme a otros",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "enseñar y formar"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/inteligencia-artificial-con-scratch",
+   "Título": "Inteligencia Artificial Con Scratch",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Asistente virtual en Scratch 3; límites de la programación clásica; entrenar un modelo con Machine Learning for Kids",
+   "Idioma": "español",
+   "Fecha_Publicación": "2025 (última actualización)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Práctica guiada paso a paso para entrenar un modelo de clasificación sin escribir código. Creado en 2022 y revisado en 2025; conviene comprobar que la herramienta siga igual.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Guía para construir un asistente virtual en Scratch y luego darle inteligencia entrenando un modelo de aprendizaje automático con Machine Learning for Kids, de la recolección de ejemplos a la prueba.",
+   "contenidos": [
+    "1. Comenzamos a programar un asistente virtual con Scratch 3.0",
+    "2. Nos encontramos con los límites de la programación clásica.",
+    "3. La herramienta Machine Learning for Kids.",
+    "4. Entrenamos y generamos el modelo de aprendizaje automático.",
+    "5. Probamos nuestro modelo de aprendizaje automático.",
+    "6. Exportamos el modelo a un proyecto Scratch 3.0.",
+    "7. Dotamos de inteligencia a nuestro asistente virtual.",
+    "8. Nuestro asistente virtual en pleno funcionamiento"
+   ],
+   "resultados_aprendizaje": [
+    "Entrenar y probar un modelo sencillo de clasificación de texto",
+    "Integrar el modelo en un programa por bloques"
+   ],
+   "herramientas": [
+    "Scratch",
+    "Machine Learning for Kids"
+   ],
+   "publico": "Docentes y estudiantes; principiantes en aprendizaje automático",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "enseñar y formar",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/la-ia-en-el-dia-a-dia-de-nuestros-hijos-e-hijas",
+   "Título": "La IA en el día a día de nuestros hijos e hijas",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Qué es la IA en palabras sencillas; IA generativa; efectos en infancia y adolescencia; diseño persuasivo; consejos de uso",
+   "Idioma": "español",
+   "Fecha_Publicación": "2026 (última actualización)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Libro breve para familias, actualizado el 14 de diciembre de 2026. Buena puerta de entrada para personas sin ninguna formación previa.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Alfabetización en IA",
+   "descripcion": "Explica en lenguaje cotidiano dónde está ya la IA, qué es la IA generativa y qué efectos tiene en niños y adolescentes, con consejos básicos y un glosario.",
+   "contenidos": [
+    "1. ¿Dónde estamos hoy?",
+    "2. La IA que ya usa tu hijo/a sin saberlo",
+    "3. Inteligencia Artificial Generativa (IAG)",
+    "4. ¿Qué es la IA en palabras sencillas?",
+    "5. Repercusiones en la infancia y adolescencia",
+    "6. Mecanismos de retención y diseño persuasivo: Dopamine Design",
+    "7. Consejos básicos para el uso de IA"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar con palabras sencillas qué es la IA y dónde se usa",
+    "Aplicar pautas básicas de uso responsable en casa"
+   ],
+   "herramientas": [],
+   "publico": "Madres, padres y personas cuidadoras",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/curso-basico-de-hojas-de-calculo",
+   "Título": "Curso Básico De Hojas De Cálculo",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Fórmulas y funciones; referencias; gráficos; herramientas de presentación; trabajo cooperativo",
+   "Idioma": "español",
+   "Fecha_Publicación": "2022 (última actualización)",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Cubre lo esencial en Excel, Calc y Google Drive. Está en la plataforma desde enero de 2022 sin cambios posteriores y el contenido puede ser anterior: capturas de versiones viejas. No trata IA.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Datos",
+   "descripcion": "Introduce las hojas de cálculo en tres programas, la sintaxis de funciones y los tipos de referencia, la creación de gráficos y herramientas para presentar e imprimir resultados.",
+   "contenidos": [
+    "1. Comenzando con las hojas de cálculo",
+    "Tema 1. Microsoft Excel",
+    "Tema 2. Calc de OpenOffice",
+    "Tema 3. Google Drive",
+    "2 Trabajando con fórmulas",
+    "3 Gráficos",
+    "4 Otras herramientas",
+    "M5: Trabajo cooperativo | M5: Trabajo cooperativo",
+    "M5: Trabajo cooperativo"
+   ],
+   "resultados_aprendizaje": [
+    "Escribir fórmulas y funciones básicas",
+    "Crear y editar gráficos",
+    "Compartir una hoja para trabajo en grupo"
+   ],
+   "herramientas": [
+    "Excel",
+    "LibreOffice Calc",
+    "Hojas de cálculo de Google"
+   ],
+   "publico": "Docentes y principiantes",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/bases-de-datos-relacionales-y-lenguaje-sql",
+   "Título": "Bases de datos relacionales y lenguaje SQL",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Bases de datos relacionales; diagramas entidad-relación; DDL y DML; consultas SQL",
+   "Idioma": "español",
+   "Fecha_Publicación": "2026 (última actualización)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Curso completo de diseño y consulta de bases de datos con herramientas libres, actualizado en julio de 2026.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Datos",
+   "descripcion": "Va del concepto de base de datos al diseño con diagramas entidad-relación, su paso al modelo relacional, la creación de tablas y las consultas SQL básicas y calculadas.",
+   "contenidos": [
+    "Módulo 1. Las bases de datos",
+    "Módulo 2. Diseño de una base de datos",
+    "Módulo 3. Implementación del modelo relacional en un SGBD",
+    "Módulo 4. Consultas básicas SQL"
+   ],
+   "resultados_aprendizaje": [
+    "Diseñar una base de datos con un diagrama entidad-relación",
+    "Crear tablas e insertar datos con SQL",
+    "Escribir consultas de selección y cálculo"
+   ],
+   "herramientas": [
+    "SQL",
+    "DIA",
+    "ERD Plus"
+   ],
+   "publico": "Docentes de informática; principiantes en bases de datos",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/libre-office-base",
+   "Título": "Libre Office Base",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Tablas, relaciones, formularios, consultas e informes en LibreOffice Base",
+   "Idioma": "español",
+   "Fecha_Publicación": "2023 (última actualización)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Manual práctico de una herramienta gratuita de bases de datos de escritorio (2023). No trata IA.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Datos",
+   "descripcion": "Enseña a planear y crear una base de datos en LibreOffice Base: tablas, relaciones, formularios, consultas e informes, y a usar una hoja de cálculo como fuente de datos.",
+   "contenidos": [
+    "¿Qué es Base?",
+    "Planificar una base de datos",
+    "Crear una base de datos nueva",
+    "Crear tablas",
+    "Definir relaciones",
+    "Crear un formulario de base de datos",
+    "Usar el asistente para crear un formulario",
+    "Modificar un formulario",
+    "Acceder a otras bases de datos"
+   ],
+   "resultados_aprendizaje": [
+    "Crear tablas y relaciones",
+    "Construir formularios, consultas e informes"
+   ],
+   "herramientas": [
+    "LibreOffice Base"
+   ],
+   "publico": "Docentes y personal administrativo",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/introduccion-a-python",
+   "Título": "Introducción A Python",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Instalación; primeros programas; ejercicios de autoevaluación con soluciones",
+   "Idioma": "español",
+   "Fecha_Publicación": "2025 (última actualización)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Curso corto de unas 20 horas según su presentación, basado en 14 programas comentados. En la plataforma desde 2022, revisado en 2025.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Introduce Python con programas de ejemplo que crecen en dificultad, cada bloque con ejercicios de autoevaluación resueltos.",
+   "contenidos": [
+    "1. Iniciación a Python",
+    "2. Entrando en materia",
+    "3. Llegando al final"
+   ],
+   "resultados_aprendizaje": [
+    "Instalar Python y ejecutar programas",
+    "Escribir programas sencillos con variables, condiciones y ciclos"
+   ],
+   "herramientas": [
+    "Python"
+   ],
+   "publico": "Docentes y principiantes",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": 20,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/python-for-everybody",
+   "Título": "Python for Everybody",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Variables, condicionales, funciones, ciclos, cadenas, archivos, listas, diccionarios, expresiones regulares, servicios web, bases de datos",
+   "Idioma": "español",
+   "Fecha_Publicación": "2025 (última actualización)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Adaptación en español del curso Python para todos (2025), con énfasis en manejo de datos. Deriva de un material con licencia abierta de otro autor; no comprobé la atribución.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Recorre los fundamentos de Python 3 con orientación al análisis de datos: estructuras, archivos, expresiones regulares, consumo de servicios web y bases de datos.",
+   "contenidos": [
+    "1 Comenzando el viaje",
+    "2 Variables",
+    "3 Condicionales",
+    "4 Funciones",
+    "5 Bucles",
+    "6 Cadenas",
+    "7 Archivos",
+    "8 Listas",
+    "9 Diccionarios",
+    "10 Tuplas"
+   ],
+   "resultados_aprendizaje": [
+    "Leer y procesar archivos de datos con Python",
+    "Consultar servicios web y guardar datos en una base de datos"
+   ],
+   "herramientas": [
+    "Python",
+    "SQLite"
+   ],
+   "publico": "Principiantes",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/fundamentos-de-programacion-estructurada-con-pseint-y-scratch",
+   "Título": "Fundamentos de programación estructurada con PSeInt y Scratch",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Diagramas de flujo; entradas, salidas, almacenamiento y procesamiento; funciones; ejercicios graduados",
+   "Idioma": "español",
+   "Fecha_Publicación": "2024 (última actualización)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Bases de lógica de programación en seudocódigo en español, con ejercicios resueltos. Revisado en 2024.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Enseña a pensar un programa antes de escribirlo: diagramas de flujo, estructuras básicas y funciones, practicadas en PSeInt y en Scratch con ejercicios de dificultad creciente.",
+   "contenidos": [
+    "Introducción a la programación",
+    "¿Qué es programar? Programación estructurada",
+    "Diagramas de flujo",
+    "Primeros pasos con PSeInt y Scratch",
+    "¿Qué es PSeInt y qué es Scratch?",
+    "Instalación",
+    "Interfaz",
+    "Elementos básicos en programación",
+    "Salidas",
+    "Entradas"
+   ],
+   "resultados_aprendizaje": [
+    "Representar un algoritmo con un diagrama de flujo",
+    "Resolver problemas sencillos en seudocódigo"
+   ],
+   "herramientas": [
+    "PSeInt",
+    "Scratch"
+   ],
+   "publico": "Docentes y personas que empiezan a programar",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/proteccion-de-datos",
+   "Título": "PROTECCIÓN DE DATOS (módulo 1 del itinerario COFO)",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Dato personal y tratamiento; responsables y encargados; principios; licitud; consentimiento; menores en internet",
+   "Idioma": "español",
+   "Fecha_Publicación": "2025 (última actualización)",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Texto claro sobre conceptos de protección de datos (2025), pero es norma española y europea (RGPD y LOPDGDD) y está pensado para centros educativos de Aragón. En Colombia rige la Ley 1581 de 2012: sirve por los conceptos, no por la norma.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Explica por qué se protegen los datos personales, quién responde por su tratamiento, qué principios lo rigen y cuándo es lícito, con atención al consentimiento y a los menores.",
+   "contenidos": [
+    "1. CONTEXTO",
+    "2. LA RAZÓN DE SER DE LA PROTECCIÓN DE DATOS",
+    "3. DATOS PERSONALES Y TRATAMIENTO DE DATOS PERSONALES",
+    "4. RESPONSABLES DEL TRATAMIENTO Y ENCARGADOS DEL TRATAMIENTO",
+    "5. PRINCIPIOS QUE HAN DE REGIR TODO TRATAMIENTO",
+    "6. CAUSAS DE LICITUD DE LOS TRATAMIENTOS",
+    "7. EL CUMPLIMIENTO DE UNA MISIÓN EN INTERÉS PÚBLICO",
+    "8. EL CONSENTIMIENTO",
+    "9. PROTECCIÓN DE DATOS DE LOS MENORES EN INTERNET",
+    "10. UN EJEMPLO DE TEXTO INFORMATIVO ADAPTADO –MEDIANTE EXPLICACIONES EN CURSIVA -A LOS MENORES DE EDAD CAPACES DE CONSENTIR"
+   ],
+   "resultados_aprendizaje": [
+    "Identificar qué es un dato personal y un tratamiento",
+    "Distinguir responsable y encargado",
+    "Reconocer cuándo hace falta consentimiento"
+   ],
+   "herramientas": [],
+   "publico": "Docentes de todas las etapas; útil para cualquier persona que forme a otros",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/ciudadania-digital",
+   "Título": "Ciudadanía Digital",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Alfabetización digital; seguridad, ciberataques y suplantación; privacidad e identidad digital; licencias; uso responsable",
+   "Idioma": "español",
+   "Fecha_Publicación": "2024 (última actualización)",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. En la plataforma desde 2022 y revisado en 2024; parte del contenido es del marco español de competencia digital docente.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Repasa los marcos de competencia digital y dedica capítulos a seguridad, enlaces fraudulentos, privacidad, identidad digital, licencias de contenidos y uso responsable.",
+   "contenidos": [
+    "Capítulo 1 Alfabetización digital: Marcos de referencia",
+    "Capítulo 2 Seguridad",
+    "Capítulo 3 Licencias",
+    "Capítulo 4 Uso responsable y ético"
+   ],
+   "resultados_aprendizaje": [
+    "Reconocer correos y enlaces fraudulentos",
+    "Cuidar la identidad digital propia",
+    "Usar y citar contenidos con licencia abierta"
+   ],
+   "herramientas": [],
+   "publico": "Docentes de todas las etapas; útil para cualquier persona que forme a otros",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/posicionamiento-seo",
+   "Título": "Posicionamiento Seo",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Qué es el posicionamiento en buscadores; palabras clave; calendario editorial; redacción para buscadores; enlaces; analítica",
+   "Idioma": "español",
+   "Fecha_Publicación": "2024 (última actualización)",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Introducción práctica al posicionamiento web, revisada en 2024. No incorpora los cambios que la IA ha traído a los buscadores.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Ventas y mercadeo digital (sin IA)",
+   "descripcion": "Presenta el posicionamiento en buscadores desde cero: optimización en la página, búsqueda de palabras clave, planeación de contenidos, pautas de redacción, obtención de enlaces y medición.",
+   "contenidos": [
+    "1. El concepto",
+    "2. Preparando el terreno",
+    "3. Generando contenido",
+    "4. Linkbuilding",
+    "5. Youtube-SEO"
+   ],
+   "resultados_aprendizaje": [
+    "Investigar palabras clave",
+    "Planear y redactar contenido pensado para buscadores",
+    "Leer datos básicos de Google Analytics y Search Console"
+   ],
+   "herramientas": [
+    "Google Analytics",
+    "Google Search Console"
+   ],
+   "publico": "Docentes y personas que gestionan un sitio web o un negocio pequeño",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://libros.catedu.es/books/herramientas-digitales-para-la-evaluacion",
+   "Título": "Herramientas digitales para la evaluación",
+   "Institución": "Centro Aragonés de Tecnologías para la Educación (CATEDU), Gobierno de Aragón",
+   "País": "España",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Evaluación inicial, formativa y sumativa; rúbricas digitales; hojas de cálculo para notas: funciones, visualización y gráficas",
+   "Idioma": "español",
+   "Fecha_Publicación": "2024 (última actualización)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Libro web de un curso de Aularagón, de lectura libre y sin registro. La tutoría y la certificación son solo para docentes de Aragón; desde Colombia se usa como material de autoestudio. Incluye un bloque aplicado de hojas de cálculo para llevar calificaciones y leer resultados con gráficas. Revisado en enero de 2024.",
+   "plataforma": "libros.catedu.es (BookStack)",
+   "area_guia": "Datos",
+   "descripcion": "Recorre herramientas para evaluar en cada momento del curso y dedica el bloque final a usar hojas de cálculo para registrar notas, calcular y visualizar resultados.",
+   "contenidos": [
+    "Evaluación y protección de datos",
+    "Evaluación inicial",
+    "Herramientas digitales para la evaluación inicial",
+    "Resumen de Apps del módulo",
+    "Evaluación formativa",
+    "Herramientas para dar retroalimentación en diferentes formatos",
+    "Rúbricas digitales. Aeducar, Google Classroom y Corubrics",
+    "Herramientas para realizar un portafolio digital",
+    "Evaluación sumativa",
+    "Antes de empezar..."
+   ],
+   "resultados_aprendizaje": [
+    "Montar una hoja de cálculo de calificaciones con funciones básicas",
+    "Leer resultados de un grupo con gráficas",
+    "Crear rúbricas digitales"
+   ],
+   "herramientas": [
+    "hojas de cálculo",
+    "Moodle",
+    "Google Classroom"
+   ],
+   "publico": "Docentes de todas las etapas; útil para cualquier persona que forme a otros",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-NC (indicada en la página del libro)",
+   "tema_demanda": [
+    "enseñar y formar",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://formacion.intef.es/aulaenabierto/course/view.php?id=177",
+   "Título": "IA práctica para docentes",
+   "Institución": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF), Ministerio de Educación, Formación Profesional y Deportes",
+   "País": "España",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "IA en la educación; marco ético y normativo; pensamiento crítico; creación de contenidos; creación de aplicaciones sencillas",
+   "Idioma": "español",
+   "Fecha_Publicación": "octubre de 2026",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Material de un curso del INTEF publicado en «Aula en Abierto», de acceso sin registro y a ritmo propio. No hay tutoría ni certificado en esta modalidad (los cursos tutorizados con certificado son para docentes de España). Itinerario de microformaciones recién actualizado, breve y aplicado. El marco normativo es el europeo y español.",
+   "plataforma": "Aula en Abierto (Moodle del INTEF)",
+   "area_guia": "IA aplicada al trabajo: docencia",
+   "descripcion": "Cinco microformaciones cortas sobre el uso de IA en la docencia: del panorama y las normas a la creación de contenidos y de pequeñas aplicaciones con ayuda de IA.",
+   "contenidos": [
+    "IA en la educación",
+    "Marco ético y normativo",
+    "Pensamiento crítico",
+    "Creación de contenidos",
+    "Creación de aplicaciones sencillas"
+   ],
+   "resultados_aprendizaje": [
+    "Crear contenidos de clase con asistentes de IA",
+    "Armar una aplicación sencilla con ayuda de IA",
+    "Aplicar criterios éticos y normativos al usarla"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "Docentes; útil para formadores en general",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-SA 4.0",
+   "tema_demanda": [
+    "enseñar y formar",
+    "redactar, resumir y manejar documentos",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://formacion.intef.es/aulaenabierto/course/view.php?id=163",
+   "Título": "Pensamiento crítico e IA. Orientaciones para el aula y para centros educativos",
+   "Institución": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF), Ministerio de Educación, Formación Profesional y Deportes",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Marco normativo de la IA en educación; estrategias de pensamiento crítico; integración de la IA en los centros",
+   "Idioma": "español",
+   "Fecha_Publicación": "septiembre de 2026",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Material de un curso del INTEF publicado en «Aula en Abierto», de acceso sin registro y a ritmo propio. No hay tutoría ni certificado en esta modalidad (los cursos tutorizados con certificado son para docentes de España). Actualizado en septiembre de 2026. El marco normativo que describe es el español y europeo.",
+   "plataforma": "Aula en Abierto (Moodle del INTEF)",
+   "area_guia": "Alfabetización en IA",
+   "descripcion": "Ofrece orientaciones para usar IA sin renunciar al juicio propio: marco normativo, estrategias para fomentar el pensamiento crítico y pautas para integrarla en una institución.",
+   "contenidos": [
+    "IA en el ámbito educativo. Marco normativo",
+    "Estrategias para fomentar el pensamiento crítico",
+    "Integración de la IA en los centros"
+   ],
+   "resultados_aprendizaje": [
+    "Plantear actividades que ejerciten el pensamiento crítico frente a respuestas de IA",
+    "Proponer pautas de uso de IA en una institución"
+   ],
+   "herramientas": [],
+   "publico": "Docentes; útil para formadores en general",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato comprobado en la página del curso (las microformaciones del mismo sitio declaran Creative Commons BY-SA 4.0)",
+   "tema_demanda": [
+    "enseñar y formar",
+    "general: alfabetización en IA",
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://formacion.intef.es/aulaenabierto/course/view.php?id=162",
+   "Título": "Orientaciones para integrar la IA en centros educativos",
+   "Institución": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF), Ministerio de Educación, Formación Profesional y Deportes",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Nuevos escenarios de aprendizaje con IA; normativas y marcos orientativos; integración en la institución",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Material de un curso del INTEF publicado en «Aula en Abierto», de acceso sin registro y a ritmo propio. No hay tutoría ni certificado en esta modalidad (los cursos tutorizados con certificado son para docentes de España). La página no muestra fecha; por su numeración en la plataforma parece de 2026, sin confirmar. Normativa española y europea.",
+   "plataforma": "Aula en Abierto (Moodle del INTEF)",
+   "area_guia": "IA aplicada al trabajo: docencia",
+   "descripcion": "Guía para equipos directivos y docentes sobre cómo incorporar la IA a una institución educativa: escenarios, normas y pasos de integración.",
+   "contenidos": [
+    "IA y educación: nuevos escenarios de aprendizaje",
+    "Normativas y marcos orientativos",
+    "Integración de la IA en los centros educativos"
+   ],
+   "resultados_aprendizaje": [
+    "Elaborar un plan básico de integración de IA en una institución",
+    "Ubicar las normas y marcos que la condicionan"
+   ],
+   "herramientas": [],
+   "publico": "Directivos y docentes",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato comprobado en la página del curso (las microformaciones del mismo sitio declaran Creative Commons BY-SA 4.0)",
+   "tema_demanda": [
+    "enseñar y formar",
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://formacion.intef.es/aulaenabierto/course/view.php?id=85",
+   "Título": "Inteligencia artificial",
+   "Institución": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF), Ministerio de Educación, Formación Profesional y Deportes",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "IA en el día a día; sensores e internet de las cosas; ética; aprendizaje automático; aprendizaje profundo; macrodatos",
+   "Idioma": "español",
+   "Fecha_Publicación": "mayo de 2024",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Material de un curso del INTEF publicado en «Aula en Abierto», de acceso sin registro y a ritmo propio. No hay tutoría ni certificado en esta modalidad (los cursos tutorizados con certificado son para docentes de España). Seis bloques, tres divulgativos y tres sobre algoritmos, con última actualización en mayo de 2024: no cubre a fondo la IA generativa reciente.",
+   "plataforma": "Aula en Abierto (Moodle del INTEF)",
+   "area_guia": "Alfabetización en IA",
+   "descripcion": "Curso de base sobre IA en dos tramos: uno divulgativo (usos cotidianos, sensores, ética) y otro sobre cómo funcionan el aprendizaje automático, el aprendizaje profundo y los macrodatos.",
+   "contenidos": [
+    "IA Divulgativa 1. En el día a día",
+    "IA Divulgativa 2. Sensores e IOT",
+    "IA Divulgativa 3. Ética",
+    "IA Algoritmos 1. Aprendizaje automático",
+    "IA Algoritmos 2. Deep learning",
+    "IA Algoritmos 3. Big data"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar qué es la IA y dónde se usa",
+    "Describir en términos generales cómo aprende un modelo"
+   ],
+   "herramientas": [],
+   "publico": "Docentes; útil para formadores en general",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato comprobado en la página del curso (las microformaciones del mismo sitio declaran Creative Commons BY-SA 4.0)",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "enseñar y formar"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://formacion.intef.es/aulaenabierto/course/view.php?id=87",
+   "Título": "Programación con Python",
+   "Institución": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF), Ministerio de Educación, Formación Profesional y Deportes",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Variables, condicionales y ciclos; listas; funciones; objetos; web; interfaz gráfica",
+   "Idioma": "español",
+   "Fecha_Publicación": "mayo de 2024",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Material de un curso del INTEF publicado en «Aula en Abierto», de acceso sin registro y a ritmo propio. No hay tutoría ni certificado en esta modalidad (los cursos tutorizados con certificado son para docentes de España). Curso de Python en seis bloques con actividad final de propuesta didáctica. Actualizado en mayo de 2024.",
+   "plataforma": "Aula en Abierto (Moodle del INTEF)",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Enseña Python desde las estructuras básicas hasta la programación orientada a objetos, la relación con la web y las interfaces gráficas.",
+   "contenidos": [
+    "Python 1. Variables, condicionales y bucles",
+    "Python 2. Listas y booleanos",
+    "Python 3. Funciones",
+    "Python 4. Programación orientada a objetos",
+    "Python 5. Relación con la web",
+    "Python 6. Interfaz gráfica de usuario"
+   ],
+   "resultados_aprendizaje": [
+    "Escribir programas con funciones y listas",
+    "Crear una interfaz gráfica sencilla"
+   ],
+   "herramientas": [
+    "Python"
+   ],
+   "publico": "Docentes; útil para formadores en general",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato comprobado en la página del curso (las microformaciones del mismo sitio declaran Creative Commons BY-SA 4.0)",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://formacion.intef.es/aulaenabierto/course/view.php?id=74",
+   "Título": "Ciudadanía e identidad Digital",
+   "Institución": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF), Ministerio de Educación, Formación Profesional y Deportes",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Identidad digital; competencias del ciudadano digital; seguridad y privacidad en internet",
+   "Idioma": "español",
+   "Fecha_Publicación": "noviembre de 2023",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Material de un curso del INTEF publicado en «Aula en Abierto», de acceso sin registro y a ritmo propio. No hay tutoría ni certificado en esta modalidad (los cursos tutorizados con certificado son para docentes de España). Tres bloques sobre identidad, competencias y seguridad. Actualizado en noviembre de 2023.",
+   "plataforma": "Aula en Abierto (Moodle del INTEF)",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Trata cómo se construye la identidad digital, qué habilidades necesita un ciudadano digital y cómo cuidar la seguridad y la privacidad en internet.",
+   "contenidos": [
+    "1. La construcción de nuestra identidad digital",
+    "2. Habilidades y competencias del ciudadano digital",
+    "3. Seguridad y privacidad en Internet"
+   ],
+   "resultados_aprendizaje": [
+    "Gestionar la identidad digital propia",
+    "Aplicar medidas básicas de seguridad y privacidad"
+   ],
+   "herramientas": [],
+   "publico": "Docentes; útil para formadores en general",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato comprobado en la página del curso (las microformaciones del mismo sitio declaran Creative Commons BY-SA 4.0)",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://formacion.intef.es/aulaenabierto/course/view.php?id=59",
+   "Título": "Protección de datos personales en los centros educativos",
+   "Institución": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF), Ministerio de Educación, Formación Profesional y Deportes",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Ciclo de vida de los datos personales; gestión de la privacidad; derechos de los interesados e incidentes; menores y grabaciones",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Material de un curso del INTEF publicado en «Aula en Abierto», de acceso sin registro y a ritmo propio. No hay tutoría ni certificado en esta modalidad (los cursos tutorizados con certificado son para docentes de España). Norma española y europea (RGPD y LOPDGDD) aplicada a colegios: útil por el método (ciclo de vida del dato, gestión de incidentes), no por la norma. La página no muestra fecha de actualización. Los libros se descargan en PDF.",
+   "plataforma": "Aula en Abierto (Moodle del INTEF)",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Explica cómo tratar datos personales en una institución educativa a lo largo de su ciclo de vida, cómo atender derechos de las personas y cómo responder ante un incidente de seguridad.",
+   "contenidos": [
+    "1. El ciclo de vida de los datos personales en los Centros Educativos",
+    "2. Gestión de la Privacidad en los Centros Educativos",
+    "3. Derechos de los Interesados. Gestión de Incidentes de Seguridad",
+    "4. La protección de los menores. Grabaciones en el ámbito educativo"
+   ],
+   "resultados_aprendizaje": [
+    "Describir el ciclo de vida de los datos personales en una institución",
+    "Responder ante un incidente de seguridad con datos personales"
+   ],
+   "herramientas": [],
+   "publico": "Docentes; útil para formadores en general",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato comprobado en la página del curso (las microformaciones del mismo sitio declaran Creative Commons BY-SA 4.0)",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento",
+    "enseñar y formar"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://formacion.intef.es/aulaenabierto/course/view.php?id=172",
+   "Título": "Bienestar digital",
+   "Institución": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF), Ministerio de Educación, Formación Profesional y Deportes",
+   "País": "España",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "Hábitos digitales saludables; privacidad, seguridad y protección de datos; identidad y ciudadanía digital; convivencia en línea",
+   "Idioma": "español",
+   "Fecha_Publicación": "octubre de 2026",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Material de un curso del INTEF publicado en «Aula en Abierto», de acceso sin registro y a ritmo propio. No hay tutoría ni certificado en esta modalidad (los cursos tutorizados con certificado son para docentes de España). Microformaciones actualizadas en octubre de 2026; el bloque 2 es el que interesa a esta área.",
+   "plataforma": "Aula en Abierto (Moodle del INTEF)",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Microaprendizajes para crear entornos digitales sanos y seguros: hábitos, privacidad y protección de datos, identidad digital y convivencia.",
+   "contenidos": [
+    "1. Bienestar digital y hábitos saludables",
+    "2. Privacidad, seguridad y protección de datos",
+    "3. Identidad y ciudadanía digital responsable",
+    "4. Convivencia y acompañamiento en entornos digitales"
+   ],
+   "resultados_aprendizaje": [
+    "Aplicar medidas de privacidad y seguridad en el uso diario",
+    "Acompañar a otros en un uso responsable"
+   ],
+   "herramientas": [],
+   "publico": "Docentes; útil para formadores en general",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons BY-SA 4.0",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento",
+    "enseñar y formar"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.incibe.es/empresas/formacion/itinerarios-interactivos",
+   "Título": "Itinerarios interactivos de ciberseguridad por sectores empresariales",
+   "Institución": "Instituto Nacional de Ciberseguridad (INCIBE)",
+   "País": "España",
+   "Tipo_Recurso": "video (diez itinerarios interactivos por sector)",
+   "Temas_Específicos": "Ciberseguridad básica para empleados según el sector: industria, construcción, salud, comercio mayorista y minorista, turismo y ocio, logística, educación, asociaciones, servicios profesionales",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por adaptar la formación básica en ciberseguridad al oficio: cada empresa elige el itinerario de su sector. Se abre en itinerarios.incibe.es; la portada cargó sin pedir registro, pero no se recorrió un itinerario completo. La página no indica duración ni fecha. Los diez itinerarios comparten una sola dirección, por eso se cuentan como un recurso. Ejemplos y normas de España.",
+   "plataforma": "itinerarios.incibe.es",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Videos interactivos cortos en los que dos socios de una empresa enfrentan situaciones cotidianas de riesgo y muestran qué hacer para proteger la organización, con una versión para cada sector.",
+   "contenidos": [
+    "Industria",
+    "Construcción",
+    "Salud",
+    "Comercio mayorista",
+    "Comercio minorista",
+    "Turismo y ocio",
+    "Logística",
+    "Educación",
+    "Asociaciones",
+    "Servicios profesionales"
+   ],
+   "resultados_aprendizaje": [
+    "Reconocer las situaciones de riesgo más comunes en su sector",
+    "Aplicar medidas básicas de protección en el puesto de trabajo"
+   ],
+   "herramientas": [],
+   "publico": "Empleados de pequeñas empresas y trabajadores independientes",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento",
+    "atender y responder a clientes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.incibe.es/empresas/formacion/juego-rol-pyme-seguridad",
+   "Título": "Juego de rol. ¿Estás preparado para ser atacado?",
+   "Institución": "Instituto Nacional de Ciberseguridad (INCIBE)",
+   "País": "España",
+   "Tipo_Recurso": "simulador (juego de rol con manual, presentaciones y soluciones descargables)",
+   "Temas_Específicos": "Respuesta a incidentes: infección por programas maliciosos, suplantación alojada en la web propia, fuga de información, ingeniería social, red de equipos zombis",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por ser un ejercicio práctico de respuesta a incidentes para equipos pequeños, sin requisitos técnicos y con el material descargable desde la página. La página no indica fecha. Los canales de reporte que cita son los de España.",
+   "plataforma": "incibe.es",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Cinco retos que simulan incidentes frecuentes en una empresa pequeña. Un dinamizador reparte el escenario, el equipo decide cómo responder y al final se compara con la solución propuesta.",
+   "contenidos": [
+    "Infección por malware",
+    "Un phishing alojado en la página web de la empresa",
+    "Fuga de información",
+    "Ataque de ingeniería social",
+    "Formar parte de una botnet sin saberlo"
+   ],
+   "resultados_aprendizaje": [
+    "Organizar la respuesta de un equipo ante un incidente",
+    "Decidir qué comunicar y a quién durante una crisis"
+   ],
+   "herramientas": [],
+   "publico": "Pequeñas empresas, trabajadores independientes y sus equipos",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.incibe.es/ciudadania/formacion/talleres",
+   "Título": "Talleres de ciberseguridad para la ciudadanía",
+   "Institución": "Instituto Nacional de Ciberseguridad (INCIBE)",
+   "País": "España",
+   "Tipo_Recurso": "video (once talleres y seminarios grabados, con presentación y guion descargables)",
+   "Temas_Específicos": "Compras seguras; protección de móviles; fraudes por correo, SMS y llamadas; redes sociales e identidad digital; contraseñas; privacidad y seguridad de la cuenta de Google; equipos Windows y macOS",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por cubrir en video los hábitos básicos de seguridad con material para replicar el taller. Los videos están en YouTube, enlazados desde la página de INCIBE. La página no indica fechas ni duración.",
+   "plataforma": "incibe.es (videos en YouTube)",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Once talleres grabados sobre seguridad cotidiana: comprar en línea, proteger el celular, reconocer fraudes, gestionar contraseñas y configurar la privacidad de cuentas y equipos.",
+   "contenidos": [
+    "Consejos para comprar seguro por Internet",
+    "Herramientas básicas de protección de dispositivos móviles",
+    "Riesgos en tiendas online, correos, SMS y llamadas fraudulentas",
+    "Fraudes en redes sociales e identidad digital",
+    "Aprende a contrastar la información",
+    "Gestiona tus contraseñas de forma segura",
+    "Seguridad y privacidad en servicios de Internet",
+    "Seguridad en Windows y macOS",
+    "Seguridad en Android e iOS",
+    "Seguridad de tu cuenta de Google",
+    "Privacidad de tu cuenta de Google"
+   ],
+   "resultados_aprendizaje": [
+    "Reconocer fraudes frecuentes",
+    "Configurar contraseñas, cuentas y dispositivos de forma segura"
+   ],
+   "herramientas": [
+    "Android",
+    "iOS",
+    "Windows",
+    "cuenta de Google"
+   ],
+   "publico": "Público general",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.incibe.es/ciudadania/formacion/actividades",
+   "Título": "Actividades interactivas de ciberseguridad",
+   "Institución": "Instituto Nacional de Ciberseguridad (INCIBE)",
+   "País": "España",
+   "Tipo_Recurso": "simulador (recursos interactivos)",
+   "Temas_Específicos": "Ingeniería social; suplantación bancaria por correo y SMS; permisos de las aplicaciones; dispositivos inteligentes del hogar; videoconsolas",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por ser práctica breve con casos: la persona decide y recibe la respuesta. La página no indica fechas ni pide registro para verla; no se ejecutó cada actividad.",
+   "plataforma": "incibe.es",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Recursos interactivos para poner a prueba hábitos de seguridad: detectar engaños en siete casos, saber qué hacer tras caer en una suplantación bancaria y decidir qué permisos dar a una aplicación.",
+   "contenidos": [
+    "Prueba de detección de ingeniería social",
+    "Qué hacer ante un phishing o smishing bancario",
+    "Acepto o no acepto: permisos de las apps",
+    "Privacidad y seguridad en videoconsolas"
+   ],
+   "resultados_aprendizaje": [
+    "Detectar intentos de engaño",
+    "Revisar los permisos que pide una aplicación"
+   ],
+   "herramientas": [],
+   "publico": "Público general",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.incibe.es/ciudadania/formacion/guias/guia-de-ciberataques",
+   "Título": "Guía de ciberataques. Todo lo que debes saber a nivel usuario",
+   "Institución": "Instituto Nacional de Ciberseguridad (INCIBE)",
+   "País": "España",
+   "Tipo_Recurso": "libro web (guía didáctica descargable)",
+   "Temas_Específicos": "Ataques a contraseñas, por ingeniería social, a las conexiones y por programas maliciosos; más de 30 tipos de ataque",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como material de referencia para una sesión de alfabetización en seguridad: clasifica y explica más de treinta ataques con lenguaje de usuario. La página no muestra fecha de edición.",
+   "plataforma": "incibe.es",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Guía que ordena los ciberataques en cuatro familias y explica cómo funciona cada uno y cómo protegerse, de la suplantación por correo al secuestro de recursos para minar criptomonedas.",
+   "contenidos": [
+    "Ataques a contraseñas",
+    "Ataques por ingeniería social",
+    "Ataques a las conexiones",
+    "Ataques por malware"
+   ],
+   "resultados_aprendizaje": [
+    "Reconocer los tipos de ataque más comunes",
+    "Aplicar la medida de protección que corresponde a cada uno"
+   ],
+   "herramientas": [],
+   "publico": "Público general",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.incibe.es/ciudadania/formacion/guias/guia-para-aprender-identificar-fraudes-online",
+   "Título": "Guía para aprender a identificar fraudes online",
+   "Institución": "Instituto Nacional de Ciberseguridad (INCIBE)",
+   "País": "España",
+   "Tipo_Recurso": "libro web (guía didáctica descargable)",
+   "Temas_Específicos": "Fraudes en línea y cómo reconocerlos",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Tomada del listado de guías de INCIBE sin abrir la ficha: tema pertinente para atención a clientes y ventas en línea; falta confirmar fecha y extensión.",
+   "plataforma": "incibe.es",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Guía para reconocer los fraudes más habituales en internet.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "Público general",
+   "requisitos": "sin dato",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://online.orangedigitalcenter.es/courses/18",
+   "Título": "Uso seguro y responsable de las TIC",
+   "Institución": "Fundación Orange (Orange Digital Center)",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea (MOOC)",
+   "Temas_Específicos": "Identidad digital; privacidad en la red; netiqueta; riesgos para adolescentes",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Curso gratuito del Orange Digital Center con registro en la plataforma; el botón de matrícula aparecía activo el 14 de diciembre de 2026. La ficha no indica restricción de residencia, pero no se probó el registro desde Colombia. La ficha no muestra fecha de publicación. Hecho con profesorado de la Universidad Politécnica de Madrid; trae guía didáctica descargable. Enfoque escolar.",
+   "plataforma": "online.orangedigitalcenter.es",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Curso de diez horas sobre identidad digital, gestión de la privacidad, buenas maneras en la red y riesgos para adolescentes.",
+   "contenidos": [
+    "Identidad digital y gestión de la privacidad en la red",
+    "Netiqueta",
+    "Riesgos para adolescentes en la red"
+   ],
+   "resultados_aprendizaje": [
+    "Gestionar la privacidad propia en la red",
+    "Reconocer riesgos frecuentes para adolescentes"
+   ],
+   "herramientas": [],
+   "publico": "Docentes, familias y público general",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": 10,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento",
+    "enseñar y formar"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://online.orangedigitalcenter.es/courses/33",
+   "Título": "Protección de dispositivos y contenido digital",
+   "Institución": "Fundación Orange (Orange Digital Center), con UPM, INCIBE y CRIF Las Acacias",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea (SPOOC, a ritmo propio)",
+   "Temas_Específicos": "Protección de dispositivos; protección del contenido digital; cómo enseñarlo",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Curso gratuito del Orange Digital Center con registro en la plataforma; el botón de matrícula aparecía activo el 14 de diciembre de 2026. La ficha no indica restricción de residencia, pero no se probó el registro desde Colombia. La ficha no muestra fecha de publicación. Elaborado por la UPM, Orange, INCIBE y el CRIF Las Acacias; cubre la competencia 4.1 del marco de competencia digital docente español.",
+   "plataforma": "online.orangedigitalcenter.es",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Enseña a proteger los dispositivos de uso diario y profesional y los contenidos que guardan, y da pautas para transmitirlo a estudiantes.",
+   "contenidos": [
+    "Protección de dispositivos",
+    "Protección de contenido digital"
+   ],
+   "resultados_aprendizaje": [
+    "Proteger computadores y celulares de uso diario",
+    "Enseñar esas medidas a otros"
+   ],
+   "herramientas": [],
+   "publico": "Docentes y público general",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento",
+    "enseñar y formar"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://online.orangedigitalcenter.es/courses/239",
+   "Título": "¿Me puedo fiar? Cómo identificar la desinformación en el mundo digital",
+   "Institución": "Fundación Orange (Orange Digital Center)",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea (MOOC)",
+   "Temas_Específicos": "Tipos de contenido digital; bulos y desinformación; verificación con herramientas sencillas; imágenes manipuladas; suplantación y timos en línea",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Curso gratuito del Orange Digital Center con registro en la plataforma; el botón de matrícula aparecía activo el 14 de diciembre de 2026. La ficha no indica restricción de residencia, pero no se probó el registro desde Colombia. La ficha no muestra fecha de publicación. Cuatro módulos. Pertinente por la verificación de información y los timos en línea; el temario no menciona contenidos generados con IA.",
+   "plataforma": "online.orangedigitalcenter.es",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Ayuda a distinguir información, publicidad, sátira y bulos, a verificar con herramientas sencillas y a reconocer y evitar timos en línea.",
+   "contenidos": [
+    "Aprende a diferenciar los contenidos digitales",
+    "Bulos y desinformación: qué son y por qué importa reconocerlos",
+    "¿Cómo identificar la desinformación?",
+    "Phishing y timos online"
+   ],
+   "resultados_aprendizaje": [
+    "Verificar una noticia o una imagen con herramientas sencillas",
+    "Reconocer un intento de timo en línea y saber qué hacer"
+   ],
+   "herramientas": [],
+   "publico": "Público general",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://online.orangedigitalcenter.es/courses/47",
+   "Título": "Sé + Digital",
+   "Institución": "Escuela de Organización Industrial (EOI) y Orange",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea (MOOC)",
+   "Temas_Específicos": "Economía digital; estrategia y modelo de negocio; transformación digital; mercadeo en redes sociales; posicionamiento en buscadores; financiación",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Curso gratuito del Orange Digital Center con registro en la plataforma; el botón de matrícula aparecía activo el 14 de diciembre de 2026. La ficha no indica restricción de residencia, pero no se probó el registro desde Colombia. La ficha no muestra fecha de publicación. Curso de EOI y Orange para emprender o digitalizar un negocio local. Pensado para municipios de España: los ejemplos de financiación son españoles. No trata IA.",
+   "plataforma": "online.orangedigitalcenter.es",
+   "area_guia": "Ventas y mercadeo digital (sin IA)",
+   "descripcion": "Desarrolla habilidades digitales para negocios pequeños: entender la economía digital, definir una estrategia, usar redes sociales y buscadores para promocionarse y conocer vías de financiación.",
+   "contenidos": [
+    "¿Qué necesito saber para ser digital?",
+    "¿Cómo puedo hacer negocios digitales desde mi ciudad?",
+    "¿Cómo impacta la tecnología en los nuevos modelos de negocio?",
+    "¿Cómo promocionar mi negocio desde mi ciudad?",
+    "¿Cómo puedo financiar mi negocio?"
+   ],
+   "resultados_aprendizaje": [
+    "Definir una estrategia digital con el modelo Canvas",
+    "Planear la promoción de un negocio en redes sociales y buscadores"
+   ],
+   "herramientas": [
+    "redes sociales",
+    "modelo Canvas"
+   ],
+   "publico": "Emprendedores, comerciantes y trabajadores de pequeñas empresas",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://online.orangedigitalcenter.es/courses/152",
+   "Título": "Programación Avanzada: de Scratch a Python",
+   "Institución": "Fundación Orange (Orange Digital Center)",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea (SPOOC, a ritmo propio)",
+   "Temas_Específicos": "Paso de bloques a código; herramientas para programar en Python; módulos, variables y funciones; diagrama de flujo de un proyecto",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Curso gratuito del Orange Digital Center con registro en la plataforma; el botón de matrícula aparecía activo el 14 de diciembre de 2026. La ficha no indica restricción de residencia, pero no se probó el registro desde Colombia. La ficha no muestra fecha de publicación. Puente entre programación por bloques y Python, con guía didáctica. Enfoque escolar y herramientas educativas (Makecode, Edublocks, Tynker).",
+   "plataforma": "online.orangedigitalcenter.es",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Para quien ya programó con bloques: primeros programas en Python, uso de módulos, variables y funciones, y diseño de un proyecto con diagrama de flujo.",
+   "contenidos": [
+    "Introducción a la programación",
+    "Herramientas para programar en Python",
+    "Hola mundo desde Python",
+    "Importaciones de módulos",
+    "Definición de variables y funciones",
+    "Diseñando el proyecto: diagrama de flujo"
+   ],
+   "resultados_aprendizaje": [
+    "Escribir programas sencillos en Python",
+    "Planear un proyecto con un diagrama de flujo"
+   ],
+   "herramientas": [
+    "Python",
+    "Makecode",
+    "Edublocks",
+    "Tynker"
+   ],
+   "publico": "Docentes y jóvenes con experiencia en programación por bloques",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://datos.gob.es/es/ejercicios-de-datos/analisis-de-precios-de-carburantes-con-genai-como-copiloto-de-la-teoria-la",
+   "Título": "Análisis de precios de carburantes con GenAI como copiloto: de la teoría a la práctica",
+   "Institución": "datos.gob.es (Ministerio para la Transformación Digital y de la Función Pública, con Red.es)",
+   "País": "España",
+   "Tipo_Recurso": "módulo (ejercicio guiado con código)",
+   "Temas_Específicos": "Análisis de datos asistido por un modelo de lenguaje; ingesta desde una API; limpieza; análisis exploratorio; ingeniería de variables",
+   "Idioma": "español",
+   "Fecha_Publicación": "18/05/2026 (actualizado 23/11/2026)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Ejercicio práctico paso a paso de datos.gob.es, de lectura libre, con enlaces al repositorio público «Laboratorio de Datos» en GitHub. Usa conjuntos de datos abiertos de España; el método se traslada a datos de Bogotá. El más cercano a la prioridad de la guía: muestra cómo cambia un análisis real cuando se trabaja junto a un asistente de IA y qué debe revisar la persona.",
+   "plataforma": "datos.gob.es",
+   "area_guia": "Datos",
+   "descripcion": "Documenta un análisis completo de precios de más de once mil estaciones de servicio hecho con un asistente de IA como copiloto, fase por fase, y recoge lecciones sobre cuándo confiar y cuándo corregir.",
+   "contenidos": [
+    "Ingesta de datos desde una API pública",
+    "Limpieza con conocimiento de dominio",
+    "Análisis exploratorio visual",
+    "Ingeniería de variables",
+    "Análisis de impacto de las variables",
+    "Qué hace que la IA sea un buen copiloto"
+   ],
+   "resultados_aprendizaje": [
+    "Dirigir a un asistente de IA en las fases de un análisis de datos",
+    "Revisar y corregir el código y las conclusiones que propone"
+   ],
+   "herramientas": [
+    "Python",
+    "asistente de IA generativa"
+   ],
+   "publico": "Analistas de datos y personas con base de programación",
+   "requisitos": "Python básico (estimado por el contenido; la ficha no lo declara)",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://datos.gob.es/es/ejercicios-de-datos/aprende-generar-informes-con-langgraph-e-ia",
+   "Título": "Aprende a generar informes con LangGraph e IA",
+   "Institución": "datos.gob.es (Ministerio para la Transformación Digital y de la Función Pública, con Red.es)",
+   "País": "España",
+   "Tipo_Recurso": "módulo (ejercicio guiado con código)",
+   "Temas_Específicos": "Agente que investiga un tema, recopila fuentes y redacta un informe estructurado",
+   "Idioma": "español",
+   "Fecha_Publicación": "04/06/2025 (actualizado 23/11/2026)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Ejercicio práctico paso a paso de datos.gob.es, de lectura libre, con enlaces al repositorio público «Laboratorio de Datos» en GitHub. Usa conjuntos de datos abiertos de España; el método se traslada a datos de Bogotá. Pertinente para automatizar reportes; exige conocimientos de Python y, por el tipo de herramienta, probablemente claves de servicios de modelos de lenguaje que pueden tener costo (no comprobado).",
+   "plataforma": "datos.gob.es",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Construye un agente que planea, busca información en varias fuentes y sintetiza un informe coherente, explicando la arquitectura y sus componentes.",
+   "contenidos": [
+    "Arquitectura de la aplicación",
+    "Componentes principales",
+    "¿Qué puedes aprender?"
+   ],
+   "resultados_aprendizaje": [
+    "Montar un flujo de agente para generar informes",
+    "Entender cómo se encadenan planeación, búsqueda y redacción"
+   ],
+   "herramientas": [
+    "Python",
+    "LangGraph",
+    "modelos de lenguaje"
+   ],
+   "publico": "Analistas de datos y personas con base de programación",
+   "requisitos": "Python intermedio (estimado por el contenido)",
+   "nivel": "avanzado",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "redactar, resumir y manejar documentos",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://datos.gob.es/es/ejercicios-de-datos/agente-conversacional-con-mcp-server-para-datosgobes",
+   "Título": "Agente Conversacional con MCP Server para datos.gob.es",
+   "Institución": "datos.gob.es (Ministerio para la Transformación Digital y de la Función Pública, con Red.es)",
+   "País": "España",
+   "Tipo_Recurso": "módulo (ejercicio guiado con código)",
+   "Temas_Específicos": "Protocolo de contexto de modelos (MCP); servidor de herramientas; agente consumidor; despliegue con contenedores",
+   "Idioma": "español",
+   "Fecha_Publicación": "19/12/2025 (actualizado 24/11/2026)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Ejercicio práctico paso a paso de datos.gob.es, de lectura libre, con enlaces al repositorio público «Laboratorio de Datos» en GitHub. Usa conjuntos de datos abiertos de España; el método se traslada a datos de Bogotá. Ejemplo actual de cómo conectar un agente de IA con un catálogo de datos; nivel avanzado.",
+   "plataforma": "datos.gob.es",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Construye un agente conversacional que consulta el catálogo nacional de datos abiertos en lenguaje natural, separando el servidor de herramientas del agente que las usa.",
+   "contenidos": [
+    "La arquitectura: servidor MCP y agente consumidor",
+    "El servidor de herramientas",
+    "El agente consumidor con Google ADK",
+    "Orquestación con Docker Compose",
+    "Probando el servidor MCP"
+   ],
+   "resultados_aprendizaje": [
+    "Exponer una API como herramientas para un agente",
+    "Conectar un agente con esas herramientas y desplegarlo"
+   ],
+   "herramientas": [
+    "Python",
+    "MCP",
+    "Google ADK",
+    "Docker"
+   ],
+   "publico": "Analistas de datos y personas con base de programación",
+   "requisitos": "Python intermedio y nociones de contenedores (estimado por el contenido)",
+   "nivel": "avanzado",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://datos.gob.es/es/ejercicios-de-datos/ejercicio-practico-de-regresion-lineal-multiple-predice-la-calidad-del-aire-en",
+   "Título": "Ejercicio práctico de regresión lineal múltiple: predice la calidad del aire en Castilla y León",
+   "Institución": "datos.gob.es (Ministerio para la Transformación Digital y de la Función Pública, con Red.es)",
+   "País": "España",
+   "Tipo_Recurso": "módulo (ejercicio guiado con código)",
+   "Temas_Específicos": "Carga y exploración de datos; análisis exploratorio para modelar; regresión lineal múltiple; evaluación del modelo",
+   "Idioma": "español",
+   "Fecha_Publicación": "20/08/2025 (actualizado 23/11/2026)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Ejercicio práctico paso a paso de datos.gob.es, de lectura libre, con enlaces al repositorio público «Laboratorio de Datos» en GitHub. Usa conjuntos de datos abiertos de España; el método se traslada a datos de Bogotá. Buen primer ejercicio de modelo predictivo con datos reales, con énfasis en entender y validar el modelo.",
+   "plataforma": "datos.gob.es",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Guía la construcción de un modelo de regresión lineal múltiple con datos oficiales de calidad del aire: exploración, selección de variables, ajuste, evaluación y uso.",
+   "contenidos": [
+    "Carga y exploración inicial de los datos",
+    "Análisis exploratorio orientado al modelado",
+    "Desarrollo y evaluación de modelos de regresión",
+    "Aplicación del modelo y conclusiones"
+   ],
+   "resultados_aprendizaje": [
+    "Ajustar y evaluar una regresión lineal múltiple",
+    "Interpretar los resultados del modelo"
+   ],
+   "herramientas": [
+    "Python"
+   ],
+   "publico": "Analistas de datos y personas con base de programación",
+   "requisitos": "Python básico y estadística elemental (estimado por el contenido)",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://datos.gob.es/es/ejercicios-de-datos/crea-tu-mapa-de-magnitudes-geograficas-con-keplergl",
+   "Título": "Crea tu mapa de magnitudes geográficas con KeplerGL",
+   "Institución": "datos.gob.es (Ministerio para la Transformación Digital y de la Función Pública, con Red.es)",
+   "País": "España",
+   "Tipo_Recurso": "módulo (ejercicio guiado con código)",
+   "Temas_Específicos": "Visualización de datos geográficos sin instalar programas: carga de datos, capas y exportación del mapa",
+   "Idioma": "español",
+   "Fecha_Publicación": "08/06/2026 (actualizado 24/11/2026)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Ejercicio práctico paso a paso de datos.gob.es, de lectura libre, con enlaces al repositorio público «Laboratorio de Datos» en GitHub. Usa conjuntos de datos abiertos de España; el método se traslada a datos de Bogotá. No requiere instalar nada: se hace en el navegador. Útil para logística, ventas por zona o reportes territoriales.",
+   "plataforma": "datos.gob.es",
+   "area_guia": "Datos",
+   "descripcion": "Enseña a cargar datos georreferenciados en KeplerGL, configurar la visualización y exportar el mapa desde la interfaz web.",
+   "contenidos": [
+    "Acceso a la interfaz web",
+    "Carga de datos",
+    "Visualización",
+    "Exporta el mapa",
+    "Lecciones aprendidas"
+   ],
+   "resultados_aprendizaje": [
+    "Crear un mapa interactivo a partir de datos con coordenadas",
+    "Exportarlo para compartirlo"
+   ],
+   "herramientas": [
+    "KeplerGL"
+   ],
+   "publico": "Analistas de datos y personas con base de programación",
+   "requisitos": "Ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "logística, compras e inventarios"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://datos.gob.es/es/ejercicios-de-datos/disena-y-visualiza-con-d3js-datos-de-siniestralidad-en-carretera",
+   "Título": "Diseña y visualiza con D3.js datos de siniestralidad en carretera",
+   "Institución": "datos.gob.es (Ministerio para la Transformación Digital y de la Función Pública, con Red.es)",
+   "País": "España",
+   "Tipo_Recurso": "módulo (ejercicio guiado con código)",
+   "Temas_Específicos": "Visualización de datos con D3.js",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Ejercicio de datos de datos.gob.es, de lectura libre. Tomado del listado sin abrir la ficha: fecha y nivel por confirmar.",
+   "plataforma": "datos.gob.es",
+   "area_guia": "Datos",
+   "descripcion": "Ejercicio de visualización de datos de accidentes de tráfico con la biblioteca D3.js.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "D3.js"
+   ],
+   "publico": "Analistas de datos y personas con base de programación",
+   "requisitos": "sin dato",
+   "nivel": "sin dato",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://datos.gob.es/es/ejercicios-de-datos/modelando-el-presupuesto-de-subvenciones-con-apache-spark-un-ejercicio-practico",
+   "Título": "Modelando el presupuesto de subvenciones con Apache Spark: un ejercicio práctico con datos abiertos",
+   "Institución": "datos.gob.es (Ministerio para la Transformación Digital y de la Función Pública, con Red.es)",
+   "País": "España",
+   "Tipo_Recurso": "módulo (ejercicio guiado con código)",
+   "Temas_Específicos": "Procesamiento de datos con Apache Spark",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Ejercicio de datos de datos.gob.es, de lectura libre. Tomado del listado sin abrir la ficha: fecha y nivel por confirmar.",
+   "plataforma": "datos.gob.es",
+   "area_guia": "Datos",
+   "descripcion": "Ejercicio de modelado y análisis de datos de subvenciones públicas con Apache Spark.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "Apache Spark"
+   ],
+   "publico": "Analistas de datos y personas con base de programación",
+   "requisitos": "sin dato",
+   "nivel": "sin dato",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://datos.gob.es/es/ejercicios-de-datos/visualiza-las-zonas-de-sombra-del-eclipse-total-de-2026",
+   "Título": "Visualiza las zonas de sombra del eclipse total de 2026",
+   "Institución": "datos.gob.es (Ministerio para la Transformación Digital y de la Función Pública, con Red.es)",
+   "País": "España",
+   "Tipo_Recurso": "módulo (ejercicio guiado con código)",
+   "Temas_Específicos": "Visualización de datos geográficos",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Ejercicio de datos de datos.gob.es, de lectura libre. Tomado del listado sin abrir la ficha: herramientas y nivel por confirmar. Tema local de España.",
+   "plataforma": "datos.gob.es",
+   "area_guia": "Datos",
+   "descripcion": "Ejercicio de visualización a partir de datos del eclipse total de 2026.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "Analistas de datos y personas con base de programación",
+   "requisitos": "sin dato",
+   "nivel": "sin dato",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://datos.gob.es/es/ejercicios-de-datos/de-las-secciones-censales-los-codigos-postales-analisis-de-instalaciones",
+   "Título": "De las secciones censales a los códigos postales: análisis de instalaciones deportivas de Sevilla",
+   "Institución": "datos.gob.es (Ministerio para la Transformación Digital y de la Función Pública, con Red.es)",
+   "País": "España",
+   "Tipo_Recurso": "módulo (ejercicio guiado con código)",
+   "Temas_Específicos": "Cruce de datos geográficos y estadísticos",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Ejercicio de datos de datos.gob.es, de lectura libre. Tomado del listado sin abrir la ficha: herramientas y nivel por confirmar. Usa divisiones territoriales de España.",
+   "plataforma": "datos.gob.es",
+   "area_guia": "Datos",
+   "descripcion": "Ejercicio de análisis que parte de datos geográficos del instituto de estadística español y los cruza con instalaciones deportivas de una ciudad.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "Analistas de datos y personas con base de programación",
+   "requisitos": "sin dato",
+   "nivel": "sin dato",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://aesia.digital.gob.es/storage/media/01-guia-introductoria-al-reglamento-de-ia.pdf",
+   "Título": "01 Guía introductoria al reglamento de IA",
+   "Institución": "Agencia Española de Supervisión de Inteligencia Artificial (AESIA)",
+   "País": "España",
+   "Tipo_Recurso": "libro web (guía en PDF)",
+   "Temas_Específicos": "Reglamento europeo de inteligencia artificial",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Guía en PDF de descarga libre, listada en aesia.digital.gob.es/es/guias. Primera de una serie de dieciséis documentos de apoyo. Es norma europea (Reglamento de IA de la UE), sin efecto en Colombia: sirve como referencia de buenas prácticas. No se abrió el PDF.",
+   "plataforma": "aesia.digital.gob.es",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Introduce el Reglamento europeo de IA, según su título.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "Empresas y profesionales que desarrollan o usan sistemas de IA",
+   "requisitos": "sin dato",
+   "nivel": "sin dato",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://aesia.digital.gob.es/storage/media/02-guia-practica-y-ejemplos-para-entender-el-reglamento-de-ia.pdf",
+   "Título": "02 Guía práctica y ejemplos para entender el Reglamento de IA",
+   "Institución": "Agencia Española de Supervisión de Inteligencia Artificial (AESIA)",
+   "País": "España",
+   "Tipo_Recurso": "libro web (guía en PDF)",
+   "Temas_Específicos": "Reglamento europeo de inteligencia artificial explicado con ejemplos",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Guía en PDF de descarga libre, listada en aesia.digital.gob.es/es/guias. Segunda de la serie; las guías 03 a 16 son técnicas (conformidad, gestión de riesgos, gobernanza de datos, transparencia, ciberseguridad y otras) y no se incluyen. Es norma europea (Reglamento de IA de la UE), sin efecto en Colombia: sirve como referencia de buenas prácticas. No se abrió el PDF.",
+   "plataforma": "aesia.digital.gob.es",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Explica el Reglamento europeo de IA con ejemplos prácticos, según su título.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "Empresas y profesionales que desarrollan o usan sistemas de IA",
+   "requisitos": "sin dato",
+   "nivel": "sin dato",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  }
+ ],
+ "descartados": [
+  {
+   "Título": "Gestión de la privacidad, identidad digital y reputación online (MOOC, 10 h)",
+   "URL": "https://www.incibe.es/ciudadania/formacion/mooc/privacidad",
+   "motivo": "edición cerrada: es un curso con fechas y tutores, sin convocatoria abierta a diciembre de 2026 (última edición: 9 de septiembre a 21 de octubre de 2024)"
+  },
+  {
+   "Título": "Seguridad en dispositivos móviles Android (MOOC, 10 h)",
+   "URL": "https://www.incibe.es/ciudadania/formacion/mooc/android",
+   "motivo": "edición cerrada: es un curso con fechas y tutores, sin convocatoria abierta a diciembre de 2026 (última edición: 7 de octubre a 18 de noviembre de 2024)"
+  },
+  {
+   "Título": "Seguridad en dispositivos móviles iOS (MOOC)",
+   "URL": "https://www.incibe.es/ciudadania/formacion/mooc/ios",
+   "motivo": "edición cerrada: es un curso con fechas y tutores, sin convocatoria abierta a diciembre de 2026 (misma serie que el de Android; no se leyó su ficha completa)"
+  },
+  {
+   "Título": "Ciberseguridad para microempresas y autónomos (MOOC, 30 h, 15 unidades) y sus versiones sectoriales",
+   "URL": "https://www.incibe.es/empresas/formacion/ciberseguridad-para-micropymes-y-autonomos",
+   "motivo": "inscripciones cerradas según la ficha; es el curso más pertinente de INCIBE para pequeñas empresas y conviene revisar si abre nueva edición"
+  },
+  {
+   "Título": "Educar en seguridad y privacidad digital (4.ª edición); Promoviendo la ciberseguridad y privacidad desde la coordinación TIC (3.ª edición); Menores y seguridad en la Red (5.ª edición)",
+   "URL": "https://www.incibe.es/menores/educadores/formacion",
+   "motivo": "cursos por ediciones de INCIBE, INTEF y AEPD para docentes y familias; la página no muestra inscripción abierta"
+  },
+  {
+   "Título": "Cursos en línea 24/7 del Cibernàrium (112 de 113 cursos de autoaprendizaje)",
+   "URL": "https://cibernarium.barcelonactiva.cat/es/formacions",
+   "motivo": "idioma: la ficha de cada curso dice «Idioma: Catalán» aunque el título aparezca en castellano (Excel, Power BI, Copilot, ChatGPT, Python, ciberseguridad, mercadeo con IA); además piden cuenta de Barcelona Activa"
+  },
+  {
+   "Título": "Masterclass: Más allá de la pantalla: La IA y la realidad extendida como nuevas herramientas para vivir, aprender y comunicarse",
+   "URL": "https://cibernarium.barcelonactiva.cat/es/ficha-actividad?activityId=1622250",
+   "motivo": "único curso en línea del Cibernàrium en castellano; tema ajeno a la guía (gafas inteligentes) y registro desde el exterior sin comprobar"
+  },
+  {
+   "Título": "Activa tu Plan IA para encontrar trabajo",
+   "URL": "https://online.orangedigitalcenter.es/courses/316",
+   "motivo": "periodo de matrícula terminado"
+  },
+  {
+   "Título": "Protección de datos personales e identidad digital",
+   "URL": "https://online.orangedigitalcenter.es/courses/34",
+   "motivo": "matrícula no activa"
+  },
+  {
+   "Título": "Competencias digitales para la vida y el empleo",
+   "URL": "https://online.orangedigitalcenter.es/courses/17",
+   "motivo": "tema ajeno: alfabetización digital general, sin datos ni IA"
+  },
+  {
+   "Título": "Resto del catálogo del Orange Digital Center (autismo y tecnología, Arduino, Scratch, fabricación digital, sostenibilidad, metodologías docentes)",
+   "URL": "https://online.orangedigitalcenter.es/courses",
+   "motivo": "temas ajenos a la guía"
+  },
+  {
+   "Título": "Herramientas de la AEPD (Facilita RGPD, Facilita Emprende, Gestiona, Evalúa-Riesgo, Asesora Brecha, Comunica-Brecha, ValidaCripto, Canal DPD)",
+   "URL": "https://www.aepd.es/guias-y-herramientas/herramientas",
+   "motivo": "no son cursos sino herramientas de cumplimiento de la norma española y europea (RGPD y LOPDGDD); el MOOC de la AEPD para delegados de protección de datos es para empleados públicos de España"
+  },
+  {
+   "Título": "Guías 03 a 16 de la AESIA sobre el Reglamento de IA",
+   "URL": "https://aesia.digital.gob.es/es/guias",
+   "motivo": "documentos técnicos de cumplimiento de norma europea, no didácticos para el público de la guía"
+  },
+  {
+   "Título": "Aula Mentor (Ministerio de Educación)",
+   "URL": "https://www.aulamentor.es/",
+   "motivo": "de pago: 48 euros de matrícula inicial por dos meses y 24 euros por mes adicional, según aulas oficiales de Zaragoza y Navarra"
+  },
+  {
+   "Título": "Cursos del SEPE y formación subvencionada",
+   "URL": "https://www.sepe.es/",
+   "motivo": "residencia: la inscripción pide DNI o NIE y los cursos se dirigen a trabajadores y desempleados de España; la oferta abierta de competencias digitales remite a Fundae Digitalízate"
+  },
+  {
+   "Título": "EOI: Generación Digital Pymes y Agentes del Cambio; cursos de IA con Fondo Social Europeo",
+   "URL": "https://www.eoi.es/",
+   "motivo": "residencia: para directivos de empresas situadas en España o jóvenes residentes, parte presencial; no se encontró en eoi.es un catálogo de cursos masivos abiertos vigente"
+  },
+  {
+   "Título": "Andalucía Vuela (Agencia Digital de Andalucía)",
+   "URL": "https://formacion.andaluciavuela.es/",
+   "motivo": "residencia probable: programa para la ciudadanía andaluza con bases por convocatoria; el portal devolvió error 403 y no se pudo leer ninguna ficha"
+  },
+  {
+   "Título": "Madrid Aula Digital (Comunidad de Madrid)",
+   "URL": "https://www.comunidad.madrid/",
+   "motivo": "residencia probable: programa para madrileños, con prioridad a emprendedores y desempleados de la región; no se abrió el portal"
+  },
+  {
+   "Título": "Aulas CeMIT (Xunta de Galicia)",
+   "URL": "https://cemit.xunta.gal/",
+   "motivo": "residencia probable: exige alta en la red CeMIT y gran parte es presencial; la dirección probada del aula virtual dio error 404; parte de la oferta es en gallego"
+  },
+  {
+   "Título": "Digital-IA (Generalitat Valenciana y ValgrAI) y cursos de IA del Ayuntamiento de València",
+   "URL": "https://www.gva.es/",
+   "motivo": "residencia: formación para municipios valencianos y vecinos de València; la oferta gratuita de Digital-IA terminaba el 7 de diciembre de 2026 según la prensa"
+  },
+  {
+   "Título": "Por Talento Digital (Fundación ONCE)",
+   "URL": "https://portalentodigital.fundaciononce.es/",
+   "motivo": "residencia y requisito: para personas con discapacidad en España; los itinerarios gratuitos de 2026 son presenciales"
+  },
+  {
+   "Título": "Conecta Empleo, cursos de autoaprendizaje (Fundación Telefónica)",
+   "URL": "https://www.fundaciontelefonica.com/cursos-formacion/",
+   "motivo": "el catálogo en línea ya no está: las direcciones de autoaprendizaje dan error 404 y la página de formación solo ofrece becas y el campus presencial 42"
+  },
+  {
+   "Título": "Fundación Mapfre, Fundación Cotec, Generation Spain",
+   "URL": "",
+   "motivo": "sin oferta localizada: las búsquedas no hallaron cursos en línea abiertos de IA, datos o ciberseguridad; Generation trabaja por convocatoria para residentes"
+  },
+  {
+   "Título": "Libros de CATEDU sobre robótica escolar, Scratch por bloques, App Inventor, LibreOffice general, competencia digital docente por áreas (A1 a B2)",
+   "URL": "https://libros.catedu.es/shelves",
+   "motivo": "temas ajenos a la guía o demasiado escolares"
+  },
+  {
+   "Título": "Cursos de Aula en Abierto del INTEF sobre metodologías, sostenibilidad, LOMLOE, robótica, programación por bloques y pensamiento computacional",
+   "URL": "https://formacion.intef.es/aulaenabierto/course/index.php?categoryid=2",
+   "motivo": "temas ajenos a la guía"
+  }
+ ],
+ "no_se_pudo_recorrer": [
+  "Fundae Digitalízate (digitalizateplus.fundae.es redirige a experienciafundae.es): la página se arma con JavaScript y no entrega listado sin navegador; no se consultó su servicio interno de datos. Según la prensa tiene más de 1.400 cursos y el acceso general no exige residencia, pero no se pudo comprobar ni recorrer.",
+  "formacion.andaluciavuela.es: error 403 a todas las consultas.",
+  "acelerapyme.gob.es/formacion (Red.es): error 403.",
+  "datos.gob.es: solo abrió la primera página del listado de ejercicios de datos (10 de más de 30); las siguientes quedaron tras un filtro contra robots.",
+  "INTEF: enlinea.intef.es no resuelve y aprende.intef.es respondió 503; no se pudieron ver los cursos masivos por ediciones (MOOC, NOOC, SPOOC), solo Aula en Abierto.",
+  "INAP: la dirección probada de aprendizaje abierto dio 404 y no se halló catálogo abierto; lo encontrado son cursos para empleados públicos y un curso masivo con SEGIB y CLAD cuya inscripción cerró el 30 de octubre.",
+  "cemit.xunta.gal (aula virtual): 404 en la dirección probada.",
+  "sedigitalylanzate.es (Sé Digital de EOI): sin respuesta; el curso Sé + Digital se tomó del Orange Digital Center.",
+  "Madrid Aula Digital, Generalitat Valenciana, Fundación Cotec, Fundación Mapfre, Generation Spain: solo por buscador, sin abrir sus portales.",
+  "itinerarios.incibe.es: es una aplicación interactiva; se vio la portada pero no el contenido de cada itinerario."
+ ],
+ "notas": "Quedaron 52 recursos, 45 con ficha propia abierta. El grueso es material para docentes (CATEDU e INTEF): es lo más actual y abierto que hay en España sobre IA generativa en español, con licencia Creative Commons, pero el público de 15 a 45 años solo lo aprovecha directamente si enseña o forma a otros; varios módulos (redacción de instrucciones, fundamentos de modelos de lenguaje, anonimización) sirven a cualquiera. Para IA aplicada a oficios de oficina (hojas de cálculo, contabilidad, ventas, atención al cliente) este recorrido casi no encontró oferta abierta desde Colombia: la que existe está en programas con residencia (SEPE, EOI, autonómicos) o en catalán (Cibernàrium, que sería la mejor fuente si se aceptara el catalán o se pidiera versión en castellano). Los cursos de INCIBE por ediciones están cerrados; se incluyeron sus recursos permanentes. Normativa: todo lo de protección de datos e IA cita norma española y europea (RGPD, LOPDGDD, Reglamento de IA); está anotado curso por curso. Calidad: las fechas de CATEDU son la última modificación que registra la plataforma, no la de creación; los libros con fecha 2022 pueden tener contenido anterior. En el Orange Digital Center y en INCIBE varias fichas no traen fecha. No se probó el registro desde Colombia en ninguna plataforma con registro (solo Orange lo pide entre los incluidos). El campo cursos_en_el_catalogo queda en null porque agrupa varios proveedores: CATEDU lista 34 estantes con cientos de libros, Aula en Abierto 46 cursos, Orange Digital Center unos 110 y Cibernàrium 113 en línea. Los minutos son una estimación."
+}

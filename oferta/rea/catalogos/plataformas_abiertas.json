@@ -1,0 +1,3562 @@
+{
+ "catalogo": "Plataformas abiertas y comunidades en español (Edutin Academy, Código Facilito, freeCodeCamp, Programming Historian, The Carpentries, Saturdays.AI, Khan Academy, Platzi, DAIR.AI, DeepLearning.AI, Code.org)",
+ "como_se_recorrio": "Mapas del sitio (freeCodeCamp en español: 925 artículos; Edutin: 734 cursos; Learn Prompting: 118 páginas en español), listados completos descargados (Platzi: 971 fichas; Programming Historian: 69 lecciones; Código Facilito: 68 cursos con el filtro «Gratis» en 4 páginas; Software y Data Carpentry), datos page-data.json de las certificaciones de freeCodeCamp, 22 búsquedas web y lectura de fichas con curl y WebFetch.",
+ "cursos_en_el_catalogo": 2782,
+ "busquedas": [
+  "freeCodeCamp español curso completo gratis inteligencia artificial machine learning Python",
+  "Khan Academy español curso inteligencia artificial educación Khanmigo docentes",
+  "Platzi cursos gratis inteligencia artificial ChatGPT prompt engineering curso gratuito",
+  "Edutin Academy curso gratis inteligencia artificial Excel análisis de datos Python",
+  "Elements of AI español Construyendo la IA Introducción a la IA curso gratuito",
+  "Software Carpentry Data Carpentry lecciones en español Python R shell git licencia CC BY",
+  "es.khanacademy.org IA para la educación curso unidad lecciones",
+  "es.khanacademy.org computing programación de computadoras ciencias de la computación introducción a SQL",
+  "es.khanacademy.org estadística y probabilidad curso análisis de datos licencia",
+  "code.org español inteligencia artificial Cómo funciona la IA videos IA para océanos",
+  "DeepLearning.AI IA para todos curso en español Coursera IA generativa para todos",
+  "Saturdays.AI cursos gratuitos inteligencia artificial español",
+  "Wikimedia curso en español inteligencia artificial datos Wikidata WikiLearn",
+  "Khan Academy IA para la educación (solo es.khanacademy.org)",
+  "Khan Academy introducción a SQL consulta y gestión de datos (solo es.khanacademy.org)",
+  "Khan Academy estadística y probabilidad análisis de datos categóricos (solo es.khanacademy.org)",
+  "Mozilla Foundation curso gratuito en español inteligencia artificial confiable alfabetización datos",
+  "Kaggle Learn cursos en español traducción",
+  "AprendeIA curso gratuito jóvenes inteligencia artificial Scratch machine learning español",
+  "OpenWebinars cursos gratuitos 2026 inteligencia artificial",
+  "freeCodeCamp Español YouTube curso completo inteligencia artificial pandas análisis de datos lista de reproducción",
+  "Platzi curso gratis 2026 inteligencia artificial sin costo Excel ChatGPT Claude",
+  "https://www.freecodecamp.org/espanol/news/sitemap-posts.xml",
+  "https://www.freecodecamp.org/espanol/page-data/learn/{certificación}/page-data.json",
+  "https://edutin.com/sitemap-cursos-es.xml",
+  "https://platzi.com/cursos/",
+  "https://codigofacilito.com/cursos?search[access]=free&page=1..4",
+  "https://programminghistorian.org/es/lecciones/",
+  "https://software-carpentry.org/lessons/ ; https://datacarpentry.org/lessons/ ; https://carpentries.org/lessons/",
+  "https://saturdays.ai/online",
+  "https://learnprompting.org/sitemap.xml ; https://www.promptingguide.ai/es",
+  "https://www.elementsofai.com/es/ ; https://buildingai.elementsofai.com/",
+  "https://www.deeplearning.ai/short-courses/ ; https://www.coursera.org/learn/ai-for-everyone-es",
+  "https://curriculum.code.org/es-es/hoc/plugged/9/"
+ ],
+ "minutos": 75,
+ "cursos": [
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-analisis-de-datos",
+   "Título": "Curso de IA para análisis de datos",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Instrucciones para recopilar y procesar datos; análisis exploratorio; tendencias y anomalías; reportes y alertas",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 5 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Enseña a apoyarse en asistentes de IA en cada etapa de un análisis de datos: recoger y preparar la información, explorarla, encadenar instrucciones para predicciones y armar reportes.",
+   "contenidos": [
+    "Introducción al análisis de datos asistido por IA",
+    "Introducción a la recolección y procesamiento de datos con IA",
+    "Introducción al análisis exploratorio de datos con IA",
+    "Flujos de prompts para análisis predictivo",
+    "Introducción a la visualización y reportes de datos con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Redactar instrucciones para recopilar, limpiar y explorar datos",
+    "Detectar tendencias y anomalías con ayuda de un asistente",
+    "Generar reportes y alertas para decidir"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personas que analizan datos en su trabajo",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-chatgpt",
+   "Título": "Curso de ChatGPT",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos de ChatGPT; redacción profesional asistida; creación de contenido creativo",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 3 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye como alfabetización práctica en un asistente de uso masivo.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Curso de entrada al uso de ChatGPT para ordenar ideas, redactar textos de trabajo y producir contenido, con casos académicos, laborales y creativos.",
+   "contenidos": [
+    "Introducción a los fundamentos de ChatGPT",
+    "Introducción a la redacción profesional asistida con ChatGPT",
+    "Introducción a la creación de contenido creativo"
+   ],
+   "resultados_aprendizaje": [
+    "Estructurar ideas y pedidos claros a ChatGPT",
+    "Redactar textos profesionales con apoyo del asistente",
+    "Generar contenido creativo y revisarlo"
+   ],
+   "herramientas": [
+    "ChatGPT"
+   ],
+   "publico": "público general",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-gemini",
+   "Título": "Curso de Gemini",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Instrucciones claras; Gemini para productividad; asistente propio; uso ético y responsable",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 80 horas certificables y a la vez estima 3 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye como alfabetización práctica en un asistente de uso masivo.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Presenta Gemini como herramienta de trabajo: cómo redactar instrucciones, investigar y crear contenidos, personalizar un asistente y usar la IA con responsabilidad.",
+   "contenidos": [
+    "Fundamentos de Gemini y prompting con inteligencia artificial",
+    "Gemini para productividad y trabajo profesional",
+    "Herramientas avanzadas de Gemini para creatividad y automatización"
+   ],
+   "resultados_aprendizaje": [
+    "Redactar instrucciones claras para Gemini",
+    "Usar sus funciones para investigar y crear contenidos",
+    "Personalizar un asistente propio y aplicar criterios éticos"
+   ],
+   "herramientas": [
+    "Gemini"
+   ],
+   "publico": "público general",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 80,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-deepseek",
+   "Título": "Curso de DeepSeek",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Instrucciones precisas; análisis y transformación de información; usos profesionales de DeepSeek",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 3 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Reserva: herramienta de un solo proveedor y curso reciente con pocos estudiantes.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Introduce el asistente DeepSeek: cómo pedirle resultados precisos, transformar información y aplicarlo a tareas profesionales y de creación de contenido.",
+   "contenidos": [
+    "Introducción a DeepSeek",
+    "Introducción al uso profesional de DeepSeek",
+    "Introducción a las funcionalidades especializadas de DeepSeek"
+   ],
+   "resultados_aprendizaje": [
+    "Estructurar instrucciones para obtener respuestas precisas",
+    "Analizar y transformar información con el asistente"
+   ],
+   "herramientas": [
+    "DeepSeek"
+   ],
+   "publico": "público general",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-marketing",
+   "Título": "Curso de IA para marketing",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Instrucciones para analizar marcas y públicos; planificación; piezas de contenido; análisis de campañas",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 4 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Muestra cómo usar asistentes de IA en el trabajo de mercadeo: analizar marca y público, fijar objetivos, producir y revisar piezas y convertir datos de campaña en conclusiones.",
+   "contenidos": [
+    "Introducción a los prompts para marketing",
+    "Planificación estratégica con inteligencia artificial",
+    "Prompts para creación de contenido",
+    "Prompts para el análisis y optimización de campañas"
+   ],
+   "resultados_aprendizaje": [
+    "Redactar instrucciones para analizar marcas y audiencias",
+    "Generar y revisar piezas de contenido",
+    "Convertir datos de campañas en reportes y acciones"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personas de mercadeo y comunicación",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-ventas",
+   "Título": "Curso de IA para ventas",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Flujos de instrucciones en ventas; automatización del proceso comercial; comunicación con prospectos; análisis del rendimiento",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 5 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica la IA al ciclo comercial: identificar qué automatizar, diseñar cadenas de instrucciones por etapa, mejorar mensajes a prospectos y analizar datos del CRM.",
+   "contenidos": [
+    "Introducción a los flujos de prompts en ventas",
+    "Automatización del proceso de ventas con IA",
+    "Comunicación comercial con IA",
+    "Introducción al análisis y mejora del rendimiento comercial con IA",
+    "Implementación y gestión de ventas con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Diseñar flujos de instrucciones para cada etapa de la venta",
+    "Mejorar la comunicación con prospectos",
+    "Usar datos del CRM para analizar y planear acciones"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa",
+    "CRM"
+   ],
+   "publico": "vendedores y equipos comerciales",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-recursos-humanos",
+   "Título": "Curso de IA para recursos humanos",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "IA en gestión del talento; flujos de trabajo; automatización de tareas administrativas; principios éticos",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 5 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Enseña a usar IA en el área de personal: automatizar tareas administrativas, apoyar la selección con datos y sostener la gestión del talento con criterios éticos.",
+   "contenidos": [
+    "Fundamentos de la IA en recursos humanos",
+    "Flujos de trabajo con IA en recursos humanos",
+    "Automatización de tareas administrativas en RR. HH",
+    "IA para la gestión estratégica del talento",
+    "Implementación y mejora continua con IA en recursos humanos"
+   ],
+   "resultados_aprendizaje": [
+    "Automatizar tareas administrativas de recursos humanos",
+    "Apoyar la selección y la gestión del talento con IA",
+    "Reconocer los principios éticos del uso de IA con personas"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal de recursos humanos",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-finanzas",
+   "Título": "Curso de IA para finanzas",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "IA aplicada a finanzas; automatización de procesos; reportes e indicadores; seguridad y control",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 5 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Lleva la IA a los procesos financieros: automatizar tareas repetitivas, producir reportes e indicadores, apoyar el análisis y mantener controles de seguridad.",
+   "contenidos": [
+    "Introducción a la inteligencia artificial aplicada a las finanzas",
+    "Automatización de procesos financieros con IA",
+    "Reportes e indicadores financieros con IA",
+    "Análisis financiero y toma de decisiones con IA",
+    "Seguridad y control en el uso de IA financiera"
+   ],
+   "resultados_aprendizaje": [
+    "Diseñar flujos para automatizar procesos financieros",
+    "Elaborar reportes e indicadores con apoyo de IA",
+    "Aplicar controles de seguridad al usar IA con datos financieros"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal financiero y administrativo",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-contabilidad",
+   "Título": "Curso de IA para contabilidad",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Automatización contable; optimización de procesos contables; análisis y control contable con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 80 horas certificables y a la vez estima 3 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Enseña a crear cadenas de instrucciones para asistir el proceso contable: automatizar tareas repetitivas, mejorar la precisión de los registros y agilizar informes.",
+   "contenidos": [
+    "Introducción a la automatización contable con IA",
+    "Introducción a la optimización de procesos contables mediante IA",
+    "Introducción al análisis y control contable con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Crear flujos de instrucciones para etapas del proceso contable",
+    "Automatizar tareas repetitivas de registro",
+    "Agilizar la preparación de informes financieros"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "contadores y auxiliares contables",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 80,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-logistica",
+   "Título": "Curso de IA para logística",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Programación de despachos; optimización de rutas; control de inventarios; trazabilidad; coordinación entre áreas",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 5 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica asistentes de IA a la operación logística: programar despachos, optimizar rutas, controlar inventarios, seguir entregas y automatizar comunicaciones.",
+   "contenidos": [
+    "Automatización logística con IA",
+    "Planeación y programación logística con IA",
+    "Control de inventarios con IA",
+    "Trazabilidad logística con IA",
+    "Flujos de prompts para la coordinación logística"
+   ],
+   "resultados_aprendizaje": [
+    "Diseñar flujos de instrucciones para planear despachos y rutas",
+    "Monitorear entregas e indicadores",
+    "Automatizar comunicaciones entre áreas logísticas"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal de logística y operaciones",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "logística, compras e inventarios"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-control-de-inventarios-y-almacen",
+   "Título": "Curso de IA para control de inventarios y almacén",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Registro de entradas y salidas; seguimiento de existencias y lotes; riesgos de stock; reportes y auditoría",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 5 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Usa asistentes de IA para el control de almacén: registrar movimientos, actualizar existencias, anticipar faltantes, ordenar ubicaciones y generar reportes y auditorías.",
+   "contenidos": [
+    "Fundamentos del control de inventarios con IA",
+    "Registro y seguimiento de inventarios con IA",
+    "Control de inventarios críticos con IA",
+    "Introducción a la optimización del espacio y gestión del almacén",
+    "Reportes y auditoría de inventarios con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Redactar instrucciones para registrar y seguir inventarios",
+    "Detectar riesgos de existencias",
+    "Generar reportes y auditorías de inventario"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal de almacén e inventarios",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "logística, compras e inventarios"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-administracion",
+   "Título": "Curso de IA para administración",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Documentos corporativos; clasificación de archivos; informes; agendas y reuniones; clima organizacional",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 5 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Enseña a pedirle a un asistente de IA documentos corporativos, clasificación de archivos, informes, agendas y preparación de reuniones en el trabajo administrativo.",
+   "contenidos": [
+    "Gestión administrativa asistida por IA",
+    "Documentación y control administrativo con IA",
+    "IA para la gestión de agendas y comunicación interna",
+    "Gestión administrativa y control operativo con IA",
+    "IA para soporte en procesos administrativos estratégicos"
+   ],
+   "resultados_aprendizaje": [
+    "Redactar documentos e informes administrativos con IA",
+    "Organizar agendas y preparar reuniones",
+    "Clasificar archivos y dar seguimiento a procesos"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal administrativo",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos",
+    "contabilidad, nómina y gestión de personal"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-gestion-documental",
+   "Título": "Curso de IA para gestión documental",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Creación y revisión de documentos; control de versiones; clasificación; ciclo de vida documental; informes y resúmenes",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 5 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica la IA al manejo de documentos: crear y revisar textos, controlar versiones, clasificar información, redactar comunicaciones institucionales y producir resúmenes.",
+   "contenidos": [
+    "Gestión documental asistida por IA",
+    "Redacción y control documental con IA",
+    "Organización de información con IA",
+    "Comunicación corporativa con IA",
+    "Informes administrativos con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Crear, revisar y versionar documentos con apoyo de IA",
+    "Clasificar información y gestionar su ciclo de vida",
+    "Generar informes y resúmenes"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal administrativo y de archivo",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-creacion-de-contenido",
+   "Título": "Curso de IA para la creación de contenido",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Generación de ideas; calendario editorial; guiones; instrucciones para imágenes; optimización por plataforma",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 5 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Enseña a producir contenido con IA: idear, planear un calendario editorial, redactar guiones, pedir imágenes y ajustar cada pieza a la plataforma y al objetivo.",
+   "contenidos": [
+    "Introducción a la creación de contenido con IA",
+    "Generación de ideas y planeación editorial con IA",
+    "Redacción de contenido con inteligencia artificial",
+    "Diseño visual y contenido multimedia asistido por IA",
+    "Revisión y otimización con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Generar ideas y calendarios editoriales con IA",
+    "Redactar guiones y textos",
+    "Diseñar instrucciones para piezas visuales y optimizar contenidos"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa",
+    "generadores de imágenes"
+   ],
+   "publico": "creadores de contenido y comunicadores",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-reportes-financieros",
+   "Título": "Curso de IA para reportes financieros",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Elaboración de reportes financieros; informes ejecutivos; visualización y relato; cumplimiento normativo",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 5 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados. Reserva: curso reciente con pocos estudiantes.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Integra la IA en la elaboración y presentación de información financiera, con instrucciones especializadas para acelerar reportes y cuidar el cumplimiento.",
+   "contenidos": [
+    "Fundamentos de los reportes financieros con IA",
+    "Elaboración de reportes financieros con IA",
+    "Informes ejecutivos y comunicación financiera con IA",
+    "Visualización financiera y storytelling con IA",
+    "Comunicación institucional y compliance financiero con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Elaborar reportes financieros con apoyo de IA",
+    "Preparar informes ejecutivos claros",
+    "Cuidar el cumplimiento normativo en la comunicación financiera"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal financiero y contable",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-agentes-servicio-al-cliente",
+   "Título": "Curso de IA para agentes de servicio al cliente",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Atención asistida por IA; gestión de solicitudes; documentación de casos; control de calidad",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 4 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados. Reserva: curso reciente con pocos estudiantes. Es distinto del «Curso de IA para atención al cliente» de la primera pasada.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Dirigido a quien atiende clientes: usar IA para responder consultas, gestionar solicitudes, documentar casos y cuidar la calidad de la comunicación.",
+   "contenidos": [
+    "Fundamentos de la atención al cliente asistida por IA",
+    "Atención de consultas y gestión de solicitudes con IA",
+    "Documentación y seguimiento de casos con IA",
+    "Comunicación efectiva y control de calidad con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Atender consultas y solicitudes con apoyo de IA",
+    "Documentar y dar seguimiento a casos",
+    "Mejorar tiempos y calidad de respuesta"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "agentes de servicio al cliente",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "atender y responder a clientes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-ciberseguridad",
+   "Título": "Curso de IA para ciberseguridad",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Análisis de registros y tráfico; priorización de alertas; respuesta a incidentes; análisis forense",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 4 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Ciberseguridad, privacidad y ética de la IA",
+   "descripcion": "Usa asistentes de IA en tareas de seguridad informática: revisar registros y tráfico, priorizar alertas, responder a incidentes y documentar hallazgos forenses.",
+   "contenidos": [
+    "Ciberseguridad asistida por IA",
+    "Detección de amenazas cibernéticas con IA",
+    "Respuesta a incidentes de ciberseguridad con IA",
+    "Análisis forense cibernético con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Redactar instrucciones para analizar registros y alertas",
+    "Apoyar la respuesta a incidentes",
+    "Documentar hallazgos y proponer mitigaciones"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal técnico de seguridad",
+   "requisitos": "nociones de seguridad informática (no declaradas en la ficha)",
+   "nivel": "intermedio",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-desarrollo-de-software",
+   "Título": "Curso de IA para desarrollo de software",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Instrucciones para requerimientos; documentación de código; refactorización; pruebas automáticas",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 4 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye porque aplica asistentes de IA a un oficio concreto con casos guiados.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Enseña a apoyarse en asistentes de IA para analizar requerimientos, documentar y revisar código, proponer refactorizaciones y generar pruebas.",
+   "contenidos": [
+    "Introducción a los flujos de prompts aplicados al desarrollo",
+    "Introducción al análisis y documentación con IA",
+    "Introducción a la refactorización y revisión de código con IA",
+    "Introducción a los prompts para pruebas automáticas"
+   ],
+   "resultados_aprendizaje": [
+    "Analizar requerimientos y documentar código con IA",
+    "Revisar y refactorizar código",
+    "Generar y analizar pruebas de software"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "programadores",
+   "requisitos": "saber programar (no declarado en la ficha)",
+   "nivel": "intermedio",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-lideres",
+   "Título": "Curso de IA para líderes",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Flujos de instrucciones; metodología de diseño; versionamiento; gobernanza y adopción de IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 4 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye por tratar la adopción y el gobierno de la IA en una organización pequeña o mediana.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Para quien dirige equipos: analizar tareas, diseñar y versionar cadenas de instrucciones y definir criterios de gobierno y adopción de la IA en la organización.",
+   "contenidos": [
+    "Fundamentos de los flujos de prompts",
+    "Metodología de diseño de flujos de prompts",
+    "Versionamiento y mantenimiento de flujos",
+    "Gobernanza y adopción de IA"
+   ],
+   "resultados_aprendizaje": [
+    "Analizar tareas y diseñar flujos de instrucciones por módulos",
+    "Versionar y documentar mejoras",
+    "Definir criterios de gobernanza y adopción"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "jefes de equipo y responsables de área",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-excel",
+   "Título": "Curso de Excel",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos de Excel; fórmulas y funciones; formato; organización y análisis de datos; gráficos",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 180 horas certificables y a la vez estima 5 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye como base de hoja de cálculo; es de los cursos con más estudiantes de la plataforma.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Curso de Excel desde cero con un proyecto guiado: un presupuesto mensual con fórmulas, formatos, orden y filtros, y gráficos para presentar la información.",
+   "contenidos": [
+    "Fundamentos de Microsoft Excel",
+    "Formulas y funciones en Excel",
+    "Formato y diseño profesional en Excel",
+    "Organización y análisis de datos en Excel",
+    "Gráficos y presentación de datos en Excel"
+   ],
+   "resultados_aprendizaje": [
+    "Construir hojas de cálculo organizadas",
+    "Aplicar fórmulas y funciones para automatizar cálculos",
+    "Ordenar, filtrar y graficar datos"
+   ],
+   "herramientas": [
+    "Excel"
+   ],
+   "publico": "público general",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 180,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-excel-para-contadores",
+   "Título": "Curso de Excel para contadores y financistas",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Funciones de búsqueda y validación; bases de datos; macros y VBA; tablas y gráficos dinámicos; informes contables",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 5 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye por unir hoja de cálculo y oficio contable.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Excel aplicado a datos contables y financieros: búsquedas, validación, bases de datos, automatización con macros y tableros con tablas dinámicas.",
+   "contenidos": [
+    "Fundamentos de Microsoft Excel",
+    "Herramientas de edición y formulas en Microsoft Excel",
+    "Tablas, formatos y estilos de celdas en Microsoft Excel",
+    "Macros y VBA en Microsoft Excel",
+    "Presentación de informes contables y financieros en Microsoft Excel"
+   ],
+   "resultados_aprendizaje": [
+    "Estructurar y validar bases de datos contables en Excel",
+    "Automatizar operaciones con macros y VBA",
+    "Elaborar tableros e informes contables"
+   ],
+   "herramientas": [
+    "Excel",
+    "VBA"
+   ],
+   "publico": "contadores y personal financiero",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "contabilidad, nómina y gestión de personal"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-power-bi",
+   "Título": "Curso de Power BI",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Conexión y transformación de datos; modelos relacionales; reportes interactivos; análisis predictivo e IA en Power BI",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 4 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye por ser análisis y visualización de datos con una herramienta muy pedida en vacantes.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Enseña a conectar y transformar fuentes, modelar datos y construir reportes interactivos en Power BI con casos empresariales; cierra con funciones de IA de la herramienta.",
+   "contenidos": [
+    "Introducción a Power BI y fundamentos del análisis de datos",
+    "Modelado de datos en Power BI",
+    "Creación de reportes interactivos",
+    "Aplicación de análisis predictivo y AI en Power BI"
+   ],
+   "resultados_aprendizaje": [
+    "Conectar y transformar fuentes de datos",
+    "Construir modelos relacionales",
+    "Diseñar reportes interactivos"
+   ],
+   "herramientas": [
+    "Power BI"
+   ],
+   "publico": "personas que elaboran reportes",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-analisis-de-datos",
+   "Título": "Curso de análisis de datos",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Importación desde varias fuentes; Power Query; relaciones y DAX; segmentación RFM; tableros",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 4 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye por su enfoque práctico de principio a fin.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Proyecto guiado de análisis de datos de una empresa minorista: importar, limpiar con Power Query, modelar, segmentar clientes y armar un tablero en Power BI.",
+   "contenidos": [
+    "Fundamentos del análisis de datos",
+    "Preparación y modelado de datos",
+    "Segmentación de clientes",
+    "Personalización y recomendaciones con datos"
+   ],
+   "resultados_aprendizaje": [
+    "Importar y limpiar datos con Power Query",
+    "Crear medidas y relaciones",
+    "Segmentar clientes y diseñar un tablero"
+   ],
+   "herramientas": [
+    "Power BI",
+    "Power Query",
+    "DAX",
+    "Excel"
+   ],
+   "publico": "personas que analizan datos de negocio",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-python",
+   "Título": "Curso de Python",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Variables y operadores; condicionales y ciclos; funciones y estructuras de datos; programación orientada a objetos",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 220 horas certificables y a la vez estima 5 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye como base de programación.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso de Python desde cero: pensamiento computacional, variables, control de flujo, funciones, estructuras de datos y programación orientada a objetos.",
+   "contenidos": [
+    "Primeros pasos con Python",
+    "Variables y operadores en Python",
+    "Condicionales y ciclos en Python",
+    "Funciones y estructuras de datos en Python",
+    "Programación orientada a objetos en Python"
+   ],
+   "resultados_aprendizaje": [
+    "Escribir programas con variables, condicionales y ciclos",
+    "Crear funciones y usar estructuras de datos",
+    "Organizar código con clases"
+   ],
+   "herramientas": [
+    "Python"
+   ],
+   "publico": "principiantes en programación",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 220,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-mysql",
+   "Título": "Curso de MySQL",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos de bases de datos; SQL básico y manipulación de datos; funciones avanzadas y optimización",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 90 horas certificables y a la vez estima 3 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye como base de bases de datos.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Introduce las bases de datos relacionales con MySQL: estructurar la información, escribir consultas, manipular registros y optimizar.",
+   "contenidos": [
+    "Fundamentos de bases de datos y MySQL",
+    "SQL básico y manipulación de datos",
+    "Funciones avanzadas y optimización en MySQL"
+   ],
+   "resultados_aprendizaje": [
+    "Estructurar información en una base relacional",
+    "Escribir consultas y manipular registros",
+    "Aplicar optimizaciones básicas"
+   ],
+   "herramientas": [
+    "MySQL",
+    "SQL"
+   ],
+   "publico": "principiantes en bases de datos",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 90,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-leyes-de-proteccion-de-datos",
+   "Título": "Curso de leyes de protección de datos",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Tipos de datos personales; principios y derechos de los titulares; marco legal en América Latina, EE. UU. y Europa",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 90 horas certificables y a la vez estima 3 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye por cubrir privacidad con marco latinoamericano; no es específico de Colombia.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Ciberseguridad, privacidad y ética de la IA",
+   "descripcion": "Repasa qué son los datos personales, los principios para protegerlos, los derechos de los titulares y las normas de América Latina, Estados Unidos y Europa.",
+   "contenidos": [
+    "Fundamentos de la protección de datos",
+    "Marco legal y regulatorio en América Latina y EEUU",
+    "Marco legal y regulatorio en Europa"
+   ],
+   "resultados_aprendizaje": [
+    "Identificar tipos de datos personales y derechos de los titulares",
+    "Interpretar las normas principales",
+    "Plantear una estrategia de cumplimiento"
+   ],
+   "herramientas": [],
+   "publico": "público general y responsables de datos",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 90,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-etica-en-el-analisis-de-datos",
+   "Título": "Curso de ética en la privacidad y análisis de datos",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Principios éticos de privacidad; riesgos en el manejo de información; políticas de protección; análisis responsable",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca como «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. La ficha declara 120 horas certificables y a la vez estima 3 semanas de 1 a 2 horas: la cifra de horas es la del certificado, no la del estudio real. No publica fecha ni licencia abierta. Se incluye por cubrir ética y privacidad de datos.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Ciberseguridad, privacidad y ética de la IA",
+   "descripcion": "Trata la ética del manejo de datos: reconocer riesgos, estructurar políticas de protección y definir lineamientos para un análisis transparente y responsable.",
+   "contenidos": [
+    "Introducción a la ética en la privacidad y el análisis de datos",
+    "Ética aplicada en la privacidad de los datos",
+    "Ética aplicada en el análisis de datos"
+   ],
+   "resultados_aprendizaje": [
+    "Reconocer riesgos éticos en el manejo de información",
+    "Estructurar políticas de protección de datos",
+    "Definir lineamientos de análisis responsable"
+   ],
+   "herramientas": [],
+   "publico": "personas que manejan datos",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 120,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://codigofacilito.com/cursos/ingenieria-prompts",
+   "Título": "Curso de ingeniería de prompts",
+   "Institución": "Código Facilito",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Modelos de lenguaje; principios para redactar instrucciones; modelos multimodales; generación de código; RAG y ajuste fino; agentes y ética",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Código Facilito (empresa mexicana de formación en programación). Aparece en el catálogo con el filtro de acceso «Gratis»; la gratuidad se tomó de ese filtro y no se probó el aula. La ficha anuncia certificado de finalización, pero las preguntas frecuentes lo ligan a la suscripción. No publica fecha ni licencia. Se incluye por tratar a fondo la redacción de instrucciones.",
+   "plataforma": "Código Facilito",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Recorre cómo funcionan los modelos de lenguaje y cómo redactarles instrucciones, con usos multimodales, generación de código, personalización de modelos y agentes.",
+   "contenidos": [
+    "Introducción a los LLMs y el arte del prompting",
+    "Modelos multimodales",
+    "Generación de código con LLMs",
+    "Fine-tuning y RAG para personalización de modelos",
+    "Agentes y ética en los LLMs"
+   ],
+   "resultados_aprendizaje": [
+    "Aplicar principios de redacción de instrucciones",
+    "Usar modelos de lenguaje para generar código",
+    "Distinguir RAG, ajuste fino y agentes"
+   ],
+   "herramientas": [
+    "modelos de lenguaje",
+    "API"
+   ],
+   "publico": "El curso puede ser aprovechado por cualquier profesional del desarrollo de software. Los aprendizajes del curso tendrán un impacto en tu productividad y crecimiento profesional para cualquier área de la programación, datos, DevOps, nube, entre otros.",
+   "requisitos": "experiencia en desarrollo de software",
+   "nivel": "intermedio",
+   "horas": 5.0,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://codigofacilito.com/cursos/ciencia-datos-bases-conceptos",
+   "Título": "Curso de Bases y conceptos de la Ciencia de Datos",
+   "Institución": "Código Facilito",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Conceptos de ciencia de datos",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Código Facilito (empresa mexicana de formación en programación). Aparece en el catálogo con el filtro de acceso «Gratis»; la gratuidad se tomó de ese filtro y no se probó el aula. La ficha anuncia certificado de finalización, pero las preguntas frecuentes lo ligan a la suscripción. No publica fecha ni licencia. Reserva: el temario visible no detalla los temas.",
+   "plataforma": "Código Facilito",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Curso introductorio a los conceptos de la ciencia de datos para quien ya programa y quiere iniciar en el área. El temario público solo muestra tres bloques sin detalle.",
+   "contenidos": [
+    "Bloque 1",
+    "Bloque 2",
+    "Bloque 3"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "Personas con fundamentos de programación que quieran iniciar una carrera en ciencia de datos.",
+   "requisitos": "fundamentos de programación",
+   "nivel": "inicial",
+   "horas": 3.2,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://codigofacilito.com/cursos/vscode-github-copilot",
+   "Título": "Curso de Visual Studio Code y GitHub Copilot",
+   "Institución": "Código Facilito",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Editor Visual Studio Code; ejecución y depuración; GitHub Copilot dentro del editor",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Código Facilito (empresa mexicana de formación en programación). Aparece en el catálogo con el filtro de acceso «Gratis»; la gratuidad se tomó de ese filtro y no se probó el aula. La ficha anuncia certificado de finalización, pero las preguntas frecuentes lo ligan a la suscripción. No publica fecha ni licencia. Se incluye por enseñar un asistente para programar.",
+   "plataforma": "Código Facilito",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Enseña a trabajar con Visual Studio Code (funciones, ejecución, depuración, formato) y a usar GitHub Copilot como asistente de IA dentro del editor.",
+   "contenidos": [
+    "Introducción",
+    "Características principales de Visual Studio Code",
+    "Ejecución de código, debugging y formato de código",
+    "La IA en VS Code con GitHub Copilot",
+    "Ejercicio práctico y Cierre"
+   ],
+   "resultados_aprendizaje": [
+    "Configurar y usar Visual Studio Code",
+    "Ejecutar y depurar código",
+    "Programar con ayuda de GitHub Copilot"
+   ],
+   "herramientas": [
+    "Visual Studio Code",
+    "GitHub Copilot"
+   ],
+   "publico": "Programadores en general que deseen maximizar su productividad con herramientas modernas de edición de código, e inteligencia artificial",
+   "requisitos": "saber programar",
+   "nivel": "inicial",
+   "horas": 3.4,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://codigofacilito.com/cursos/github-copilot",
+   "Título": "Curso de Github Copilot",
+   "Institución": "Código Facilito",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Qué es y cómo funciona GitHub Copilot; instalación; usos; Copilot Chat y CLI; limitaciones",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Código Facilito (empresa mexicana de formación en programación). Aparece en el catálogo con el filtro de acceso «Gratis»; la gratuidad se tomó de ese filtro y no se probó el aula. La ficha anuncia certificado de finalización, pero las preguntas frecuentes lo ligan a la suscripción. No publica fecha ni licencia. Se incluye por enseñar un asistente para programar. GitHub Copilot tiene plan gratuito con límites.",
+   "plataforma": "Código Facilito",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Presenta GitHub Copilot: cómo funciona, cómo se instala y configura, sus usos en el editor, el chat y la línea de comandos, y sus límites.",
+   "contenidos": [
+    "Introducción",
+    "¿Qué es GitHub Copilot?",
+    "Cómo Funciona GitHub Copilot",
+    "Aplicaciones y Ventajas",
+    "Instalación y Configuración",
+    "Usos de GitHub Copilot",
+    "Github Copilot Chat",
+    "Github Copilot CLI",
+    "Desafíos y Limitaciones",
+    "Consejos"
+   ],
+   "resultados_aprendizaje": [
+    "Instalar y configurar GitHub Copilot",
+    "Usarlo en el editor, el chat y la línea de comandos",
+    "Reconocer sus limitaciones"
+   ],
+   "herramientas": [
+    "GitHub Copilot"
+   ],
+   "publico": "Este curso está dirigido a desarrolladores de software de todos los niveles, desde principiantes hasta avanzados, que estén interesados en mejorar su productividad y eficiencia en el desarrollo de código usando GitHub Copilot. También es adecuado para estudiantes de programación, profesionales de la",
+   "requisitos": "saber programar",
+   "nivel": "inicial",
+   "horas": 1.1,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://codigofacilito.com/cursos/sql-fundamentos",
+   "Título": "Curso de fundamentos de SQL en 1 hora",
+   "Institución": "Código Facilito",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Qué es SQL; entorno de trabajo; cláusulas básicas; WHERE; ejercicios",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Código Facilito (empresa mexicana de formación en programación). Aparece en el catálogo con el filtro de acceso «Gratis»; la gratuidad se tomó de ese filtro y no se probó el aula. La ficha anuncia certificado de finalización, pero las preguntas frecuentes lo ligan a la suscripción. No publica fecha ni licencia. Se incluye como entrada corta a bases de datos.",
+   "plataforma": "Código Facilito",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Curso breve de SQL: qué es, por qué sigue siendo el lenguaje de consulta más usado y cómo escribir las primeras consultas con ejercicios.",
+   "contenidos": [
+    "Qué es SQL y su importancia",
+    "SQL como lenguaje de programación",
+    "SQL y la base de datos",
+    "Entorno de trabajo y ejercicios",
+    "Cláusulas SQL",
+    "Cláusula WHERE y ejercicios"
+   ],
+   "resultados_aprendizaje": [
+    "Preparar un entorno para practicar SQL",
+    "Escribir consultas básicas con filtros"
+   ],
+   "herramientas": [
+    "SQL"
+   ],
+   "publico": "Si eres una persona en cualquier área de la programación o datos, este curso es para ti.",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 1.6,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://codigofacilito.com/cursos/excel-analisis",
+   "Título": "Curso Avanzado de Excel, Análisis y Visualización de Datos",
+   "Institución": "Código Facilito",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Funciones avanzadas; visualización; tablas dinámicas; adquisición y transformación de datos; complementos; Power Pivot",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Código Facilito (empresa mexicana de formación en programación). Aparece en el catálogo con el filtro de acceso «Gratis»; la gratuidad se tomó de ese filtro y no se probó el aula. La ficha anuncia certificado de finalización, pero las preguntas frecuentes lo ligan a la suscripción. No publica fecha ni licencia. Se incluye por ser hoja de cálculo orientada a análisis.",
+   "plataforma": "Código Facilito",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Profundiza en Excel para analizar y presentar datos: funciones avanzadas, gráficos, tablas dinámicas, transformación de datos y Power Pivot.",
+   "contenidos": [
+    "Funciones avanzadas en Excel",
+    "Visualización de datos en Excel",
+    "Usos de Tablas Dinámicas",
+    "Adquisición y transformación de datos",
+    "Herramientas externas y complementos",
+    "Track Power Pivot"
+   ],
+   "resultados_aprendizaje": [
+    "Usar funciones avanzadas de Excel",
+    "Crear tablas dinámicas y visualizaciones",
+    "Transformar datos y trabajar con Power Pivot"
+   ],
+   "herramientas": [
+    "Excel",
+    "Power Pivot"
+   ],
+   "publico": "Este curso está dirigido a profesionales, analistas de datos, y usuarios avanzados de Excel que buscan mejorar sus habilidades en la manipulación, análisis y presentación de datos. Es ideal para aquellos que ya tienen una comprensión básica de Excel y desean llevar su capacidad de análisis de datos ",
+   "requisitos": "manejo básico de Excel, funciones y gráficos",
+   "nivel": "intermedio",
+   "horas": 3.2,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://codigofacilito.com/cursos/ml-introduccion",
+   "Título": "Curso de introducción a Machine Learning",
+   "Institución": "Código Facilito",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Qué es el aprendizaje automático; conjuntos de entrenamiento y validación; algoritmos; evaluación y métricas",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Código Facilito (empresa mexicana de formación en programación). Aparece en el catálogo con el filtro de acceso «Gratis»; la gratuidad se tomó de ese filtro y no se probó el aula. La ficha anuncia certificado de finalización, pero las preguntas frecuentes lo ligan a la suscripción. No publica fecha ni licencia. Reserva: sin fecha visible; podría ser anterior a 2020.",
+   "plataforma": "Código Facilito",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Explica los conceptos básicos del aprendizaje automático: tipos, qué se necesita para empezar, problemas frecuentes, algoritmos y cómo se evalúa un modelo.",
+   "contenidos": [
+    "Introducción y fundamentos",
+    "Fundamentos de Machine Learning",
+    "Algoritmos",
+    "Evaluación y métricas",
+    "Retos y despedida"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar qué es y qué no es el aprendizaje automático",
+    "Distinguir algoritmos básicos",
+    "Evaluar un modelo con métricas"
+   ],
+   "herramientas": [
+    "Python"
+   ],
+   "publico": "El alumno/alumna ideal tiene conocimiento básico de Python.",
+   "requisitos": "conocimiento básico de Python",
+   "nivel": "intermedio",
+   "horas": 4.2,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://codigofacilito.com/cursos/ejercicios-numpy-pandas",
+   "Título": "Curso de ejercicios con Numpy y Pandas",
+   "Institución": "Código Facilito",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Arreglos y matrices con NumPy; DataFrames y archivos CSV con Pandas; revisión de ejercicios",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Código Facilito (empresa mexicana de formación en programación). Aparece en el catálogo con el filtro de acceso «Gratis»; la gratuidad se tomó de ese filtro y no se probó el aula. La ficha anuncia certificado de finalización, pero las preguntas frecuentes lo ligan a la suscripción. No publica fecha ni licencia. Se incluye como práctica de análisis de datos con Python.",
+   "plataforma": "Código Facilito",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Sesiones grabadas de práctica con NumPy y Pandas: arreglos, matrices, DataFrames y lectura de archivos, con ejercicios resueltos por el tutor.",
+   "contenidos": [
+    "Bootcamp - Clase Repaso de Numpy",
+    "Bootcamp - Clase Repaso de Pandas",
+    "Bootcamp - Clase de Revisión de Ejercicios"
+   ],
+   "resultados_aprendizaje": [
+    "Manipular arreglos con NumPy",
+    "Leer y transformar datos con Pandas"
+   ],
+   "herramientas": [
+    "Python",
+    "NumPy",
+    "Pandas"
+   ],
+   "publico": "Personas que quieren poner en práctica su conocimiento de Numpy y Pandas",
+   "requisitos": "conocer NumPy y Pandas a nivel básico",
+   "nivel": "intermedio",
+   "horas": 5.0,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://codigofacilito.com/cursos/reporte-datos",
+   "Título": "Taller - Mi Primer Reporte de Datos",
+   "Institución": "Código Facilito",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Entorno de trabajo local y en la nube; primer reporte; tablero paso a paso",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Código Facilito (empresa mexicana de formación en programación). Aparece en el catálogo con el filtro de acceso «Gratis»; la gratuidad se tomó de ese filtro y no se probó el aula. La ficha anuncia certificado de finalización, pero las preguntas frecuentes lo ligan a la suscripción. No publica fecha ni licencia. Reserva: taller grabado con pocas valoraciones; la ficha no nombra la herramienta del tablero.",
+   "plataforma": "Código Facilito",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Taller grabado para preparar un entorno de ciencia de datos y construir un primer reporte con un tablero en tres partes.",
+   "contenidos": [
+    "Preparar el entorno de trabajo en ciencia de datos",
+    "Entorno local",
+    "Entorno en la nube",
+    "Cómo crear el primer reporte de datos",
+    "Creación del tablero (tres partes)"
+   ],
+   "resultados_aprendizaje": [
+    "Preparar un entorno de trabajo para datos",
+    "Construir un primer reporte con tablero"
+   ],
+   "herramientas": [],
+   "publico": "sin dato",
+   "requisitos": "sin dato",
+   "nivel": "inicial",
+   "horas": 1.6,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://codigofacilito.com/cursos/consumir-api-openai",
+   "Título": "Cómo consumir la API de OpenAI",
+   "Institución": "Código Facilito",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "API de OpenAI; entorno virtual; variables de entorno; envío de solicitudes y manejo de respuestas",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Código Facilito (empresa mexicana de formación en programación). Aparece en el catálogo con el filtro de acceso «Gratis»; la gratuidad se tomó de ese filtro y no se probó el aula. La ficha anuncia certificado de finalización, pero las preguntas frecuentes lo ligan a la suscripción. No publica fecha ni licencia. Practicar exige crédito de pago en la API de OpenAI.",
+   "plataforma": "Código Facilito",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Clase corta que muestra cómo llamar a la API de OpenAI desde Python: preparar el proyecto, guardar la clave y enviar una solicitud.",
+   "contenidos": [
+    "Cómo consumir la API de OpenAI"
+   ],
+   "resultados_aprendizaje": [
+    "Configurar un proyecto de Python con su clave de API",
+    "Enviar una solicitud a la API y procesar la respuesta"
+   ],
+   "herramientas": [
+    "Python",
+    "API de OpenAI",
+    "uv"
+   ],
+   "publico": "sin dato",
+   "requisitos": "saber Python (no declarado)",
+   "nivel": "intermedio",
+   "horas": 0.6,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://codigofacilito.com/cursos/claude-code-20",
+   "Título": "Claude Code primeros pasos en 20mins",
+   "Institución": "Código Facilito",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Qué es Claude Code; costos; instalación; permisos; instrucciones; ventana de contexto; flujos de trabajo",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Código Facilito (empresa mexicana de formación en programación). Aparece en el catálogo con el filtro de acceso «Gratis»; la gratuidad se tomó de ese filtro y no se probó el aula. La ficha anuncia certificado de finalización, pero las preguntas frecuentes lo ligan a la suscripción. No publica fecha ni licencia. Reserva: dura 18 minutos y la herramienta requiere plan de pago.",
+   "plataforma": "Código Facilito",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Introducción muy breve a Claude Code, herramienta de desarrollo basada en agentes: instalación, permisos, instrucciones, contexto y flujos de trabajo.",
+   "contenidos": [
+    "Qué es Claude Code",
+    "Costos",
+    "Instalación",
+    "Sistema de permisos",
+    "Prompts",
+    "La ventana de contexto",
+    "Historial de conversaciones",
+    "Flujos de trabajo"
+   ],
+   "resultados_aprendizaje": [
+    "Instalar y configurar Claude Code",
+    "Entender permisos, contexto e historial",
+    "Seguir un flujo de trabajo básico"
+   ],
+   "herramientas": [
+    "Claude Code"
+   ],
+   "publico": "Programadores, hobistas e interesados en el área del desarrollo de software",
+   "requisitos": "saber programar",
+   "nivel": "inicial",
+   "horas": 0.3,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://codigofacilito.com/cursos/langchain-framework-ia-para-desarrolladores",
+   "Título": "Langchain, el framework de IA para desarrolladores",
+   "Institución": "Código Facilito",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Arquitectura de LangChain; chat con Ollama; plantillas de instrucciones; cadenas; RAG con PDF; chat con imágenes",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Código Facilito (empresa mexicana de formación en programación). Aparece en el catálogo con el filtro de acceso «Gratis»; la gratuidad se tomó de ese filtro y no se probó el aula. La ficha anuncia certificado de finalización, pero las preguntas frecuentes lo ligan a la suscripción. No publica fecha ni licencia. Se incluye por enseñar a construir con modelos de lenguaje sin costo (modelos locales).",
+   "plataforma": "Código Facilito",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Clase grabada que presenta LangChain: componentes, modelos locales con Ollama, plantillas, composición de cadenas y una demostración de RAG con un PDF.",
+   "contenidos": [
+    "Introducción a LangChain",
+    "Arquitectura y ecosistema",
+    "Chat con Ollama y mensajes",
+    "Plantillas de instrucciones y analizadores de salida",
+    "LCEL y composición de cadenas",
+    "RAG con cargadores, divisores y embeddings",
+    "Demostración de RAG con PDF en Streamlit",
+    "Chat multimodal con imágenes"
+   ],
+   "resultados_aprendizaje": [
+    "Reconocer los componentes de LangChain",
+    "Montar un chat con un modelo local",
+    "Armar una demostración de RAG"
+   ],
+   "herramientas": [
+    "LangChain",
+    "Ollama",
+    "Streamlit",
+    "Python"
+   ],
+   "publico": "sin dato",
+   "requisitos": "saber Python (no declarado)",
+   "nivel": "intermedio",
+   "horas": 0.6,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://codigofacilito.com/cursos/consumir-apis-python",
+   "Título": "Consumir APIs con Python",
+   "Institución": "Código Facilito",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Peticiones GET, POST, PUT y DELETE; JSON; encabezados; OAuth; ejemplos con API públicas",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Código Facilito (empresa mexicana de formación en programación). Aparece en el catálogo con el filtro de acceso «Gratis»; la gratuidad se tomó de ese filtro y no se probó el aula. La ficha anuncia certificado de finalización, pero las preguntas frecuentes lo ligan a la suscripción. No publica fecha ni licencia. Reserva: sin fecha visible; podría ser anterior a 2020.",
+   "plataforma": "Código Facilito",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Taller para aprender a llamar servicios web desde Python: tipos de petición, parámetros, JSON, encabezados y autenticación, con ejemplos reales.",
+   "contenidos": [
+    "Introducción",
+    "GET",
+    "Parámetros",
+    "Obtener JSON",
+    "POST",
+    "Encabezados",
+    "PUT y DELETE",
+    "Descarga por partes",
+    "Ejemplo con una API pública",
+    "OAuth",
+    "Obtener y crear repositorios"
+   ],
+   "resultados_aprendizaje": [
+    "Hacer peticiones a una API desde Python",
+    "Leer respuestas en JSON y manejar autenticación"
+   ],
+   "herramientas": [
+    "Python"
+   ],
+   "publico": "sin dato",
+   "requisitos": "saber Python (no declarado)",
+   "nivel": "intermedio",
+   "horas": 1.2,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://platzi.com/cursos/copilot-studio/",
+   "Título": "Curso Gratis para Crear Agentes de AI con Copilot Studio",
+   "Institución": "Platzi",
+   "País": "Colombia / Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos de IA y Copilot Studio; agentes declarativos con SharePoint y Teams; temas y flujos conversacionales; seguridad Zero Trust; publicación",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Platzi. La ficha lo titula «Curso Gratis» y el botón dice «Empieza ya sin costo»; pide cuenta. Lo dicta un arquitecto de Microsoft. Practicar requiere un entorno de Microsoft 365 con Copilot Studio (licencia o prueba), por eso se marca pago para practicar. Sin fecha ni licencia en la ficha.",
+   "plataforma": "Platzi",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Enseña a crear agentes conversacionales y automatizaciones con Copilot Studio sin programar: arquitectura, instrucciones, fuentes de conocimiento, seguridad y publicación de un agente propio.",
+   "contenidos": [
+    "Fundamentos de la inteligencia artificial y Copilot Studio (7 clases)",
+    "Conectividad e inteligencia (6 clases)",
+    "Arquitectura, pruebas, publicación y mejora continua (3 clases)",
+    "Presentación del proyecto final"
+   ],
+   "resultados_aprendizaje": [
+    "Crear un agente con Copilot Studio",
+    "Configurar temas, flujos y fuentes de conocimiento",
+    "Aplicar buenas prácticas de seguridad y publicar el agente"
+   ],
+   "herramientas": [
+    "Copilot Studio",
+    "Microsoft 365",
+    "SharePoint",
+    "Teams"
+   ],
+   "publico": "personas que quieren automatizar procesos en su organización",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": 11,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "atender y responder a clientes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://platzi.com/cursos/programacion-basica/",
+   "Título": "Curso Gratis de Programación Básica",
+   "Institución": "Platzi",
+   "País": "Colombia / Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "HTML, CSS y JavaScript; variables, condicionales, bucles y funciones; depurar código generado por IA; Git, GitHub y publicación",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Platzi. La ficha lo titula «Curso Gratis» y el botón dice «Empieza ya sin costo»; pide cuenta. Sin requisitos previos. La versión vigente integra asistentes de IA para programar. Sin fecha ni licencia en la ficha.",
+   "plataforma": "Platzi",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso de entrada a la programación: construir y publicar una página web desde cero y aprender a trabajar con asistentes de IA para programar con criterio propio.",
+   "contenidos": [
+    "Descubrir que ya puedes dirigir máquinas",
+    "El vocabulario para pensar computacionalmente",
+    "La anatomía de una página",
+    "Hacer que la página reaccione",
+    "El terreno donde vive tu código",
+    "Publicar en el mundo"
+   ],
+   "resultados_aprendizaje": [
+    "Escribir una página con HTML, CSS y JavaScript",
+    "Usar y depurar código generado por asistentes de IA",
+    "Versionar con Git y publicar un sitio"
+   ],
+   "herramientas": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "VS Code",
+    "Git",
+    "GitHub",
+    "Vercel",
+    "ChatGPT",
+    "Gemini",
+    "Cursor",
+    "Claude Code",
+    "Lovable"
+   ],
+   "publico": "personas sin experiencia en programación",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 16,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://swcarpentry.github.io/shell-novice-es/",
+   "Título": "La Terminal de Unix",
+   "Institución": "The Carpentries (Software Carpentry)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "módulo (lección abierta con ejercicios)",
+   "Temas_Específicos": "Navegación de archivos y directorios; pipes y filtros; bucles; scripts; búsqueda de archivos",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "2026 (última generación del sitio)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: The Carpentries (organización sin ánimo de lucro), traducción comunitaria al español. Lección abierta sin registro, pensada para taller presencial pero utilizable a ritmo propio. Licencia CC BY 4.0 declarada en la página de licencias de la lección. El sitio se regeneró en 2026; el contenido traducido es anterior. Se incluye por enseñar a automatizar tareas repetitivas desde la terminal.",
+   "plataforma": "The Carpentries",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Lección práctica sobre la terminal de Unix: moverse por el sistema de archivos, combinar programas, repetir tareas con bucles y guardar los pasos en scripts.",
+   "contenidos": [
+    "Introducción a la Terminal",
+    "Navegación de archivos y directorios",
+    "Trabajando con archivos y directorios",
+    "Pipes y filtros",
+    "Bucles",
+    "Scripts de la terminal",
+    "Encontrando archivos"
+   ],
+   "resultados_aprendizaje": [
+    "Navegar y manipular archivos desde la terminal",
+    "Combinar comandos con pipes y filtros",
+    "Automatizar tareas con bucles y scripts"
+   ],
+   "herramientas": [
+    "Bash"
+   ],
+   "publico": "personas que trabajan con datos y archivos, sin experiencia previa",
+   "requisitos": "saber qué son archivos y carpetas",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (CC BY 4.0)",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://swcarpentry.github.io/git-novice-es/",
+   "Título": "El Control de Versiones con Git",
+   "Institución": "The Carpentries (Software Carpentry)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "módulo (lección abierta con ejercicios)",
+   "Temas_Específicos": "Repositorios; seguimiento de cambios; historial; repositorios remotos en GitHub; colaboración y conflictos; ciencia abierta",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "2026 (última generación del sitio)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: The Carpentries (organización sin ánimo de lucro), traducción comunitaria al español. Lección abierta sin registro, pensada para taller presencial pero utilizable a ritmo propio. Licencia CC BY 4.0 declarada en la página de licencias de la lección. El sitio se regeneró en 2026; el contenido traducido es anterior. Se incluye como base de control de versiones para quien programa o automatiza.",
+   "plataforma": "The Carpentries",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Lección práctica de Git y GitHub: registrar cambios, revisar el historial, trabajar con repositorios remotos, colaborar y resolver conflictos.",
+   "contenidos": [
+    "Control automatizado de versiones",
+    "Configurando Git",
+    "Creando un repositorio",
+    "Rastreando cambios",
+    "Explorando el historial",
+    "Ignorando cosas",
+    "Repositorios remotos en GitHub",
+    "Trabajos en colaboración",
+    "Conflictos",
+    "La ciencia abierta",
+    "Licencia",
+    "Cita",
+    "Hospedaje",
+    "Usando Git desde RStudio"
+   ],
+   "resultados_aprendizaje": [
+    "Crear un repositorio y registrar cambios",
+    "Sincronizar con GitHub y colaborar",
+    "Resolver conflictos"
+   ],
+   "herramientas": [
+    "Git",
+    "GitHub"
+   ],
+   "publico": "personas que escriben código o documentos técnicos",
+   "requisitos": "alguna experiencia con la terminal, no indispensable",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (CC BY 4.0)",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://swcarpentry.github.io/r-novice-gapminder-es/",
+   "Título": "R para Análisis Científicos Reproducibles",
+   "Institución": "The Carpentries (Software Carpentry)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "módulo (lección abierta con ejercicios)",
+   "Temas_Específicos": "R y RStudio; estructuras de datos; data frames; gráficas con ggplot2; dplyr y tidyr; informes con knitr",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "2026 (última generación del sitio)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: The Carpentries (organización sin ánimo de lucro), traducción comunitaria al español. Lección abierta sin registro, pensada para taller presencial pero utilizable a ritmo propio. Licencia CC BY 4.0 declarada en la página de licencias de la lección. El sitio se regeneró en 2026; el contenido traducido es anterior. Se incluye por enseñar análisis y visualización de datos con R desde cero.",
+   "plataforma": "The Carpentries",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Lección para principiantes en R: manejar proyectos en RStudio, explorar y transformar tablas de datos, graficar y producir informes reproducibles.",
+   "contenidos": [
+    "Introducción a R y RStudio",
+    "Gestión de proyectos con RStudio",
+    "Buscando ayuda",
+    "Estructuras de datos",
+    "Explorando data frames",
+    "Haciendo subconjuntos de datos",
+    "Control de flujo",
+    "Gráficas con ggplot2",
+    "Vectorización",
+    "Funciones",
+    "Guardando datos",
+    "División y combinación de data frames con plyr",
+    "Manipulación de data frames con dplyr",
+    "Manipulación de data frames usando tidyr",
+    "Produciendo informes con knitr",
+    "Escribiendo buen software"
+   ],
+   "resultados_aprendizaje": [
+    "Cargar, explorar y transformar datos en R",
+    "Crear gráficas con ggplot2",
+    "Generar informes reproducibles"
+   ],
+   "herramientas": [
+    "R",
+    "RStudio",
+    "ggplot2",
+    "dplyr",
+    "tidyr",
+    "knitr"
+   ],
+   "publico": "principiantes en programación que analizan datos",
+   "requisitos": "saber manejar archivos y carpetas; tener R y RStudio instalados",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (CC BY 4.0)",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://datacarpentry.github.io/python-ecology-lesson-es/",
+   "Título": "Análisis y visualización de datos usando Python",
+   "Institución": "The Carpentries (Data Carpentry)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "módulo (lección abierta con ejercicios)",
+   "Temas_Específicos": "Python básico; Jupyter; Pandas y DataFrames; tipos de datos; combinación de tablas; gráficos; acceso a SQLite",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "2026 (última generación del sitio); traducción publicada en 2019",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: The Carpentries (organización sin ánimo de lucro), traducción comunitaria al español. Lección abierta sin registro, pensada para taller presencial pero utilizable a ritmo propio. Licencia CC BY 4.0 declarada en la página de licencias de la lección. El sitio se regeneró en 2026; el contenido traducido es anterior. Se incluye por enseñar análisis de datos con Python sin conocimientos previos, en unas seis horas. Reserva: los datos de ejemplo siguen en inglés y son de ecología.",
+   "plataforma": "The Carpentries",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Introducción a Python para trabajar con datos: cuadernos de Jupyter, importar archivos CSV, resumir y combinar tablas con Pandas, graficar y consultar una base de datos.",
+   "contenidos": [
+    "Antes de comenzar",
+    "Breve introducción a la programación en Python",
+    "Comenzando con datos",
+    "Indexación, segmentación y subconjuntos de DataFrames",
+    "Tipos de datos y formatos",
+    "Combinando DataFrames con Pandas",
+    "Flujos de trabajo y automatización",
+    "Creando gráficos con plotnine",
+    "Entrada de datos y visualización con Matplotlib y Pandas",
+    "Acceso a base de datos SQLite con Python y Pandas"
+   ],
+   "resultados_aprendizaje": [
+    "Importar y resumir datos tabulares con Pandas",
+    "Combinar tablas y automatizar pasos",
+    "Crear visualizaciones y consultar una base SQLite"
+   ],
+   "herramientas": [
+    "Python",
+    "Jupyter",
+    "Pandas",
+    "Matplotlib",
+    "plotnine",
+    "SQLite"
+   ],
+   "publico": "personas sin experiencia en programación",
+   "requisitos": "ninguno; instalar Python",
+   "nivel": "inicial",
+   "horas": 6,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (CC BY 4.0)",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://programminghistorian.org/es/lecciones/analisis-de-sentimientos-r",
+   "Título": "Análisis de sentimientos en R con 'syuzhet'",
+   "Institución": "Programming Historian en español (ProgHist Ltd)",
+   "País": "Reino Unido",
+   "Tipo_Recurso": "módulo (lección con ejercicios)",
+   "Temas_Específicos": "Análisis de sentimientos y emociones en textos; léxico NRC; gráficos de barras y nubes de palabras",
+   "Idioma": "español",
+   "Fecha_Publicación": "2021-03-23",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Programming Historian en español (revista de tutoriales revisados por pares, editada por ProgHist Ltd). Lección abierta sin registro, con licencia CC BY 4.0. Los ejemplos son de historia y humanidades, pero la técnica se traslada a otros oficios. Se incluye como técnica clásica de procesamiento de lenguaje aplicada a textos en español; escrita originalmente en español.",
+   "plataforma": "Programming Historian",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Lección que aplica análisis de sentimientos a un texto en español con R: preparar el texto, extraer valores de emociones con un léxico y visualizarlos.",
+   "contenidos": [
+    "Análisis de sentimientos",
+    "Diccionario de léxico NRC",
+    "Paquete syuzhet",
+    "Instalar y cargar paquetes",
+    "Cargar y preparar el texto",
+    "Extracción de datos con el léxico NRC",
+    "Gráfico de barras",
+    "Recuento de palabras con cada emoción",
+    "Nube de emociones",
+    "Guardar los datos"
+   ],
+   "resultados_aprendizaje": [
+    "Preparar un texto para analizarlo en R",
+    "Obtener y graficar valores de sentimientos y emociones",
+    "Reconocer los límites del método"
+   ],
+   "herramientas": [
+    "R",
+    "syuzhet"
+   ],
+   "publico": "investigadores y personas que trabajan con textos y datos",
+   "requisitos": "manejo básico de R",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (CC BY 4.0)",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://programminghistorian.org/es/lecciones/creacion-de-aplicacion-shiny",
+   "Título": "Creación de aplicaciones web interactivas con R y Shiny",
+   "Institución": "Programming Historian en español (ProgHist Ltd)",
+   "País": "Reino Unido",
+   "Tipo_Recurso": "módulo (lección con ejercicios)",
+   "Temas_Específicos": "Interfaces gráficas; programación reactiva; mapas con Leaflet; controles interactivos",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "2023-04-26",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Programming Historian en español (revista de tutoriales revisados por pares, editada por ProgHist Ltd). Lección abierta sin registro, con licencia CC BY 4.0. Los ejemplos son de historia y humanidades, pero la técnica se traslada a otros oficios. Se incluye por enseñar tableros interactivos con herramientas libres.",
+   "plataforma": "Programming Historian",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Enseña a construir una aplicación web interactiva con R y Shiny que muestra datos en un mapa y responde a un control deslizante.",
+   "contenidos": [
+    "Interfaces gráficas de usuario",
+    "Shiny y la programación reactiva",
+    "Descargar y entender los datos",
+    "Instalar R y RStudio",
+    "Crear una aplicación Shiny vacía",
+    "Diseño de la interfaz de usuario",
+    "Control deslizante",
+    "Mapa Leaflet reactivo"
+   ],
+   "resultados_aprendizaje": [
+    "Crear una aplicación Shiny básica",
+    "Diseñar una interfaz con controles",
+    "Mostrar datos en un mapa interactivo"
+   ],
+   "herramientas": [
+    "R",
+    "RStudio",
+    "Shiny",
+    "Leaflet"
+   ],
+   "publico": "investigadores y personas que trabajan con textos y datos",
+   "requisitos": "manejo básico de R",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (CC BY 4.0)",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://programminghistorian.org/es/lecciones/introduccion-al-web-scraping-usando-r",
+   "Título": "Introducción al web scraping usando R",
+   "Institución": "Programming Historian en español (ProgHist Ltd)",
+   "País": "Reino Unido",
+   "Tipo_Recurso": "módulo (lección con ejercicios)",
+   "Temas_Específicos": "Qué es el rascado web; condiciones de uso de un sitio; herramientas de desarrollo del navegador; extracción y guardado de datos",
+   "Idioma": "español",
+   "Fecha_Publicación": "2022-12-29",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Programming Historian en español (revista de tutoriales revisados por pares, editada por ProgHist Ltd). Lección abierta sin registro, con licencia CC BY 4.0. Los ejemplos son de historia y humanidades, pero la técnica se traslada a otros oficios. Se incluye por automatizar la recolección de datos y tratar sus límites legales; escrita originalmente en español.",
+   "plataforma": "Programming Historian",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Primera lección de una serie sobre extracción de contenido de páginas web con R: cuándo se puede y se debe hacer y el paso a paso para lograrlo.",
+   "contenidos": [
+    "Qué es el rascado web",
+    "Poder y deber: condiciones de uso",
+    "Identificar la etiqueta con los datos",
+    "Herramientas de desarrollo del navegador",
+    "Importar el HTML a R y extraer los datos",
+    "Procesar y guardar los datos"
+   ],
+   "resultados_aprendizaje": [
+    "Evaluar si es lícito extraer datos de un sitio",
+    "Extraer texto de una página con R",
+    "Guardar los datos obtenidos"
+   ],
+   "herramientas": [
+    "R"
+   ],
+   "publico": "investigadores y personas que trabajan con textos y datos",
+   "requisitos": "manejo básico de R",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (CC BY 4.0)",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://programminghistorian.org/es/lecciones/datos-urbanos-demograficos-r-ggplot2",
+   "Título": "Visualizando datos urbanos y demográficos en R con ggplot2",
+   "Institución": "Programming Historian en español (ProgHist Ltd)",
+   "País": "Reino Unido",
+   "Tipo_Recurso": "módulo (lección con ejercicios)",
+   "Temas_Específicos": "Carga de datos con readr; gráficos de barras, histogramas, dispersión y cajas; escalas, facetas y temas",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "2026-03-24",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Programming Historian en español (revista de tutoriales revisados por pares, editada por ProgHist Ltd). Lección abierta sin registro, con licencia CC BY 4.0. Los ejemplos son de historia y humanidades, pero la técnica se traslada a otros oficios. Se incluye por ser visualización de datos, publicada en 2026.",
+   "plataforma": "Programming Historian",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Enseña a graficar datos con ggplot2 en R, desde el primer gráfico hasta el ajuste de colores, leyendas, facetas y temas, con datos de ciudades europeas.",
+   "contenidos": [
+    "Ventajas de ggplot2",
+    "Cargar datos con readr",
+    "Crear el primer gráfico",
+    "Histogramas, dispersión y cajas",
+    "Escalas: colores, leyendas y ejes",
+    "Facetas",
+    "Temas",
+    "Extender ggplot2 con otros paquetes"
+   ],
+   "resultados_aprendizaje": [
+    "Cargar datos y crear gráficos con ggplot2",
+    "Elegir el tipo de gráfico según los datos",
+    "Ajustar la apariencia de un gráfico"
+   ],
+   "herramientas": [
+    "R",
+    "ggplot2",
+    "readr"
+   ],
+   "publico": "investigadores y personas que trabajan con textos y datos",
+   "requisitos": "manejo básico de R",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (CC BY 4.0)",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://programminghistorian.org/es/lecciones/lectura-escalable-de-datos-estructurados",
+   "Título": "Lectura Escalable de Datos Estructurados",
+   "Institución": "Programming Historian en español (ProgHist Ltd)",
+   "País": "Reino Unido",
+   "Tipo_Recurso": "módulo (lección con ejercicios)",
+   "Temas_Específicos": "Exploración cronológica de un conjunto de datos; categorías binarias; selección reproducible de casos; tidyverse",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "2024-10-30",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Programming Historian en español (revista de tutoriales revisados por pares, editada por ProgHist Ltd). Lección abierta sin registro, con licencia CC BY 4.0. Los ejemplos son de historia y humanidades, pero la técnica se traslada a otros oficios. Se incluye como método de análisis exploratorio de datos.",
+   "plataforma": "Programming Historian",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Propone un flujo para pasar de la vista general de un conjunto de datos a la lectura detallada de casos, con R y tidyverse y datos de redes sociales.",
+   "contenidos": [
+    "La lectura escalable",
+    "Datos y prerrequisitos",
+    "Paso 1: exploración cronológica",
+    "Paso 2: categorías analíticas binarias",
+    "Paso 3: selección sistemática y reproducible",
+    "Consejos para trabajar con datos de Twitter"
+   ],
+   "resultados_aprendizaje": [
+    "Explorar un conjunto de datos en el tiempo",
+    "Crear categorías para comparar",
+    "Seleccionar casos de forma reproducible"
+   ],
+   "herramientas": [
+    "R",
+    "tidyverse",
+    "lubridate",
+    "jsonlite"
+   ],
+   "publico": "investigadores y personas que trabajan con textos y datos",
+   "requisitos": "manejo básico de R",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (CC BY 4.0)",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://programminghistorian.org/es/lecciones/visualizacion-y-animacion-de-tablas-historicas-con-R",
+   "Título": "Visualización y animación de tablas históricas con R",
+   "Institución": "Programming Historian en español (ProgHist Ltd)",
+   "País": "Reino Unido",
+   "Tipo_Recurso": "módulo (lección con ejercicios)",
+   "Temas_Específicos": "Importar una hoja de cálculo a RStudio; limpieza; tablas de contingencia; ggplot2; animación con gganimate",
+   "Idioma": "español",
+   "Fecha_Publicación": "2021-06-28",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Programming Historian en español (revista de tutoriales revisados por pares, editada por ProgHist Ltd). Lección abierta sin registro, con licencia CC BY 4.0. Los ejemplos son de historia y humanidades, pero la técnica se traslada a otros oficios. Se incluye por partir de una hoja de cálculo; escrita originalmente en español.",
+   "plataforma": "Programming Historian",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Muestra cómo llevar una tabla de hoja de cálculo a R, limpiarla, cruzar variables y graficarlas, e incluso animar el gráfico en el tiempo.",
+   "contenidos": [
+    "Los datos explorados",
+    "Tratamiento y limpieza de los datos con R",
+    "Explorando los datos",
+    "Visualizando tablas con ggplot2",
+    "Animando la visualización con gganimate"
+   ],
+   "resultados_aprendizaje": [
+    "Importar y limpiar una tabla en R",
+    "Construir tablas de contingencia",
+    "Graficar y animar los datos"
+   ],
+   "herramientas": [
+    "R",
+    "RStudio",
+    "ggplot2",
+    "gganimate"
+   ],
+   "publico": "investigadores y personas que trabajan con textos y datos",
+   "requisitos": "manejo básico de R",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (CC BY 4.0)",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://programminghistorian.org/es/lecciones/optimizacion-transcripcion-con-autohotkey",
+   "Título": "Optimización del proceso de transcripción de documentos históricos con AutoHotkey",
+   "Institución": "Programming Historian en español (ProgHist Ltd)",
+   "País": "Reino Unido",
+   "Tipo_Recurso": "módulo (lección con ejercicios)",
+   "Temas_Específicos": "Atajos de teclado y abreviaturas con AutoHotkey; funciones; etiquetado; compilación a un ejecutable",
+   "Idioma": "español",
+   "Fecha_Publicación": "2026-12-04",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Programming Historian en español (revista de tutoriales revisados por pares, editada por ProgHist Ltd). Lección abierta sin registro, con licencia CC BY 4.0. Los ejemplos son de historia y humanidades, pero la técnica se traslada a otros oficios. Se incluye como automatización de escritorio sin programación compleja; publicada en diciembre de 2026 y escrita en español. Reserva: el caso de uso (etiquetado TEI) es muy específico.",
+   "plataforma": "Programming Historian",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Enseña a escribir pequeños scripts de AutoHotkey para automatizar tareas repetitivas de escritura en Windows: atajos, abreviaturas, plantillas y una interfaz sencilla.",
+   "contenidos": [
+    "Qué son las hotkeys y hotstrings",
+    "Funciones",
+    "Limitar el funcionamiento de los atajos",
+    "Crear un etiquetador",
+    "Convertir texto a mayúsculas y minúsculas",
+    "Insertar notas",
+    "Plantilla TEI",
+    "Compilación a un ejecutable"
+   ],
+   "resultados_aprendizaje": [
+    "Escribir un primer script de AutoHotkey",
+    "Crear atajos y abreviaturas para tareas repetitivas",
+    "Compilar el script en un ejecutable"
+   ],
+   "herramientas": [
+    "AutoHotkey",
+    "Windows"
+   ],
+   "publico": "investigadores y personas que trabajan con textos y datos",
+   "requisitos": "sin dato",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (CC BY 4.0)",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.freecodecamp.org/espanol/learn/python-v9/",
+   "Título": "Certificación de Python (plan de estudios v9)",
+   "Institución": "freeCodeCamp",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "Fundamentos de Python; bucles y secuencias; diccionarios y conjuntos; errores; clases y objetos; estructuras de datos; algoritmos; examen",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "2025",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: freeCodeCamp (organización sin ánimo de lucro). Plan interactivo en el navegador, gratuito, con certificación gratuita tras un examen; el progreso pide cuenta. 588 pasos en 89 bloques con lecciones, talleres y laboratorios. Títulos de las lecciones traducidos al español; puede quedar texto en inglés.",
+   "plataforma": "freeCodeCamp",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Ruta completa de Python con ejercicios en el navegador: desde la sintaxis básica hasta objetos, estructuras de datos y algoritmos, con laboratorios y un examen final.",
+   "contenidos": [
+    "Fundamentos de Python",
+    "Bucles y secuencias",
+    "Diccionarios y conjuntos",
+    "Manejo de errores",
+    "Clases y objetos",
+    "Programación orientada a objetos",
+    "Estructuras de datos lineales",
+    "Recursión",
+    "Algoritmos",
+    "Grafos y árboles",
+    "Programación dinámica",
+    "Examen de certificación"
+   ],
+   "resultados_aprendizaje": [
+    "Escribir programas en Python",
+    "Usar estructuras de datos y programación orientada a objetos",
+    "Resolver problemas con algoritmos básicos"
+   ],
+   "herramientas": [
+    "Python"
+   ],
+   "publico": "principiantes en programación",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "BSD de 3 cláusulas en el repositorio; no es Creative Commons",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.freecodecamp.org/espanol/learn/relational-databases-v9/",
+   "Título": "Certificación de Bases de Datos Relacionales (plan de estudios v9)",
+   "Institución": "freeCodeCamp",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "Editores de código; Bash; SQL y PostgreSQL; scripts de Bash; Git; proyectos de bases de datos",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "2025",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: freeCodeCamp (organización sin ánimo de lucro). Plan interactivo gratuito con certificación gratuita; el progreso pide cuenta. 65 pasos en 34 bloques con lecciones, talleres y laboratorios; los talleres corren en un entorno de desarrollo en línea o local.",
+   "plataforma": "freeCodeCamp",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Ruta práctica de bases de datos relacionales: línea de comandos, SQL con PostgreSQL, scripts de Bash y Git, con cinco proyectos de bases de datos.",
+   "contenidos": [
+    "Editores de código",
+    "Fundamentos de Bash",
+    "SQL y PostgreSQL",
+    "Laboratorio: base de datos de cuerpos celestes",
+    "Scripts de Bash",
+    "SQL y Bash",
+    "Laboratorio: base de datos de la Copa Mundial",
+    "Laboratorio: agenda de citas",
+    "Git",
+    "Laboratorio: tabla periódica",
+    "Laboratorio: juego de adivinar números",
+    "Examen de certificación"
+   ],
+   "resultados_aprendizaje": [
+    "Crear y consultar bases de datos con SQL",
+    "Automatizar tareas con scripts de Bash",
+    "Versionar proyectos con Git"
+   ],
+   "herramientas": [
+    "PostgreSQL",
+    "SQL",
+    "Bash",
+    "Git",
+    "VS Code"
+   ],
+   "publico": "principiantes con interés en datos o programación",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "BSD de 3 cláusulas en el repositorio; no es Creative Commons",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.freecodecamp.org/espanol/learn/data-analysis-with-python/",
+   "Título": "Análisis de Datos con Python",
+   "Institución": "freeCodeCamp",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "Jupyter; NumPy; Pandas; limpieza de datos; lectura de CSV, bases de datos y HTML; visualización; cinco proyectos",
+   "Idioma": "traducción del inglés (textos y preguntas en español; las videoclases son en inglés)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: freeCodeCamp (organización sin ánimo de lucro). Certificación gratuita del plan anterior, todavía publicada en español: 42 pasos en 3 bloques. Reserva: las lecciones son videos en inglés con preguntas traducidas; sirve a quien lea inglés o use subtítulos.",
+   "plataforma": "freeCodeCamp",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Certificación de análisis de datos: videoclases sobre Jupyter, NumPy y Pandas, limpieza y lectura de datos, y cinco proyectos calificados automáticamente.",
+   "contenidos": [
+    "Curso de análisis de datos con Python",
+    "NumPy",
+    "Proyectos de análisis de datos con Python"
+   ],
+   "resultados_aprendizaje": [
+    "Leer y limpiar datos con Pandas",
+    "Operar con arreglos de NumPy",
+    "Completar proyectos de análisis y visualización"
+   ],
+   "herramientas": [
+    "Python",
+    "Jupyter",
+    "NumPy",
+    "Pandas",
+    "Matplotlib",
+    "Seaborn"
+   ],
+   "publico": "personas con bases de Python",
+   "requisitos": "Python básico",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "BSD de 3 cláusulas en el repositorio; no es Creative Commons",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.freecodecamp.org/espanol/learn/machine-learning-with-python/",
+   "Título": "Aprendizaje Automático con Python",
+   "Institución": "freeCodeCamp",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "TensorFlow; algoritmos básicos; redes neuronales; redes convolucionales; lenguaje natural con redes recurrentes; proyectos",
+   "Idioma": "traducción del inglés (textos y preguntas en español; las videoclases son en inglés)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: freeCodeCamp (organización sin ánimo de lucro). Certificación gratuita del plan anterior, todavía publicada en español: 41 pasos en 3 bloques. Reserva: videoclases en inglés y contenido anterior a los modelos de lenguaje actuales.",
+   "plataforma": "freeCodeCamp",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Certificación de aprendizaje automático con TensorFlow: algoritmos básicos, redes neuronales, visión y lenguaje, y proyectos calificados automáticamente.",
+   "contenidos": [
+    "TensorFlow",
+    "Cómo funcionan las redes neuronales",
+    "Proyectos de aprendizaje automático con Python"
+   ],
+   "resultados_aprendizaje": [
+    "Entrenar modelos básicos con TensorFlow",
+    "Construir redes neuronales para imágenes y texto",
+    "Completar proyectos de aprendizaje automático"
+   ],
+   "herramientas": [
+    "Python",
+    "TensorFlow"
+   ],
+   "publico": "personas con bases de Python",
+   "requisitos": "Python y matemáticas básicas",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "BSD de 3 cláusulas en el repositorio; no es Creative Commons",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.freecodecamp.org/espanol/news/curso-de-git-en-espanol-aprende-git/",
+   "Título": "Curso de Git en español - Aprende Git",
+   "Institución": "freeCodeCamp",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "video (curso completo del canal institucional)",
+   "Temas_Específicos": "Repositorios; confirmaciones; ramas; buenas prácticas; cherry pick; .gitignore; GitHub",
+   "Idioma": "español",
+   "Fecha_Publicación": "2024-04-10",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: freeCodeCamp (organización sin ánimo de lucro). Curso de una hora grabado en español para el canal de freeCodeCamp en español y presentado en su sitio; libre, sin registro. Se incluye como entrada breve al control de versiones.",
+   "plataforma": "freeCodeCamp",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso corto en video que enseña Git desde cero, de los conceptos básicos de repositorios y ramas a prácticas más avanzadas, con una introducción a GitHub.",
+   "contenidos": [
+    "Repositorios, confirmaciones y ramas",
+    "Buenas prácticas",
+    "Cherry pick",
+    ".gitignore",
+    "Conceptos básicos de GitHub"
+   ],
+   "resultados_aprendizaje": [
+    "Seguir los cambios de un proyecto con Git",
+    "Trabajar con ramas",
+    "Alojar un repositorio en GitHub"
+   ],
+   "herramientas": [
+    "Git",
+    "GitHub"
+   ],
+   "publico": "personas que aprenden a programar",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 1,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.freecodecamp.org/espanol/news/aprende-git-y-github-curso-desde-cero/",
+   "Título": "Aprende Git y GitHub - Curso desde cero",
+   "Institución": "freeCodeCamp",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "video (curso completo del canal institucional)",
+   "Temas_Específicos": "Control de versiones; Git; GitHub; ejemplos prácticos y proyectos",
+   "Idioma": "español",
+   "Fecha_Publicación": "2023",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: freeCodeCamp (organización sin ánimo de lucro). Curso de más de cinco horas grabado en español para el canal de freeCodeCamp en español; el artículo trae una introducción escrita. Libre, sin registro.",
+   "plataforma": "freeCodeCamp",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso en video de más de cinco horas sobre Git y GitHub, acompañado de un artículo que explica qué es el control de versiones y por qué importa.",
+   "contenidos": [
+    "Qué es el control de versiones",
+    "Git",
+    "GitHub",
+    "Ejemplos prácticos y proyectos"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar qué es el control de versiones",
+    "Usar Git en un proyecto",
+    "Colaborar con GitHub"
+   ],
+   "herramientas": [
+    "Git",
+    "GitHub"
+   ],
+   "publico": "personas que aprenden a programar",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 5,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.freecodecamp.org/espanol/news/practica-python-creando-6-proyectos-curso-gratis-paso-a-paso/",
+   "Título": "Practica Python Creando 6 Proyectos - Curso Gratis Paso a Paso de 2.5 Horas",
+   "Institución": "freeCodeCamp",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "video (curso completo del canal institucional)",
+   "Temas_Específicos": "Seis proyectos básicos en Python: cadenas, entrada del usuario, números al azar, juegos sencillos",
+   "Idioma": "español",
+   "Fecha_Publicación": "2021 (actualizado en 2023)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: freeCodeCamp (organización sin ánimo de lucro). Curso en español de dos horas y media, complemento práctico del curso de Python desde cero de la primera pasada (es un recurso distinto). Libre, sin registro.",
+   "plataforma": "freeCodeCamp",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso en video para practicar Python construyendo seis programas pequeños paso a paso, cada uno centrado en un concepto básico.",
+   "contenidos": [
+    "Proyecto 1: Historias locas",
+    "Proyecto 2: Adivina el número",
+    "Proyecto 3: Adivina el número (computadora)",
+    "Proyecto 4: Piedra, papel o tijera",
+    "Proyectos 5 y 6"
+   ],
+   "resultados_aprendizaje": [
+    "Unir cadenas y leer datos del usuario",
+    "Usar condicionales, ciclos y números al azar",
+    "Terminar seis programas pequeños"
+   ],
+   "herramientas": [
+    "Python"
+   ],
+   "publico": "principiantes con nociones de Python",
+   "requisitos": "Python básico",
+   "nivel": "inicial",
+   "horas": 2.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.freecodecamp.org/espanol/news/aprende-web-scraping-con-python-y-beautiful-soup-en-espanol-curso-desde-cero/",
+   "Título": "Aprende web scraping con Python y Beautiful Soup en español - Curso desde cero",
+   "Institución": "freeCodeCamp",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "video (curso completo del canal institucional)",
+   "Temas_Específicos": "API; DOM; Beautiful Soup; find y find_all; atributos HTML; descarga de imágenes; tablas; datos de productos",
+   "Idioma": "español",
+   "Fecha_Publicación": "2023-08-15",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: freeCodeCamp (organización sin ánimo de lucro). Curso de dos horas grabado en español para el canal de freeCodeCamp en español; libre, sin registro. Se incluye por automatizar la recolección de datos.",
+   "plataforma": "freeCodeCamp",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso en video que enseña a recopilar datos de sitios web de forma automática con Python y Beautiful Soup, con ejercicios y proyectos.",
+   "contenidos": [
+    "Introducción a las API",
+    "Conceptos básicos de la web y el DOM",
+    "Flujo de trabajo del web scraping",
+    "Beautiful Soup: find y find_all",
+    "Atributos en HTML",
+    "Descarga automática de imágenes",
+    "Etiquetas iframe y table",
+    "Extraer datos de productos"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar cómo se estructura una página web",
+    "Extraer datos con Beautiful Soup",
+    "Automatizar descargas"
+   ],
+   "herramientas": [
+    "Python",
+    "Beautiful Soup"
+   ],
+   "publico": "personas con bases de Python",
+   "requisitos": "Python básico",
+   "nivel": "intermedio",
+   "horas": 2,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.freecodecamp.org/espanol/news/el-manual-de-la-ia-generativa-como-la-genai-impacta-en-los-negocios-y-la-innovacion/",
+   "Título": "El Manual de la IA generativa: Cómo la GenAI impacta en los negocios y la innovación",
+   "Institución": "freeCodeCamp",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Qué puede hacer la IA generativa; usos por sector; gestión de la innovación; líneas futuras",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "2024-10-22",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: freeCodeCamp (organización sin ánimo de lucro). Manual extenso traducido por voluntarios de freeCodeCamp; libre, sin registro. Se incluye como lectura de alfabetización sobre IA en los negocios. Reserva: es texto corrido sin ejercicios y se apoya en un artículo académico.",
+   "plataforma": "freeCodeCamp",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Manual de lectura que explica qué es la IA generativa, cómo la usan distintos sectores y qué cambia en la gestión de la innovación, de la idea a la comercialización.",
+   "contenidos": [
+    "Qué puede hacer la IA generativa",
+    "Impacto por sectores",
+    "IA generativa en la gestión de la innovación",
+    "Direcciones futuras"
+   ],
+   "resultados_aprendizaje": [
+    "Describir usos de la IA generativa en los negocios",
+    "Reconocer oportunidades y riesgos para la innovación"
+   ],
+   "herramientas": [],
+   "publico": "público general y personas de negocios",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://es.khanacademy.org/computing/computer-programming/sql",
+   "Título": "Introducción a SQL: consulta y gestión de los datos",
+   "Institución": "Khan Academy",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "módulo (unidad interactiva)",
+   "Temas_Específicos": "Crear tablas y consultar; filtros y agregaciones; consultas relacionales y JOIN; UPDATE, DELETE y ALTER",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Khan Academy (organización sin ánimo de lucro). El sitio es.khanacademy.org bloquea la lectura automática, así que los datos vienen del índice de un buscador y no de la ficha. Gratuito; la cuenta es opcional. Licencia y fecha sin verificar. Se incluye porque permite practicar SQL en el navegador sin instalar nada. Reserva: el curso original es de 2015 y no se pudo comprobar su actualización.",
+   "plataforma": "Khan Academy",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Unidad interactiva del curso de programación de Khan Academy que enseña SQL con ejercicios en el navegador, desde crear tablas hasta unir y modificar datos.",
+   "contenidos": [
+    "Conceptos básicos de SQL",
+    "Consultas más avanzadas de SQL",
+    "Consultas relacionales en SQL",
+    "Modificar bases de datos con SQL"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "SQL (SQLite en el navegador)"
+   ],
+   "publico": "principiantes",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://es.khanacademy.org/math/statistics-probability",
+   "Título": "Estadística y probabilidad",
+   "Institución": "Khan Academy",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Datos categóricos; visualizar y comparar datos cuantitativos; resumir datos; distribuciones; datos bivariados; diseño de estudios; probabilidad",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Khan Academy (organización sin ánimo de lucro). El sitio es.khanacademy.org bloquea la lectura automática, así que los datos vienen del índice de un buscador y no de la ficha. Gratuito; la cuenta es opcional. Licencia y fecha sin verificar. Se incluye como base de estadística para análisis de datos. Reserva: algunos videos tienen más de cinco años.",
+   "plataforma": "Khan Academy",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Curso de estadística y probabilidad con videos, artículos y ejercicios: describir y comparar datos, modelar distribuciones, relacionar dos variables y calcular probabilidades.",
+   "contenidos": [
+    "Analizar datos categóricos",
+    "Visualizar y comparar datos cuantitativos",
+    "Resumir datos cuantitativos",
+    "Modelar distribuciones de datos",
+    "Explorar datos numéricos bivariados",
+    "Diseño de estudios",
+    "Probabilidad"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "estudiantes y adultos que repasan estadística",
+   "requisitos": "matemáticas básicas",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://es.khanacademy.org/computing/ap-computer-science-principles/data-analysis-101",
+   "Título": "Análisis de datos (unidad de Principios de ciencias de la computación)",
+   "Institución": "Khan Academy",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "módulo (unidad)",
+   "Temas_Específicos": "Herramientas de datos; estadísticas básicas de conjuntos de datos; aprendizaje automático y sesgo",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Khan Academy (organización sin ánimo de lucro). El sitio es.khanacademy.org bloquea la lectura automática, así que los datos vienen del índice de un buscador y no de la ficha. Gratuito; la cuenta es opcional. Licencia y fecha sin verificar. Se incluye porque une análisis de datos con una lección sobre algoritmos de aprendizaje automático y sesgo. El índice del buscador no dio el temario completo.",
+   "plataforma": "Khan Academy",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Unidad del curso de principios de computación que introduce cómo se aprende de los conjuntos de datos y cómo funcionan y se sesgan los algoritmos de aprendizaje automático.",
+   "contenidos": [
+    "Herramientas de datos",
+    "Aprendizaje automático y sesgo"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "jóvenes y adultos principiantes",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://cursos.saturdays.ai/courses/introduction-to-ai-safety",
+   "Título": "Introducción a AI Safety (seguridad de la IA)",
+   "Institución": "Saturdays.AI",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Riesgos de la IA avanzada; evaluaciones; alineamiento; supervisión",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Saturdays.AI (comunidad sin ánimo de lucro nacida en España). El curso figura en el listado saturdays.ai/online como disponible en español; el aula (cursos.saturdays.ai) carga con JavaScript y no dejó leer temario, horas ni condiciones. Gratuidad no confirmada en la ficha: la página remite a las condiciones de acceso de cada curso.",
+   "plataforma": "Saturdays.AI",
+   "area_guia": "Ciberseguridad, privacidad y ética de la IA",
+   "descripcion": "Curso introductorio sobre los fundamentos para hacer más segura la IA: riesgos de los sistemas avanzados, cómo se evalúan y cómo se supervisan.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "sin dato",
+   "requisitos": "sin dato",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://cursos.saturdays.ai/courses/generative-multimodal-ai-course",
+   "Título": "Curso de IA generativa",
+   "Institución": "Saturdays.AI",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Modelos de lenguaje; generación de imágenes; modelos de difusión; ingeniería de instrucciones; límites de las herramientas",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Saturdays.AI (comunidad sin ánimo de lucro nacida en España). El curso figura en el listado saturdays.ai/online como disponible en español; el aula (cursos.saturdays.ai) carga con JavaScript y no dejó leer temario, horas ni condiciones. Gratuidad no confirmada en la ficha: la página remite a las condiciones de acceso de cada curso. La descripción se tomó de saturdays.ai/curso-ia-generativa, que enlaza esta versión en español.",
+   "plataforma": "Saturdays.AI",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Explica cómo funcionan las herramientas que generan texto e imágenes, los fundamentos de la redacción de instrucciones y cómo valorar la calidad y los límites de los resultados.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "sin dato",
+   "requisitos": "sin dato",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://cursos.saturdays.ai/courses/aprendizaje-refuerzo",
+   "Título": "Curso de Reinforcement Learning (aprendizaje por refuerzo)",
+   "Institución": "Saturdays.AI",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Q-learning; aprendizaje por refuerzo profundo; agentes para la toma de decisiones",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Saturdays.AI (comunidad sin ánimo de lucro nacida en España). El curso figura en el listado saturdays.ai/online como disponible en español; el aula (cursos.saturdays.ai) carga con JavaScript y no dejó leer temario, horas ni condiciones. Gratuidad no confirmada en la ficha: la página remite a las condiciones de acceso de cada curso. Nivel real probablemente intermedio o avanzado; la ficha no lo dice.",
+   "plataforma": "Saturdays.AI",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Curso sobre aprendizaje por refuerzo: cómo se entrenan agentes que aprenden a decidir, de Q-learning a métodos profundos.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "sin dato",
+   "requisitos": "sin dato",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://cursos.saturdays.ai/courses/curso-numpy",
+   "Título": "Curso de NumPy",
+   "Institución": "Saturdays.AI",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Matrices; datos numéricos; cálculo eficiente con NumPy",
+   "Idioma": "sin dato (título y descripción en español)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Saturdays.AI (comunidad sin ánimo de lucro nacida en España). El curso figura en el listado saturdays.ai/online como disponible en español; el aula (cursos.saturdays.ai) carga con JavaScript y no dejó leer temario, horas ni condiciones. Gratuidad no confirmada en la ficha: la página remite a las condiciones de acceso de cada curso.",
+   "plataforma": "Saturdays.AI",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Curso sobre NumPy para manipular datos numéricos y matrices con Python de forma eficiente.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "sin dato",
+   "requisitos": "sin dato",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://www.promptingguide.ai/es/introduction",
+   "Título": "Guía de Ingeniería de Prompt (Prompt Engineering Guide)",
+   "Institución": "DAIR.AI",
+   "País": "sin dato",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Configuración de modelos; conceptos básicos y elementos de una instrucción; consejos de diseño; técnicas (pocos ejemplos, cadena de pensamiento, RAG, ReAct); aplicaciones; riesgos",
+   "Idioma": "traducción del inglés (parte de las secciones avanzadas sigue en inglés)",
+   "Fecha_Publicación": "2026 (aviso de derechos; sin fecha de actualización)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: DAIR.AI (Democratizing Artificial Intelligence Research, Education, and Technologies). Guía abierta sin registro; el repositorio declara licencia MIT (abierta, no Creative Commons). Se incluye como segunda guía de redacción de instrucciones en español, distinta de Learn Prompting (ya en la primera pasada). Reserva: el sitio promociona cursos de pago y varias secciones nuevas no están traducidas.",
+   "plataforma": "Prompt Engineering Guide",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Guía en línea sobre cómo redactar instrucciones para modelos de lenguaje: fundamentos, elementos de una buena instrucción, técnicas con ejemplos, aplicaciones y riesgos.",
+   "contenidos": [
+    "Introducción: configuración del modelo, conceptos básicos, elementos, consejos y ejemplos",
+    "Técnicas: sin ejemplos, con pocos ejemplos, cadena de pensamiento, autoconsistencia, encadenamiento, RAG, ReAct y otras",
+    "Aplicaciones",
+    "Colección de instrucciones",
+    "Modelos",
+    "Riesgos y usos indebidos"
+   ],
+   "resultados_aprendizaje": [
+    "Reconocer los elementos de una instrucción eficaz",
+    "Aplicar técnicas básicas y avanzadas con ejemplos",
+    "Identificar riesgos como la inyección de instrucciones"
+   ],
+   "herramientas": [
+    "modelos de lenguaje"
+   ],
+   "publico": "personas que usan o desarrollan con modelos de lenguaje",
+   "requisitos": "ninguno para la introducción",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "MIT (repositorio dair-ai/Prompt-Engineering-Guide); no es Creative Commons",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.coursera.org/learn/ai-for-everyone-es",
+   "Título": "IA Para Todos (Español)",
+   "Institución": "DeepLearning.AI",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Qué es la IA; creación de proyectos de IA; desarrollo de IA en la empresa; la IA y la sociedad",
+   "Idioma": "español según la ficha (versión en español de «AI for Everyone»; hay reseñas que dicen que parte del contenido no está en español)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: DeepLearning.AI, alojado en Coursera. Se incluye por ser el curso no técnico de referencia sobre IA para el trabajo y la empresa. Reservas: la ficha no confirma la opción de oyente gratuito (se anota «oyente» a comprobar), el certificado es de pago y hay reseñas que cuestionan el idioma real de los videos.",
+   "plataforma": "Coursera",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Curso no técnico que explica qué puede y qué no puede hacer la IA, cómo se arma un proyecto, cómo adoptarla en una empresa y qué debates sociales y éticos plantea.",
+   "contenidos": [
+    "¿Qué es la IA?",
+    "Creación de proyectos de IA",
+    "Desarrollo de IA en su empresa",
+    "La IA y la sociedad"
+   ],
+   "resultados_aprendizaje": [
+    "Entender términos como red neuronal, aprendizaje automático y ciencia de datos",
+    "Identificar oportunidades de aplicar IA en la organización",
+    "Trabajar con un equipo de IA y plantear una estrategia",
+    "Participar en discusiones éticas y sociales sobre IA"
+   ],
+   "herramientas": [],
+   "publico": "público general, personas de negocios y no técnicas",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 6,
+   "modalidad": "a ritmo propio",
+   "acceso": "oyente",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://curriculum.code.org/es-es/hoc/plugged/9/",
+   "Título": "Inteligencia Artificial para océanos (lección de la Hora del Código)",
+   "Institución": "Code.org",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "módulo (lección con actividad interactiva)",
+   "Temas_Específicos": "Aprendizaje automático; datos de entrenamiento; sesgo humano; impacto social de la IA",
+   "Idioma": "traducción del inglés (queda algo de texto en inglés)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Organización identificable: Code.org (organización sin ánimo de lucro). Plan de lección y actividad en línea gratuitos, sin registro, con licencia CC BY-NC-SA. Se incluye como alfabetización en IA para jóvenes: se entrena un modelo clasificando imágenes. Reserva: está pensada para escolares y la página avisa que hay una versión más nueva del currículo; la sección de IA de code.org en español cargó en inglés.",
+   "plataforma": "Code.org",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Lección en la que se entrena un modelo clasificando imágenes de peces y basura para entender qué es el aprendizaje automático, cómo influyen los datos y cómo entra el sesgo.",
+   "contenidos": [
+    "La IA en la vida diaria",
+    "Entrenar y probar un modelo de aprendizaje automático (8 niveles)",
+    "Sesgo humano y datos de entrenamiento",
+    "Impacto de la IA en la sociedad"
+   ],
+   "resultados_aprendizaje": [
+    "Discutir el papel de la IA en la vida diaria",
+    "Entrenar y probar un modelo de aprendizaje automático",
+    "Razonar cómo el sesgo humano afecta al aprendizaje automático"
+   ],
+   "herramientas": [
+    "actividad «AI for Oceans» de Code.org"
+   ],
+   "publico": "jóvenes (desde primaria hasta bachillerato) y docentes",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución-NoComercial-CompartirIgual (CC BY-NC-SA)",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "enseñar y formar"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  }
+ ],
+ "descartados": [
+  {
+   "Título": "Elements of AI: Introducción a la IA",
+   "URL": "https://www.elementsofai.com/es/",
+   "motivo": "Ya está en la primera pasada."
+  },
+  {
+   "Título": "Building AI (Elements of AI)",
+   "URL": "https://buildingai.elementsofai.com/",
+   "motivo": "La página solo se ofrece en inglés; no se halló versión en español."
+  },
+  {
+   "Título": "Learn Prompting en español (secciones de la guía)",
+   "URL": "https://learnprompting.org/es/docs/introduction",
+   "motivo": "La guía completa ya está en la primera pasada; sus 118 páginas en español son secciones del mismo recurso."
+  },
+  {
+   "Título": "Curso Gratis de Introducción a la Inteligencia Artificial (Platzi)",
+   "URL": "https://platzi.com/cursos/intro-ai/",
+   "motivo": "Ya está en la primera pasada."
+  },
+  {
+   "Título": "Curso de Prompt Engineering, Curso de ChatGPT y demás catálogo de Platzi",
+   "URL": "https://platzi.com/cursos/",
+   "motivo": "De pago: solo abren las primeras clases o se liberan unos días en eventos promocionales. De 971 fichas del catálogo solo 5 se titulan «Curso Gratis»."
+  },
+  {
+   "Título": "Curso Gratis de Marca Personal y Curso Gratis de Estrategias para Aprender Inglés (Platzi)",
+   "URL": "https://platzi.com/cursos/marca-personal/",
+   "motivo": "Gratuitos pero de tema ajeno."
+  },
+  {
+   "Título": "Curso de IA para atención al cliente (Edutin)",
+   "URL": "https://edutin.com/curso-de-ia-para-atencion-al-cliente",
+   "motivo": "Ya está en la primera pasada."
+  },
+  {
+   "Título": "Curso de inteligencia artificial con Python; Introducción a la inteligencia artificial; Curso de ciencia de datos con Python; Curso de base de datos; Curso de ciberseguridad (Edutin)",
+   "URL": "https://edutin.com/curso-de-inteligencia-artificial",
+   "motivo": "Parecen contenidos de terceros reempaquetados (unidades con títulos en inglés, temarios de cursos universitarios estadounidenses); idioma real de las clases sin verificar."
+  },
+  {
+   "Título": "Curso de Big Data (Edutin)",
+   "URL": "https://edutin.com/curso-de-big-data",
+   "motivo": "Teórico, sin fecha y con apariencia de ser anterior a 2020."
+  },
+  {
+   "Título": "Otros cursos de IA por oficio de Edutin (unos 35 más: publicidad, generación de leads, reclutamiento, auditoría contable, impuestos, compras, transporte, producción audiovisual, etc.)",
+   "URL": "https://edutin.com/sitemap-cursos-es.xml",
+   "motivo": "No se abrieron para no pasar de 80 cursos ni cargar el inventario con un solo proveedor; siguen el mismo formato y podrían entrar en otra pasada."
+  },
+  {
+   "Título": "Curso de Bases y Conceptos de Inteligencia Artificial (Código Facilito)",
+   "URL": "https://codigofacilito.com/cursos/bases-conceptos-inteligencia-artificial",
+   "motivo": "No aparece con el filtro «Gratis»: es de suscripción."
+  },
+  {
+   "Título": "Masterclass Fundamentos de IA para Empresas, parte 2; Masterclass MCP para empresas; Demitificando el vibe coding (Código Facilito)",
+   "URL": "https://codigofacilito.com/cursos/masterclass-mcp-para-empresas",
+   "motivo": "Gratuitos, pero son grabaciones sueltas de una sola clase, una sin su primera parte y otra de nivel avanzado."
+  },
+  {
+   "Título": "Curso ChatGPT React: Codifica tu propio clon de ChatGPT (freeCodeCamp)",
+   "URL": "https://www.freecodecamp.org/espanol/news/curso-chatgpt-react-codifica-tu-propio-clon-de-chatgpt/",
+   "motivo": "El artículo está traducido pero el video del curso es en inglés."
+  },
+  {
+   "Título": "Aprende Microsoft Excel - Video Curso Completo (freeCodeCamp)",
+   "URL": "https://www.freecodecamp.org/espanol/news/microsoft-excel-video-curso-completo/",
+   "motivo": "Video en inglés y de 2020 sin actualización."
+  },
+  {
+   "Título": "Curso de base de datos relacionales: cómo aprender SQL en VS Code (freeCodeCamp, artículo)",
+   "URL": "https://www.freecodecamp.org/espanol/news/curso-de-base-de-datos-relacional-como-aprender-sql-en-vs-code-usando-docker-y-freecodecamp/",
+   "motivo": "Artículo de 2021 sobre una versión de prueba en inglés; lo reemplaza la certificación v9 incluida."
+  },
+  {
+   "Título": "Cómo integrar ChatGPT con Google Sheets usando Google Apps Script (freeCodeCamp)",
+   "URL": "https://www.freecodecamp.org/espanol/news/como-integrar-chatgpt-con-google-sheets-usando-google-apps-script/",
+   "motivo": "Tutorial de un solo artículo, exige saber Apps Script y usar la API de pago de OpenAI."
+  },
+  {
+   "Título": "Estadística para Ciencia de Datos: guía completa (freeCodeCamp)",
+   "URL": "https://www.freecodecamp.org/espanol/news/estadistica-para-ciencia-de-datos-una-guia-completa-para-aspirantes-a-practicantes-de-ml/",
+   "motivo": "Es una guía de estudio con recomendaciones, no un curso."
+  },
+  {
+   "Título": "Seguridad de la Información y Computación Científica con Python (freeCodeCamp, plan anterior)",
+   "URL": "https://www.freecodecamp.org/espanol/learn/information-security/",
+   "motivo": "Seguridad de la Información es desarrollo web con Node.js, ajeno al público; Computación Científica con Python quedó reemplazada por la certificación de Python v9 incluida."
+  },
+  {
+   "Título": "Lecciones de Programming Historian anteriores a 2020 (Python, Datos tabulares en R, Administración de datos en R, OpenRefine, Bash, PowerShell, entre otras)",
+   "URL": "https://programminghistorian.org/es/lecciones/",
+   "motivo": "Publicadas entre 2017 y 2019 sin fecha de actualización visible; la regla excluye lo anterior a 2020. De 69 lecciones se revisó el listado completo."
+  },
+  {
+   "Título": "Descargar múltiples registros mediante cadenas de consulta (Programming Historian)",
+   "URL": "https://programminghistorian.org/es/lecciones/descarga-multiples-registros-usando-cadenas-de-consulta",
+   "motivo": "La propia lección avisa que el sitio de ejemplo cambió y los pasos ya no funcionan como se describen."
+  },
+  {
+   "Título": "Cursos cortos de DeepLearning.AI",
+   "URL": "https://www.deeplearning.ai/short-courses/",
+   "motivo": "El listado no menciona español en ninguna ficha; no se pudo confirmar versión ni subtítulos en español."
+  },
+  {
+   "Título": "Kaggle Learn",
+   "URL": "https://www.kaggle.com/learn",
+   "motivo": "No se halló versión en español; la página respondió con un control anti-robots."
+  },
+  {
+   "Título": "AI4ALL",
+   "URL": "https://ai-4-all.org/",
+   "motivo": "Sin oferta en español localizada."
+  },
+  {
+   "Título": "Python para IA; Minería de datos y Hugging Face; Pandas; Fundamentos de ciencia de datos (Saturdays.AI)",
+   "URL": "https://saturdays.ai/online",
+   "motivo": "El listado los marca en inglés, bilingües sin precisar o como archivo."
+  },
+  {
+   "Título": "Ingeniería de prompts, contexto y agentes; SciPy; IA para videojuegos (Saturdays.AI)",
+   "URL": "https://cursos.saturdays.ai/courses/prompt-engineering-ai",
+   "motivo": "El primero figura en español en el listado pero su ficha está en inglés; los otros dos son de tema especializado ajeno al público."
+  },
+  {
+   "Título": "Domestika y Crehana",
+   "URL": "",
+   "motivo": "Plataformas de pago, excluidas por el encargo."
+  },
+  {
+   "Título": "OpenWebinars",
+   "URL": "https://openwebinars.net/cursos/",
+   "motivo": "El sitio se presenta hoy como servicio para empresas; no se halló catálogo de cursos gratuitos (la dirección de cursos gratis da error 404)."
+  },
+  {
+   "Título": "Uso de Khanmigo (artículo de Profe Khan) y Khan para Maestros",
+   "URL": "https://es.khanacademy.org/khan-for-educators/khan-para-maestros/bienvenido-a-khan-para-maestros",
+   "motivo": "El primero es un solo artículo; el segundo enseña a usar la plataforma, no IA. No se localizó en español el curso «IA para la educación» que menciona el centro de ayuda."
+  }
+ ],
+ "no_se_pudo_recorrer": [
+  "es.khanacademy.org: responde con un control anti-robots a curl y a WebFetch (computación, estadística, IA para la educación). Los tres cursos de Khan Academy se tomaron del índice de un buscador; no se intentó saltar el control.",
+  "www.freecodecamp.org/espanol/learn/ (portada del plan de estudios): página armada con JavaScript, vacía para WebFetch. Se leyeron los datos de cada certificación desde su archivo page-data.json.",
+  "cursos.saturdays.ai: las fichas cargan con JavaScript; solo se obtuvo título y descripción breve.",
+  "www.kaggle.com/learn: control anti-robots.",
+  "code.org/es-LA/artificial-intelligence: cargó en inglés; code.org/es/ai da error 404.",
+  "openwebinars.net/cursos/gratis/: error 404.",
+  "edutin.com/cursos-de-inteligencia-artificial: error 404; se usó el mapa del sitio (sitemap-cursos-es.xml, 734 cursos).",
+  "api.github.com/orgs/Carpentries-ES: error 404; las lecciones en español se tomaron de los listados de Software Carpentry y Data Carpentry.",
+  "Canal de YouTube de freeCodeCamp en español: no se recorrió YouTube directamente; los cursos en video se tomaron de los artículos que los presentan en freecodecamp.org/espanol/news.",
+  "Scratch, AprendeIA, Mozilla y Wikimedia: las búsquedas no devolvieron cursos de IA o datos en español con ficha propia."
+ ],
+ "notas": "Cada inclusión tiene una organización detrás y se nombra en Observaciones. Solo 12 cursos son recursos abiertos con licencia Creative Commons: las 4 lecciones de The Carpentries y las 7 de Programming Historian (CC BY 4.0) y la lección de Code.org (CC BY-NC-SA); el resto es gratuito pero con derechos reservados o con licencias de software (freeCodeCamp: BSD; DAIR.AI: MIT). Edutin aporta 27 cursos y es la fuente que mejor cubre la IA aplicada a oficios, pero conviene revisarla antes de recomendarla: no publica fechas, el certificado es de pago y las «horas certificables» (80 a 220) no coinciden con el esfuerzo estimado en la misma ficha (3 a 5 semanas de 1 a 2 horas); el campo horas recoge la cifra declarada. En Código Facilito la gratuidad se tomó del filtro «Gratis» del catálogo y no se probó dentro del aula; las fichas no traen fecha. Khan Academy y Saturdays.AI quedaron como «catalogo» porque sus sitios no se dejan leer de forma automática; en Saturdays.AI la gratuidad no está confirmada en la ficha. En freeCodeCamp, Análisis de Datos y Aprendizaje Automático con Python tienen textos en español pero videoclases en inglés. El campo cursos_en_el_catalogo suma los listados recorridos de todos los proveedores (la gran mayoría de temas ajenos o de pago), no los cursos pertinentes. El campo minutos es una estimación."
+}

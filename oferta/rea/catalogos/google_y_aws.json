@@ -1,0 +1,3770 @@
+{
+ "catalogo": "Google (Google Skills, Google for Developers, Google Actívate, Google for Education) y Amazon Web Services (AWS Skill Builder)",
+ "como_se_recorrio": "Google Skills: listado paginado del catálogo con filtro de idioma español, leído del JSON incrustado en cada página (410 cursos y 59 rutas), y luego la ficha propia de cada curso elegido. Google for Developers: índice de cursos de aprendizaje automático en es-419 y cada página de curso. Google Actívate: página de cursos y herramientas de Grow with Google España y cada ficha en Skillshop. Google for Education: página de la serie de IA para educadores. AWS Skill Builder: el sitio solo se muestra con JavaScript, así que se recorrió con el buscador web restringido al dominio skillbuilder.aws y con las páginas de formación de aws.amazon.com/es.",
+ "cursos_en_el_catalogo": 469,
+ "busquedas": [
+  "https://www.skills.google/catalog?locale=es&language[]=es&format[]=courses (52 páginas)",
+  "https://www.skills.google/catalog?locale=es&language[]=es&format[]=learning_plans (8 páginas)",
+  "https://www.skills.google/course_templates/{id}?locale=es y https://www.skills.google/paths/{id}?locale=es de cada curso y ruta elegidos",
+  "https://www.skills.google/subscriptions?locale=es (planes y créditos)",
+  "https://grow.google/intl/es/courses-and-tools/",
+  "https://grow.google/intl/es/ai-opportunity/",
+  "https://grow.google/intl/es/google-career-certificates/",
+  "https://grow.google/intl/es-419/ y variantes por país (no existen)",
+  "https://grow.google/ai-essentials/ y https://grow.google/prompting-essentials/",
+  "https://skillshop.exceedlms.com/student/collection/{id}?locale=es (11 fichas de Google Actívate)",
+  "https://developers.google.com/machine-learning?hl=es-419 y 11 páginas de cursos y guías",
+  "https://edu.google.com/intl/es-419_ALL/learning-center/google-ai-educator-series/ y /course-catalog/",
+  "https://aws.amazon.com/es/training/digital/",
+  "https://aws.amazon.com/es/training/learn-about/generative-ai/",
+  "https://aws.amazon.com/es/education/awseducate/",
+  "https://aws.amazon.com/es/training/restart/",
+  "https://aws.amazon.com/es/government-education/skills-to-jobs-tech-alliance/spain/aws-futuro-ia/recursos-docentes-y-formativos",
+  "buscador web en skillbuilder.aws: «Español LATAM» IA generativa; «(Español de España)» machine learning, IA, datos; «Español (Latinoamérica)» generative AI, prompt engineering, Amazon Q, Bedrock, PartyRock, data analytics, databases, security; learning-plan Español; títulos concretos de cursos de IA",
+  "buscador web: Crece con Google cursos gratuitos IA América Latina; Google for Education IA generativa para docentes; AWS Educate cursos en español IA generativa; AWS «IA sin límites»"
+ ],
+ "minutos": 75,
+ "cursos": [
+  {
+   "URL": "https://www.skills.google/course_templates/888?locale=es",
+   "Título": "Google Workspace con Gemini: Fundamentos de tu flujo de trabajo de IA",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción; IA generativa y Gemini; Descripción general de Gemini; Google Workspace con Gemini; Habilidades básicas de IA: IA responsable; Habilidades básicas de IA: El arte de preguntar y editar; Pruébalo: Aborda una tarea difícil con Gemini; Tu nueva forma de trabajar",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 3 días)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como puerta de entrada breve a la IA en tareas de oficina. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Curso de entrada a la ruta de Gemini en Workspace. Explica qué es la IA generativa, qué ofrece Gemini dentro de las aplicaciones de oficina y dos hábitos básicos: uso responsable y saber pedir y corregir.",
+   "contenidos": [
+    "Introducción",
+    "IA generativa y Gemini",
+    "Descripción general de Gemini",
+    "Google Workspace con Gemini",
+    "Habilidades básicas de IA: IA responsable",
+    "Habilidades básicas de IA: El arte de preguntar y editar",
+    "Pruébalo: Aborda una tarea difícil con Gemini",
+    "Tu nueva forma de trabajar",
+    "Hoja de revisión"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar qué es Gemini y en qué aplicaciones de Workspace aparece",
+    "Redactar una petición y mejorarla al revisar la respuesta",
+    "Aplicar criterios de uso responsable al trabajar con IA"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Google Workspace"
+   ],
+   "publico": "Personas que usan Google Workspace en su trabajo",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 0.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/914?locale=es",
+   "Título": "Gemini en Documentos de Google",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "¿Por qué los documentos digitales necesitan IA?; Introduction a Gemini en Documentos de Google; Cómo navegar por el resto de este curso; Estrategia: Creación y generación de ideas; Mejora: Pulir y colaborar; Consumo: Lectura y búsqueda; Transformación: Saca el máximo provecho de tus Documentos; Conclusión",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 6 días)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por ser la ficha más directa sobre redacción asistida en un procesador de texto. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Enseña a usar Gemini dentro de Documentos de Google para escribir: generar un primer borrador, ajustar tono y claridad, resumir archivos largos y convertir un texto extenso en material para otras aplicaciones.",
+   "contenidos": [
+    "¿Por qué los documentos digitales necesitan IA?",
+    "Introduction a Gemini en Documentos de Google",
+    "Cómo navegar por el resto de este curso",
+    "Estrategia: Creación y generación de ideas",
+    "Mejora: Pulir y colaborar",
+    "Consumo: Lectura y búsqueda",
+    "Transformación: Saca el máximo provecho de tus Documentos",
+    "Conclusión",
+    "Hoja de revisión"
+   ],
+   "resultados_aprendizaje": [
+    "Crear el borrador de un documento a partir de una petición",
+    "Ajustar tono y claridad de un texto con las herramientas de Gemini",
+    "Resumir documentos extensos",
+    "Transformar un texto en recursos estructurados para otras aplicaciones de Workspace"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Documentos de Google"
+   ],
+   "publico": "Personas que redactan informes, actas o propuestas",
+   "requisitos": "manejo básico de Documentos de Google",
+   "nivel": "inicial",
+   "horas": 0.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/905?locale=es",
+   "Título": "Gemini en Hojas de cálculo de Google",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "¿Por qué las hojas de cálculo necesitan IA?; Introducción a Gemini en Hojas de cálculo de Google; Cómo navegar por el resto de este curso; Creación y propagación: De la idea a la hoja inicial; Pulido: Mejora de la calidad y claridad de la hoja; Análisis: Encuentra información y respuestas; Visualización: Creación de gráficos, paneles y más; Conclusión",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace alrededor de 2 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye porque responde al tema de mayor demanda: hojas de cálculo y reportes con asistente de IA. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Enseña a usar Gemini en Hojas de cálculo de Google para organizar datos y hacer cálculos: armar tablas desde texto suelto, completar datos con lenguaje natural, generar fórmulas y sacar gráficos o conclusiones.",
+   "contenidos": [
+    "¿Por qué las hojas de cálculo necesitan IA?",
+    "Introducción a Gemini en Hojas de cálculo de Google",
+    "Cómo navegar por el resto de este curso",
+    "Creación y propagación: De la idea a la hoja inicial",
+    "Pulido: Mejora de la calidad y claridad de la hoja",
+    "Análisis: Encuentra información y respuestas",
+    "Visualización: Creación de gráficos, paneles y más",
+    "Conclusión",
+    "Hoja de revisión"
+   ],
+   "resultados_aprendizaje": [
+    "Estructurar una tabla a partir de texto sin procesar",
+    "Completar datos con peticiones en lenguaje natural",
+    "Generar fórmulas de hoja de cálculo con Gemini",
+    "Obtener gráficos y conclusiones de los datos sin ser experto"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Hojas de cálculo de Google"
+   ],
+   "publico": "Personas que llevan tablas, registros o reportes en hojas de cálculo",
+   "requisitos": "manejo básico de hojas de cálculo",
+   "nivel": "inicial",
+   "horas": 0.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/896?locale=es",
+   "Título": "Gemini en Gmail",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "¿Por qué el correo electrónico necesita IA?; Introducción a Gemini en Gmail; Cómo navegar por el resto de este curso; Lectura: Clasificación y consumo de la carpeta Recibidos; Búsqueda: Recuperación de información; Ejecución: Redacción y pulido; Estrategia: Generación de ideas y análisis; Conclusión",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace alrededor de 2 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por su utilidad en redacción y respuesta a clientes por correo. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Enseña a usar Gemini en Gmail para manejar el correo: resumir hilos largos, encontrar información preguntando en lenguaje natural, redactar respuestas profesionales y planear la comunicación desde la bandeja de entrada.",
+   "contenidos": [
+    "¿Por qué el correo electrónico necesita IA?",
+    "Introducción a Gemini en Gmail",
+    "Cómo navegar por el resto de este curso",
+    "Lectura: Clasificación y consumo de la carpeta Recibidos",
+    "Búsqueda: Recuperación de información",
+    "Ejecución: Redacción y pulido",
+    "Estrategia: Generación de ideas y análisis",
+    "Conclusión",
+    "Hoja de revisión"
+   ],
+   "resultados_aprendizaje": [
+    "Resumir hilos de correo extensos",
+    "Recuperar información del correo con preguntas en lenguaje natural",
+    "Redactar y pulir respuestas profesionales",
+    "Usar Gemini para idear y analizar comunicaciones"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Gmail"
+   ],
+   "publico": "Personas que atienden mucho correo en su trabajo",
+   "requisitos": "manejo básico de Gmail",
+   "nivel": "inicial",
+   "horas": 0.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos",
+    "atender y responder a clientes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/931?locale=es",
+   "Título": "Gemini en Presentaciones de Google",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "¿Por qué las presentaciones de diapositivas necesitan IA?; Introducción a Gemini en Presentaciones de Google; Cómo navegar por el resto de este curso; Creando: Generando diapositivas; Mejora: Perfecciona el texto y los elementos visuales de tus diapositivas; Consumo: Resumir y tomar medidas; Conclusión; Hoja de revisión",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 4 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por su aplicación directa a presentaciones de trabajo. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Enseña a usar Gemini en Presentaciones de Google: generar una presentación a partir de una petición o de un documento, mejorar el diseño de las diapositivas, crear imágenes y escribir el texto y las notas del orador.",
+   "contenidos": [
+    "¿Por qué las presentaciones de diapositivas necesitan IA?",
+    "Introducción a Gemini en Presentaciones de Google",
+    "Cómo navegar por el resto de este curso",
+    "Creando: Generando diapositivas",
+    "Mejora: Perfecciona el texto y los elementos visuales de tus diapositivas",
+    "Consumo: Resumir y tomar medidas",
+    "Conclusión",
+    "Hoja de revisión"
+   ],
+   "resultados_aprendizaje": [
+    "Generar una presentación estructurada desde una petición o un documento fuente",
+    "Mejorar texto y elementos visuales de las diapositivas",
+    "Crear imágenes propias para la presentación",
+    "Elaborar notas del orador"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Presentaciones de Google"
+   ],
+   "publico": "Personas que preparan presentaciones",
+   "requisitos": "manejo básico de Presentaciones de Google",
+   "nivel": "inicial",
+   "horas": 0.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos",
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/943?locale=es",
+   "Título": "Gemini en Google Meet",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "¿Por qué las videoconferencias necesitan IA?; Introducción a Gemini en Google Meet; Cómo navegar por el resto de este curso; Captura: toma de notas y contexto en vivo; Presencia: mejora de audio y visual; Ejecución: flujos de trabajo posteriores a la reunión; Conclusión; Hoja de revisión",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 4 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por el manejo de actas y seguimiento de reuniones. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Enseña a usar Gemini en Google Meet: tomar notas de forma automática, usar traducción en tiempo real, ponerse al día con lo que se dijo antes de entrar y mejorar audio y video.",
+   "contenidos": [
+    "¿Por qué las videoconferencias necesitan IA?",
+    "Introducción a Gemini en Google Meet",
+    "Cómo navegar por el resto de este curso",
+    "Captura: toma de notas y contexto en vivo",
+    "Presencia: mejora de audio y visual",
+    "Ejecución: flujos de trabajo posteriores a la reunión",
+    "Conclusión",
+    "Hoja de revisión"
+   ],
+   "resultados_aprendizaje": [
+    "Activar la toma automática de notas en una reunión",
+    "Usar la traducción de texto y voz en tiempo real",
+    "Ponerse al día de forma privada con lo ya discutido",
+    "Organizar el trabajo posterior a la reunión"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Google Meet"
+   ],
+   "publico": "Personas que participan en reuniones por video",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 0.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1868?locale=es",
+   "Título": "Gemini en Google Workspace Studio",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción; Flujos en Google Workspace Studio; Flujos avanzados; Automatiza el trabajo con Google Workspace Studio; Conclusión",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 3 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como opción de automatización sin código dentro de la ruta de Gemini en Workspace. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. El curso tiene 1 laboratorio(s). Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Enseña a automatizar tareas entre aplicaciones de Workspace con flujos en Google Workspace Studio: diseñarlos, configurarlos, añadir pasos con Gemini y administrarlos.",
+   "contenidos": [
+    "Introducción",
+    "Flujos en Google Workspace Studio",
+    "Flujos avanzados",
+    "Automatiza el trabajo con Google Workspace Studio",
+    "Conclusión"
+   ],
+   "resultados_aprendizaje": [
+    "Crear un flujo sencillo en Google Workspace Studio",
+    "Configurar flujos avanzados y personalizar sus pasos",
+    "Administrar los flujos creados"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Google Workspace Studio"
+   ],
+   "publico": "Usuarios de Google Workspace que quieren automatizar tareas sin programar",
+   "requisitos": "manejo básico de Google Workspace",
+   "nivel": "inicial",
+   "horas": 0.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1874?locale=es",
+   "Título": "Introducción a la app de Gemini",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción: El programa de cocina de Gemini; Funciones de la app de Gemini; Conclusión del curso",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 2 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como introducción breve al asistente general de Google. La app de Gemini tiene nivel gratuito, pero el curso se dirige a cuentas de Workspace. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Presenta la aplicación de Gemini para usuarios de Workspace: qué funciones tiene, cómo trabaja con los datos propios de forma segura y cómo usar Canvas para crear y resolver problemas de trabajo.",
+   "contenidos": [
+    "Introducción: El programa de cocina de Gemini",
+    "Funciones de la app de Gemini",
+    "Conclusión del curso"
+   ],
+   "resultados_aprendizaje": [
+    "Describir las funciones principales de la app de Gemini",
+    "Usar Canvas en Gemini para elaborar contenido",
+    "Aplicar Gemini a problemas de trabajo cuidando el acceso a los datos"
+   ],
+   "herramientas": [
+    "Gemini (app)",
+    "Canvas"
+   ],
+   "publico": "Usuarios de Google Workspace",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 0.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1559?locale=es",
+   "Título": "Obtén información con Gemini Notebook",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción al curso; Introducción a los conceptos básicos de Gemini Notebook; Anatomía de un cuaderno; Trabaja con fuentes y notas; Aplicaciones prácticas y temas avanzados; Introducción a las técnicas avanzadas; Conclusión",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 3 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por su valor para resumir y manejar documentos con respuestas verificables. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Enseña a reunir fuentes diversas (PDF, páginas web, audio) en un cuaderno de Gemini Notebook y a conversar con ellas: buscar datos concretos, generar resúmenes y comprobar las respuestas con sus referencias.",
+   "contenidos": [
+    "Introducción al curso",
+    "Introducción a los conceptos básicos de Gemini Notebook",
+    "Anatomía de un cuaderno",
+    "Trabaja con fuentes y notas",
+    "Aplicaciones prácticas y temas avanzados",
+    "Introducción a las técnicas avanzadas",
+    "Conclusión"
+   ],
+   "resultados_aprendizaje": [
+    "Crear un cuaderno y cargar fuentes de distintos formatos",
+    "Preguntar a los documentos y obtener resúmenes",
+    "Verificar las respuestas con las referencias a las fuentes",
+    "Aplicar técnicas avanzadas a casos prácticos"
+   ],
+   "herramientas": [
+    "Gemini Notebook (antes NotebookLM)"
+   ],
+   "publico": "Personas que estudian o trabajan con muchos documentos",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 3,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1268?locale=es",
+   "Título": "IA generativa: más allá del chatbot",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción al curso; Introducción a la IA generativa para empresas; Introducción a las bases de la IA generativa; Estrategia de IA generativa; Recursos del curso",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 19 días)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como alfabetización en IA para no técnicos. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Primer curso de la ruta Gen AI Leader. Va más allá del chatbot: explica modelos de base, escritura de instrucciones y qué debe considerar una organización para plantear su estrategia de IA generativa.",
+   "contenidos": [
+    "Introducción al curso",
+    "Introducción a la IA generativa para empresas",
+    "Introducción a las bases de la IA generativa",
+    "Estrategia de IA generativa",
+    "Recursos del curso"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar el impacto de la IA generativa en una organización",
+    "Describir qué son los modelos de base",
+    "Escribir instrucciones para la app de Gemini",
+    "Esbozar una estrategia de adopción de IA generativa"
+   ],
+   "herramientas": [
+    "Gemini"
+   ],
+   "publico": "Personas de cualquier área, sin perfil técnico",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 1.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1265?locale=es",
+   "Título": "IA generativa: descubre los conceptos fundamentales",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Conceptos fundamentales de la IA generativa; Modelos de base; Desarrollo de IA seguro y responsable; Recursos del curso",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 2 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como alfabetización conceptual en IA. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Explica los conceptos de base de la IA generativa: diferencias entre IA, aprendizaje automático e IA generativa, tipos de datos y de aprendizaje, límites de los modelos de base y desarrollo seguro y responsable.",
+   "contenidos": [
+    "Conceptos fundamentales de la IA generativa",
+    "Modelos de base",
+    "Desarrollo de IA seguro y responsable",
+    "Recursos del curso"
+   ],
+   "resultados_aprendizaje": [
+    "Diferenciar IA, aprendizaje automático e IA generativa",
+    "Reconocer tipos de datos y de aprendizaje",
+    "Describir las limitaciones de los modelos de base y cómo se atenúan",
+    "Nombrar principios de IA segura y responsable"
+   ],
+   "herramientas": [
+    "Google Cloud"
+   ],
+   "publico": "Personas de cualquier área, sin perfil técnico",
+   "requisitos": "ninguno; es el segundo curso de su ruta",
+   "nivel": "inicial",
+   "horas": 1,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1261?locale=es",
+   "Título": "IA generativa: explora el panorama",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "The gen AI landscape; Gen AI agents and applications; Gen AI platform to infrastructure; Where in the landscape; Course resources",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 3 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye para quienes deben decidir qué herramienta de IA adoptar. Los títulos de los módulos aparecen en inglés en la ficha. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Recorre las capas de una solución de IA generativa (aplicaciones y agentes, plataforma, modelo, infraestructura) y los criterios para escoger una solución, con un caso de la industria manufacturera.",
+   "contenidos": [
+    "The gen AI landscape",
+    "Gen AI agents and applications",
+    "Gen AI platform to infrastructure",
+    "Where in the landscape",
+    "Course resources"
+   ],
+   "resultados_aprendizaje": [
+    "Describir las capas de una solución de IA generativa",
+    "Explicar cómo funcionan los agentes",
+    "Comparar opciones al seleccionar una solución"
+   ],
+   "herramientas": [
+    "Google Cloud"
+   ],
+   "publico": "Responsables de área y líderes sin perfil técnico",
+   "requisitos": "ninguno; es el tercer curso de su ruta",
+   "nivel": "inicial",
+   "horas": 1.25,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1266?locale=es",
+   "Título": "Apps de IA generativa: transforma tu trabajo",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "IA generativa para la productividad; Creación de instrucciones para apps de IA generativa; Gemini para Google Cloud; Recursos del curso",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 2 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por su foco en redacción de instrucciones aplicada al trabajo. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Presenta las aplicaciones de IA generativa de Google para el trabajo diario y enseña técnicas para redactar instrucciones, reutilizarlas con Gems y entender la fundamentación en fuentes propias.",
+   "contenidos": [
+    "IA generativa para la productividad",
+    "Creación de instrucciones para apps de IA generativa",
+    "Gemini para Google Cloud",
+    "Recursos del curso"
+   ],
+   "resultados_aprendizaje": [
+    "Aplicar técnicas de redacción de instrucciones",
+    "Reutilizar instrucciones con Gemini y Gems",
+    "Explicar qué son la fundamentación y la generación aumentada por recuperación",
+    "Reconocer usos de Gemini en Workspace y NotebookLM"
+   ],
+   "herramientas": [
+    "Gemini para Google Workspace",
+    "NotebookLM",
+    "Gems"
+   ],
+   "publico": "Personas de cualquier área, sin perfil técnico",
+   "requisitos": "ninguno; es el cuarto curso de su ruta",
+   "nivel": "inicial",
+   "horas": 1.75,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1267?locale=es",
+   "Título": "Agentes de IA generativa: transforma tu organización",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Agentes modernos; Agentes de construcción; Mejora la experiencia del cliente con los agentes; Estrategia: Planificación anticipada; Recursos del curso",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace alrededor de 2 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por tratar agentes aplicados a atención al cliente en lenguaje no técnico. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Explica cómo una organización puede usar agentes de IA para resolver problemas concretos, qué componentes tienen (modelo, razonamiento, herramientas) y cómo mejoran la atención al cliente; incluye la creación de un agente básico.",
+   "contenidos": [
+    "Agentes modernos",
+    "Agentes de construcción",
+    "Mejora la experiencia del cliente con los agentes",
+    "Estrategia: Planificación anticipada",
+    "Recursos del curso"
+   ],
+   "resultados_aprendizaje": [
+    "Describir los componentes de un agente de IA",
+    "Explicar el uso de agentes en la atención al cliente",
+    "Crear un agente básico",
+    "Planear la adopción de agentes en la organización"
+   ],
+   "herramientas": [
+    "Gemini Enterprise"
+   ],
+   "publico": "Responsables de área y líderes sin perfil técnico",
+   "requisitos": "ninguno; es el quinto curso de su ruta",
+   "nivel": "inicial",
+   "horas": 2.25,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "atender y responder a clientes",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/536?locale=es",
+   "Título": "Introducción a la IA generativa",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Cómo se relaciona la IA generativa con el panorama de la IA y el AA; Modelos de aprendizaje automático supervisados y no supervisados; La IA generativa como un subconjunto del aprendizaje profundo; ¿Es IA generativa o no?; Definición de la IA generativa: un enfoque formal; Transformers, instrucciones y alucinaciones; Descripción general de los tipos de modelos de IA generativa; IA generativa para generar código",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 4 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como introducción corta y vigente. El curso hermano de modelos de lenguaje (539) ya está en el inventario. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Microcurso que explica qué es la IA generativa, cómo se usa y en qué se diferencia del aprendizaje automático tradicional, con mención de las herramientas de Google para crear aplicaciones.",
+   "contenidos": [
+    "Cómo se relaciona la IA generativa con el panorama de la IA y el AA",
+    "Modelos de aprendizaje automático supervisados y no supervisados",
+    "La IA generativa como un subconjunto del aprendizaje profundo",
+    "¿Es IA generativa o no?",
+    "Definición de la IA generativa: un enfoque formal",
+    "Transformers, instrucciones y alucinaciones",
+    "Descripción general de los tipos de modelos de IA generativa",
+    "IA generativa para generar código",
+    "Aprovecha Google Cloud para mejorar la IA generativa",
+    "Introducción a la IA generativa: Lectura"
+   ],
+   "resultados_aprendizaje": [
+    "Definir IA generativa y ubicarla frente a la IA y el aprendizaje automático",
+    "Distinguir aprendizaje supervisado y no supervisado",
+    "Explicar qué son transformadores, instrucciones y alucinaciones",
+    "Nombrar tipos de modelos de IA generativa"
+   ],
+   "herramientas": [
+    "Google Cloud"
+   ],
+   "publico": "Público general",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 0.75,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/388?locale=es",
+   "Título": "IA responsable: Aplica los principios de la IA con Google Cloud",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción; El caso empresarial de la IA responsable; Consideraciones técnicas y problemas éticos de la IA; Creación de los principios de la IA; Cómo poner en práctica los principios de la IA: Configura y ejecuta revisiones; Cómo poner en práctica los principios de la IA: Detección de problemas y lecciones aprendidas; Continuación del recorrido hacia la IA responsable",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 4 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye para el frente de ética y gobierno de la IA. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Ciberseguridad, privacidad y ética de la IA",
+   "descripcion": "Muestra cómo Google Cloud lleva a la práctica sus principios de IA: el argumento empresarial de la IA responsable, los problemas éticos y técnicos, y cómo organizar revisiones y detectar problemas.",
+   "contenidos": [
+    "Introducción",
+    "El caso empresarial de la IA responsable",
+    "Consideraciones técnicas y problemas éticos de la IA",
+    "Creación de los principios de la IA",
+    "Cómo poner en práctica los principios de la IA: Configura y ejecuta revisiones",
+    "Cómo poner en práctica los principios de la IA: Detección de problemas y lecciones aprendidas",
+    "Continuación del recorrido hacia la IA responsable"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar por qué la IA responsable importa a la organización",
+    "Reconocer problemas éticos frecuentes de la IA",
+    "Describir cómo se formulan principios de IA",
+    "Organizar un proceso de revisión de proyectos de IA"
+   ],
+   "herramientas": [
+    "Google Cloud"
+   ],
+   "publico": "Responsables de proyectos y de cumplimiento",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 2,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/946?locale=es",
+   "Título": "Innova con la Inteligencia Artificial de Google Cloud",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Aspectos básicos de la IA y el AA; Soluciones de IA y AA de Google Cloud; Resumen del curso; Recursos del curso",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 5 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como alfabetización en IA para pequeñas empresas y áreas de negocio. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Explica cómo las organizaciones usan la IA y el aprendizaje automático para transformar procesos: conceptos básicos, valor para el negocio, bases de datos necesarias y soluciones de Google Cloud.",
+   "contenidos": [
+    "Aspectos básicos de la IA y el AA",
+    "Soluciones de IA y AA de Google Cloud",
+    "Resumen del curso",
+    "Recursos del curso"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar conceptos básicos de IA y aprendizaje automático",
+    "Identificar el valor de negocio de la IA",
+    "Describir las opciones de Google Cloud para crear modelos"
+   ],
+   "herramientas": [
+    "Google Cloud"
+   ],
+   "publico": "Personas de negocio sin perfil técnico",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 1.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1147?locale=es",
+   "Título": "Introducción a la seguridad en el mundo de la IA",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "El qué y el porqué de la seguridad de la IA; Crea un Secure AI Framework; Conclusión",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2025 o anterior (ficha: actualizado hace más de 1 año)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye para ciberseguridad aplicada a la IA. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Ciberseguridad, privacidad y ética de la IA",
+   "descripcion": "Presenta los riesgos de seguridad propios de la IA y un marco (SAIF) para identificarlos y reducirlos, proteger datos sensibles y cumplir normas, con casos de cuatro sectores.",
+   "contenidos": [
+    "El qué y el porqué de la seguridad de la IA",
+    "Crea un Secure AI Framework",
+    "Conclusión"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar por qué la IA trae riesgos de seguridad nuevos",
+    "Describir los seis elementos del marco SAIF",
+    "Identificar de dónde vienen y a dónde van los datos de un sistema de IA"
+   ],
+   "herramientas": [
+    "Secure AI Framework (SAIF)"
+   ],
+   "publico": "Responsables de seguridad y protección de datos",
+   "requisitos": "nociones de seguridad de la información",
+   "nivel": "inicial",
+   "horas": 1,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1830?locale=es",
+   "Título": "Pensamiento crítico en flujos de trabajo basados en IA",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Pensamiento crítico en flujos de trabajo basados en IA; Course resources",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 4 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye porque enseña a revisar críticamente lo que produce la IA, una habilidad transversal. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Trata el papel del juicio humano cuando la IA produce ideas en segundos: cómo guiar un flujo de trabajo con IA y cómo evaluar y verificar lo que la IA entrega, mediante simulaciones.",
+   "contenidos": [
+    "Pensamiento crítico en flujos de trabajo basados en IA",
+    "Course resources"
+   ],
+   "resultados_aprendizaje": [
+    "Definir la función propia en un flujo de trabajo con IA",
+    "Guiar a la IA con peticiones bien planteadas",
+    "Evaluar y verificar los resultados de la IA antes de usarlos"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "Cualquier persona que use IA en su trabajo",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 0.75,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/976?locale=es",
+   "Título": "Diseño de instrucciones en Agent Platform",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Diseña instrucciones en Agent Platform; Comienza a usar Agent Studio; Comienza a usar la IA generativa de Google con el SDK de IA generativa; Lab de desafío de Diseño de instrucciones en Agent Platform",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 4 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por la práctica guiada de redacción de instrucciones. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. El curso tiene 4 laboratorio(s). Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Curso práctico con insignia sobre redacción de instrucciones: diseñarlas, analizar imágenes y aplicar técnicas multimodales con Gemini en situaciones de mercadeo.",
+   "contenidos": [
+    "Diseña instrucciones en Agent Platform",
+    "Comienza a usar Agent Studio",
+    "Comienza a usar la IA generativa de Google con el SDK de IA generativa",
+    "Lab de desafío de Diseño de instrucciones en Agent Platform"
+   ],
+   "resultados_aprendizaje": [
+    "Diseñar instrucciones eficaces para Gemini",
+    "Analizar imágenes con modelos multimodales",
+    "Aplicar la IA generativa a tareas de mercadeo"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Agent Platform (antes Vertex AI)",
+    "Python"
+   ],
+   "publico": "Personas con interés técnico inicial",
+   "requisitos": "ninguno; conviene saber leer código básico",
+   "nivel": "inicial",
+   "horas": 1,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/552?locale=es",
+   "Título": "Introducción a Vertex AI Studio",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Caso de uso; De la idea a la app; Ingeniería de instrucciones; Implementación y ajuste del modelo; Resumen; Comienza a usar Agent Studio; Lista de lectura",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2025 (ficha: actualizado hace alrededor de 1 año)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como paso siguiente a las introducciones de IA generativa. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. El curso tiene 1 laboratorio(s). Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Presenta Vertex AI Studio para probar modelos de IA generativa y pasar de una idea a un prototipo: diseño e ingeniería de instrucciones, aplicaciones multimodales y ajuste de modelos.",
+   "contenidos": [
+    "Caso de uso",
+    "De la idea a la app",
+    "Ingeniería de instrucciones",
+    "Implementación y ajuste del modelo",
+    "Resumen",
+    "Comienza a usar Agent Studio",
+    "Lista de lectura"
+   ],
+   "resultados_aprendizaje": [
+    "Probar modelos de Gemini en un entorno de estudio",
+    "Aplicar diseño e ingeniería de instrucciones",
+    "Describir el ajuste de un modelo"
+   ],
+   "herramientas": [
+    "Vertex AI Studio (Agent Studio)",
+    "Gemini"
+   ],
+   "publico": "Personas con interés técnico inicial",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 2,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1484?locale=es",
+   "Título": "AI Boost Bites: Habla con tus datos en Hojas de cálculo",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "video",
+   "Temas_Específicos": "Deja de buscar en menús. Usa un lenguaje sencillo y natural para ordenar, filtrar y organizar tus datos.",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace alrededor de 1 mes)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como píldora de 10 minutos de la serie AI Boost Bites, útil para sesiones cortas. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Video corto que muestra la función «Pregúntale a Gemini» en Hojas de cálculo para ordenar, filtrar, resaltar y resumir datos con órdenes en lenguaje natural.",
+   "contenidos": [
+    "Deja de buscar en menús. Usa un lenguaje sencillo y natural para ordenar, filtrar y organizar tus datos."
+   ],
+   "resultados_aprendizaje": [
+    "Ordenar y filtrar datos con peticiones en lenguaje natural",
+    "Resumir una tabla con Gemini"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Google Workspace"
+   ],
+   "publico": "Cualquier persona que use Google Workspace",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 0.17,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1479?locale=es",
+   "Título": "AI Boost Bites: Análisis avanzado en Hojas de cálculo",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "video",
+   "Temas_Específicos": "Usa Gemini en Hojas de cálculo para crear gráficos y obtener estadísticas de datos avanzadas al instante a partir de una instrucción.",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 24 días)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como píldora de 10 minutos de la serie AI Boost Bites, útil para sesiones cortas. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Video corto sobre cómo pedir a Gemini en Hojas de cálculo visualizaciones como diagramas de dispersión, estadísticas avanzadas y recomendaciones a partir de los datos.",
+   "contenidos": [
+    "Usa Gemini en Hojas de cálculo para crear gráficos y obtener estadísticas de datos avanzadas al instante a partir de una instrucción."
+   ],
+   "resultados_aprendizaje": [
+    "Crear una visualización a partir de una petición",
+    "Pedir estadísticas y recomendaciones sobre una tabla"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Google Workspace"
+   ],
+   "publico": "Cualquier persona que use Google Workspace",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 0.17,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1609?locale=es",
+   "Título": "AI Boost Bites: Crea gráficos con una instrucción",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "video",
+   "Temas_Específicos": "Genera gráficos dinámicos y editables en Hojas de cálculo de Google con una instrucción de texto sencilla usando Gemini",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 7 días)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como píldora de 10 minutos de la serie AI Boost Bites, útil para sesiones cortas. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Video corto que enseña a crear gráficos editables (barras, líneas, circulares) en Hojas de cálculo de Google con una petición de texto a Gemini.",
+   "contenidos": [
+    "Genera gráficos dinámicos y editables en Hojas de cálculo de Google con una instrucción de texto sencilla usando Gemini"
+   ],
+   "resultados_aprendizaje": [
+    "Generar un gráfico editable con una petición de texto"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Google Workspace"
+   ],
+   "publico": "Cualquier persona que use Google Workspace",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 0.17,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1365?locale=es",
+   "Título": "AI Boost Bites: Crea instrucciones como un profesional con Google Workspace",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "video",
+   "Temas_Específicos": "Crea instrucciones como un profesional con Google Workspace",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 2 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como píldora de 10 minutos de la serie AI Boost Bites, útil para sesiones cortas. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Video corto con un marco simple para redactar instrucciones (personaje, tarea, contexto y formato) y obtener mejores respuestas de Gemini en Workspace.",
+   "contenidos": [
+    "Crea instrucciones como un profesional con Google Workspace"
+   ],
+   "resultados_aprendizaje": [
+    "Redactar una instrucción con personaje, tarea, contexto y formato",
+    "Iterar una instrucción para mejorar el resultado"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Google Workspace"
+   ],
+   "publico": "Cualquier persona que use Google Workspace",
+   "requisitos": "ninguno",
+   "nivel": "intermedio",
+   "horas": 0.17,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1683?locale=es",
+   "Título": "IA de Google para profesionales de finanzas",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción al curso; Google Workspace con Gemini; Gems de Gemini; Gemini Notebook; Gemini Enterprise; Conclusión del curso",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 3 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por ser el curso más cercano a contabilidad y finanzas. La ficha indica crear una cuenta de prueba de Google Workspace. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Prepara a profesionales de finanzas para usar las herramientas de IA de Google en su día a día, con casos como resumir informes trimestrales, analizar tendencias en hojas de cálculo y redactar comunicaciones a clientes.",
+   "contenidos": [
+    "Introducción al curso",
+    "Google Workspace con Gemini",
+    "Gems de Gemini",
+    "Gemini Notebook",
+    "Gemini Enterprise",
+    "Conclusión del curso"
+   ],
+   "resultados_aprendizaje": [
+    "Resumir informes financieros con Gemini",
+    "Analizar tendencias de datos financieros en Hojas de cálculo",
+    "Redactar comunicaciones a clientes en Gmail y Documentos",
+    "Crear Gems y cuadernos para tareas repetidas"
+   ],
+   "herramientas": [
+    "Google Workspace con Gemini",
+    "Gems",
+    "Gemini Notebook",
+    "Google Workspace Studio"
+   ],
+   "publico": "Profesionales de finanzas y servicios financieros",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 3,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal",
+    "hojas de cálculo, datos y reportes",
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/293?locale=es",
+   "Título": "Google Sheets - Advanced Topics - Español",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Formato avanzado en una hoja de cálculo de Google; Fórmulas y funciones avanzadas; Analizar y generar informes; Propagar datos con un formulario de Google; Desafío empresarial",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 15 días)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por ser un curso completo de hoja de cálculo en español, con actividades y sin laboratorios de pago. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Datos",
+   "descripcion": "Curso extenso de hoja de cálculo sin IA: formato condicional, fórmulas y funciones avanzadas (IF, IFS), validación de datos y rangos con nombre, análisis e informes, y carga de datos con formularios.",
+   "contenidos": [
+    "Formato avanzado en una hoja de cálculo de Google",
+    "Fórmulas y funciones avanzadas",
+    "Analizar y generar informes",
+    "Propagar datos con un formulario de Google",
+    "Desafío empresarial"
+   ],
+   "resultados_aprendizaje": [
+    "Aplicar formato condicional",
+    "Usar funciones IF e IFS para analizar datos",
+    "Validar datos y usar rangos con nombre",
+    "Analizar datos y generar informes",
+    "Alimentar una hoja con un formulario"
+   ],
+   "herramientas": [
+    "Hojas de cálculo de Google",
+    "Formularios de Google"
+   ],
+   "publico": "Personas que ya usan hojas de cálculo a nivel básico",
+   "requisitos": "haber hecho el curso básico de Hojas de cálculo de Google o equivalente",
+   "nivel": "inicial",
+   "horas": 8,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/776?locale=es",
+   "Título": "Usa funciones, fórmulas y gráficos en Hojas de cálculo de Google",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Usa gráficos en Hojas de cálculo de Google; Valida datos en Hojas de cálculo de Google; Busca datos en Hojas de cálculo de Google; Usa Formularios de Google con Hojas de cálculo de Google; Tablas dinámicas en Hojas de cálculo de Google; Usa funciones, fórmulas y gráficos en Hojas de cálculo de Google: Lab de desafío",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2025 (ficha: actualizado hace alrededor de 1 año)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por su práctica guiada en hojas de cálculo. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. El curso tiene 6 laboratorio(s). Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Datos",
+   "descripcion": "Insignia práctica de hoja de cálculo: analizar datos con funciones, graficar, buscar y validar datos, usar formularios y tablas dinámicas, con un laboratorio de desafío final.",
+   "contenidos": [
+    "Usa gráficos en Hojas de cálculo de Google",
+    "Valida datos en Hojas de cálculo de Google",
+    "Busca datos en Hojas de cálculo de Google",
+    "Usa Formularios de Google con Hojas de cálculo de Google",
+    "Tablas dinámicas en Hojas de cálculo de Google",
+    "Usa funciones, fórmulas y gráficos en Hojas de cálculo de Google: Lab de desafío"
+   ],
+   "resultados_aprendizaje": [
+    "Analizar datos con funciones",
+    "Visualizar datos con gráficos",
+    "Buscar y validar datos",
+    "Construir tablas dinámicas"
+   ],
+   "herramientas": [
+    "Hojas de cálculo de Google",
+    "Formularios de Google"
+   ],
+   "publico": "Personas con manejo básico de hojas de cálculo",
+   "requisitos": "manejo básico de hojas de cálculo",
+   "nivel": "intermedio",
+   "horas": 0.75,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/578?locale=es",
+   "Título": "Conceptos básicos de análisis de datos de Google Cloud",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción al curso; Flujos de trabajo de análisis de datos y conceptos básicos de BigQuery; Usa Looker para tomar decisiones fundamentadas en datos; Resumen del curso",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace alrededor de 2 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como entrada al análisis y visualización de datos. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. El curso tiene 3 laboratorio(s). Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Datos",
+   "descripcion": "Curso para principiantes que recorre el ciclo del análisis de datos en Google Cloud: consultar datos en BigQuery, explorar tendencias en Looker y armar informes interactivos en Data Studio.",
+   "contenidos": [
+    "Introducción al curso",
+    "Flujos de trabajo de análisis de datos y conceptos básicos de BigQuery",
+    "Usa Looker para tomar decisiones fundamentadas en datos",
+    "Resumen del curso"
+   ],
+   "resultados_aprendizaje": [
+    "Describir el ciclo de vida del análisis de datos",
+    "Hacer consultas básicas en BigQuery",
+    "Explorar datos en Looker",
+    "Crear y compartir un informe en Data Studio"
+   ],
+   "herramientas": [
+    "BigQuery",
+    "Looker",
+    "Data Studio"
+   ],
+   "publico": "Principiantes en análisis de datos",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 2,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1379?locale=es",
+   "Título": "Aspectos básicos de Data Studio",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Descripción general de Data Studio; Visualización de datos en Data Studio; Fuentes de datos en Data Studio; Combinación de datos en Data Studio; Agregar interactividad y explora datos; Resumen del curso; Recursos del curso",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 5 días)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por ser la herramienta gratuita de tableros de Google. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. El curso tiene 1 laboratorio(s). Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Datos",
+   "descripcion": "Introducción a Data Studio para visualizar datos y crear informes: tipos de gráficos, conexión a fuentes, tipos de datos y campos, combinación de fuentes y controles interactivos como filtros.",
+   "contenidos": [
+    "Descripción general de Data Studio",
+    "Visualización de datos en Data Studio",
+    "Fuentes de datos en Data Studio",
+    "Combinación de datos en Data Studio",
+    "Agregar interactividad y explora datos",
+    "Resumen del curso",
+    "Recursos del curso"
+   ],
+   "resultados_aprendizaje": [
+    "Conectar un informe a fuentes de datos",
+    "Elegir y configurar gráficos",
+    "Combinar datos de varias fuentes",
+    "Añadir filtros y controles interactivos"
+   ],
+   "herramientas": [
+    "Data Studio (Looker Studio)"
+   ],
+   "publico": "Personas que elaboran reportes",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 4,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/865?locale=es",
+   "Título": "BigQuery para analistas de datos",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción al curso; BigQuery para analistas de datos; Explora y prepara tus datos con BigQuery; Limpieza y transformación de datos; Transferencia y almacenamiento de nuevos conjuntos de datos de BigQuery; Visualiza tus estadísticas de BigQuery; Desarrolla canalizaciones de transformaciones de datos escalables en BigQuery con Dataform; BigQuery Studio",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 13 días)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por tratar bases de datos y SQL aplicados al análisis. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. El curso tiene 8 laboratorio(s). Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Datos",
+   "descripcion": "Curso para analistas sobre BigQuery: explorar y preparar datos, limpiarlos y transformarlos, cargar y guardar conjuntos de datos, visualizar resultados y armar canalizaciones de transformación.",
+   "contenidos": [
+    "Introducción al curso",
+    "BigQuery para analistas de datos",
+    "Explora y prepara tus datos con BigQuery",
+    "Limpieza y transformación de datos",
+    "Transferencia y almacenamiento de nuevos conjuntos de datos de BigQuery",
+    "Visualiza tus estadísticas de BigQuery",
+    "Desarrolla canalizaciones de transformaciones de datos escalables en BigQuery con Dataform",
+    "BigQuery Studio",
+    "Resumen"
+   ],
+   "resultados_aprendizaje": [
+    "Explorar conjuntos de datos grandes con consultas",
+    "Limpiar y transformar datos",
+    "Cargar y almacenar datos en BigQuery",
+    "Visualizar los resultados"
+   ],
+   "herramientas": [
+    "BigQuery",
+    "SQL"
+   ],
+   "publico": "Analistas de datos",
+   "requisitos": "nociones de SQL",
+   "nivel": "intermedio",
+   "horas": 5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1295?locale=es",
+   "Título": "Introducción al análisis de datos en Google Cloud",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción a la computación en la nube; Análisis de datos en la nube; El ciclo de vida de los datos; El rol de un analista de datos de la nube",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 5 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como curso largo de fundamentos de datos, con lecturas y cuestionarios. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. El curso tiene 1 laboratorio(s). Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Datos",
+   "descripcion": "Primer curso del certificado de analítica de datos de Google Cloud. Define el análisis de datos en la nube, el ciclo de vida de los datos y el papel del analista, con las herramientas de Google Cloud.",
+   "contenidos": [
+    "Introducción a la computación en la nube",
+    "Análisis de datos en la nube",
+    "El ciclo de vida de los datos",
+    "El rol de un analista de datos de la nube"
+   ],
+   "resultados_aprendizaje": [
+    "Describir el campo del análisis de datos en la nube",
+    "Explicar el ciclo de vida de los datos",
+    "Describir funciones y responsabilidades de un analista de datos"
+   ],
+   "herramientas": [
+    "BigQuery",
+    "Cloud Storage"
+   ],
+   "publico": "Personas que quieren iniciarse como analistas de datos",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 18,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/267?locale=es",
+   "Título": "Explora la transformación de datos con Google Cloud",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "El valor de los datos; Soluciones de administración de datos de Google Cloud; Haz que los datos sean útiles y accesibles; Resumen del curso; Recursos del curso",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 5 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como cultura de datos para no técnicos. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Datos",
+   "descripcion": "Explica cómo una organización saca valor de sus datos con la nube: conceptos de administración de datos, tipos de almacenamiento (estructurado, semiestructurado, no estructurado) y cómo hacer los datos útiles y accesibles.",
+   "contenidos": [
+    "El valor de los datos",
+    "Soluciones de administración de datos de Google Cloud",
+    "Haz que los datos sean útiles y accesibles",
+    "Resumen del curso",
+    "Recursos del curso"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar el valor de los datos para una organización",
+    "Distinguir datos estructurados, semiestructurados y no estructurados",
+    "Elegir un tipo de almacenamiento según el caso"
+   ],
+   "herramientas": [
+    "Google Cloud"
+   ],
+   "publico": "Personas de negocio sin perfil técnico",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 1.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/635?locale=es",
+   "Título": "Crea aplicaciones con AppSheet",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Google AppSheet: Primeros pasos; Conecta y configura datos para tu app de AppSheet; Publica tu app de AppSheet; Crea aplicaciones con AppSheet: Lab de desafío",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2025 (ficha: actualizado hace alrededor de 1 año)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como opción de automatización sin código para pequeñas empresas. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. El curso tiene 4 laboratorio(s). Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Insignia práctica para crear, configurar y publicar una aplicación sin código con AppSheet, conectándola a datos propios.",
+   "contenidos": [
+    "Google AppSheet: Primeros pasos",
+    "Conecta y configura datos para tu app de AppSheet",
+    "Publica tu app de AppSheet",
+    "Crea aplicaciones con AppSheet: Lab de desafío"
+   ],
+   "resultados_aprendizaje": [
+    "Crear una aplicación con AppSheet",
+    "Conectar y configurar los datos de la aplicación",
+    "Publicar la aplicación"
+   ],
+   "herramientas": [
+    "AppSheet"
+   ],
+   "publico": "Personas sin experiencia en programación",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 0.25,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "logística, compras e inventarios"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/593?locale=es",
+   "Título": "Introducción a la IA y el aprendizaje automático en Google Cloud",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción; Bases de la IA; IA generativa; Opciones de desarrollo de IA; Flujo de trabajo de desarrollo de IA; Resumen",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace alrededor de 2 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como curso de fondo de aprendizaje automático con sección de IA generativa. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. El curso tiene 4 laboratorio(s). Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Recorre las opciones de IA y aprendizaje automático de Google Cloud, de los datos a la IA: bases, IA generativa, opciones de desarrollo y flujo de trabajo, con ejercicios interactivos.",
+   "contenidos": [
+    "Introducción",
+    "Bases de la IA",
+    "IA generativa",
+    "Opciones de desarrollo de IA",
+    "Flujo de trabajo de desarrollo de IA",
+    "Resumen"
+   ],
+   "resultados_aprendizaje": [
+    "Describir las bases de la IA en Google Cloud",
+    "Explicar modelos de base e ingeniería de instrucciones",
+    "Comparar opciones para desarrollar proyectos de IA",
+    "Seguir el flujo de trabajo de un proyecto de aprendizaje automático"
+   ],
+   "herramientas": [
+    "BigQuery ML",
+    "Agent Studio",
+    "Google Cloud"
+   ],
+   "publico": "Personas con interés técnico: analistas, desarrolladores",
+   "requisitos": "nociones de datos y programación",
+   "nivel": "inicial",
+   "horas": 8,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/626?locale=es",
+   "Título": "Crea modelos de AA con BigQuery ML",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Primeros pasos con BigQuery ML; Predice las compras de visitantes con un modelo de clasificación en BigQuery ML; Predice las tarifas de taxis con un modelo de previsión de BigQuery ML; Predice resultados deportivos con el aprendizaje automático de Google; Crea modelos de AA con BigQuery ML: Lab de desafío",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2025 (ficha: actualizado hace 12 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por permitir aprendizaje automático con solo SQL. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. El curso tiene 5 laboratorio(s). Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Insignia práctica para crear y evaluar modelos de aprendizaje automático con SQL en BigQuery ML: clasificación, previsión y un laboratorio de desafío.",
+   "contenidos": [
+    "Primeros pasos con BigQuery ML",
+    "Predice las compras de visitantes con un modelo de clasificación en BigQuery ML",
+    "Predice las tarifas de taxis con un modelo de previsión de BigQuery ML",
+    "Predice resultados deportivos con el aprendizaje automático de Google",
+    "Crea modelos de AA con BigQuery ML: Lab de desafío"
+   ],
+   "resultados_aprendizaje": [
+    "Crear un modelo de clasificación con BigQuery ML",
+    "Crear un modelo de previsión",
+    "Evaluar modelos y hacer predicciones"
+   ],
+   "herramientas": [
+    "BigQuery ML",
+    "SQL"
+   ],
+   "publico": "Analistas con manejo de SQL",
+   "requisitos": "SQL básico",
+   "nivel": "intermedio",
+   "horas": 0.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1562?locale=es",
+   "Título": "Conceptos básicos sobre los agentes",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Te damos la bienvenida; Introducción a los agentes de IA; Abstracción de agentes; Cómo funcionan los agentes; Los agentes en acción; Conclusión del curso",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace alrededor de 2 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como introducción conceptual a agentes. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Presenta los conceptos básicos de los agentes de IA y su valor práctico, vistos como sistemas autónomos orientados a objetivos: qué son, cómo se abstraen y cómo funcionan.",
+   "contenidos": [
+    "Te damos la bienvenida",
+    "Introducción a los agentes de IA",
+    "Abstracción de agentes",
+    "Cómo funcionan los agentes",
+    "Los agentes en acción",
+    "Conclusión del curso"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar qué es un agente de IA",
+    "Describir cómo funciona un agente",
+    "Reconocer casos de uso de agentes"
+   ],
+   "herramientas": [
+    "agentes de IA"
+   ],
+   "publico": "Desarrolladores y responsables técnicos",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 1.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1563?locale=es",
+   "Título": "Crea tu primer agente con el Kit de desarrollo de agentes (ADK)",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Bienvenida; Configuración del entorno; Conoce a tu primer agente; Otras formas de ejecutar tu agente; Configuración del agente con YAML; Tu recorrido",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace alrededor de 1 mes)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por ser práctica de programación de agentes sin laboratorios de pago. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso práctico para crear, configurar y ejecutar un primer agente de IA con el kit ADK: preparar el entorno, definir el agente con Python y con YAML y ejecutarlo por varias vías.",
+   "contenidos": [
+    "Bienvenida",
+    "Configuración del entorno",
+    "Conoce a tu primer agente",
+    "Otras formas de ejecutar tu agente",
+    "Configuración del agente con YAML",
+    "Tu recorrido"
+   ],
+   "resultados_aprendizaje": [
+    "Configurar un entorno de desarrollo de ADK",
+    "Definir un agente con código Python y con YAML",
+    "Ejecutar el agente por distintas interfaces"
+   ],
+   "herramientas": [
+    "Agent Development Kit (ADK)",
+    "Python",
+    "YAML"
+   ],
+   "publico": "Personas que programan a nivel inicial",
+   "requisitos": "Python básico; haber visto el curso de conceptos básicos sobre agentes",
+   "nivel": "inicial",
+   "horas": 1.25,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1426?locale=es",
+   "Título": "Desarrolla prototipos potenciados por IA en Google AI Studio",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción a Google AI Studio; Ingeniería de instrucciones en Google AI Studio; Capacidades multimodales de Google AI Studio; Crea un prototipo de una app funcional en Google AI Studio; Aprovecha el potencial de la IA con la API de Gemini; Diseño de instrucciones en Google AI Studio; Explora las capacidades multimodales de Google AI Studio; Crea prototipos de aplicaciones en Google AI Studio",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 4 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por acercar el prototipado con IA a personas sin experiencia. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. El curso tiene 4 laboratorio(s). Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Insignia práctica en Google AI Studio: redactar instrucciones eficaces, usar las capacidades multimodales para analizar imágenes y video, armar prototipos de aplicaciones y usar claves de API.",
+   "contenidos": [
+    "Introducción a Google AI Studio",
+    "Ingeniería de instrucciones en Google AI Studio",
+    "Capacidades multimodales de Google AI Studio",
+    "Crea un prototipo de una app funcional en Google AI Studio",
+    "Aprovecha el potencial de la IA con la API de Gemini",
+    "Diseño de instrucciones en Google AI Studio",
+    "Explora las capacidades multimodales de Google AI Studio",
+    "Crea prototipos de aplicaciones en Google AI Studio",
+    "Desarrolla prototipos potenciados por IA en Google AI Studio: lab de desafío"
+   ],
+   "resultados_aprendizaje": [
+    "Redactar instrucciones eficaces en AI Studio",
+    "Analizar imágenes y video con modelos multimodales",
+    "Crear el prototipo de una aplicación con IA",
+    "Usar una clave de API de Gemini"
+   ],
+   "herramientas": [
+    "Google AI Studio",
+    "API de Gemini"
+   ],
+   "publico": "Personas con interés técnico inicial",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 0.75,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1685?locale=es",
+   "Título": "Despega con Google Antigravity: crea un videojuego con IA",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción al curso; Comienza a usar Antigravity; Habilita servicios con Firebase; Crea un videojuego; Recursos del curso",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 14 días)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como ejemplo actual de asistentes para programar. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso práctico de programación asistida por agentes: instalar Antigravity, habilitar servicios con Firebase y construir un videojuego pidiendo a varios agentes que trabajen en paralelo.",
+   "contenidos": [
+    "Introducción al curso",
+    "Comienza a usar Antigravity",
+    "Habilita servicios con Firebase",
+    "Crea un videojuego",
+    "Recursos del curso"
+   ],
+   "resultados_aprendizaje": [
+    "Instalar y empezar a usar Antigravity",
+    "Habilitar servicios de una aplicación con Firebase",
+    "Coordinar agentes para construir una aplicación",
+    "Aplicar ingeniería de instrucciones al desarrollo"
+   ],
+   "herramientas": [
+    "Google Antigravity",
+    "Firebase"
+   ],
+   "publico": "Personas que quieren programar con asistentes de IA",
+   "requisitos": "nociones de programación",
+   "nivel": "inicial",
+   "horas": 2.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/945?locale=es",
+   "Título": "Confianza y seguridad con Google Cloud",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Conceptos clave de seguridad en la nube; Infraestructura de confianza de Google; Principios de confianza y cumplimiento de Google Cloud; Resumen del curso; Recursos del curso",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 5 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye para el frente de ciberseguridad y cumplimiento. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Ciberseguridad, privacidad y ética de la IA",
+   "descripcion": "Fundamentos de seguridad en la nube: términos clave, identidad, infraestructura de confianza, amenazas de ciberseguridad y principios de cumplimiento normativo.",
+   "contenidos": [
+    "Conceptos clave de seguridad en la nube",
+    "Infraestructura de confianza de Google",
+    "Principios de confianza y cumplimiento de Google Cloud",
+    "Resumen del curso",
+    "Recursos del curso"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar conceptos clave de seguridad en la nube",
+    "Reconocer amenazas de ciberseguridad comunes",
+    "Describir principios de confianza y cumplimiento"
+   ],
+   "herramientas": [
+    "Google Cloud"
+   ],
+   "publico": "Personas de negocio sin perfil técnico",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 2,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1300?locale=es",
+   "Título": "Introducción a los principios de seguridad en la computación en la nube",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción a la computación en la nube; Seguridad en la nube; El ciclo de vida de la seguridad; Roles y responsabilidades de los analistas de seguridad en la nube",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2025 (ficha: actualizado hace 12 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como curso largo de fundamentos de ciberseguridad, con lecturas y cuestionarios. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. El curso tiene 1 laboratorio(s). Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Ciberseguridad, privacidad y ética de la IA",
+   "descripcion": "Primer curso del certificado de ciberseguridad de Google Cloud: aspectos esenciales de la seguridad, ciclo de vida de la seguridad, conceptos de nube y funciones del analista de seguridad.",
+   "contenidos": [
+    "Introducción a la computación en la nube",
+    "Seguridad en la nube",
+    "El ciclo de vida de la seguridad",
+    "Roles y responsabilidades de los analistas de seguridad en la nube"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar conceptos esenciales de ciberseguridad",
+    "Describir el ciclo de vida de la seguridad",
+    "Describir funciones de un analista de seguridad en la nube"
+   ],
+   "herramientas": [
+    "Google Cloud"
+   ],
+   "publico": "Personas que quieren iniciarse en ciberseguridad",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 18.25,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/1070?locale=es",
+   "Título": "Aspectos básicos del diseño de conversaciones",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Diseña una conversación: Planifica tu diseño; Diseña la base y la estructura: Guiones de conversaciones; Agrega refuerzos y elementos adicionales; Repaso de aspectos básicos del diseño de conversaciones",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace alrededor de 2 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por su aplicación a la atención al cliente con chatbots. Requiere cuenta gratuita de Google Skills para seguir el avance y obtener la insignia.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Principios del diseño de conversaciones para crear chatbots que se sientan naturales: planear el diseño, escribir guiones, manejar el diálogo y añadir refuerzos.",
+   "contenidos": [
+    "Diseña una conversación: Planifica tu diseño",
+    "Diseña la base y la estructura: Guiones de conversaciones",
+    "Agrega refuerzos y elementos adicionales",
+    "Repaso de aspectos básicos del diseño de conversaciones"
+   ],
+   "resultados_aprendizaje": [
+    "Planear el diseño de una conversación",
+    "Escribir guiones de conversación y su secuencia de apertura",
+    "Decidir entre agentes generativos y deterministas"
+   ],
+   "herramientas": [
+    "agentes conversacionales"
+   ],
+   "publico": "Personas de atención al cliente y diseño de servicios",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 1.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "atender y responder a clientes"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/paths/249?locale=es",
+   "Título": "Google Workspace con Gemini",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "Google Workspace con Gemini: Fundamentos de tu flujo de trabajo de IA; Gemini en Gmail; Gemini en Documentos de Google; Gemini en Presentaciones de Google; Gemini en Hojas de cálculo de Google; Gemini en Google Meet; Gemini en Google Chat; Gemini en Google Drive",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 3 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como ruta completa de IA aplicada a la oficina. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Ruta de 11 actividades; la duración total es la que da el catálogo. Requiere cuenta gratuita de Google Skills.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Ruta que reúne los cursos de Gemini por aplicación de Google Workspace: fundamentos, Gmail, Documentos, Presentaciones, Hojas de cálculo, Meet, Chat, Drive, Vids, la app de Gemini y Workspace Studio.",
+   "contenidos": [
+    "Google Workspace con Gemini: Fundamentos de tu flujo de trabajo de IA",
+    "Gemini en Gmail",
+    "Gemini en Documentos de Google",
+    "Gemini en Presentaciones de Google",
+    "Gemini en Hojas de cálculo de Google",
+    "Gemini en Google Meet",
+    "Gemini en Google Chat",
+    "Gemini en Google Drive",
+    "Gemini en Google Vids",
+    "Introducción a la app de Gemini",
+    "Gemini en Google Workspace Studio"
+   ],
+   "resultados_aprendizaje": [
+    "Usar Gemini en cada aplicación de Google Workspace para redactar, resumir, analizar y presentar"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Gmail",
+    "Documentos",
+    "Hojas de cálculo",
+    "Presentaciones",
+    "Meet",
+    "Chat",
+    "Drive",
+    "Vids"
+   ],
+   "publico": "Usuarios de Google Workspace",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 4.92,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/paths/118?locale=es",
+   "Título": "Principiante: Ruta de aprendizaje de Introducción a la IA generativa",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "Introducción a la IA generativa ; Introducción a los modelos de lenguaje grandes; Diseño de instrucciones en Agent Platform; IA responsable: Aplica los principios de la IA con Google Cloud",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 4 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como ruta corta de alfabetización. El curso de diseño de instrucciones tiene laboratorios que consumen créditos. Ruta de 4 actividades; la duración total es la que da el catálogo. Requiere cuenta gratuita de Google Skills.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Ruta de entrada a la IA generativa: introducción, modelos de lenguaje grandes, diseño de instrucciones e IA responsable.",
+   "contenidos": [
+    "Introducción a la IA generativa ",
+    "Introducción a los modelos de lenguaje grandes",
+    "Diseño de instrucciones en Agent Platform",
+    "IA responsable: Aplica los principios de la IA con Google Cloud"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar qué es la IA generativa y los modelos de lenguaje grandes",
+    "Diseñar instrucciones",
+    "Reconocer principios de IA responsable"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Agent Platform"
+   ],
+   "publico": "Público general",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 4.67,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/paths/1951?locale=es",
+   "Título": "Certificación de Generative AI Leader",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "IA generativa: más allá del chatbot; IA generativa: descubre los conceptos fundamentales; IA generativa: explora el panorama; Apps de IA generativa: transforma tu trabajo; Agentes de IA generativa: transforma tu organización",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 5 meses)",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como ruta de alfabetización para líderes. Los cursos son gratuitos; el examen de certificación es aparte y de pago. Ruta de 5 actividades; la duración total es la que da el catálogo. Requiere cuenta gratuita de Google Skills.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Ruta de cinco cursos que prepara para la certificación Generative AI Leader: conceptos, panorama, aplicaciones de trabajo y agentes.",
+   "contenidos": [
+    "IA generativa: más allá del chatbot",
+    "IA generativa: descubre los conceptos fundamentales",
+    "IA generativa: explora el panorama",
+    "Apps de IA generativa: transforma tu trabajo",
+    "Agentes de IA generativa: transforma tu organización"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar los conceptos de la IA generativa a un público de negocio",
+    "Reconocer aplicaciones y agentes útiles para una organización"
+   ],
+   "herramientas": [
+    "Gemini",
+    "NotebookLM",
+    "Gemini Enterprise"
+   ],
+   "publico": "Personas de negocio sin perfil técnico",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 7.38,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/paths/2480?locale=es",
+   "Título": "AI Boost Bites: Tu ventaja en el mundo potenciado por IA",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "AI Boost Bites: Gems de Gemini: Tu mejor aliado de marketing; AI Boost Bites: Genera contenido fácilmente con Gemini; AI Boost Bites: Crea instrucciones como un profesional con Google Workspace; AI Boost Bites: Resúmenes con Gemini en Documentos y Drive; AI Boost Bites: Personalización con instrucciones personalizadas; AI Boost Bites: Encuentra las debilidades de tu estrategia; AI Boost Bites: Truco de Gemini para pasar datos de imágenes a hojas de cálculo; AI Boost Bites: Automatiza tareas con Gemini y Apps Script",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 25 días)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por su formato de píldoras. La página de Grow with Google España la anuncia como contenido en inglés; la ficha de Google Skills muestra los títulos en español. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Ruta de 43 actividades; la duración total es la que da el catálogo. Requiere cuenta gratuita de Google Skills.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Serie de 43 videos de diez minutos, cada uno con un truco concreto de Gemini: redactar, resumir, trabajar hojas de cálculo, presentaciones, correo, mercadeo y creación de pequeñas herramientas.",
+   "contenidos": [
+    "AI Boost Bites: Gems de Gemini: Tu mejor aliado de marketing",
+    "AI Boost Bites: Genera contenido fácilmente con Gemini",
+    "AI Boost Bites: Crea instrucciones como un profesional con Google Workspace",
+    "AI Boost Bites: Resúmenes con Gemini en Documentos y Drive",
+    "AI Boost Bites: Personalización con instrucciones personalizadas",
+    "AI Boost Bites: Encuentra las debilidades de tu estrategia",
+    "AI Boost Bites: Truco de Gemini para pasar datos de imágenes a hojas de cálculo",
+    "AI Boost Bites: Automatiza tareas con Gemini y Apps Script",
+    "AI Boost Bites: Resúmenes ejecutivos con Gems de Gemini",
+    "AI Boost Bites: Amplifica las voces de los ejecutivos con la IA",
+    "AI Boost Bites: Hojas de cálculo y secuencias de comandos sin código",
+    "AI Boost Bites: Resúmenes de diapositivas de Gemini",
+    "AI Boost Bites: Controla tu bandeja de entrada con IA",
+    "AI Boost Bites: Crea documentos en segundos",
+    "AI Boost Bites: Creación de contenido de correo electrónico",
+    "AI Boost Bites: Guiones de presentaciones con Gemini",
+    "AI Boost Bites: Tu agente de comentarios personal",
+    "AI Boost Bites: De un boceto en una servilleta a una app funcional",
+    "AI Boost Bites: Elementos visuales de campaña con un solo clic",
+    "AI Boost Bites: Crea tu informe definitivo de exploración de universidades",
+    "AI Boost Bites: Conviértete en un “DJ de ambientes”",
+    "AI Boost Bites: Crea tu propio juego de arcade retro",
+    "AI Boost Bites: Aprendizaje guiado con Gemini",
+    "AI Boost Bites: Crea tus propias herramientas de productividad",
+    "AI Boost Bites: Crea un sistema solar en 3D",
+    "AI Boost Bites: Crea una app meteorológica personalizada",
+    "AI Boost Bites: Obtén la guía de tu competencia en minutos",
+    "AI Boost Bites: Ludifica tus guías de estudio",
+    "AI Boost Bites: Tu tutor de IA personal",
+    "AI Boost Bites: Convierte tus ideas en arte animado",
+    "AI Boost Bites: Gráficos animados con Gemini",
+    "AI Boost Bites: Realiza cualquier compra importante con confianza",
+    "AI Boost Bites: Potencia la investigación con Gemini",
+    "AI Boost Bites: Optimiza la planificación de eventos con IA",
+    "AI Boost Bites: Crea el retrato perfecto",
+    "AI Boost Bites: Conviértete en un director de arte de IA para tu mundo",
+    "AI Boost Bites: Conviértete en un artista de mashups creativos",
+    "AI Boost Bites: La magia de la IA en una celda de Hojas de cálculo",
+    "AI Boost Bites: Habla con tus datos en Hojas de cálculo",
+    "AI Boost Bites: Crea diapositivas rápidamente con Gemini",
+    "AI Boost Bites: Trucos de Gemini para el Calendario en Gmail",
+    "AI Boost Bites: De notas a hojas de cálculo con Gemini",
+    "AI Boost Bites: Análisis avanzado en Hojas de cálculo"
+   ],
+   "resultados_aprendizaje": [
+    "Aplicar trucos puntuales de Gemini a tareas de oficina, mercadeo y estudio"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Google Workspace"
+   ],
+   "publico": "Cualquier persona que use herramientas de Google",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 7.17,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos",
+    "hojas de cálculo, datos y reportes",
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/paths/4020?locale=es",
+   "Título": "Ruta de aprendizaje para pymes",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "Introducción a la IA generativa ; Introducción a los modelos de lenguaje grandes; Conceptos básicos sobre los agentes; Agentes empresariales y casos de uso; Crea tu primera aplicación de Gemini Enterprise; Google Workspace con Gemini: Fundamentos de tu flujo de trabajo de IA; Gemini en Gmail; Gemini en Hojas de cálculo de Google",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 20 días)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por estar armada para pequeñas empresas. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Ruta de 12 actividades; la duración total es la que da el catálogo. Requiere cuenta gratuita de Google Skills.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Ruta pensada para pymes: introducción a la IA generativa y a los modelos de lenguaje, agentes y sus casos de uso, Gemini en Gmail y Hojas de cálculo, y píldoras de mercadeo y contenido.",
+   "contenidos": [
+    "Introducción a la IA generativa ",
+    "Introducción a los modelos de lenguaje grandes",
+    "Conceptos básicos sobre los agentes",
+    "Agentes empresariales y casos de uso",
+    "Crea tu primera aplicación de Gemini Enterprise",
+    "Google Workspace con Gemini: Fundamentos de tu flujo de trabajo de IA",
+    "Gemini en Gmail",
+    "Gemini en Hojas de cálculo de Google",
+    "AI Boost Bites: Resúmenes con Gemini en Documentos y Drive",
+    "AI Boost Bites: Gems de Gemini: Tu mejor aliado de marketing",
+    "AI Boost Bites: Genera contenido fácilmente con Gemini",
+    "Gemini en Google Vids"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar la IA generativa y los agentes en términos de negocio",
+    "Usar Gemini en correo y hojas de cálculo",
+    "Generar contenido de mercadeo con Gemini"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Gemini Enterprise",
+    "Gmail",
+    "Hojas de cálculo"
+   ],
+   "publico": "Pequeñas y medianas empresas",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 7.67,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "redactar, resumir y manejar documentos",
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/paths/4243?locale=es",
+   "Título": "IA para ayuntamientos",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "IA generativa: más allá del chatbot; IA generativa: descubre los conceptos fundamentales; IA generativa: explora el panorama; Apps de IA generativa: transforma tu trabajo; Agentes de IA generativa: transforma tu organización; Google Workspace con Gemini: Fundamentos de tu flujo de trabajo de IA; Gemini en Gmail; Gemini en Documentos de Google",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 2 meses)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por su orientación al sector público. Las funciones de Gemini que se enseñan exigen un plan de Google Workspace o de Google AI de pago (o una prueba); el curso se puede leer sin él, pero no practicar. Ruta de 21 actividades; la duración total es la que da el catálogo. Requiere cuenta gratuita de Google Skills.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Ruta para entidades de gobierno local que combina los cursos de líder de IA generativa, Gemini por aplicación de Workspace, Gemini Notebook y píldoras sobre correo, resúmenes e instrucciones.",
+   "contenidos": [
+    "IA generativa: más allá del chatbot",
+    "IA generativa: descubre los conceptos fundamentales",
+    "IA generativa: explora el panorama",
+    "Apps de IA generativa: transforma tu trabajo",
+    "Agentes de IA generativa: transforma tu organización",
+    "Google Workspace con Gemini: Fundamentos de tu flujo de trabajo de IA",
+    "Gemini en Gmail",
+    "Gemini en Documentos de Google",
+    "Gemini en Presentaciones de Google",
+    "Gemini en Hojas de cálculo de Google",
+    "Gemini en Google Meet",
+    "Gemini en Google Drive",
+    "Gemini en Google Vids",
+    "Obtén información con Gemini Notebook",
+    "AI Boost Bites: Crea instrucciones como un profesional con Google Workspace",
+    "AI Boost Bites: Controla tu bandeja de entrada con IA",
+    "AI Boost Bites: Trucos de Gemini para el Calendario en Gmail",
+    "AI Boost Bites: Resúmenes con Gemini en Documentos y Drive",
+    "AI Boost Bites: Resúmenes ejecutivos con Gems de Gemini",
+    "AI Boost Bites: Amplifica las voces de los ejecutivos con la IA",
+    "AI Boost Bites: Personalización con instrucciones personalizadas"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar la IA generativa a equipos de una entidad pública",
+    "Usar Gemini en las aplicaciones de oficina",
+    "Resumir y consultar documentos con Gemini Notebook"
+   ],
+   "herramientas": [
+    "Gemini",
+    "Google Workspace",
+    "Gemini Notebook"
+   ],
+   "publico": "Personal de administraciones locales",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 15.05,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/paths/4869?locale=es",
+   "Título": "Gemini para el sector legal",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "Usa Gemini para el análisis prospectivo del entorno regulatorio legal; Usa Gemini para datos legales y respuestas de DSAR; Revisa contratos y crea guías con Gemini; Usa Gemini para ocultar información de documentos legales; Crea borradores de documentos de NDA con Gemini",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 18 días)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por tratar documentos, normas y cumplimiento. No se comprobó qué plan de Gemini exige cada actividad. Ruta de 5 actividades; la duración total es la que da el catálogo. Requiere cuenta gratuita de Google Skills.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Ruta de cinco actividades de quince minutos sobre usos de Gemini en trabajo jurídico: seguimiento regulatorio, respuestas a solicitudes de datos, revisión de contratos, ocultar información y borradores de acuerdos de confidencialidad.",
+   "contenidos": [
+    "Usa Gemini para el análisis prospectivo del entorno regulatorio legal",
+    "Usa Gemini para datos legales y respuestas de DSAR",
+    "Revisa contratos y crea guías con Gemini",
+    "Usa Gemini para ocultar información de documentos legales",
+    "Crea borradores de documentos de NDA con Gemini"
+   ],
+   "resultados_aprendizaje": [
+    "Revisar contratos y crear guías con Gemini",
+    "Redactar borradores de acuerdos de confidencialidad",
+    "Ocultar información sensible de documentos legales"
+   ],
+   "herramientas": [
+    "Gemini"
+   ],
+   "publico": "Profesionales del sector legal",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 1.25,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos",
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.skills.google/paths/18?locale=es",
+   "Título": "Analista de datos",
+   "Institución": "Google (Google Cloud)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "Recorrido por los labs prácticos de Google Cloud; Conceptos básicos de análisis de datos de Google Cloud; BigQuery para analistas de datos; Obtén estadísticas a partir de datos de BigQuery; Aumenta la productividad con Gemini en BigQuery; Crea modelos de AA con BigQuery ML; Trabaja con modelos de Gemini en BigQuery; Introduction to Looker",
+   "Idioma": "traducción del inglés (ficha, textos y cuestionarios en español latinoamericano; no se comprobó si los videos están doblados o solo subtitulados)",
+   "Fecha_Publicación": "2026 (ficha: actualizado hace 5 días)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como ruta larga de datos. Tres de sus catorce actividades aparecen con título en inglés. Incluye laboratorios prácticos que consumen créditos: el plan Starter sin costo da 35 créditos al mes y acceso limitado a laboratorios; el plan Pro cuesta 29 USD al mes. Ruta de 14 actividades; la duración total es la que da el catálogo. Requiere cuenta gratuita de Google Skills.",
+   "plataforma": "Google Skills (antes Cloud Skills Boost)",
+   "area_guia": "Datos",
+   "descripcion": "Ruta de analista de datos en Google Cloud: fundamentos de análisis, BigQuery, Gemini en BigQuery, modelos con BigQuery ML, Looker y Data Studio.",
+   "contenidos": [
+    "Recorrido por los labs prácticos de Google Cloud",
+    "Conceptos básicos de análisis de datos de Google Cloud",
+    "BigQuery para analistas de datos",
+    "Obtén estadísticas a partir de datos de BigQuery",
+    "Aumenta la productividad con Gemini en BigQuery",
+    "Crea modelos de AA con BigQuery ML",
+    "Trabaja con modelos de Gemini en BigQuery",
+    "Introduction to Looker",
+    "Preparar datos para paneles de Looker e informes",
+    "Analyzing and Visualizing Data in Looker",
+    "Aspectos básicos de Data Studio",
+    "Developing Data Models with LookML",
+    "Administra modelos de datos en Looker",
+    "Aplica conceptos avanzados de LookML en Looker"
+   ],
+   "resultados_aprendizaje": [
+    "Consultar y preparar datos en BigQuery",
+    "Crear tableros en Looker y Data Studio",
+    "Crear modelos sencillos con BigQuery ML"
+   ],
+   "herramientas": [
+    "BigQuery",
+    "Looker",
+    "Data Studio",
+    "BigQuery ML"
+   ],
+   "publico": "Personas que quieren formarse como analistas de datos",
+   "requisitos": "nociones de SQL",
+   "nivel": "inicial",
+   "horas": 37.45,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://developers.google.com/machine-learning/problem-framing?hl=es-419",
+   "Título": "Introducción al enmarcado de problemas del aprendizaje automático",
+   "Institución": "Google (Google for Developers)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Enmarcado de problemas con el AA; Comprende el problema; Definición de un problema de AA; Implementar un modelo; Resumen y pasos siguientes",
+   "Idioma": "traducción automática (la página avisa que Google traduce el contenido con IA y que puede tener errores)",
+   "Fecha_Publicación": "2022-09-27",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye porque enseña a decidir cuándo usar IA, antes de construir nada. Acceso libre, sin registro. La traducción es automática y algunos términos quedan forzados.",
+   "plataforma": "Google for Developers: Machine Learning",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Curso corto para decidir si el aprendizaje automático es un buen enfoque para un problema y cómo plantear la solución: entender el problema, definirlo, elegir el tipo de modelo y las medidas de éxito.",
+   "contenidos": [
+    "Enmarcado de problemas con el AA",
+    "Comprende el problema",
+    "Definición de un problema de AA",
+    "Implementar un modelo",
+    "Resumen y pasos siguientes"
+   ],
+   "resultados_aprendizaje": [
+    "Identificar si el aprendizaje automático es una buena solución para un problema",
+    "Enmarcar un problema de aprendizaje automático",
+    "Elegir el modelo adecuado y definir métricas de éxito"
+   ],
+   "herramientas": [],
+   "publico": "Personas que deben decidir si un problema se resuelve con aprendizaje automático",
+   "requisitos": "ninguno indicado",
+   "nivel": "inicial",
+   "horas": 0.75,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (según el pie de página)",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://developers.google.com/machine-learning/managing-ml-projects?hl=es-419",
+   "Título": "Administra proyectos de AA",
+   "Institución": "Google (Google for Developers)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fases de desarrollo; Reunir un equipo; Cómo trabajar con los interesados; Viabilidad; Planificación; Cómo medir el éxito; Experimentos; Canalizaciones de AA",
+   "Idioma": "traducción automática (la página avisa que Google traduce el contenido con IA y que puede tener errores)",
+   "Fecha_Publicación": "2024-03-12",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por su utilidad para quien coordina proyectos de IA sin programar. Acceso libre, sin registro. La traducción es automática y algunos términos quedan forzados.",
+   "plataforma": "Google for Developers: Machine Learning",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Explica cómo llevar un proyecto de aprendizaje automático de la idea a producción: fases, equipo y funciones, trabajo con interesados, viabilidad, planeación, medición del éxito y ética.",
+   "contenidos": [
+    "Fases de desarrollo",
+    "Reunir un equipo",
+    "Cómo trabajar con los interesados",
+    "Viabilidad",
+    "Planificación",
+    "Cómo medir el éxito",
+    "Experimentos",
+    "Canalizaciones de AA",
+    "Producción",
+    "Ética de la IA y el AA"
+   ],
+   "resultados_aprendizaje": [
+    "Definir las fases y los elementos de un proyecto de aprendizaje automático",
+    "Planear y administrar el proyecto",
+    "Fijar métricas de éxito de negocio y del modelo",
+    "Aplicar prácticas de IA responsable en cada fase"
+   ],
+   "herramientas": [],
+   "publico": "Responsables de proyectos de datos e IA",
+   "requisitos": "comprensión básica de aprendizaje automático; se recomienda el curso intensivo y el de enmarcado de problemas",
+   "nivel": "intermedio",
+   "horas": 1.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (según el pie de página)",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://developers.google.com/machine-learning/decision-forests?hl=es-419",
+   "Título": "Bosques de decisión",
+   "Institución": "Google (Google for Developers)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "¿Qué son los árboles de decisión?; ¿Cómo se entrenan los árboles de decisión?; Sobreajuste y reducción; Importancia de las variables; ¿Qué son los bosques de decisión?; Bosques aleatorios; Árboles de decisión con potenciación de gradiente",
+   "Idioma": "traducción automática (la página avisa que Google traduce el contenido con IA y que puede tener errores)",
+   "Fecha_Publicación": "2025-02-25",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por tratar los modelos más usados con datos de tabla. Acceso libre, sin registro. La traducción es automática y algunos términos quedan forzados.",
+   "plataforma": "Google for Developers: Machine Learning",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Curso sobre árboles y bosques de decisión, modelos que funcionan bien con datos tabulares: cómo se entrenan, sobreajuste, bosques aleatorios y árboles con potenciación de gradiente.",
+   "contenidos": [
+    "¿Qué son los árboles de decisión?",
+    "¿Cómo se entrenan los árboles de decisión?",
+    "Sobreajuste y reducción",
+    "Importancia de las variables",
+    "¿Qué son los bosques de decisión?",
+    "Bosques aleatorios",
+    "Árboles de decisión con potenciación de gradiente"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar qué son los árboles y los bosques de decisión",
+    "Explicar cómo hacen sus predicciones",
+    "Distinguir bosques aleatorios y árboles con potenciación de gradiente",
+    "Reconocer cuándo convienen y sus límites"
+   ],
+   "herramientas": [
+    "TensorFlow Decision Forests"
+   ],
+   "publico": "Personas con base en aprendizaje automático",
+   "requisitos": "curso intensivo de aprendizaje automático y enmarcado de problemas, o equivalente",
+   "nivel": "intermedio",
+   "horas": 2.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (según el pie de página)",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://developers.google.com/machine-learning/clustering?hl=es-419",
+   "Título": "Introducción al agrupamiento en clústeres",
+   "Institución": "Google (Google for Developers)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "¿Qué es el agrupamiento en clústeres?; Algoritmos de agrupamiento; Flujo de trabajo del agrupamiento; Preparación de datos; Agrupamiento con k-means; Medición de similitud manual; Evaluación de resultados; Redes neuronales para el agrupamiento",
+   "Idioma": "traducción automática (la página avisa que Google traduce el contenido con IA y que puede tener errores)",
+   "Fecha_Publicación": "2025-07-27",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por su aplicación a segmentación de clientes y datos. Acceso libre, sin registro. La traducción es automática y algunos términos quedan forzados.",
+   "plataforma": "Google for Developers: Machine Learning",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Curso sobre agrupamiento de datos: casos de uso, medidas de similitud, algoritmo k-means, evaluación de resultados y reducción de dimensiones con autocodificadores.",
+   "contenidos": [
+    "¿Qué es el agrupamiento en clústeres?",
+    "Algoritmos de agrupamiento",
+    "Flujo de trabajo del agrupamiento",
+    "Preparación de datos",
+    "Agrupamiento con k-means",
+    "Medición de similitud manual",
+    "Evaluación de resultados",
+    "Redes neuronales para el agrupamiento"
+   ],
+   "resultados_aprendizaje": [
+    "Describir casos de uso del agrupamiento",
+    "Elegir la medida de similitud adecuada",
+    "Agrupar datos con k-means",
+    "Evaluar la calidad del resultado",
+    "Reducir dimensiones con un autocodificador"
+   ],
+   "herramientas": [],
+   "publico": "Personas con base en aprendizaje automático",
+   "requisitos": "enmarcado de problemas y curso intensivo de aprendizaje automático, o equivalente",
+   "nivel": "intermedio",
+   "horas": 1.83,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (según el pie de página)",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://developers.google.com/machine-learning/recommendation?hl=es-419",
+   "Título": "Sistemas de recomendación",
+   "Institución": "Google (Google for Developers)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Descripción general de los sistemas de recomendación; Generación de candidatos; Filtrado basado en el contenido; Filtrado colaborativo y factorización de matrices; Recomendación con redes neuronales profundas; Recuperación, puntuación y reclasificación",
+   "Idioma": "traducción automática (la página avisa que Google traduce el contenido con IA y que puede tener errores)",
+   "Fecha_Publicación": "2024-07-26",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por su relación con ventas y comercio en línea. Acceso libre, sin registro. La traducción es automática y algunos términos quedan forzados.",
+   "plataforma": "Google for Developers: Machine Learning",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Curso sobre sistemas de recomendación: componentes (generación de candidatos, puntuación, reordenamiento), filtrado por contenido y colaborativo, factorización de matrices y redes neuronales profundas.",
+   "contenidos": [
+    "Descripción general de los sistemas de recomendación",
+    "Generación de candidatos",
+    "Filtrado basado en el contenido",
+    "Filtrado colaborativo y factorización de matrices",
+    "Recomendación con redes neuronales profundas",
+    "Recuperación, puntuación y reclasificación"
+   ],
+   "resultados_aprendizaje": [
+    "Describir el propósito de los sistemas de recomendación",
+    "Explicar sus componentes",
+    "Usar incorporaciones para representar elementos y consultas",
+    "Comparar técnicas de generación de candidatos"
+   ],
+   "herramientas": [
+    "TensorFlow"
+   ],
+   "publico": "Personas con base en aprendizaje automático",
+   "requisitos": "curso intensivo de aprendizaje automático y nociones de álgebra lineal",
+   "nivel": "avanzado",
+   "horas": 4,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (según el pie de página)",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://developers.google.com/machine-learning/guides/intro-responsible-ai?hl=es-419",
+   "Título": "Introducción a la IA responsable",
+   "Institución": "Google (Google for Developers)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Equidad; Responsabilidad; Seguridad; Privacidad",
+   "Idioma": "traducción automática (la página avisa que Google traduce el contenido con IA y que puede tener errores)",
+   "Fecha_Publicación": "2024-11-14",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como introducción muy breve a la ética de la IA. Acceso libre, sin registro. La traducción es automática y algunos términos quedan forzados.",
+   "plataforma": "Google for Developers: Machine Learning",
+   "area_guia": "Ciberseguridad, privacidad y ética de la IA",
+   "descripcion": "Lectura guiada de diez minutos sobre cómo construir sistemas de IA de forma responsable: equidad, responsabilidad, seguridad y privacidad.",
+   "contenidos": [
+    "Equidad",
+    "Responsabilidad",
+    "Seguridad",
+    "Privacidad"
+   ],
+   "resultados_aprendizaje": [
+    "Definir la IA responsable y sus dimensiones",
+    "Describir daños y beneficios posibles de la IA",
+    "Dar ejemplos de cada dimensión y de cómo se aplica"
+   ],
+   "herramientas": [],
+   "publico": "Público general y equipos que construyen productos con IA",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 0.17,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (según el pie de página)",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://developers.google.com/machine-learning/guides/data-traps?hl=es-419",
+   "Título": "Trampas de datos",
+   "Institución": "Google (Google for Developers)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Interpretación y calidad de los datos; Trampas para pensar; Trampas de análisis; Trampas de visualización",
+   "Idioma": "traducción automática (la página avisa que Google traduce el contenido con IA y que puede tener errores)",
+   "Fecha_Publicación": "2024-07-26",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye porque enseña lectura crítica de datos y gráficos, útil para cualquier oficio. Acceso libre, sin registro. La traducción es automática y algunos términos quedan forzados.",
+   "plataforma": "Google for Developers: Machine Learning",
+   "area_guia": "Datos",
+   "descripcion": "Módulo sobre errores frecuentes al trabajar con datos: problemas de recolección y calidad, sesgos y razonamientos inválidos, confusión entre correlación y causa, y gráficos engañosos.",
+   "contenidos": [
+    "Interpretación y calidad de los datos",
+    "Trampas para pensar",
+    "Trampas de análisis",
+    "Trampas de visualización"
+   ],
+   "resultados_aprendizaje": [
+    "Investigar problemas de recolección y calidad en un conjunto de datos",
+    "Identificar sesgos e inferencias inválidas",
+    "Encontrar errores habituales de análisis",
+    "Detectar gráficos engañosos"
+   ],
+   "herramientas": [],
+   "publico": "Personas que analizan datos o leen reportes",
+   "requisitos": "ninguno indicado",
+   "nivel": "inicial",
+   "horas": 1.5,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (según el pie de página)",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://developers.google.com/machine-learning/guides/text-classification?hl=es-419",
+   "Título": "Guía de clasificación de texto",
+   "Institución": "Google (Google for Developers)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Paso 1: Recopila datos; Paso 2: Explora tus datos; Paso 2.5: Elige un modelo; Paso 3: Prepara tus datos; Paso 4: Compila, entrena y evalúa tu modelo; Paso 5: Ajusta los hiperparámetros; Paso 6: Implementa tu modelo",
+   "Idioma": "traducción automática (la página avisa que Google traduce el contenido con IA y que puede tener errores)",
+   "Fecha_Publicación": "2022-09-27",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por su aplicación a clasificar mensajes de clientes. El título de la página es «Introducción»; el nombre de la guía en el menú es «Clasificación de texto». La página no enumera objetivos de aprendizaje. Acceso libre, sin registro. La traducción es automática y algunos términos quedan forzados.",
+   "plataforma": "Google for Developers: Machine Learning",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Guía paso a paso para resolver un problema de clasificación de texto, como filtrar correo o clasificar comentarios: recolectar y explorar datos, elegir modelo, preparar datos, entrenar, ajustar e implementar.",
+   "contenidos": [
+    "Paso 1: Recopila datos",
+    "Paso 2: Explora tus datos",
+    "Paso 2.5: Elige un modelo",
+    "Paso 3: Prepara tus datos",
+    "Paso 4: Compila, entrena y evalúa tu modelo",
+    "Paso 5: Ajusta los hiperparámetros",
+    "Paso 6: Implementa tu modelo"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "Python",
+    "TensorFlow"
+   ],
+   "publico": "Personas que programan y quieren clasificar textos",
+   "requisitos": "Python y nociones de aprendizaje automático",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "Creative Commons Atribución 4.0 (según el pie de página)",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "atender y responder a clientes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://skillshop.exceedlms.com/student/collection/1830727?locale=es",
+   "Título": "Fundamentos de Marketing Digital",
+   "Institución": "Google",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Desarrolla tu estrategia de marketing digital; Conoce a tus clientes digitales; Crea contenido atractivo; Saca el máximo partido a tus datos empresariales; Saca partido a las redes sociales; Ayuda a los clientes a encontrarte mediante la Búsqueda; Optimiza tu experiencia de compra online; Crea campañas por correo eficaces",
+   "Idioma": "español",
+   "Fecha_Publicación": "2025-01-10",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por el tema de vender y mercadear y por su módulo de datos del negocio. La ficha menciona herramientas de IA pero ningún módulo lleva IA en el título, por eso usa_ia queda en falso. Ejemplos de España. La ficha no enumera resultados de aprendizaje.",
+   "plataforma": "Google Actívate (Skillshop)",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Curso de 17 módulos de mercadeo digital, renovado en 2025, que va de la estrategia y el conocimiento del cliente al uso de datos del negocio, redes sociales, buscadores, correo y video; la ficha anuncia que cubre herramientas de IA.",
+   "contenidos": [
+    "Desarrolla tu estrategia de marketing digital",
+    "Conoce a tus clientes digitales",
+    "Crea contenido atractivo",
+    "Saca el máximo partido a tus datos empresariales",
+    "Saca partido a las redes sociales",
+    "Ayuda a los clientes a encontrarte mediante la Búsqueda",
+    "Optimiza tu experiencia de compra online",
+    "Crea campañas por correo eficaces",
+    "Crea vídeos atractivos para tus clientes",
+    "Descubre las herramientas de marketing de Google"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "herramientas de mercadeo de Google"
+   ],
+   "publico": "Emprendedores, pequeñas empresas y personas que buscan empleo en mercadeo",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 40,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://skillshop.exceedlms.com/student/collection/786255-cloud-computing?locale=es",
+   "Título": "Cloud Computing",
+   "Institución": "Google y Escuela de Organización Industrial (EOI)",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción: qué es la nube, ventajas e inconvenientes; Cómo se organiza la nube: desde la infraestructura hasta el software; Seguridad en Cloud; Innovación y transformación tecnológica desde el usuario; Qué necesitan y qué buscan las empresas; Casos de uso; Conclusiones",
+   "Idioma": "español",
+   "Fecha_Publicación": "2023-04-07",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como fundamento de nube en español original. La ficha declara 40 horas, aunque los siete módulos suman cerca de seis; no se pudo aclarar la diferencia. Publicado en 2023.",
+   "plataforma": "Google Actívate (Skillshop)",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso introductorio sobre la computación en la nube: qué es, ventajas e inconvenientes, cómo se organiza de la infraestructura al software, seguridad, lo que buscan las empresas y casos de uso.",
+   "contenidos": [
+    "Introducción: qué es la nube, ventajas e inconvenientes",
+    "Cómo se organiza la nube: desde la infraestructura hasta el software",
+    "Seguridad en Cloud",
+    "Innovación y transformación tecnológica desde el usuario",
+    "Qué necesitan y qué buscan las empresas",
+    "Casos de uso",
+    "Conclusiones"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "Público general y pequeñas empresas",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 40,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://skillshop.exceedlms.com/student/collection/779906-cybersecurity-remote-work?locale=es",
+   "Título": "Protege tu Negocio: Ciberseguridad en el Teletrabajo",
+   "Institución": "Google e INCIBE",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción al teletrabajo; Teletrabajo seguro para el empleador; Teletrabajo seguro para el empleado; Fraudes y otros incidentes",
+   "Idioma": "español",
+   "Fecha_Publicación": "2023-04-07",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por ser práctico y hecho con el instituto español de ciberseguridad. Las referencias normativas son de España.",
+   "plataforma": "Google Actívate (Skillshop)",
+   "area_guia": "Ciberseguridad, privacidad y ética de la IA",
+   "descripcion": "Curso corto sobre cómo implantar el teletrabajo de forma segura, con lo que debe hacer la empresa, lo que debe hacer la persona que trabaja y los fraudes e incidentes más comunes.",
+   "contenidos": [
+    "Introducción al teletrabajo",
+    "Teletrabajo seguro para el empleador",
+    "Teletrabajo seguro para el empleado",
+    "Fraudes y otros incidentes"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "Pequeñas empresas y personas que trabajan a distancia",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 2,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://skillshop.exceedlms.com/student/collection/689583-customers-needs-behaviours?locale=es",
+   "Título": "Descubre qué necesitan los clientes y cómo se comportan en Internet",
+   "Institución": "Google",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Descubre la analítica web; Ten éxito con la analítica web; Convierte los datos en estadísticas",
+   "Idioma": "español",
+   "Fecha_Publicación": "2023-03-23",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como primer contacto con datos de clientes. La ficha no informa si otorga insignia.",
+   "plataforma": "Google Actívate (Skillshop)",
+   "area_guia": "Datos",
+   "descripcion": "Curso de una hora sobre analítica web: qué es, cómo medir con ella el resultado del mercadeo en línea y cómo convertir los datos en conclusiones útiles.",
+   "contenidos": [
+    "Descubre la analítica web",
+    "Ten éxito con la analítica web",
+    "Convierte los datos en estadísticas"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "analítica web"
+   ],
+   "publico": "Pequeñas empresas y emprendedores",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 1,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://skillshop.exceedlms.com/student/collection/668989-basics-code?locale=es",
+   "Título": "Familiarízate con los principios básicos de la programación",
+   "Institución": "Google",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Introducción al código",
+   "Idioma": "español",
+   "Fecha_Publicación": "2023-03-23",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye solo como primer contacto con la programación; es muy básico. La ficha declara una hora y un módulo de 30 minutos.",
+   "plataforma": "Google Actívate (Skillshop)",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Videos introductorios sobre qué es el código, por qué hay tantos lenguajes de programación, cómo se combinan y para qué sirve tener nociones básicas.",
+   "contenidos": [
+    "Introducción al código"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "Personas sin ninguna experiencia en programación",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 1,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edu.google.com/intl/es-419_ALL/learning-center/google-ai-educator-series/",
+   "Título": "Serie de cursos sobre IA de Google para educadores",
+   "Institución": "Google (Google for Education)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta",
+   "Temas_Específicos": "Conocimientos básicos de IA con Gemini; aplicaciones pedagógicas; aplicaciones administrativas",
+   "Idioma": "español (página en español latinoamericano; no se comprobó el idioma de cada sesión)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por ser la oferta de Google para docentes sobre IA generativa. La página la describe como capacitación gratuita con sesiones de 15 a 45 minutos e insignia al aprobar un cuestionario breve. El listado de sesiones se carga de forma dinámica y no se pudo leer sesión por sesión; no se comprobó si exige cuenta de Google Workspace for Education.",
+   "plataforma": "Centro de aprendizaje de Google for Education",
+   "area_guia": "IA aplicada al trabajo",
+   "descripcion": "Serie de sesiones breves para docentes de primaria, secundaria y educación superior sobre cómo integrar Gemini en la enseñanza y en las tareas administrativas, con atención al uso responsable.",
+   "contenidos": [
+    "Conocimientos básicos",
+    "Aplicaciones pedagógicas",
+    "Aplicaciones administrativas"
+   ],
+   "resultados_aprendizaje": [
+    "Usar Gemini en casos prácticos de enseñanza",
+    "Agilizar tareas administrativas con IA",
+    "Aplicar criterios de uso seguro y responsable de la IA en educación"
+   ],
+   "herramientas": [
+    "Gemini for Education",
+    "Gemini Notebook"
+   ],
+   "publico": "Docentes de primaria, secundaria y educación superior",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "gratuito",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "enseñar y formar",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://skillbuilder.aws/learn/16ASDUHF86/fundamentals-of-machine-learning-and-artificial-intelligence/M7JZCTA94N",
+   "Título": "Fundamentals of Machine Learning and Artificial Intelligence",
+   "Institución": "Amazon Web Services (AWS)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "sin dato",
+   "Idioma": "traducción del inglés (la ficha lista Español de Latinoamérica y de España entre los idiomas disponibles; no se comprobó si es doblaje o subtítulos)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como alfabetización en IA; figura como gratuito, de nivel fundamental. La ficha de Skill Builder solo se muestra con JavaScript y no se pudo abrir; los datos vienen de la copia indexada por el buscador. Requiere cuenta gratuita de AWS Skill Builder.",
+   "plataforma": "AWS Skill Builder",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Curso de una hora sobre las bases de la IA y el aprendizaje automático y su relación con el aprendizaje profundo y la IA generativa, con los términos esenciales y ejemplos de servicios de AWS.",
+   "contenidos": [],
+   "resultados_aprendizaje": [
+    "Distinguir IA, aprendizaje automático, aprendizaje profundo e IA generativa",
+    "Definir aprendizaje supervisado, no supervisado y por refuerzo",
+    "Explicar qué son las redes neuronales",
+    "Describir el ciclo de vida de los modelos fundacionales",
+    "Reconocer modelos de lenguaje grandes, de difusión y multimodales"
+   ],
+   "herramientas": [
+    "Amazon Bedrock",
+    "Amazon Comprehend",
+    "Amazon Polly"
+   ],
+   "publico": "Personas interesadas en IA y aprendizaje automático, de cualquier cargo",
+   "requisitos": "se recomiendan nociones básicas de AWS",
+   "nivel": "inicial",
+   "horas": 1,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://skillbuilder.aws/learn/ZEVZZ1D4AS/introduction-to-generative-ai--art-of-the-possible/Y7MTGJCW1U",
+   "Título": "Introduction to Generative AI - Art of the Possible",
+   "Institución": "Amazon Web Services (AWS)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "sin dato",
+   "Idioma": "traducción del inglés (la ficha lista Español de Latinoamérica y de España entre los idiomas disponibles; no se comprobó si es doblaje o subtítulos)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como introducción breve a la IA generativa; figura como gratuito, de nivel fundamental. Temario y objetivos sin dato. La ficha de Skill Builder solo se muestra con JavaScript y no se pudo abrir; los datos vienen de la copia indexada por el buscador. Requiere cuenta gratuita de AWS Skill Builder.",
+   "plataforma": "AWS Skill Builder",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Curso introductorio de una hora sobre la IA generativa y lo que permite hacer. El buscador no devolvió el temario.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "Público general y personas de negocio",
+   "requisitos": "sin dato",
+   "nivel": "inicial",
+   "horas": 1,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://skillbuilder.aws/learn/FKXM21R555/fundamentals-of-generative-ai/ZFX96NREH4",
+   "Título": "Fundamentals of Generative AI",
+   "Institución": "Amazon Web Services (AWS)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "sin dato",
+   "Idioma": "traducción del inglés (la ficha lista Español de Latinoamérica; las etiquetas aparecen en español y la descripción en inglés)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por su nivel básico; figura como gratuito. Objetivos sin dato. La ficha de Skill Builder solo se muestra con JavaScript y no se pudo abrir; los datos vienen de la copia indexada por el buscador. Requiere cuenta gratuita de AWS Skill Builder.",
+   "plataforma": "AWS Skill Builder",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Curso de tres horas sobre fundamentos de IA generativa y la oferta de AWS para IA y aprendizaje automático, pensado para quien empieza y se prepara para la certificación de entrada.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "Amazon SageMaker",
+    "Amazon Bedrock"
+   ],
+   "publico": "Personas nuevas en IA que preparan el examen AI Practitioner",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 3,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://skillbuilder.aws/learn/9EBNY921AD/generative-ai-for-executives/YF6GW2BT1E",
+   "Título": "Generative AI for Executives",
+   "Institución": "Amazon Web Services (AWS)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "sin dato",
+   "Idioma": "traducción del inglés (la ficha lista Español de Latinoamérica; no se comprobó si es doblaje o subtítulos)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye para dueños de pequeñas empresas y jefes de área; figura como gratuito, de nivel fundamental. La ficha de Skill Builder solo se muestra con JavaScript y no se pudo abrir; los datos vienen de la copia indexada por el buscador. Requiere cuenta gratuita de AWS Skill Builder.",
+   "plataforma": "AWS Skill Builder",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Curso de 50 minutos, en 18 videos, sobre términos de la IA generativa, decisiones estratégicas para construir una solución y cómo preparar a una organización para usarla.",
+   "contenidos": [],
+   "resultados_aprendizaje": [
+    "Usar la terminología de la IA generativa",
+    "Tomar decisiones estratégicas para construir una solución",
+    "Elegir entre servicios de IA generativa de AWS",
+    "Preparar a la organización para usar IA generativa"
+   ],
+   "herramientas": [
+    "Amazon Bedrock",
+    "Amazon SageMaker",
+    "Amazon QuickSight"
+   ],
+   "publico": "Directivos y responsables de área",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 0.83,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://skillbuilder.aws/learn/1H631ZWCTP/responsible-artificial-intelligence-practices/BN51NEFJNG",
+   "Título": "Responsible Artificial Intelligence Practices",
+   "Institución": "Amazon Web Services (AWS)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "sin dato",
+   "Idioma": "traducción del inglés (la ficha lista Español de España; no se comprobó si es doblaje o subtítulos)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye para ética de la IA; figura como gratuito, de nivel fundamental. La ficha indexada solo confirmó la variante de España. La ficha de Skill Builder solo se muestra con JavaScript y no se pudo abrir; los datos vienen de la copia indexada por el buscador. Requiere cuenta gratuita de AWS Skill Builder.",
+   "plataforma": "AWS Skill Builder",
+   "area_guia": "Ciberseguridad, privacidad y ética de la IA",
+   "descripcion": "Curso de una hora sobre IA responsable: qué es, sesgos, riesgos de la IA generativa, herramientas de AWS y modelos explicables.",
+   "contenidos": [],
+   "resultados_aprendizaje": [
+    "Describir qué es la IA responsable",
+    "Reconocer sesgos en sistemas de IA",
+    "Identificar riesgos de la IA generativa",
+    "Nombrar herramientas de AWS para IA responsable"
+   ],
+   "herramientas": [
+    "Amazon Bedrock Guardrails"
+   ],
+   "publico": "Personas que usan o construyen soluciones de IA",
+   "requisitos": "sin dato",
+   "nivel": "inicial",
+   "horas": 1,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://skillbuilder.aws/learn/VF6H4SZ1BU",
+   "Título": "Foundations of Prompt Engineering",
+   "Institución": "Amazon Web Services (AWS)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "sin dato",
+   "Idioma": "traducción del inglés (la ficha lista Español de Latinoamérica y de España entre los idiomas disponibles; no se comprobó si es doblaje o subtítulos)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por tratar redacción de instrucciones; figura como gratuito. Una de las dos copias indexadas mostraba solo inglés; hay que confirmar el español al abrir. La dirección es la forma corta, sin el identificador de versión. La ficha de Skill Builder solo se muestra con JavaScript y no se pudo abrir; los datos vienen de la copia indexada por el buscador. Requiere cuenta gratuita de AWS Skill Builder.",
+   "plataforma": "AWS Skill Builder",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Curso de cuatro horas sobre redacción de instrucciones: de lo básico a técnicas avanzadas, y cómo prevenir el mal uso de las instrucciones al trabajar con modelos fundacionales.",
+   "contenidos": [],
+   "resultados_aprendizaje": [
+    "Aplicar principios básicos de redacción de instrucciones",
+    "Usar técnicas avanzadas de instrucciones",
+    "Prevenir y mitigar el mal uso de instrucciones"
+   ],
+   "herramientas": [
+    "Amazon Bedrock"
+   ],
+   "publico": "Ingenieros de instrucciones, científicos de datos y desarrolladores",
+   "requisitos": "sin dato",
+   "nivel": "intermedio",
+   "horas": 4,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://skillbuilder.aws/learn/YFACXFGBSJ/security-compliance-and-governance-for-ai-solutions-espaol-latam/PBWKNUTAE2",
+   "Título": "Security, Compliance, and Governance for AI Solutions (Español LATAM)",
+   "Institución": "Amazon Web Services (AWS)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "sin dato",
+   "Idioma": "traducción del inglés (versión propia «Español LATAM»; no se comprobó si es doblaje o subtítulos)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye por tratar normas y cumplimiento en IA con versión latinoamericana propia; figura como gratuito, de nivel fundamental. Objetivos sin dato. La ficha de Skill Builder solo se muestra con JavaScript y no se pudo abrir; los datos vienen de la copia indexada por el buscador. Requiere cuenta gratuita de AWS Skill Builder.",
+   "plataforma": "AWS Skill Builder",
+   "area_guia": "Ciberseguridad, privacidad y ética de la IA",
+   "descripcion": "Curso de una hora sobre seguridad, cumplimiento y gobierno de los sistemas de IA, incluido el gobierno de los datos.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "Personas que gestionan soluciones de IA",
+   "requisitos": "sin dato",
+   "nivel": "inicial",
+   "horas": 1,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://skillbuilder.aws/learn/PTE2HJ93MS/setup-amazon-q-developer-/3PJNRCN3BY",
+   "Título": "Setup Amazon Q Developer",
+   "Institución": "Amazon Web Services (AWS)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "sin dato",
+   "Idioma": "traducción del inglés (la ficha lista Español de Latinoamérica; la copia indexada estaba en coreano)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye con reservas como único curso de asistentes para programar encontrado con español; figura como gratuito. Duración, temario y objetivos sin dato. La ficha de Skill Builder solo se muestra con JavaScript y no se pudo abrir; los datos vienen de la copia indexada por el buscador. Requiere cuenta gratuita de AWS Skill Builder.",
+   "plataforma": "AWS Skill Builder",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso sobre la puesta en marcha de Amazon Q Developer, el asistente de IA de AWS para programar. El buscador no devolvió temario ni duración.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "Amazon Q Developer"
+   ],
+   "publico": "Personas que programan",
+   "requisitos": "sin dato",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://skillbuilder.aws/learn/MRAJEZFMW7/building-language-models-on-aws/HC76V3KSK4",
+   "Título": "Building Language Models on AWS",
+   "Institución": "Amazon Web Services (AWS)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "sin dato",
+   "Idioma": "traducción del inglés (la ficha lista Español de Latinoamérica; no se comprobó si es doblaje o subtítulos)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como opción avanzada de modelos de lenguaje; figura como gratuito. Objetivos sin dato. La ficha de Skill Builder solo se muestra con JavaScript y no se pudo abrir; los datos vienen de la copia indexada por el buscador. Requiere cuenta gratuita de AWS Skill Builder.",
+   "plataforma": "AWS Skill Builder",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Curso avanzado de seis horas sobre el entrenamiento de modelos de lenguaje pequeños y grandes con Amazon SageMaker AI y los retos que implica.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "Amazon SageMaker AI"
+   ],
+   "publico": "Científicos de datos e ingenieros de aprendizaje automático con experiencia",
+   "requisitos": "experiencia en aprendizaje automático",
+   "nivel": "avanzado",
+   "horas": 6,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials-espaol-de-espaa/22YKTHGJVW",
+   "Título": "AWS Cloud Practitioner Essentials (Español de España)",
+   "Institución": "Amazon Web Services (AWS)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "sin dato",
+   "Idioma": "traducción del inglés (versión propia «Español de España»; no se comprobó si es doblaje o subtítulos)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como fundamento de nube con contenido de IA; figura como gratuito y actualizado recientemente. usa_ia queda en falso porque la IA es solo una parte. La ficha de Skill Builder solo se muestra con JavaScript y no se pudo abrir; los datos vienen de la copia indexada por el buscador. Requiere cuenta gratuita de AWS Skill Builder.",
+   "plataforma": "AWS Skill Builder",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso de fundamentos de la nube de AWS: conceptos básicos, precios, seguridad, monitoreo y arquitectura, con una parte sobre servicios de IA, aprendizaje automático, IA generativa y canalizaciones de datos.",
+   "contenidos": [],
+   "resultados_aprendizaje": [
+    "Describir los beneficios y el propósito de los servicios de IA y aprendizaje automático de AWS",
+    "Describir los servicios de IA generativa de AWS",
+    "Explicar conceptos básicos de precios, seguridad y arquitectura en la nube"
+   ],
+   "herramientas": [
+    "AWS"
+   ],
+   "publico": "Personas sin experiencia en la nube",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 12.75,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://skillbuilder.aws/learn/K8C2FNZM6X/aws-technical-essentials-espaol-latam/2D4C2B2516",
+   "Título": "AWS Technical Essentials (Español LATAM)",
+   "Institución": "Amazon Web Services (AWS)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "sin dato",
+   "Idioma": "traducción del inglés (versión propia «Español LATAM»; no se comprobó si es doblaje o subtítulos)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como fundamento técnico de nube y bases de datos con versión latinoamericana; figura como gratuito, de nivel fundamental. Objetivos sin dato. La ficha de Skill Builder solo se muestra con JavaScript y no se pudo abrir; los datos vienen de la copia indexada por el buscador. Requiere cuenta gratuita de AWS Skill Builder.",
+   "plataforma": "AWS Skill Builder",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso de cuatro horas sobre los conceptos básicos de AWS en cómputo, bases de datos, almacenamiento, redes, monitoreo y seguridad.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "Amazon EC2",
+    "Amazon S3",
+    "Amazon RDS",
+    "Amazon DynamoDB"
+   ],
+   "publico": "Personas con interés técnico que empiezan en la nube",
+   "requisitos": "sin dato",
+   "nivel": "inicial",
+   "horas": 4,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "catalogo"
+  },
+  {
+   "URL": "https://skillbuilder.aws/learn/Y738EQQD49/getting-started-with-aws-cloud-essentials-espaol-latam/3FKEW6QUVB",
+   "Título": "Getting Started with AWS Cloud Essentials (Español LATAM)",
+   "Institución": "Amazon Web Services (AWS)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "sin dato",
+   "Idioma": "traducción del inglés (versión propia «Español LATAM»; no se comprobó si es doblaje o subtítulos)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-15",
+   "Observaciones": "Se incluye como primer contacto con la nube en versión latinoamericana; figura como gratuito. Objetivos sin dato. La ficha de Skill Builder solo se muestra con JavaScript y no se pudo abrir; los datos vienen de la copia indexada por el buscador. Requiere cuenta gratuita de AWS Skill Builder.",
+   "plataforma": "AWS Skill Builder",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Introducción de una hora a la computación en la nube y a AWS, con panorama de almacenamiento, bases de datos, redes, seguridad y precios.",
+   "contenidos": [],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "AWS"
+   ],
+   "publico": "Personas sin experiencia en la nube",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 1,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": false,
+   "verificacion": "catalogo"
+  }
+ ],
+ "descartados": [
+  {
+   "Título": "Google AI Essentials (Fundamentos de IA de Google)",
+   "URL": "https://www.coursera.org/learn/google-ai-essentials",
+   "motivo": "De pago en Coursera; en América Latina solo se accede gratis con beca por convocatoria. No es de acceso abierto."
+  },
+  {
+   "Título": "Google Prompting Essentials (Fundamentos de Prompting)",
+   "URL": "https://grow.google/prompting-essentials/",
+   "motivo": "De pago en Coursera; la dirección redirige hoy a la página del certificado profesional de IA. Gratis solo con beca por convocatoria."
+  },
+  {
+   "Título": "Certificado Profesional de IA de Google",
+   "URL": "https://coursera.org/google-certificates/google-ai",
+   "motivo": "De pago (suscripción de Coursera)."
+  },
+  {
+   "Título": "Certificados Profesionales de Google (análisis de datos, ciberseguridad, soporte de TI y otros)",
+   "URL": "https://grow.google/intl/es/google-career-certificates/",
+   "motivo": "De pago en Coursera; gratis solo con beca."
+  },
+  {
+   "Título": "Introducción a los modelos de lenguaje grandes",
+   "URL": "https://www.skills.google/course_templates/539?locale=es",
+   "motivo": "Ya está entre los 68 recursos de la primera pasada."
+  },
+  {
+   "Título": "Curso intensivo de aprendizaje automático e Introducción al aprendizaje automático",
+   "URL": "https://developers.google.com/machine-learning/crash-course?hl=es-419",
+   "motivo": "Ya están entre los 68 recursos de la primera pasada."
+  },
+  {
+   "Título": "Domina la IA con Gemini",
+   "URL": "https://skillshop.exceedlms.com/student/collection/1435583-domina-la-ia-con-gemini",
+   "motivo": "Ya está entre los 68 recursos de la primera pasada."
+  },
+  {
+   "Título": "Curso Santander | Google: Inteligencia Artificial y Productividad",
+   "URL": "https://www.santanderopenacademy.com/es/courses/google-artificial-intelligence-and-productivity.html",
+   "motivo": "La dirección redirige a un curso llamado master-ai-with-gemini cuya página no abrió sin JavaScript; parece ser el mismo «Domina la IA con Gemini», ya incluido."
+  },
+  {
+   "Título": "Transformación digital para el empleo; Productividad Personal; Competencias digitales para profesionales; Comercio electrónico; Curso de Desarrollo de Apps Móviles",
+   "URL": "https://grow.google/intl/es/courses-and-tools/",
+   "motivo": "Cursos de Google Actívate de 2023 sobre temas ajenos a las seis prioridades (empleabilidad, productividad, ofimática general, comercio, apps móviles)."
+  },
+  {
+   "Título": "Mejora la seguridad online de tu empresa",
+   "URL": "https://skillshop.exceedlms.com/student/collection/768273-improve-online-security?locale=es",
+   "motivo": "Retirado: la página dice que el contenido ya no está disponible."
+  },
+  {
+   "Título": "Haz que la IA trabaje para ti; IA para estudiantes (listas de YouTube)",
+   "URL": "https://grow.google/intl/es/courses-and-tools/",
+   "motivo": "La propia página las anuncia como contenido en inglés."
+  },
+  {
+   "Título": "[DEPRECATED] Acelera el intercambio de conocimientos con Gemini Enterprise",
+   "URL": "https://www.skills.google/course_templates/1191?locale=es",
+   "motivo": "Marcado como obsoleto por Google."
+  },
+  {
+   "Título": "Redes generativas adversarias (GAN)",
+   "URL": "https://developers.google.com/machine-learning/gan?hl=es-419",
+   "motivo": "Avanzado y fuera de las prioridades; traducción automática."
+  },
+  {
+   "Título": "Buen análisis de datos; Reglas del aprendizaje automático (guías)",
+   "URL": "https://developers.google.com/machine-learning/guides?hl=es-419",
+   "motivo": "Son artículos de lectura, no cursos; el primero no se actualiza desde 2019."
+  },
+  {
+   "Título": "Resto de los 410 cursos de Google Skills en español",
+   "URL": "https://www.skills.google/catalog?locale=es&language%5B%5D=es&format%5B%5D=courses",
+   "motivo": "Infraestructura de nube, redes, Kubernetes, bases de datos administradas, seguridad de plataforma y preparación de exámenes: temas técnicos ajenos a las prioridades. También quedaron fuera, por el tope de 80, 39 píldoras de AI Boost Bites (van dentro de su ruta) y los cursos de Gemini en Drive, Chat y Vids (van dentro de la ruta de Workspace)."
+  },
+  {
+   "Título": "AWS Security Fundamentals",
+   "URL": "https://skillbuilder.aws/learn/S2N5PM41ZK/aws-security-fundamentals/E71QQGTCRZ",
+   "motivo": "Lista español entre sus idiomas, pero no se pudo confirmar que el acceso sea gratuito."
+  },
+  {
+   "Título": "Amazon Q Developer Getting Started",
+   "URL": "https://skillbuilder.aws/learn/BQMRXE8AB4/amazon-q-developer-getting-started/JY4XXGZDJA",
+   "motivo": "Solo en inglés y retirado el 10 de agosto de 2026, según la ficha indexada."
+  },
+  {
+   "Título": "Introduction to Agentic AI on AWS",
+   "URL": "https://skillbuilder.aws/learn/DNBD5MT8ZD/introduction-to-agentic-ai-on-aws/WAKAFK6UFY",
+   "motivo": "Gratuito, pero la ficha indexada solo muestra inglés."
+  },
+  {
+   "Título": "Essentials of Prompt Engineering; Prácticas de IA responsable; AWS Flash: Introducción a la IA responsable; Introducción a PartyRock (versiones Español LATAM antiguas)",
+   "URL": "https://explore.skillbuilder.aws/learn/courses/20988/fundamentos-de-la-ingenieria-de-peticiones-espanol-latam-essentials-of-prompt-engineering-latam-spanish",
+   "motivo": "Las direcciones antiguas de explore.skillbuilder.aws redirigen al buscador con aviso de no encontrado; no se halló la ficha nueva en español."
+  },
+  {
+   "Título": "AWS Cloud Quest: Generative AI Architect; planes de preparación de exámenes",
+   "URL": "https://skillbuilder.aws/learn/PFYH348EK2/aws-cloud-quest-generative-ai-architect/B3Q26P97G8",
+   "motivo": "Requieren suscripción de pago."
+  },
+  {
+   "Título": "AWS Data Lakehouse Demonstrated",
+   "URL": "https://skillbuilder.aws/learn/CXQUD7AC5F/aws-data-lakehouse-demonstrated/2FNRMHXE62",
+   "motivo": "Es un examen práctico cronometrado, no un curso."
+  },
+  {
+   "Título": "AWS re/Start",
+   "URL": "https://aws.amazon.com/es/training/restart/",
+   "motivo": "Gratuito pero no abierto: funciona por cohortes con organizaciones aliadas y postulación por país, para mayores de 18 desempleados o subempleados."
+  },
+  {
+   "Título": "AWS Skills Centers: Becoming an AI Practitioner (clases en vivo en español)",
+   "URL": "https://educationprograms.skillbuilder.aws/skillscenters/course-details/6B6AVB5B9Q",
+   "motivo": "Clases sincrónicas con fecha, no curso permanente; las fechas indexadas podían estar vencidas."
+  }
+ ],
+ "no_se_pudo_recorrer": [
+  "AWS Skill Builder (skillbuilder.aws): el catálogo y las fichas solo se muestran con JavaScript; no hay listado legible ni filtro de idioma accesible sin navegador. No se consultó su API interna. Se usó el buscador web, que devuelve pocas fichas por consulta: el recorrido de AWS es parcial.",
+  "AWS Educate (awseducate.com): el catálogo está detrás del inicio de sesión; la página pública en español solo nombra cinco cursos introductorios de nube con laboratorio, sin dirección propia ni idioma.",
+  "explore.skillbuilder.aws: las fichas antiguas en Español LATAM redirigen al buscador con aviso de no encontrado.",
+  "grow.google/intl/es-419/ (Crece con Google para América Latina) y variantes por país: devuelven error 404; solo existe la edición de España.",
+  "Skillshop, catálogos de Google Analytics, Google Ads y Marketing Platform (skillshop.docebosaas.com): la página queda en «Loading» sin JavaScript.",
+  "Catálogo de cursos de Google for Education (edu.google.com/.../course-catalog/): los resultados se cargan de forma dinámica; no se pudo listar sesión por sesión.",
+  "Santander Open Academy (curso de Google): la página no muestra contenido sin JavaScript.",
+  "Aulas de los cursos: no se entró a ninguna con cuenta, así que no se comprobó si los videos de Google Skills y de AWS están doblados o solo subtitulados."
+ ],
+ "notas": "Google Skills es el catálogo que mejor se dejó recorrer: 410 cursos y 59 rutas con ficha en español, casi todos traducidos del inglés. La mayoría son de infraestructura de nube; lo útil para Academia Atenea está en cuatro grupos: Gemini por aplicación de Workspace, la ruta de líder de IA generativa, las píldoras AI Boost Bites y los cursos de datos (Hojas de cálculo, Data Studio, BigQuery). Gratuidad en Google Skills: los cursos de video, lectura y cuestionario son gratuitos con registro; los laboratorios consumen créditos (plan Starter sin costo con 35 créditos al mes, plan Pro a 29 USD al mes). Se marcó pago_para_practicar en todo curso con laboratorio y en los de Gemini en Workspace, porque esas funciones piden un plan de pago. Las fechas de Google Skills son aproximadas: la ficha solo dice «se actualizó hace N meses». El campo certificado de Google Skills se puso en gratuito por la insignia de finalización que anuncia cada ficha; en los cursos con laboratorio, obtenerla supone gastar créditos. Google for Developers está en español por traducción automática, con aviso en la página. Google Actívate es español original de España, con cursos de 2023 y uno de 2025. AWS: todos los cursos van como catálogo, con datos de la copia indexada por el buscador; conviene que alguien abra cada ficha con navegador antes de publicarlos, sobre todo para confirmar idioma y gratuidad. En el Skill Builder nuevo un mismo curso tiene varias versiones de idioma bajo una sola dirección, y solo algunos tienen versión propia con «Español LATAM» o «Español de España» en el título."
+}

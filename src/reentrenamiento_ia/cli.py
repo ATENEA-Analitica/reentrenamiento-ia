@@ -105,7 +105,12 @@ def _prospectiva(_):
 
 def _oferta(_):
     s = rea.construir()
-    print(f"oferta: {s['total']} recursos de {s['revisados']} revisados ({s['tasa_validacion']} %)")
+    print(f"oferta: {s['total']} cursos; {s['usa_ia']} enseñan IA y {s['sin_ia']} son habilidades de base sin IA")
+
+
+def _validar(_):
+    print("validación de direcciones:", rea.validar())
+    _oferta(_)
 
 
 def _verificar(_):
@@ -142,6 +147,7 @@ PASOS = {
     "integrar": (_integrar, "une conceptos y decisiones de los agentes; escribe data/salida/habilidades.json"),
     "prospectiva": (_prospectiva, "cruza las vacantes con el Future of Jobs Report 2027: que crece y que cae a 2032"),
     "oferta": (_oferta, "une las busquedas de recursos educativos abiertos y las cruza con la demanda"),
+    "validar": (_validar, "vuelve a pedir la direccion de cada curso y anota si responde; despues rehace la oferta"),
     "verificar": (_verificar, "comprueba que los datos publicados se leen y que el CSV de recursos cumple la guia"),
     "tablero": (_tablero, "arma informes/tablero.html"),
     "todo": (_todo, "corre la cadena completa"),

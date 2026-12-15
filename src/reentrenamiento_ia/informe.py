@@ -7,6 +7,7 @@ Las cifras salen de los datos; la prosa está aquí.
 from __future__ import annotations
 
 import json
+import re
 import shutil
 import subprocess
 
@@ -262,7 +263,7 @@ def construir(compilar: bool = True):
         w(r"\item \textbf{Hacia dónde va.} El %s\,\%% de las vacantes de hoy, y el %s\,\%% de los puestos, está en cargos que los grandes empleadores esperan reducir a 2032. Son justo los cargos donde la IA ya hace buena parte del trabajo: el %s\,\%% de esas vacantes pide una tarea con apoyo alto de la IA, frente al %s\,\%% en los cargos que crecen." % (
             p(fr_["cae"]["pct_vacantes"]), p(fr_["cae"]["pct_puestos"]), p(fr_["cae"]["pct_alto"]), p(fr_["crece"]["pct_alto"])))
     if D["oferta"]:
-        w(r"\item \textbf{La oferta abierta.} Con la guía de Academia Atenea se validaron %s recursos educativos abiertos de %s revisados. Cubren bien lo técnico y mal lo que más se pide: para contabilidad, ventas y atención al cliente casi no hay recursos que enseñen la tarea con IA sin pagar una herramienta." % (n(D["oferta"]["total"]), n(D["oferta"]["revisados"])))
+        w(r"\item \textbf{La oferta abierta.} Con la guía de Academia Atenea se reunieron %s cursos y recursos gratuitos en español. De ellos %s enseñan IA, y %s cumplen todo a la vez: gratuidad confirmada, sin convocatoria, sin herramienta de pago y con dirección que responde. La oferta es sobre todo de fabricantes y traducida; para contabilidad y logística hay títulos pero poco respaldo, y nada trata la norma colombiana." % (n(D["oferta"]["total"]), n(D["oferta"]["usa_ia"]), n(D["oferta"]["ia"]["firmes"])))
     w(r"\item \textbf{Lo que falta.} El catálogo de cursos de Academia Atenea. Sin él se sabe qué pide el mercado y qué existe abierto, pero no qué cubre la oferta propia.")
     w(r"\end{itemize}")
     w(r"\textit{Tres advertencias. Lo que la IA puede mejorar es una estimación de lectura, no una medición. La mirada a 2032 es la expectativa de grandes empleadores, no un pronóstico. Y las lecturas para la oferta son propuestas para discutir, no decisiones.}")
@@ -539,24 +540,35 @@ Vacantes del Servicio Público de Empleo leídas completas, cruce con el Future 
     if O:
         w("Hasta aquí se levantó la información de afuera. Con ella se puede decir qué pide el mercado, pero no si la oferta lo atiende. Esa segunda tarea ya empezó por donde se podía: se aplicó la guía de búsqueda y evaluación de recursos educativos abiertos de Academia Atenea y cada recurso encontrado se puso al lado de la demanda.")
         w("La búsqueda no reemplaza el catálogo de cursos propio, que sigue sin levantarse. Responde una pregunta previa: para cada tema que el mercado pide, ¿existe ya algo abierto, en español y de fuente verificable, con lo que se pueda enseñar?")
-        col_n = dict(O["por_region"]).get("Colombia", 0)
-        w(cifras([(n(O["total"]), "recursos abiertos validados, de %s revisados" % n(O["revisados"])),
-                  (n(O["busquedas"]), "búsquedas en cinco áreas"),
+        I, V = O["ia"], {k: dict(v) for k, v in O["validacion"].items()}
+        w(cifras([(n(O["total"]), "cursos y recursos gratuitos en español"),
                   (n(O["usa_ia"]), "enseñan a usar o construir IA"),
-                  (n(col_n), "son colombianos")]))
+                  (n(O["sin_ia"]), "son habilidades de base sin IA"),
+                  (n(I["firmes"]), "con IA, gratuitos, permanentes y sin herramienta de pago")]))
         w(r"\subsection{Cómo se buscó}")
-        w("Se siguió la guía: contenido en español, fuente institucional verificable, acceso libre, publicación reciente y contenido didáctico; sin redes sociales, blogs personales, artículos de investigación ni recursos de pago. Cada recurso incluido se abrió para comprobar la dirección, el idioma, la gratuidad, la institución y la fecha. Se buscó en las cuatro áreas temáticas de la guía y en una quinta, IA de uso general aplicada al trabajo de oficina y a los oficios, que la guía no tiene y que se añadió porque ahí está la demanda de las vacantes.")
-        w(r"\begin{center}\small\begin{tabularx}{0.9\textwidth}{@{}X R{0.13\textwidth} R{0.13\textwidth} R{0.13\textwidth}@{}}\toprule")
-        w(r"\textbf{Área de búsqueda} & \textbf{Búsquedas} & \textbf{Revisados} & \textbf{Incluidos} \\ \midrule")
-        for a in O["areas"]:
-            w(r"%s & %s & %s & %s \\" % (tex(a["area"]), n(a["busquedas"]), n(a["revisados"]), n(a["incluidos"])))
-        w(r"\midrule \textbf{Total} & %s & %s & %s \\ \bottomrule\end{tabularx}\end{center}" % (n(O["busquedas"]), n(O["revisados"]), n(O["total"])))
+        w("Se siguió la guía: contenido en español, fuente institucional verificable, acceso libre, publicación reciente y contenido didáctico; sin redes sociales, blogs personales, artículos de investigación ni recursos de pago. Se hicieron dos pasadas. En la primera se buscó en las cuatro áreas temáticas de la guía y en una quinta, IA de uso general aplicada al trabajo de oficina y a los oficios, que la guía no tiene y que se añadió porque ahí está la demanda. Cada recurso incluido se abrió para comprobar la dirección, el idioma, la gratuidad, la institución y la fecha: quedaron %s de %s revisados." % (n(O["primera_pasada"]), n(O["revisados"])))
+        w("Como esa cifra era corta, en la segunda pasada se recorrieron catálogos completos, curso por curso, y de cada curso se guardó lo que la fuente publica: descripción, temario, resultados de aprendizaje, horas, forma de acceso y certificado. Esa pasada añadió %s cursos. En %s de los %s el registro salió de la página propia del curso; en el resto, del listado del proveedor." % (n(O["segunda_pasada"]), n(dict(O["por_verificacion"]).get("abierto", 0)), n(O["total"])))
+        w(r"\begin{center}\small\begin{tabularx}{0.92\textwidth}{@{}X R{0.16\textwidth} R{0.13\textwidth} R{0.16\textwidth}@{}}\toprule")
+        w(r"\textbf{Catálogo recorrido} & \textbf{Cursos en el catálogo} & \textbf{Incluidos} & \textbf{Con página propia leída} \\ \midrule")
+        w(r"Primera pasada, cinco áreas & %s revisados & %s & %s \\" % (n(O["revisados"]), n(O["primera_pasada"]), n(O["primera_pasada"])))
+        for c in O["catalogos"]:
+            w(r"%s & %s & %s & %s \\" % (tex({"google_y_aws.json": "Google y AWS"}.get(c["archivo"], re.split(r"[:(]| sin | distintas ", c["catalogo"])[0].strip())), n(c["cursos_en_el_catalogo"]) if c["cursos_en_el_catalogo"] else "varios", n(c["incluidos"]), n(c["abiertos"])))
+        w(r"\midrule \textbf{Total} & & %s & %s \\ \bottomrule\end{tabularx}\end{center}" % (n(O["total"]), n(dict(O["por_verificacion"]).get("abierto", 0))))
+        w("El tamaño de cada catálogo es el de los listados recorridos y puede incluir ediciones repetidas. Los cursos que no enseñan IA no se descartaron: quedan en un archivo aparte, porque pueden servir de escalón previo.")
+        w(r"\subsection{Cuánto de eso se puede usar}")
+        w("No todo lo encontrado vale igual. De los %s cursos que enseñan IA, en %s la gratuidad no está confirmada: son cursos de Coursera cuya ficha ya no garantiza que se puedan seguir sin pagar. Otros %s abren solo por convocatoria y %s piden una herramienta de pago para practicar. Los que cumplen todo a la vez (gratuidad confirmada, acceso permanente, práctica sin pago y dirección que responde) son %s." % (n(I["total"]), n(I["gratuidad_sin_confirmar"]), n(I["por_convocatoria"]), n(I["pago_para_practicar"]), n(I["firmes"])))
+        w("Después de reunir los catálogos se volvió a pedir la dirección de cada curso. De las %s direcciones, %s respondieron, %s redirigen (casi siempre al inicio de sesión del proveedor), %s con bloqueo a la consulta automática y %s sin respuesta. En %s casos la página respondió con un título genérico, que es lo habitual en sitios que se arman en el navegador; esos piden revisión manual. Que una dirección responda no prueba que el curso siga vigente ni que la clasificación sea correcta: eso lo tiene que revisar el equipo pedagógico." % (n(O["total"]), n(V["validacion_estado"].get("responde", 0)), n(V["validacion_estado"].get("redirige", 0)), n(V["validacion_estado"].get("bloquea robots", 0)), n(V["validacion_estado"].get("no responde", 0)), n(V["validacion_titulo"].get("genérico o distinto", 0))))
+        w(fig(barras([x[0] for x in I["por_area"]], [("", AZUL, [x[1] for x in I["por_area"]])], fmt=n, sufijo="", texto="5.6cm", ancho="0.55\\textwidth"),
+              "Cursos que enseñan IA, por área temática."))
+        w(fig(barras([x[0] for x in O["ia_por_region"]], [("", NARANJA, [x[1] for x in O["ia_por_region"]])], fmt=n, sufijo="", texto="5.6cm", ancho="0.55\\textwidth"),
+              "Cursos que enseñan IA, por origen de la institución."))
+        w("El conjunto de datos completo, con un registro por curso y su diccionario de campos, está en la carpeta \\texttt{oferta/rea} del repositorio.")
         w(fig(barras([x[0] for x in O["por_tipo"]], [("", AZUL, [x[1] for x in O["por_tipo"]])], fmt=n, sufijo="", texto="5.6cm", ancho="0.55\\textwidth"),
-              "Recursos incluidos por tipo."))
+              "Cursos y recursos incluidos por tipo, con y sin IA."))
         w(fig(barras([x[0] for x in O["por_competencia"]], [("", AZUL, [x[1] for x in O["por_competencia"]])], fmt=n, sufijo="", texto="5.6cm", ancho="0.55\\textwidth"),
-              "Recursos incluidos por área de competencia del marco de Unesco que usa Academia Atenea."))
+              "Cursos y recursos incluidos por área de competencia del marco de Unesco que usa Academia Atenea."))
         w(r"\subsection{La demanda frente a lo que ya existe abierto}")
-        w("La tabla es la que la versión anterior de este informe dejaba vacía. Para cada tema de formación muestra cuántos recursos abiertos enseñan a hacer esa tarea con IA y cuántos se pueden practicar sin pagar una herramienta. La columna de los cursos propios sigue por levantar.")
+        w("La tabla es la que la versión anterior de este informe dejaba vacía. Para cada tema de formación muestra cuántos cursos gratuitos enseñan a hacer esa tarea con IA y cuántos se pueden practicar sin pagar una herramienta. La columna de los cursos propios sigue por levantar.")
         cz = {c["tema"]: c for c in O["cruce"]}
         w(r"\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.29\textwidth} R{0.10\textwidth} R{0.10\textwidth} R{0.11\textwidth} >{\raggedright\arraybackslash}X L{0.12\textwidth}@{}}\toprule")
         w(r"\textbf{Tema de formación} & \textbf{Vacantes que lo piden} & \textbf{Recursos con IA} & \textbf{Sin herramienta de pago} & \textbf{Cobertura abierta} & \textbf{Cursos propios} \\ \midrule")
@@ -566,7 +578,7 @@ Vacantes del Servicio Público de Empleo leídas completas, cruce con el Future 
                 w(r"%s & %s\,\%% & %s & %s & %s & \textit{\color{atgris}por levantar} \\[2pt]" % (tex(corto(t["tema"])), p(t["pct_alto"]), c["con_ia"], c["con_ia_sin_pago"], tex(c["estado"])))
         w(r"\bottomrule\end{tabularx}\end{center}")
         if O.get("lectura"):
-            w(r"\subsection{Qué deja ver esta primera búsqueda}")
+            w(r"\subsection{Qué deja ver la búsqueda}")
             w("Las siguientes lecturas se proponen para discutir con el equipo pedagógico. No son decisiones.")
             w(r"\begin{enumerate}" + "".join(r"\item \textbf{%s.} %s" % (tex(a), tex(b)) for a, b in O["lectura"]["lecturas"]) + r"\end{enumerate}")
             w(r"\textbf{Preguntas que la guía deja abiertas y que cambian el resultado:}")

@@ -48,7 +48,7 @@ def _busqueda(tmp_path):
     incluidos = [
         {**base, "URL": "https://ejemplo.org/a", "Título": "Excel con IA", "Calidad": "A", "usa_ia": True,
          "Observaciones": "Gratuito.", "tema_demanda": ["hojas de cálculo, datos y reportes"]},
-        {**base, "URL": "https://ejemplo.org/a/", "Título": "Repetido", "Calidad": "B", "usa_ia": True,
+        {**base, "URL": "https://ejemplo.org/a/", "Título": "Excel con IA", "Calidad": "B", "usa_ia": True,
          "Observaciones": "Es la misma dirección.", "tema_demanda": ["hojas de cálculo, datos y reportes"]},
         {**base, "URL": "https://ejemplo.org/b", "Título": "Nómina con Copilot", "Calidad": "B", "usa_ia": True,
          "País": "Estados Unidos", "Tipo_Recurso": "Módulo interactivo",
@@ -70,13 +70,24 @@ def test_oferta_une_cruza_y_cumple_la_guia(tmp_path, monkeypatch):
     monkeypatch.setattr(rea, "REA", tmp_path)
     monkeypatch.setattr(rea, "BUSQUEDAS", tmp_path / "busquedas")
     monkeypatch.setattr(rea, "DATOS", tmp_path)
+    monkeypatch.setattr(rea, "CATALOGOS", tmp_path / "catalogos")
+    (tmp_path / "catalogos").mkdir()
+    (tmp_path / "catalogos" / "c.json").write_text(json.dumps({"catalogo": "Prueba", "cursos": [
+        {"url": "https://ejemplo.org/d", "titulo": "Excel básico", "institucion": "Entidad", "pais": "Colombia",
+         "calidad": "B", "usa_ia": False, "verificacion": "catalogo", "observaciones": "Sin IA.",
+         "URL": "https://ejemplo.org/d", "Título": "Excel básico", "Institución": "Entidad", "País": "Colombia",
+         "Calidad": "B", "Observaciones": "Sin IA."}]}), encoding="utf-8")
     s = rea.construir()
-    assert s["total"] == 2 and s["revisados"] == 3  # el repetido no cuenta dos veces
+    assert s["total"] == 3 and s["revisados"] == 3  # el repetido no cuenta dos veces
+    assert s["usa_ia"] == 2 and s["sin_ia"] == 1
+    con, sin = (len((tmp_path / n).read_text(encoding="utf-8-sig").splitlines()) - 1
+                for n in ("rea_inteligencia_artificial.csv", "rea_habilidades_de_base.csv"))
+    assert (con, sin) == (2, 1)  # los que no enseñan IA van en archivo aparte
     assert s["tasa_validacion"] == 66.7
     estados = {c["tema"]: c["estado"] for c in s["cruce"]}
     assert estados["IA para contabilidad, nómina y gestión de personal"] == "solo con herramienta de pago"
     assert estados["IA para logística, compras e inventarios"] == "sin recurso"
-    assert dict(s["por_region"]) == {"Colombia": 1, "Internacional": 1}
+    assert dict(s["ia_por_region"]) == {"Colombia": 1, "Internacional": 1}
     encabezado = (tmp_path / "rea_inteligencia_artificial.csv").read_text(encoding="utf-8-sig").splitlines()[0]
     assert encabezado.split(",") == rea.COLUMNAS
     assert "RESUMEN EJECUTIVO" in (tmp_path / "documento_ejecutivo.txt").read_text(encoding="utf-8")
