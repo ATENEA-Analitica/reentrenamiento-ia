@@ -1,0 +1,2822 @@
+{
+ "catalogo": "Plataformas abiertas, segunda tanda: Edutin, Khan Academy, Saturdays.AI y otras",
+ "como_se_recorrio": "Edutin: mapa del sitio (734 cursos) y ficha propia de los 40 cursos pendientes, descargadas con curl. Khan Academy en español, Kaggle Learn, Saturdays.AI, Code.org y Elements of AI: páginas públicas renderizadas con Chrome sin ventana, una petición por página y con pausas. edX: buscador público renderizado con el filtro de idioma español (625 cursos en 27 páginas, todas recorridas) y ficha propia de 13 candidatos con curl. freeCodeCamp: mapa del sitio de artículos en español (925) y lectura de 10 artículos. Conecta Empleo: comprobación de redirecciones y lectura de la página de formación de Fundación Telefónica. No se inició sesión ni se creó cuenta en ningún sitio.",
+ "cursos_en_el_catalogo": 2378,
+ "busquedas": [
+  "https://edutin.com/sitemap-cursos-es.xml",
+  "https://edutin.com/curso-de-ia-para-... (35 fichas), curso-de-claude, curso-de-claude-code, curso-de-sql-server, curso-de-powerpoint, curso-de-automatizacion-industrial-4340",
+  "https://es.khanacademy.org/computing",
+  "https://es.khanacademy.org/computing/computer-programming/sql",
+  "https://es.khanacademy.org/computing/ap-computer-science-principles (y sus unidades data-analysis-101, programming-101, online-data-security, computing-innovations)",
+  "https://es.khanacademy.org/computing/hour-of-code/hour-of-code-lessons ; https://es.khanacademy.org/computing/computer-science/cryptography",
+  "https://es.khanacademy.org/college-careers-more/ai-for-education ; https://es.khanacademy.org/khan-for-educators ; https://es.khanacademy.org/math/statistics-probability",
+  "https://www.kaggle.com/learn",
+  "https://cursos.saturdays.ai/ ; https://saturdays.ai/online",
+  "https://cursos.saturdays.ai/courses/{introduction-to-ai-safety, generative-multimodal-ai-course, aprendizaje-refuerzo, curso-numpy, pythonbasic, llm-especializacion, prompt-engineering-ai, master-ia, pandas, datamining, dsfundamentals, entrepreneurship-ai, scipy}",
+  "https://code.org/es-LA/artificial-intelligence ; https://code.org/es-ES/artificial-intelligence",
+  "https://code.org/es-LA/hour-of-ai ; https://code.org/es-LA/curriculum/artificial-intelligence-foundations ; https://code.org/es-LA/curriculum/artificial-intelligence-discoveries ; https://code.org/es-LA/professional-learning/artificial-intelligence-101",
+  "https://www.elementsofai.com/es/ ; https://buildingai.elementsofai.com/ ; https://course.elementsofai.com/es/ ; https://courses.minnalearn.com/es/",
+  "https://www.edx.org/es/search?tab=course&language=Spanish&page=1..27",
+  "Fichas de edX: Introducción a Linux; Estructuras de Datos con Python; los dos cursos de Tableau de Napoli; IA en la Logística; Valoración y venta de empresas con IA; IA Generativa en el flujo de trabajo científico; Mejora tu Negocio con IA; Introducción a data analytics para economistas; Minería de Datos; Estadística Aplicada a los Negocios; Algoritmos y Programación en R; Habilidades digitales básicas; Introducción a la visualización de datos con Tableau",
+  "https://www.freecodecamp.org/espanol/news/sitemap-posts.xml",
+  "Artículos de freeCodeCamp: curso-de-javascript-desde-cero-aprende-javascript; aprende-javascript-curso-completo-desde-cero; aprende-typescript-curso-desde-cero; tutorial de análisis de datos con Python; el-manual-de-python; harvard-cs50-curso-gratis; learn-sql-free-relational-database-courses-for-beginners; como-empezar-en-analisis-de-datos-guia-para-principiantes; introduccion-al-aprendizaje-automatico; actualizacion-del-plan-de-estudios-de-python",
+  "https://conectaempleo-formacion.fundaciontelefonica.com/ ; https://www.fundaciontelefonica.com/cursos-formacion/ ; portadas de Fundación Telefónica por país (México, Perú, Chile, Ecuador, Colombia, Argentina, Uruguay)"
+ ],
+ "minutos": 120,
+ "cursos": [
+  {
+   "URL": "https://edutin.com/curso-de-claude-code",
+   "Título": "Curso de Claude Code",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos y configuración de Claude Code; Flujo de desarrollo con Claude Code; Personalización y extensión de Claude Code; Automatización, seguridad y entrega con Claude Code",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 4 semanas de 1 a 2 horas por semana, es decir, entre 4 y 8 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La ficha no muestra opiniones de estudiantes todavía. Se incluye porque enseña a programar con un agente de IA. La ficha no aclara el plan necesario: Claude Code suele requerir suscripción de pago o consumo de API, por eso se marca pago para practicar. Parece recién publicado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Enseña a desarrollar software con un agente de programación: explorar una base de código, planear, implementar, depurar y probar, y luego ampliar el agente con extensiones y automatizar la entrega.",
+   "contenidos": [
+    "Fundamentos y configuración de Claude Code",
+    "Flujo de desarrollo con Claude Code",
+    "Personalización y extensión de Claude Code",
+    "Automatización, seguridad y entrega con Claude Code"
+   ],
+   "resultados_aprendizaje": [
+    "Dar contexto al agente y controlar sus permisos",
+    "Depurar, probar y versionar código generado con IA",
+    "Automatizar tareas de entrega y revisar la seguridad de una aplicación"
+   ],
+   "herramientas": [
+    "Claude Code",
+    "Git",
+    "GitHub"
+   ],
+   "publico": "programadores y personas con bases de programación",
+   "requisitos": "la ficha no los detalla; conviene saber programar",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": true,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-claude",
+   "Título": "Curso de Claude",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Claude para el trabajo: fundamentos, herramientas y personalización; Análisis de documentos e información con Claude; Redacción y creación de contenidos con Claude; Análisis de datos, resolución de problemas y automatización con Claude; Desarrollo de software con Claude",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de noviembre de 2026, señal de que está en uso. Se incluye porque enseña el uso general de un asistente de IA en el trabajo. La ficha no dice si basta el plan gratuito de Claude para todas las prácticas.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Recorre el uso de un asistente de IA en el trabajo: redactar instrucciones, analizar documentos, crear contenidos, examinar datos y automatizar tareas, con una unidad final sobre desarrollo de software.",
+   "contenidos": [
+    "Claude para el trabajo: fundamentos, herramientas y personalización",
+    "Análisis de documentos e información con Claude",
+    "Redacción y creación de contenidos con Claude",
+    "Análisis de datos, resolución de problemas y automatización con Claude",
+    "Desarrollo de software con Claude"
+   ],
+   "resultados_aprendizaje": [
+    "Redactar instrucciones eficaces para el asistente",
+    "Extraer, resumir y citar información de documentos",
+    "Apoyar el análisis de datos y la resolución de problemas con el asistente"
+   ],
+   "herramientas": [
+    "Claude"
+   ],
+   "publico": "profesionales de cualquier área",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "redactar, resumir y manejar documentos",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-abastecimiento-y-compras",
+   "Título": "Curso de IA para abastecimiento y compra",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "abastecimiento inteligente; Solicitud y evaluación de cotizaciones con IA; Planificación y control de abastecimiento con IA; Gestión y evaluación de proveedores asistida por IA; Reportes automatizados y comunicación en compras",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de noviembre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica asistentes de IA al ciclo de compras: pedir y comparar cotizaciones, planear materiales, seguir pedidos, evaluar proveedores y preparar reportes.",
+   "contenidos": [
+    "Introducción al abastecimiento inteligente",
+    "Solicitud y evaluación de cotizaciones con IA",
+    "Planificación y control de abastecimiento con IA",
+    "Gestión y evaluación de proveedores asistida por IA",
+    "Reportes automatizados y comunicación en compras"
+   ],
+   "resultados_aprendizaje": [
+    "Preparar solicitudes de cotización y comparar ofertas con apoyo de IA",
+    "Dar seguimiento a pedidos y evaluar el desempeño de proveedores",
+    "Generar reportes y comunicaciones de compras"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal de compras y abastecimiento",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "logística, compras e inventarios"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-analisis-de-metricas-de-marketing",
+   "Título": "Curso de IA para análisis de métricas de marketing",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos del análisis de métricas con IA; Recopilación y organización de datos con IA; Análisis y diagnóstico de resultados con IA; Generación de reportes e insights con IA; Optimización y toma de decisiones con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de noviembre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Usa asistentes de IA para reunir y ordenar datos de mercadeo, diagnosticar resultados, detectar anomalías y redactar reportes con recomendaciones.",
+   "contenidos": [
+    "Fundamentos del análisis de métricas con IA",
+    "Recopilación y organización de datos con IA",
+    "Análisis y diagnóstico de resultados con IA",
+    "Generación de reportes e insights con IA",
+    "Optimización y toma de decisiones con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Organizar datos de campañas para analizarlos con IA",
+    "Detectar anomalías y explicar resultados",
+    "Redactar reportes con hallazgos y decisiones de optimización"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "analistas y responsables de mercadeo",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-analisis-y-control-financiero",
+   "Título": "Curso de IA para análisis y control financiero",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos del análisis financiero con IA; Análisis de estados financieros con IA; Control y desempeño financiero con IA; Rentabilidad y riesgos financieros con IA; Reportes financieros y toma de decisiones con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de octubre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Enseña a apoyarse en asistentes de IA para leer estados financieros, calcular indicadores, vigilar el desempeño, valorar rentabilidad y riesgo y preparar reportes ejecutivos.",
+   "contenidos": [
+    "Fundamentos del análisis financiero con IA",
+    "Análisis de estados financieros con IA",
+    "Control y desempeño financiero con IA",
+    "Rentabilidad y riesgos financieros con IA",
+    "Reportes financieros y toma de decisiones con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Interpretar indicadores y estados financieros con apoyo de IA",
+    "Evaluar rentabilidad y riesgos",
+    "Preparar reportes ejecutivos para decidir"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "analistas financieros y contadores",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-auditoria-y-analisis-contable",
+   "Título": "Curso de IA para auditoría y análisis contable",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos de la auditoría con IA; la revisión y validación contable asistida por IA; Cumplimiento y control interno con IA; Análisis contable y financiero con IA; Generación de reportes de auditoría con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de octubre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Lleva la IA a la auditoría contable: revisar y validar registros, comprobar cumplimiento y controles internos, analizar riesgos y redactar informes de auditoría.",
+   "contenidos": [
+    "Fundamentos de la auditoría con IA",
+    "Introducción a la revisión y validación contable asistida por IA",
+    "Cumplimiento y control interno con IA",
+    "Análisis contable y financiero con IA",
+    "Generación de reportes de auditoría con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Revisar y validar información contable con apoyo de IA",
+    "Comprobar cumplimiento y controles internos",
+    "Elaborar reportes y seguimiento de auditoría"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "auditores y contadores",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal",
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-cierre-de-ventas",
+   "Título": "Curso de IA para cierre de ventas",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Cierre de ventas con IA y seguimiento comercial; Comunicación de ventas con IA; Señales de compra con IA; Estrategias de cierre de ventas con IA; Fidelización y retención postventa con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de agosto de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Trabaja el tramo final de la venta con IA: seguimiento y recordatorios, reactivación de clientes inactivos, lectura de señales de compra, tácticas de cierre y fidelización posterior.",
+   "contenidos": [
+    "Cierre de ventas con IA y seguimiento comercial",
+    "Comunicación de ventas con IA",
+    "Señales de compra con IA",
+    "Estrategias de cierre de ventas con IA",
+    "Fidelización y retención postventa con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Redactar mensajes de seguimiento y reactivación",
+    "Priorizar clientes según señales de compra",
+    "Planear acciones de cierre y de posventa"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa",
+    "CRM"
+   ],
+   "publico": "vendedores y asesores comerciales",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-clima-organizacional-y-comunicacion-interna",
+   "Título": "Curso de IA para clima organizacional y comunicación interna",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "clima organizacional y la comunicación interna asistida por IA; Diagnóstico del clima organizacional con IA; Comunicación interna estratégica con IA; Reconocimiento y bienestar laboral; Gestión de la cultura organizacional asistida por IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de mayo de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Usa asistentes de IA para diagnosticar el clima laboral con encuestas y reportes, planear la comunicación interna y diseñar acciones de bienestar y reconocimiento, con pautas de ética y confidencialidad.",
+   "contenidos": [
+    "Introducción al clima organizacional y la comunicación interna asistida por IA",
+    "Diagnóstico del clima organizacional con IA",
+    "Comunicación interna estratégica con IA",
+    "Reconocimiento y bienestar laboral",
+    "Gestión de la cultura organizacional asistida por IA"
+   ],
+   "resultados_aprendizaje": [
+    "Preparar y analizar encuestas de clima con apoyo de IA",
+    "Redactar comunicaciones internas",
+    "Diseñar planes de bienestar y reconocimiento"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal de talento humano y comunicación interna",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-comunicacion-institucional-y-relaciones-internas",
+   "Título": "Curso de IA para la comunicación institucional y las relaciones internas",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Comunicación institucional asistida por IA; Comunicación interna asistida por IA; Comunicación externa institucional con IA; Gestión de relaciones internas y clima organizacional con IA; Cultura corporativa y alineación institucional mediante IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de noviembre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica la IA a la comunicación de una organización hacia dentro y hacia fuera: mensajes institucionales coherentes, relaciones internas, bienestar y revisión de lo comunicado.",
+   "contenidos": [
+    "Comunicación institucional asistida por IA",
+    "Comunicación interna asistida por IA",
+    "Comunicación externa institucional con IA",
+    "Gestión de relaciones internas y clima organizacional con IA",
+    "Cultura corporativa y alineación institucional mediante IA"
+   ],
+   "resultados_aprendizaje": [
+    "Redactar comunicados internos y externos con apoyo de IA",
+    "Cuidar la coherencia y la ética de los mensajes",
+    "Auditar y mejorar la comunicación institucional"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal administrativo y de comunicaciones",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos",
+    "contabilidad, nómina y gestión de personal"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-direccion-comercial",
+   "Título": "Curso de IA para dirección comercial",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Dirección comercial asistida por IA; Análisis de resultados y rendimiento con IA; Planeación y pronóstico comercial mediante IA; Gestión de equipos comerciales asistida por IA; Evaluación estratégica y toma de decisiones con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de diciembre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Orienta a quien dirige un equipo de ventas para analizar resultados, fijar objetivos, pronosticar ventas y medir el desempeño del equipo con apoyo de IA.",
+   "contenidos": [
+    "Dirección comercial asistida por IA",
+    "Análisis de resultados y rendimiento con IA",
+    "Planeación y pronóstico comercial mediante IA",
+    "Gestión de equipos comerciales asistida por IA",
+    "Evaluación estratégica y toma de decisiones con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Interpretar resultados de ventas con apoyo de IA",
+    "Planear objetivos y proyectar ventas",
+    "Medir y mejorar el desempeño del equipo"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "jefes y directores comerciales",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-estrategia-de-marketing",
+   "Título": "Curso de IA para estrategia de marketing",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "la planificación en marketing asistida por IA; Análisis del entorno de marketing con IA; Objetivos y estrategias de marketing con IA; Planificación de marketing con IA; Evaluación y optimización de marketing con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de agosto de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Sigue el proceso de planeación de mercadeo con IA: analizar el entorno, fijar objetivos, escoger estrategias, armar el plan y evaluarlo.",
+   "contenidos": [
+    "Introducción a la planificación en marketing asistida por IA",
+    "Análisis del entorno de marketing con IA",
+    "Objetivos y estrategias de marketing con IA",
+    "Planificación de marketing con IA",
+    "Evaluación y optimización de marketing con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Analizar el entorno y la competencia con apoyo de IA",
+    "Formular objetivos y estrategias de mercadeo",
+    "Armar y evaluar un plan de mercadeo"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "responsables de mercadeo y emprendedores",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-generacion-de-leads",
+   "Título": "Curso de IA para generación de leads",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Prospección de leads con IA; Segmentación de leads con IA; Mensajes de prospección con IA; Calificación y gestión de leads con IA; Optimización de prospección con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de diciembre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Enseña a buscar y calificar clientes potenciales con IA: segmentar el mercado, completar datos de contacto, redactar el primer mensaje y gestionar los prospectos.",
+   "contenidos": [
+    "Prospección de leads con IA",
+    "Segmentación de leads con IA",
+    "Mensajes de prospección con IA",
+    "Calificación y gestión de leads con IA",
+    "Optimización de prospección con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Segmentar y describir al cliente ideal",
+    "Redactar mensajes de primer contacto",
+    "Calificar y gestionar prospectos"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa",
+    "CRM"
+   ],
+   "publico": "vendedores y equipos de prospección",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-gestion-de-proyectos-tecnologicos",
+   "Título": "Curso de IA para gestión de proyectos tecnológicos",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos de la IA en gestión de proyectos; Planificación y control de proyectos con IA; Seguimiento y comunicación de proyectos con IA; Evaluación y mejora continua de proyectos con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de agosto de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica asistentes de IA a la gestión de proyectos de tecnología: planear, documentar riesgos, dar seguimiento, comunicar avances y evaluar resultados.",
+   "contenidos": [
+    "Fundamentos de la IA en gestión de proyectos",
+    "Planificación y control de proyectos con IA",
+    "Seguimiento y comunicación de proyectos con IA",
+    "Evaluación y mejora continua de proyectos con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Planear un proyecto y documentar sus riesgos con apoyo de IA",
+    "Redactar reportes de seguimiento y comunicaciones",
+    "Evaluar el proyecto y proponer mejoras"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "líderes y coordinadores de proyectos de tecnología",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-gestion-del-conocimiento-en-servicio-al-cliente",
+   "Título": "Curso de IA para gestión del conocimiento en servicio al cliente",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Gestión del conocimiento con IA en servicio al cliente; Bases de conocimiento con IA; Organización del conocimiento con IA; Control y auditoría del conocimiento con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 4 semanas de 1 a 2 horas por semana, es decir, entre 4 y 8 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de octubre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Muestra cómo construir y mantener con IA la base de conocimiento de un área de servicio: documentar, organizar el acceso y controlar la calidad y la vigencia de los contenidos.",
+   "contenidos": [
+    "Gestión del conocimiento con IA en servicio al cliente",
+    "Bases de conocimiento con IA",
+    "Organización del conocimiento con IA",
+    "Control y auditoría del conocimiento con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Documentar procedimientos de servicio de forma estructurada",
+    "Organizar una base de conocimiento",
+    "Auditar y actualizar sus contenidos"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "equipos de servicio al cliente",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "atender y responder a clientes",
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-gestion-del-desempeno-y-desarrollo",
+   "Título": "Curso de IA para gestión del desempeño y desarrollo",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Gestión del desempeño asistida por IA; Evaluación del desempeño asistido mediante IA; Desarrollo profesional asistido por IA; Gestión de competencias organizacionales con IA; Retroalimentación y cultura de mejora asistida por IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima «0 semanas» (dato mal cargado) de 1 a 2 horas por semana; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de noviembre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Usa la IA en la evaluación del desempeño y el desarrollo de personas: evaluaciones y reportes, planes de crecimiento, mapa de competencias y retroalimentación, con una clase sobre ética.",
+   "contenidos": [
+    "Gestión del desempeño asistida por IA",
+    "Evaluación del desempeño asistido mediante IA",
+    "Desarrollo profesional asistido por IA",
+    "Gestión de competencias organizacionales con IA",
+    "Retroalimentación y cultura de mejora asistida por IA"
+   ],
+   "resultados_aprendizaje": [
+    "Preparar evaluaciones y reportes de desempeño con apoyo de IA",
+    "Diseñar planes de desarrollo y mapas de habilidades",
+    "Dar retroalimentación de forma responsable"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal de talento humano y jefes de equipo",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-gestion-financiera",
+   "Título": "Curso de IA para gestión financiera",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Gestión financiera asistida por IA; Inteligencia artificial para control de presupuestos; Análisis financiero y reportes automáticos con IA; Proyección y análisis de escenarios con IA; Análisis administrativo con inteligencia artificial",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de septiembre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica asistentes de IA a la gestión financiera: control de presupuestos, reportes ejecutivos, proyección de escenarios y limpieza y análisis de datos, con buenas prácticas de uso.",
+   "contenidos": [
+    "Gestión financiera asistida por IA",
+    "Inteligencia artificial para control de presupuestos",
+    "Análisis financiero y reportes automáticos con IA",
+    "Proyección y análisis de escenarios con IA",
+    "Análisis administrativo con inteligencia artificial"
+   ],
+   "resultados_aprendizaje": [
+    "Controlar presupuestos con apoyo de IA",
+    "Generar reportes financieros",
+    "Proyectar escenarios y analizar su impacto"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal administrativo y financiero",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-impuestos-y-cumplimiento-fiscal",
+   "Título": "Curso de IA para impuestos y cumplimiento fiscal",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "cumplimiento fiscal automatizado; cálculo y liquidación de impuestos con IA; la generación de reportes y declaraciones tributarias con IA; la revisión y auditoría fiscal asistida por IA; la comunicación y documentación fiscal con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de junio de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado. La ficha no dice de qué país es la norma tributaria que usa (menciona IVA, retenciones y renta): hay que contrastarla con la colombiana.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Usa asistentes de IA para apoyar el cálculo de impuestos (IVA, retenciones, renta), preparar declaraciones y soportes, revisar coherencia y redactar comunicaciones con la autoridad tributaria.",
+   "contenidos": [
+    "Introducción al cumplimiento fiscal automatizado",
+    "Introducción al cálculo y liquidación de impuestos con IA",
+    "Introducción a la generación de reportes y declaraciones tributarias con IA",
+    "Introducción a la revisión y auditoría fiscal asistida por IA",
+    "Introducción a la comunicación y documentación fiscal con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Apoyar el cálculo de IVA, retenciones y renta",
+    "Preparar declaraciones y soportes",
+    "Revisar el cumplimiento y documentar"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "contadores y auxiliares tributarios",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal",
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-induccion-y-capacitacion",
+   "Título": "Curso de IA para inducción y capacitación",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos de la capacitación asistida por IA; Procesos de inducción con IA; Diseño de programas de capacitación con IA; Evaluación del aprendizaje con IA; Seguimiento y mejora continua del aprendizaje",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de agosto de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Enseña a diseñar con IA la inducción y la capacitación de una empresa: materiales de bienvenida, programas de formación, evaluaciones y seguimiento del aprendizaje.",
+   "contenidos": [
+    "Fundamentos de la capacitación asistida por IA",
+    "Procesos de inducción con IA",
+    "Diseño de programas de capacitación con IA",
+    "Evaluación del aprendizaje con IA",
+    "Seguimiento y mejora continua del aprendizaje"
+   ],
+   "resultados_aprendizaje": [
+    "Preparar materiales de inducción con apoyo de IA",
+    "Diseñar un programa de capacitación",
+    "Evaluar y dar seguimiento al aprendizaje"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "formadores internos y personal de talento humano",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "enseñar y formar",
+    "contabilidad, nómina y gestión de personal"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-informes-contables-y-estados-financieros",
+   "Título": "Curso de IA para informes contables y estados financieros",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Automatización de informes contables con IA; la elaboración de estados financieros con IA; Análisis de estados financieros con IA; Generación de reportes ejecutivos con IA; Consolidación y control financiero con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de julio de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica la IA a la elaboración de informes contables: balance, estado de resultados y flujo de efectivo, análisis horizontal y vertical, reportes ejecutivos y consolidación.",
+   "contenidos": [
+    "Automatización de informes contables con IA",
+    "Introducción a la elaboración de estados financieros con IA",
+    "Análisis de estados financieros con IA",
+    "Generación de reportes ejecutivos con IA",
+    "Consolidación y control financiero con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Armar estados financieros con apoyo de IA",
+    "Analizarlos y explicarlos",
+    "Generar reportes ejecutivos"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "contadores y auxiliares contables",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-la-experiencia-del-cliente",
+   "Título": "Curso de IA para la experiencia del cliente",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Análisis de la experiencia del cliente asistido por IA; IA para recopilar y analizar feedback de clientes; Evaluación del desempeño y calidad del servicio con IA; Diseño y mejora continua de la experiencia con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 4 semanas de 1 a 2 horas por semana, es decir, entre 4 y 8 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de noviembre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Usa asistentes de IA para estudiar la experiencia del cliente: recoger y clasificar opiniones, medir la calidad del servicio en varios canales y proponer mejoras.",
+   "contenidos": [
+    "Análisis de la experiencia del cliente asistido por IA",
+    "IA para recopilar y analizar feedback de clientes",
+    "Evaluación del desempeño y calidad del servicio con IA",
+    "Diseño y mejora continua de la experiencia con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Clasificar y resumir opiniones de clientes",
+    "Medir la calidad del servicio",
+    "Proponer mejoras a la experiencia"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "equipos de servicio y experiencia del cliente",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "atender y responder a clientes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-marketing-audiovisual",
+   "Título": "Curso de IA para marketing audiovisual",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "marketing y distribución asistidos por IA; la creación de materiales promocionales con IA; la planeación y gestión de campañas asistida con IA; la distribución multiplataforma mediante IA; análisis y optimización de estrategias con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de septiembre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica la IA a la promoción de una obra audiovisual: textos y piezas promocionales, avances y clips, plan de campaña, publicación en varias plataformas y análisis de métricas.",
+   "contenidos": [
+    "Introducción al marketing y distribución asistidos por IA",
+    "Introducción a la creación de materiales promocionales con IA",
+    "Introducción a la planeación y gestión de campañas asistida con IA",
+    "Introducción a la distribución multiplataforma mediante IA",
+    "Introducción al análisis y optimización de estrategias con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Crear textos y piezas promocionales con apoyo de IA",
+    "Planear y publicar una campaña",
+    "Analizar métricas y ajustar"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "productores y mercadeo de contenidos audiovisuales",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-negociacion-de-ventas",
+   "Título": "Curso de IA para negociación de ventas",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos de la negociación con IA; Presentaciones y propuestas comerciales con IA; Persuasión y comunicación comercial con IA; Negociación y cierre de ventas con IA; Retroalimentación y optimización comercial con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de abril de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Trabaja la negociación comercial con IA: preparar presentaciones y propuestas, argumentar, negociar y cerrar, y revisar lo hecho para mejorar.",
+   "contenidos": [
+    "Fundamentos de la negociación con IA",
+    "Presentaciones y propuestas comerciales con IA",
+    "Persuasión y comunicación comercial con IA",
+    "Negociación y cierre de ventas con IA",
+    "Retroalimentación y optimización comercial con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Preparar propuestas y presentaciones comerciales",
+    "Construir argumentos y respuestas a objeciones",
+    "Planear la negociación y evaluar resultados"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "vendedores y asesores comerciales",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-planeacion-y-control-administrativo",
+   "Título": "Curso de IA para planeación y control administrativo",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Planeación y control administrativo asistido por IA; Alineación estratégica mediante IA; Seguimiento de tareas con IA; Control de recursos administrativos con IA; IA para análisis de resultados y mejora continua",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de septiembre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Enseña a usar asistentes de IA para planear, alinear tareas con objetivos, dar seguimiento, controlar recursos y analizar resultados de un área administrativa.",
+   "contenidos": [
+    "Planeación y control administrativo asistido por IA",
+    "Alineación estratégica mediante IA",
+    "Seguimiento de tareas con IA",
+    "Control de recursos administrativos con IA",
+    "IA para análisis de resultados y mejora continua"
+   ],
+   "resultados_aprendizaje": [
+    "Planear y dar seguimiento a tareas con apoyo de IA",
+    "Controlar recursos administrativos",
+    "Analizar resultados y proponer mejoras"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal administrativo y coordinadores",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-planeacion-y-presupuestacion",
+   "Título": "Curso de IA para planeación y presupuestación",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "la planeación y presupuestación con IA; la elaboración de presupuestos operativos con IA; seguimiento y control presupuestal con IA; la proyección y simulación financiera con IA; la generación de informes presupuestales",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de diciembre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica la IA a los presupuestos: armar el presupuesto base, por área y por proyecto, seguir la ejecución, simular escenarios y redactar informes.",
+   "contenidos": [
+    "Introducción a la planeación y presupuestación con IA",
+    "Introducción a la elaboración de presupuestos operativos con IA",
+    "Introducción al seguimiento y control presupuestal con IA",
+    "Introducción a la proyección y simulación financiera con IA",
+    "Introducción a la generación de informes presupuestales"
+   ],
+   "resultados_aprendizaje": [
+    "Elaborar presupuestos con apoyo de IA",
+    "Dar seguimiento a la ejecución",
+    "Simular escenarios e informar"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal financiero y administrativo",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-posproduccion",
+   "Título": "Curso de IA para posproducción",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "la posproducción asistida por IA; la organización y preparación del material audiovisual con IA; la IA como asistente en edición; control de calidad y revisión del material audiovisual con IA; los prompts para documentación y entrega de proyectos",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La ficha no muestra opiniones de estudiantes todavía. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Usa la IA como asistente en la posproducción: ordenar archivos y metadatos, preparar el montaje, seleccionar tomas, controlar la calidad y documentar la entrega.",
+   "contenidos": [
+    "Introducción a la posproducción asistida por IA",
+    "Introducción a la organización y preparación del material audiovisual con IA",
+    "Introducción a la IA como asistente en edición",
+    "Introducción al control de calidad y revisión del material audiovisual con IA",
+    "Introducción a los prompts para documentación y entrega de proyectos"
+   ],
+   "resultados_aprendizaje": [
+    "Organizar material y metadatos con apoyo de IA",
+    "Apoyar la edición y la selección de tomas",
+    "Controlar calidad y documentar entregables"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "editores y personal de posproducción audiovisual",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-preproduccion",
+   "Título": "Curso de IA para preproducción",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "la preproducción asistida por IA; la ideación y desarrollo de conceptos; desarrollo de guion y estructura narrativa con IA; la planificación técnica y logística; la documentación del proyecto audiovisual",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de febrero de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica asistentes de IA a la preproducción audiovisual: idear conceptos, escribir y ajustar el guion, hacer el desglose técnico, planear el rodaje y armar la carpeta del proyecto.",
+   "contenidos": [
+    "Introducción a la preproducción asistida por IA",
+    "Introducción a la ideación y desarrollo de conceptos",
+    "Introducción al desarrollo de guion y estructura narrativa con IA",
+    "Introducción a la planificación técnica y logística",
+    "Introducción a la documentación del proyecto audiovisual"
+   ],
+   "resultados_aprendizaje": [
+    "Desarrollar ideas y guiones con apoyo de IA",
+    "Preparar desglose y plan de rodaje",
+    "Armar la documentación del proyecto"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "guionistas, productores y realizadores",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido",
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-procesos-logisticos",
+   "Título": "Curso de IA para procesos logísticos",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos del análisis logístico asistido por IA; la recopilación y procesamiento de datos logísticos con IA; Análisis de desempeño y eficiencia operativa mediante IA; Detección de oportunidades de mejora con IA; Mejora continua y control estratégico con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de octubre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Enseña a analizar la operación logística con IA: reunir y limpiar datos, estructurarlos, calcular indicadores, simular escenarios y detectar mejoras.",
+   "contenidos": [
+    "Fundamentos del análisis logístico asistido por IA",
+    "Introducción a la recopilación y procesamiento de datos logísticos con IA",
+    "Análisis de desempeño y eficiencia operativa mediante IA",
+    "Detección de oportunidades de mejora con IA",
+    "Mejora continua y control estratégico con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Limpiar y estructurar datos logísticos",
+    "Analizar indicadores y generar reportes",
+    "Diagnosticar la operación y proponer mejoras"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "analistas y coordinadores de logística",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "logística, compras e inventarios",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-produccion-audiovisual",
+   "Título": "Curso de IA para producción audiovisual",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "la automatización en la producción audiovisual; la preproducción asistida por IA; la etapa de producción con IA; la etapa de postproducción asistida por IA; los prompts para comunicación y documentación audiovisual",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de septiembre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Visión de conjunto de la IA en una producción audiovisual, de la idea a la entrega: desarrollo narrativo, planeación y desglose, gestión del material y documentación.",
+   "contenidos": [
+    "Introducción a la automatización en la producción audiovisual",
+    "Introducción a la preproducción asistida por IA",
+    "Introducción a la etapa de producción con IA",
+    "Introducción a la etapa de postproducción asistida por IA",
+    "Introducción a los prompts para comunicación y documentación audiovisual"
+   ],
+   "resultados_aprendizaje": [
+    "Usar asistentes de IA en cada etapa de una producción",
+    "Planear y desglosar un proyecto",
+    "Preparar reportes y documentación"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "productores y realizadores audiovisuales",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-produccion",
+   "Título": "Curso de IA para producción",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "la automatización en la producción audiovisual; la planificación y coordinación de rodaje con IA; control de recursos y gestión de producción; la comunicación con IA en un rodaje; control de calidad y cumplimiento del plan de rodaje",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La ficha no muestra opiniones de estudiantes todavía. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Lleva la IA a la etapa de rodaje: hojas de rodaje, coordinación de equipos, transporte y alimentación, control de recursos y contingencias, y reportes diarios.",
+   "contenidos": [
+    "Introducción a la automatización en la producción audiovisual",
+    "Introducción a la planificación y coordinación de rodaje con IA",
+    "Introducción al control de recursos y gestión de producción",
+    "Introducción a la comunicación con IA en un rodaje",
+    "Introducción al control de calidad y cumplimiento del plan de rodaje"
+   ],
+   "resultados_aprendizaje": [
+    "Preparar hojas de rodaje y coordinar equipos con apoyo de IA",
+    "Controlar recursos y contingencias",
+    "Redactar reportes de rodaje"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "jefes y asistentes de producción en rodajes",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido",
+    "logística, compras e inventarios"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-publicidad",
+   "Título": "Curso de IA para publicidad",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos de la publicidad con IA; Conceptualización publicitaria con IA; Copywriting publicitario con IA; Comunicación corporativa con IA; Optimización y análisis publicitario con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de octubre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica asistentes de IA a la publicidad: concepto creativo, redacción de anuncios para varios medios, comunicación corporativa y análisis de métricas con pruebas A/B.",
+   "contenidos": [
+    "Fundamentos de la publicidad con IA",
+    "Conceptualización publicitaria con IA",
+    "Copywriting publicitario con IA",
+    "Comunicación corporativa con IA",
+    "Optimización y análisis publicitario con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Desarrollar un concepto y adaptar mensajes por canal",
+    "Redactar anuncios y llamados a la acción",
+    "Analizar CTR, CPC y ROI y comparar variantes"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "publicistas, redactores y responsables de marca",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-reclutamiento-y-seleccion",
+   "Título": "Curso de IA para reclutamiento y selección",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Reclutamiento asistido por IA; Redacción y publicación de vacantes con IA; Recepción y análisis de candidatos con IA; Entrevista y evaluación cualitativa asistida por IA; Toma de decisiones, comunicación y cierre del proceso",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de octubre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Usa la IA en la selección de personal: redactar y publicar vacantes, preseleccionar candidatos, preparar entrevistas y comunicar decisiones, con atención a los riesgos éticos.",
+   "contenidos": [
+    "Reclutamiento asistido por IA",
+    "Redacción y publicación de vacantes con IA",
+    "Recepción y análisis de candidatos con IA",
+    "Entrevista y evaluación cualitativa asistida por IA",
+    "Toma de decisiones, comunicación y cierre del proceso"
+   ],
+   "resultados_aprendizaje": [
+    "Redactar vacantes claras y equitativas",
+    "Apoyar la preselección y la evaluación de candidatos",
+    "Comunicar y cerrar el proceso de contratación"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "reclutadores y personal de talento humano",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-registro-financiero",
+   "Título": "Curso de IA para registro financiero",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos del registro financiero con IA; registro y clasificación de transacciones con IA; Conciliación y control contable con IA; Reportes contables con IA; Auditoría y trazabilidad contable con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La ficha no muestra opiniones de estudiantes todavía. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Enseña a apoyar con IA el registro y la clasificación de transacciones, la conciliación, los reportes contables y la trazabilidad para auditoría.",
+   "contenidos": [
+    "Fundamentos del registro financiero con IA",
+    "Introducción al registro y clasificación de transacciones con IA",
+    "Conciliación y control contable con IA",
+    "Reportes contables con IA",
+    "Auditoría y trazabilidad contable con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Registrar y clasificar transacciones con apoyo de IA",
+    "Conciliar y controlar",
+    "Elaborar reportes y dejar trazabilidad"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "auxiliares contables y financieros",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-registro-y-control-contable",
+   "Título": "Curso de IA para registro y control contable",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos del registro contable con IA; Operaciones contables con IA; Clasificación y validación contable con IA; Conciliación y control contable con IA; Reportes y auditoría contable con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de agosto de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica asistentes de IA a las operaciones contables: plan de cuentas, clasificación y validación de registros, conciliación y reportes.",
+   "contenidos": [
+    "Fundamentos del registro contable con IA",
+    "Operaciones contables con IA",
+    "Clasificación y validación contable con IA",
+    "Conciliación y control contable con IA",
+    "Reportes y auditoría contable con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Clasificar y validar registros contables",
+    "Conciliar cuentas con apoyo de IA",
+    "Generar reportes contables"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "auxiliares contables y contadores",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-soporte-e-infraestructura",
+   "Título": "Curso de IA para soporte e infraestructura",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "los flujos de prompts en soporte e infraestructura; Diagnóstico y resolución de incidencias con IA; Administración de sistemas e infraestructura con IA; Comunicación y documentación técnica con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 4 semanas de 1 a 2 horas por semana, es decir, entre 4 y 8 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de octubre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Usa asistentes de IA en soporte técnico e infraestructura: diagnosticar y resolver incidencias, apoyar la administración de sistemas y redactar documentación técnica.",
+   "contenidos": [
+    "Introducción a los flujos de prompts en soporte e infraestructura",
+    "Diagnóstico y resolución de incidencias con IA",
+    "Administración de sistemas e infraestructura con IA",
+    "Comunicación y documentación técnica con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Diagnosticar incidencias con apoyo de IA",
+    "Apoyar tareas de operación y seguridad",
+    "Redactar documentación y comunicaciones técnicas"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "técnicos de soporte y administradores de sistemas",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-supervisores-de-servicio-al-cliente",
+   "Título": "Curso de IA para supervisores de servicio al cliente",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "la supervisión asistida por IA; monitoreo y control de calidad con IA; feedback y desarrollo del equipo con IA; análisis de desempeño y métricas con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 4 semanas de 1 a 2 horas por semana, es decir, entre 4 y 8 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de diciembre de 2025, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Orienta a quien supervisa un equipo de atención para usar IA en el control de calidad, la detección de patrones, la retroalimentación a los agentes y el análisis de métricas.",
+   "contenidos": [
+    "Introducción a la supervisión asistida por IA",
+    "Introducción al monitoreo y control de calidad con IA",
+    "Introducción al feedback y desarrollo del equipo con IA",
+    "Introducción al análisis de desempeño y métricas con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Auditar la calidad de la atención con apoyo de IA",
+    "Detectar patrones en la operación",
+    "Dar retroalimentación y analizar métricas del equipo"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "supervisores de centros de atención",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "atender y responder a clientes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-tecnologia",
+   "Título": "Curso de IA para tecnología",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "uso de flujos de prompts en tecnología; la creación y prueba de flujos técnicos con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 4 semanas de 1 a 2 horas por semana, es decir, entre 4 y 8 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de octubre de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado. Es el más corto de la serie: solo dos unidades.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Curso corto de entrada sobre cadenas de instrucciones para tareas técnicas: cómo diseñarlas, probarlas y aplicarlas a documentación, revisión y diagnóstico.",
+   "contenidos": [
+    "Introducción al uso de flujos de prompts en tecnología",
+    "Introducción a la creación y prueba de flujos técnicos con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Diseñar y probar una cadena de instrucciones para una tarea técnica",
+    "Aplicarla a documentación, revisión y diagnóstico"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "personal de áreas de tecnología",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-ia-para-transporte-y-distribucion",
+   "Título": "Curso de IA para transporte y distribución",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Automatización en transporte y distribución; Planificación de transporte asistida con IA; Seguimiento y monitoreo de entregas con IA; Coordinación y comunicación logística con IA; Análisis del desempeño logístico con IA",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 5 semanas de 1 a 2 horas por semana, es decir, entre 5 y 10 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de julio de 2026, señal de que está en uso. Se incluye porque aplica asistentes de IA a un oficio concreto con un caso guiado.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Aplica la IA al transporte de mercancías: planear rutas y asignar vehículos, seguir entregas, calcular costos, coordinar comunicaciones y analizar el desempeño.",
+   "contenidos": [
+    "Automatización en transporte y distribución",
+    "Planificación de transporte asistida con IA",
+    "Seguimiento y monitoreo de entregas con IA",
+    "Coordinación y comunicación logística con IA",
+    "Análisis del desempeño logístico con IA"
+   ],
+   "resultados_aprendizaje": [
+    "Planear rutas y programar entregas con apoyo de IA",
+    "Controlar costos y seguir entregas",
+    "Analizar el desempeño logístico"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa"
+   ],
+   "publico": "coordinadores de transporte y distribución",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "logística, compras e inventarios"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://edutin.com/curso-de-sql-server",
+   "Título": "Curso de SQL Server",
+   "Institución": "Edutin Academy (Edutin Inc.)",
+   "País": "sin dato",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Fundamentos de SQL Server; Creación y manipulación de datos; Consultas básicas y avanzadas; Vistas, procedimientos almacenados y triggers",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Edutin Academy (Edutin Inc.). La ficha lo marca «Curso gratis» con precio 0; se estudia con cuenta gratuita y solo el certificado se paga. Horas: la ficha declara 120 horas certificables y la misma ficha estima 4 semanas de 1 a 2 horas por semana, es decir, entre 4 y 8 horas de estudio; las dos cifras no cuadran, por eso el campo horas queda vacío. No publica fecha ni licencia abierta. La opinión de estudiante más reciente que muestra la ficha es de noviembre de 2026, señal de que está en uso. Se incluye como curso de bases de datos; no enseña IA. SQL Server tiene ediciones gratuitas (Express y Developer); la ficha no dice cuál usa.",
+   "plataforma": "Edutin Academy",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Curso de bases de datos con SQL Server: diseño y normalización, creación de tablas, manipulación de datos, consultas con uniones y subconsultas, vistas, procedimientos y disparadores.",
+   "contenidos": [
+    "Fundamentos de SQL Server",
+    "Creación y manipulación de datos",
+    "Consultas básicas y avanzadas",
+    "Vistas, procedimientos almacenados y triggers"
+   ],
+   "resultados_aprendizaje": [
+    "Diseñar y crear una base de datos",
+    "Consultar y modificar datos con SQL",
+    "Usar vistas, procedimientos almacenados y disparadores"
+   ],
+   "herramientas": [
+    "SQL Server"
+   ],
+   "publico": "principiantes en bases de datos",
+   "requisitos": "ninguno declarado",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://es.khanacademy.org/computing/ap-computer-science-principles/x2d2f703b37b450a3:online-data-security",
+   "Título": "Seguridad de datos en línea (unidad de Principios de ciencias de la computación)",
+   "Institución": "Khan Academy",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "módulo (unidad interactiva)",
+   "Temas_Específicos": "Información personal identificable; rastreo con cookies, historial y geolocalización; phishing, puntos de acceso falsos y malware; cifrado; TLS y HTTPS; contraseñas y autenticación de varios factores",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Khan Academy (organización sin ánimo de lucro, 501(c)(3)). La página se leyó renderizada con Chrome sin ventana: cargó con normalidad, sin control contra robots. Gratuito; la cuenta es opcional y solo sirve para guardar el avance. La página no muestra fecha ni licencia. Es una unidad del curso «Principios de ciencias de la computación avanzados (AP Computer Science Principles)», pensado para el examen AP de Estados Unidos: sirve como autoestudio aunque no se presente el examen. Se incluye porque explica en lenguaje llano cómo se rastrean y se roban datos personales y cómo protegerse; trae más de 100 preguntas de práctica.",
+   "plataforma": "Khan Academy",
+   "area_guia": "Ciberseguridad, privacidad y ética",
+   "descripcion": "Unidad con artículos, videos y ejercicios sobre qué datos personales dejamos en línea, cómo los obtienen los atacantes y qué defensas existen: cifrado, protocolos seguros, contraseñas fuertes y autenticación de varios factores.",
+   "contenidos": [
+    "Introducción a la seguridad de datos en línea",
+    "PII (información personal identificable)",
+    "Rastrear datos de usuarios",
+    "Ciberataques",
+    "Técnicas de cifrado de datos",
+    "Protocolos seguros de Internet",
+    "Métodos de autenticación de usuarios"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [],
+   "publico": "estudiantes de secundaria y principiantes",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "normas, calidad y cumplimiento"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://es.khanacademy.org/computing/ap-computer-science-principles/programming-101",
+   "Título": "Programación (unidad de Principios de ciencias de la computación)",
+   "Institución": "Khan Academy",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "módulo (unidad interactiva)",
+   "Temas_Específicos": "Variables; expresiones; cadenas; condicionales y lógica booleana; procedimientos; repetición; listas; pseudocódigo",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Khan Academy (organización sin ánimo de lucro, 501(c)(3)). La página se leyó renderizada con Chrome sin ventana: cargó con normalidad, sin control contra robots. Gratuito; la cuenta es opcional y solo sirve para guardar el avance. La página no muestra fecha ni licencia. Es una unidad del curso «Principios de ciencias de la computación avanzados (AP Computer Science Principles)», pensado para el examen AP de Estados Unidos: sirve como autoestudio aunque no se presente el examen. Se incluye como primer contacto con la lógica de programación sin instalar nada; los ejemplos están en JavaScript, Snap y Python y las más de 200 preguntas usan el pseudocódigo del examen, no un lenguaje real.",
+   "plataforma": "Khan Academy",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Unidad que presenta los conceptos básicos de programación con lecturas y preguntas de práctica: variables, cadenas, condicionales, procedimientos, bucles y listas.",
+   "contenidos": [
+    "Fundamentos de programación",
+    "Variables",
+    "Matemáticas",
+    "Cadenas",
+    "Condicionales",
+    "Procedimientos",
+    "Repetición",
+    "Listas"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "JavaScript",
+    "Python",
+    "Snap"
+   ],
+   "publico": "estudiantes de secundaria y principiantes",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://cursos.saturdays.ai/courses/pythonbasic",
+   "Título": "Python 4 A.I. (Python para inteligencia artificial, desde cero)",
+   "Institución": "Saturdays.AI",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Sintaxis básica, funciones, bucles, clases y objetos; bibliotecas de ciencia de datos (Pandas, NumPy, Scikit-learn); cuadernos Jupyter y Google Colab",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Saturdays.AI (organización sin ánimo de lucro nacida en España). Ficha leída renderizada con Chrome sin ventana. Gratuidad confirmada: la ficha lo rotula «free product» con botón «Start Free Product»; para entrar hay que crear cuenta en la plataforma. La ficha anuncia certificado de finalización y no dice que se cobre. La interfaz de la plataforma está en inglés, el contenido en español. No publica fecha ni licencia. La ficha cuenta 81 lecciones (62 de texto, 1 video, 5 cuestionarios, 13 descargas) y dice que puede tomar entre 15 y 30 horas, sin dar una cifra única. Solo se ven las dos primeras secciones del temario sin entrar. La guía de instalación cita Python 3.6, señal de que parte del material tiene varios años. Se incluye como puerta de entrada a Python orientada a datos.",
+   "plataforma": "Saturdays.AI (cursos.saturdays.ai)",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso de iniciación a Python pensado para quien luego quiere trabajar con datos y aprendizaje automático: empieza por los fundamentos del lenguaje y termina con las bibliotecas habituales de ciencia de datos, con cuadernos de trabajo.",
+   "contenidos": [
+    "Introducción",
+    "Módulo 0: Punto de partida"
+   ],
+   "resultados_aprendizaje": [
+    "Escribir programas básicos en Python",
+    "Usar cuadernos Jupyter o Google Colab",
+    "Dar los primeros pasos con las bibliotecas de ciencia de datos"
+   ],
+   "herramientas": [
+    "Python",
+    "Anaconda",
+    "Jupyter",
+    "Google Colab",
+    "Pandas",
+    "NumPy"
+   ],
+   "publico": "principiantes sin experiencia en programación",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://cursos.saturdays.ai/courses/llm-especializacion",
+   "Título": "LLMs Especialización (modelos de lenguaje, RAG y LangChain)",
+   "Institución": "Saturdays.AI",
+   "País": "España",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Qué son y cómo funcionan los modelos de lenguaje; cómo se entrenan; aplicaciones; generación aumentada por recuperación (RAG); LangChain; conjuntos de datos",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Saturdays.AI (organización sin ánimo de lucro nacida en España). Ficha leída renderizada con Chrome sin ventana. Gratuidad confirmada: la ficha lo rotula «free product» con botón «Start Free Product»; para entrar hay que crear cuenta en la plataforma. La ficha anuncia certificado de finalización y no dice que se cobre. La interfaz de la plataforma está en inglés, el contenido en español. No publica fecha ni licencia. La ficha cuenta 51 lecciones (37 de texto, 10 videos, 4 cuestionarios) y avisa que está «en mejora continua»; no da horas. Solo se ven la introducción y el módulo 1 sin entrar; el resto del temario se dedujo de la descripción. La ficha no dice qué servicios usa el caso práctico: trabajar con modelos de lenguaje desde código puede exigir una clave de API de pago (sin verificar). Se incluye porque es de los pocos cursos gratuitos en español sobre construir aplicaciones con modelos de lenguaje.",
+   "plataforma": "Saturdays.AI (cursos.saturdays.ai)",
+   "area_guia": "Aprendizaje automático y modelos de lenguaje",
+   "descripcion": "Especialización corta sobre modelos de lenguaje de gran tamaño: fundamentos, recuperación de información para generar respuestas y encadenamiento de pasos con LangChain, con un caso práctico y apoyo de una comunidad.",
+   "contenidos": [
+    "Introducción",
+    "Módulo 1: Fundamentos de los LLMs (qué son, por qué importan, cómo funcionan, aplicaciones, entrenamiento, futuro)"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar cómo funciona y cómo se entrena un modelo de lenguaje",
+    "Describir qué es RAG y para qué sirve",
+    "Armar una cadena de procesamiento sencilla con LangChain"
+   ],
+   "herramientas": [
+    "LangChain",
+    "Python"
+   ],
+   "publico": "personas con bases de programación interesadas en modelos de lenguaje",
+   "requisitos": "sin dato",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "registro gratuito",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://code.org/es-LA/hour-of-ai",
+   "Título": "La Hora de la IA (colección de actividades de una hora)",
+   "Institución": "Code.org (ahora se presenta como CodeAI)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "ruta de aprendizaje (colección de actividades interactivas)",
+   "Temas_Específicos": "Entrenar un modelo de aprendizaje automático; crear con IA como asistente; programación por bloques; cómo funciona la IA",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "2026 (la página anuncia actividades nuevas de este año)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: Code.org, organización sin ánimo de lucro de Estados Unidos. Página leída renderizada con Chrome sin ventana, en español. Según la propia página, todas las actividades son gratuitas y la mayoría no pide cuenta; la cuenta gratuita sirve para guardar el trabajo. Reservas: está pensada para escolares (grados 2 a 12) y para quien dirige la actividad en clase; para el público de 15 a 45 años sirve la actividad «Espacio de Creación de IA» (grados 9 a 12, construir una aplicación web con IA como co-creadora) o como material para formadores. Solo se leyó la página de la colección: no se abrió cada actividad en studio.code.org ni se comprobó que todas estén traducidas. La lección «IA para océanos», que forma parte de la colección, ya está en el inventario. El módulo de preparación para docentes se ofrece en Microsoft Elevate for Educators, fuera de Code.org.",
+   "plataforma": "Code.org",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Colección de actividades gratuitas de unos 45 a 60 minutos para una primera experiencia práctica con IA: entrenar un modelo, programar con bloques o construir un juego o una aplicación con ayuda de IA. Incluye guía y materiales para quien la dirige.",
+   "contenidos": [
+    "Quest Builder (grados 3 a 8)",
+    "Espacio de Creación de IA (grados 9 a 12)",
+    "IA para los océanos",
+    "Mezcla y muévete con la IA",
+    "Fiesta de baile: Edición IA",
+    "Laboratorio de música: Jam Session",
+    "Kit de herramientas para docentes y guía de cómo hacerlo"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "Code.org (actividades en el navegador)"
+   ],
+   "publico": "escolares y docentes; formadores que quieran una actividad de entrada",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "sin dato",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "enseñar y formar"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.edx.org/learn/linux/the-linux-foundation-introduccion-a-linux",
+   "Título": "Introducción a Linux",
+   "Institución": "The Linux Foundation, con la Universitat Politècnica de València (LinuxFoundationX_UPValenciaX)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Distribuciones de Linux; interfaz gráfica; configuración del sistema; línea de comandos; aplicaciones comunes",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "Edición del 16 de noviembre de 2026 al 22 de febrero de 2027",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Se localizó con el buscador público de edX renderizado con Chrome y el filtro de idioma español (625 cursos); la ficha propia se abrió. Acceso gratuito como oyente (botón «Audit course»), por tiempo limitado y sin certificado; el certificado verificado se paga (69 dólares). La ficha rotula el idioma como «English», pero título, descripción y temario están en español. Las horas son una estimación a partir de las semanas y horas por semana que da la ficha, no una cifra declarada. La ficha da 14 semanas de 5 a 7 horas. Institución no hispana que el recorrido anterior por el mapa del sitio no vio. Se incluye como base de soporte técnico: Linux es software libre y se practica sin costo. No enseña IA.",
+   "plataforma": "edX",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso de entrada a Linux para quien ya usa el computador a diario: recorre las principales familias de distribuciones, el entorno gráfico y las operaciones básicas de la línea de comandos.",
+   "contenidos": [
+    "Bienvenida",
+    "1. La Fundación Linux",
+    "(el resto del temario no se despliega en la ficha)"
+   ],
+   "resultados_aprendizaje": [
+    "Moverse por las principales distribuciones de Linux",
+    "Configurar el sistema y usar la interfaz gráfica",
+    "Hacer operaciones básicas en la línea de comandos",
+    "Reconocer las aplicaciones comunes de Linux"
+   ],
+   "herramientas": [
+    "Linux"
+   ],
+   "publico": "usuarios de computador con poca o ninguna experiencia en Linux",
+   "requisitos": "ninguno; manejo habitual del computador",
+   "nivel": "inicial",
+   "horas": 84,
+   "modalidad": "a ritmo propio",
+   "acceso": "oyente",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.edx.org/learn/python/the-university-of-michigan-estructuras-de-datos-con-python",
+   "Título": "Estructuras de Datos con Python",
+   "Institución": "University of Michigan (MichiganX)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Archivos; listas; diccionarios; tuplas; ordenar datos",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "Edición del 10 de diciembre de 2026 al 31 de agosto de 2027",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Se localizó con el buscador público de edX renderizado con Chrome y el filtro de idioma español (625 cursos); la ficha propia se abrió. Acceso gratuito como oyente (botón «Audit course»), por tiempo limitado y sin certificado; el certificado verificado se paga (59 dólares). La ficha rotula el idioma como «English», pero título, descripción y temario están en español. Las horas son una estimación a partir de las semanas y horas por semana que da la ficha, no una cifra declarada. La ficha da 7 semanas de 2 a 4 horas. Es la segunda parte de «Programación para todos (empezando con Python)», que ya está en el inventario; el recorrido anterior la dejó fuera solo por el tope de cursos. Cubre los capítulos 6 a 10 del libro abierto «Python for Everybody» y usa Python 3. No enseña IA.",
+   "plataforma": "edX",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Continuación del curso de Python para todos: enseña a guardar y manipular colecciones de datos con cadenas, listas, diccionarios y tuplas, y a leer datos de archivos.",
+   "contenidos": [
+    "Cadenas",
+    "Archivos",
+    "Listas",
+    "Diccionarios",
+    "Tuplas"
+   ],
+   "resultados_aprendizaje": [
+    "Abrir un archivo y leer sus datos",
+    "Crear y usar listas y diccionarios",
+    "Ordenar datos",
+    "Usar tuplas"
+   ],
+   "herramientas": [
+    "Python"
+   ],
+   "publico": "principiantes que ya hicieron el primer curso de la serie",
+   "requisitos": "fundamentos de Python (primer curso de la serie)",
+   "nivel": "inicial",
+   "horas": 21,
+   "modalidad": "a ritmo propio",
+   "acceso": "oyente",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.edx.org/learn/engineering/logyca-inteligencia-artificial-en-la-logistica",
+   "Título": "Inteligencia Artificial en la Logística",
+   "Institución": "LOGYCA (logycaX)",
+   "País": "Colombia",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "IA en logística; automatización de almacenes; optimización del transporte; gestión de inventarios; casos de éxito; ética y tendencias",
+   "Idioma": "español",
+   "Fecha_Publicación": "Edición del 10 de diciembre de 2026 al 30 de abril de 2027",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Se localizó con el buscador público de edX renderizado con Chrome y el filtro de idioma español (625 cursos); la ficha propia se abrió. Acceso gratuito como oyente (botón «Audit course»), por tiempo limitado y sin certificado; el certificado verificado se paga (25 dólares). La ficha rotula el idioma como «English», pero título, descripción y temario están en español. Las horas son una estimación a partir de las semanas y horas por semana que da la ficha, no una cifra declarada. La ficha da 5 semanas de 3 a 5 horas y cuatro módulos, de los que solo muestra los dos primeros. Institución colombiana; el recorrido anterior no lo registró. Reserva: por la descripción es sobre todo panorámico (qué puede hacer la IA en logística y casos), no un taller con herramientas concretas.",
+   "plataforma": "edX",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Panorama de cómo se aplica la IA en la operación logística: almacenes, transporte e inventarios, con casos de comercio, distribución y manufactura, pautas para implementar soluciones y una mirada a la ética y a las tendencias.",
+   "contenidos": [
+    "Módulo 1: Introducción a la Inteligencia Artificial en Logística",
+    "Módulo 2: IA en el Contexto Logístico",
+    "(los módulos 3 y 4 no se despliegan en la ficha)"
+   ],
+   "resultados_aprendizaje": [
+    "Reconocer usos de la IA en almacenes, transporte e inventarios",
+    "Analizar casos de aplicación",
+    "Identificar pasos y cuidados éticos para implementar una solución"
+   ],
+   "herramientas": [],
+   "publico": "profesionales y personas interesadas en logística",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": 20,
+   "modalidad": "a ritmo propio",
+   "acceso": "oyente",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "logística, compras e inventarios"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.edx.org/learn/artificial-intelligence/universidad-del-rosario-ia-generativa-en-el-flujo-de-trabajo-cientifico",
+   "Título": "IA Generativa en el flujo de trabajo científico",
+   "Institución": "Universidad del Rosario (URosarioX)",
+   "País": "Colombia",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Redacción avanzada de instrucciones; generación aumentada por recuperación; búsqueda semántica y mapas de citas; análisis de datos asistido; redacción académica; ética, privacidad e integridad",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Se localizó con el buscador público de edX renderizado con Chrome y el filtro de idioma español (625 cursos); la ficha propia se abrió. Acceso gratuito como oyente (botón «Audit course»), por tiempo limitado y sin certificado; el certificado verificado se paga. La ficha rotula el idioma como «English», pero título, descripción y temario están en español. La ficha no muestra fechas de edición ni duración. La descripción dice que es un curso de 12 horas en cuatro módulos y que trabaja con herramientas de IA gratuitas o con plan gratuito. El recorrido anterior lo vio y lo dejó fuera solo por el tope de cursos. Está orientado a investigación y escritura académica, pero sirve a quien redacta informes con fuentes: buscar, leer, citar y redactar con IA sin perder rigor.",
+   "plataforma": "edX",
+   "area_guia": "Alfabetización en IA y redacción de instrucciones",
+   "descripcion": "Enseña a integrar la IA generativa en el trabajo de investigación: buscar y mapear literatura, interrogar documentos, apoyar el análisis de datos y redactar, cuidando sesgos, invenciones del modelo, plagio y privacidad.",
+   "contenidos": [
+    "Módulo 1. Arquitecturas de IA para la ciencia y prompting avanzado",
+    "Módulo 2. Revolución en la revisión de literatura y búsqueda semántica",
+    "(los módulos 3 y 4 no se despliegan en la ficha)"
+   ],
+   "resultados_aprendizaje": [
+    "Aplicar técnicas avanzadas de redacción de instrucciones",
+    "Usar herramientas de búsqueda semántica y mapas de citas",
+    "Integrar la IA en el análisis de datos y en la redacción con rigor",
+    "Evaluar el uso de la IA con criterios éticos"
+   ],
+   "herramientas": [
+    "asistentes de IA generativa",
+    "buscadores semánticos",
+    "gestores bibliográficos"
+   ],
+   "publico": "estudiantes, investigadores y profesionales que escriben con fuentes",
+   "requisitos": "competencias digitales básicas, lectura y escritura académica y una idea general de qué es un modelo de lenguaje",
+   "nivel": "intermedio",
+   "horas": 12,
+   "modalidad": "a ritmo propio",
+   "acceso": "oyente",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "redactar, resumir y manejar documentos",
+    "enseñar y formar"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.edx.org/learn/economics-finance/universidad-del-rosario-valoracion-y-venta-de-empresas-con-herramientas-de-ia",
+   "Título": "Valoración y venta de empresas con herramientas de IA",
+   "Institución": "Universidad del Rosario (URosarioX)",
+   "País": "Colombia",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Proceso de venta de una empresa; valoración por flujo de caja descontado y múltiplos; debida diligencia; IA como apoyo al análisis financiero",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D (curso nuevo: la ficha registra 20 inscritos)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Se localizó con el buscador público de edX renderizado con Chrome y el filtro de idioma español (625 cursos); la ficha propia se abrió. Acceso gratuito como oyente (botón «Audit course»), por tiempo limitado y sin certificado; el certificado verificado se paga. La ficha rotula el idioma como «English», pero título, descripción y temario están en español. La ficha no muestra fechas de edición ni duración. El recorrido anterior lo vio y lo dejó fuera por el tope de cursos y por especializado. Se incluye porque aplica la IA a una tarea financiera concreta; el público es reducido (finanzas corporativas, compra y venta de empresas). La ficha no dice qué herramientas de IA usa.",
+   "plataforma": "edX",
+   "area_guia": "IA de uso general aplicada al trabajo",
+   "descripcion": "Explica cómo se valora y se vende una empresa y cómo la IA puede apoyar el análisis de la información financiera en cada etapa, con un caso que acompaña todo el curso.",
+   "contenidos": [
+    "Módulo 1. Compraventa de empresas y análisis con IA",
+    "Módulo 2. Métodos de valoración con IA",
+    "(el resto del temario no se despliega en la ficha)"
+   ],
+   "resultados_aprendizaje": [
+    "Reconocer las etapas de una venta empresarial y los tipos de inversionista",
+    "Interpretar una valoración por flujo de caja descontado y por múltiplos",
+    "Identificar el propósito de la debida diligencia financiera"
+   ],
+   "herramientas": [],
+   "publico": "empresarios, directivos y profesionales de finanzas",
+   "requisitos": "conocimientos básicos de finanzas y de estados financieros; no pide experiencia en IA",
+   "nivel": "intermedio",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "oyente",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "contabilidad, nómina y gestión de personal"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.edx.org/learn/data-analysis/universidad-del-rosario-introduccion-a-data-analytics-para-economistas",
+   "Título": "Introducción a data analytics para economistas",
+   "Institución": "Universidad del Rosario (URosarioX)",
+   "País": "Colombia",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Analítica de datos en economía; algoritmos básicos de aprendizaje automático para previsión; herramientas de programación; gráficos en Python",
+   "Idioma": "español",
+   "Fecha_Publicación": "Edición del 10 de diciembre de 2026 al 15 de febrero de 2027",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Se localizó con el buscador público de edX renderizado con Chrome y el filtro de idioma español (625 cursos); la ficha propia se abrió. Acceso gratuito como oyente (botón «Audit course»), por tiempo limitado y sin certificado; el certificado verificado se paga (49 dólares). La ficha rotula el idioma como «English», pero título, descripción y temario están en español. Las horas son una estimación a partir de las semanas y horas por semana que da la ficha, no una cifra declarada. La ficha da 4 semanas de 4 a 6 horas. El recorrido anterior no lo registró. Presenta modelos de aprendizaje automático a nivel de identificación, no de construcción: por eso no se marca como curso que enseña IA.",
+   "plataforma": "edX",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Introduce el análisis de datos aplicado a fenómenos económicos y financieros: conceptos, relación con la econometría, modelos básicos de aprendizaje automático para proyectar y los pasos para graficar en Python.",
+   "contenidos": [
+    "Análisis de datos en análisis económico",
+    "(el resto del temario no se despliega en la ficha)"
+   ],
+   "resultados_aprendizaje": [
+    "Explicar los conceptos básicos de la analítica de datos en economía",
+    "Identificar algoritmos básicos de aprendizaje automático y su uso",
+    "Seguir los pasos para hacer gráficos en Python"
+   ],
+   "herramientas": [
+    "Python"
+   ],
+   "publico": "economistas, administradores y analistas",
+   "requisitos": "estadística descriptiva básica",
+   "nivel": "intermedio",
+   "horas": 20,
+   "modalidad": "a ritmo propio",
+   "acceso": "oyente",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.edx.org/learn/data-mining/universidades-anahuac-mineria-de-datos-analisis-de-la-canasta-de-compra",
+   "Título": "Minería de Datos: Análisis de la Canasta de Compra",
+   "Institución": "Universidades Anáhuac (AnahuacX)",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Big data en mercadeo; técnicas de minería de datos; reglas de asociación; análisis de la canasta de compra con RapidMiner",
+   "Idioma": "español",
+   "Fecha_Publicación": "Edición del 10 de diciembre de 2026 al 15 de noviembre de 2027",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Se localizó con el buscador público de edX renderizado con Chrome y el filtro de idioma español (625 cursos); la ficha propia se abrió. Acceso gratuito como oyente (botón «Audit course»), por tiempo limitado y sin certificado; el certificado verificado se paga (39 dólares). La ficha rotula el idioma como «English», pero título, descripción y temario están en español. Las horas son una estimación a partir de las semanas y horas por semana que da la ficha, no una cifra declarada. La ficha da 5 semanas de 4 a 5 horas. El recorrido anterior no lo registró. Trabaja sin programar, con el software RapidMiner; la ficha no dice si basta la edición gratuita (sin verificar). Usa técnicas clásicas de minería de datos, no IA generativa: no se marca como curso que enseña IA.",
+   "plataforma": "edX",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Enseña a descubrir qué productos se compran juntos a partir de los datos de ventas: preparar los datos, aplicar reglas de asociación y armar un modelo en una herramienta visual para orientar decisiones de mercadeo.",
+   "contenidos": [
+    "Módulo 1. Big data y minería de datos",
+    "Módulo 2. Análisis de la canasta de compra",
+    "(el resto del temario no se despliega en la ficha)"
+   ],
+   "resultados_aprendizaje": [
+    "Preparar y agrupar datos de compras para analizarlos",
+    "Aplicar reglas de asociación",
+    "Construir un modelo de análisis de canasta sin programar"
+   ],
+   "herramientas": [
+    "RapidMiner"
+   ],
+   "publico": "personas de mercadeo, ventas y comercio",
+   "requisitos": "manejo básico del computador",
+   "nivel": "inicial",
+   "horas": 22,
+   "modalidad": "a ritmo propio",
+   "acceso": "oyente",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "vender, mercadear y crear contenido"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.edx.org/learn/data-analysis/universidad-galileo-estadistica-aplicada-a-los-negocios",
+   "Título": "Estadística Aplicada a los Negocios",
+   "Institución": "Universidad Galileo (GalileoX)",
+   "País": "Guatemala",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Estadística descriptiva e inferencial; análisis de datos con Excel; pruebas de hipótesis; regresión; intervalos de confianza",
+   "Idioma": "español",
+   "Fecha_Publicación": "Edición del 10 de noviembre al 15 de diciembre de 2026",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Se localizó con el buscador público de edX renderizado con Chrome y el filtro de idioma español (625 cursos); la ficha propia se abrió. Acceso gratuito como oyente (botón «Audit course»), por tiempo limitado y sin certificado; el certificado verificado se paga (39 dólares). La ficha rotula el idioma como «English», pero título, descripción y temario están en español. Las horas son una estimación a partir de las semanas y horas por semana que da la ficha, no una cifra declarada. La ficha da 5 semanas de 5 a 6 horas. La edición abierta cierra el 15 de diciembre de 2026, un día después de esta consulta: hay que comprobar si se renueva antes de recomendarlo. El recorrido anterior lo vio y lo dejó fuera solo por el tope de cursos. Usa Excel; es el primero de dos cursos de un certificado de inteligencia de negocios (el segundo, «Herramientas de la inteligencia de negocios», ya está en el inventario). No enseña IA.",
+   "plataforma": "edX",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Introducción a la estadística para decidir en un negocio: describir datos, estimar, probar hipótesis y usar regresión, con ejercicios en Excel sobre clientes, gastos, ventas y productos.",
+   "contenidos": [],
+   "resultados_aprendizaje": [
+    "Hacer un análisis de datos con Excel",
+    "Aplicar estadística inferencial y pruebas de hipótesis",
+    "Interpretar un análisis de regresión",
+    "Estimar intervalos de confianza"
+   ],
+   "herramientas": [
+    "Excel"
+   ],
+   "publico": "emprendedores, administradores y analistas",
+   "requisitos": "álgebra y cálculo básicos; manejo básico de datos en Excel",
+   "nivel": "inicial",
+   "horas": 28,
+   "modalidad": "a ritmo propio",
+   "acceso": "oyente",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.edx.org/learn/r-programming/tecnologico-de-monterrey-algoritmos-y-programacion-en-r",
+   "Título": "Algoritmos y Programación en R",
+   "Institución": "Tecnológico de Monterrey (TecdeMonterreyX)",
+   "País": "México",
+   "Tipo_Recurso": "curso en línea",
+   "Temas_Específicos": "Pensamiento algorítmico; diagramas de flujo; estructuras de datos; programación en R y RStudio aplicada a negocios",
+   "Idioma": "español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Se localizó con el buscador público de edX renderizado con Chrome y el filtro de idioma español (625 cursos); la ficha propia se abrió. Acceso gratuito como oyente (botón «Audit course»), por tiempo limitado y sin certificado; el certificado verificado se paga. La ficha rotula el idioma como «English», pero título, descripción y temario están en español. La ficha no muestra fechas de edición ni duración. El recorrido anterior no lo registró. La ficha lo rotula de nivel avanzado y lo dirige a graduados que van hacia un posgrado en administración, finanzas o analítica: no es para principiantes. R y RStudio son gratuitos. No enseña IA.",
+   "plataforma": "edX",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Desarrolla el pensamiento algorítmico y el manejo de estructuras de datos con R: se resuelven problemas de negocio con ejemplos y retos y se cierra con un proyecto de manejo y análisis de datos.",
+   "contenidos": [
+    "1. Introducción al pensamiento algorítmico",
+    "(el resto del temario no se despliega en la ficha)"
+   ],
+   "resultados_aprendizaje": [
+    "Diseñar algoritmos para problemas de negocio e implementarlos en R",
+    "Manejar y analizar datos con R"
+   ],
+   "herramientas": [
+    "R",
+    "RStudio"
+   ],
+   "publico": "graduados de administración, economía o finanzas",
+   "requisitos": "economía y estadística previas; Excel medio o avanzado",
+   "nivel": "avanzado",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "oyente",
+   "certificado": "de pago",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.freecodecamp.org/espanol/news/curso-de-javascript-desde-cero-aprende-javascript/",
+   "Título": "Curso de JavaScript desde cero - Aprende JavaScript",
+   "Institución": "freeCodeCamp",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "curso en video",
+   "Temas_Específicos": "Conceptos básicos de JavaScript; bucles; tipos de datos y clases; arreglos; this; closures; asincronía con promesas y async/await; novedades de ES6",
+   "Idioma": "español",
+   "Fecha_Publicación": "2023 (artículo del 7 de noviembre de 2023)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: freeCodeCamp, organización sin ánimo de lucro de Estados Unidos. Se localizó en el mapa del sitio de freeCodeCamp en español (925 artículos) y se abrió el artículo. Lectura libre, sin registro y sin certificado. El artículo presenta un curso completo en video del canal de YouTube de freeCodeCamp en español, creado por Carlos Azaustre; el video está en YouTube y no se abrió, y el artículo no dice cuánto dura. Se incluye como curso de programación general para principiantes; se practica gratis en el navegador. Reserva: JavaScript lleva sobre todo al desarrollo web, que no es prioridad del inventario. No enseña IA. Del canal se dejaron fuera los cursos de marcos de desarrollo web (ver descartados).",
+   "plataforma": "freeCodeCamp en español (artículo y video en YouTube)",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Curso en video para aprender JavaScript desde los fundamentos hasta lo necesario para pasar a bibliotecas y marcos de desarrollo: bucles, tipos, arreglos, funciones y código asíncrono.",
+   "contenidos": [
+    "Conceptos básicos de JavaScript",
+    "Bucles o ciclos",
+    "Tipos de datos y clases",
+    "Arrays",
+    "El objeto this",
+    "Closures",
+    "JavaScript asíncrono (promesas y async/await)",
+    "Nuevas características de ES6"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "JavaScript"
+   ],
+   "publico": "principiantes en programación",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.freecodecamp.org/espanol/news/tutorial-que-es-analisis-de-datos-como-visualizar-datos-con-python-numpy-pandas-matplotlib-y-seaborn/",
+   "Título": "Tutorial: ¿Qué es el Análisis de Datos? Cómo visualizar datos con Python, Numpy, Pandas, Matplotlib y Seaborn",
+   "Institución": "freeCodeCamp",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "tutorial extenso con ejercicios de código",
+   "Temas_Específicos": "Cálculo numérico con NumPy; archivos CSV; datos tabulares con Pandas (consultar, ordenar, agrupar, unir, fechas); gráficos con Matplotlib y Seaborn",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "2022 (artículo del 17 de julio de 2022)",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: freeCodeCamp, organización sin ánimo de lucro de Estados Unidos. Se localizó en el mapa del sitio de freeCodeCamp en español (925 artículos) y se abrió el artículo. Lectura libre, sin registro y sin certificado. Es un tutorial largo (unas 80.000 letras) traducido del inglés, con tres partes, ejercicios y preguntas de repaso; equivale a un curso corto de lectura. El video que lo acompaña y los cuadernos enlazados (en jovian.ai) están en inglés y no se abrieron. De 2022, sin actualización: algunas instrucciones de bibliotecas pueden haber cambiado. No enseña IA. Todo se practica con software libre.",
+   "plataforma": "freeCodeCamp en español",
+   "area_guia": "Datos: hojas de cálculo, análisis y bases de datos",
+   "descripcion": "Tutorial paso a paso de análisis de datos con Python: arreglos y cálculo con NumPy, tablas con Pandas y gráficos con Matplotlib y Seaborn, con ejemplos, ejercicios y preguntas de repaso al final de cada parte.",
+   "contenidos": [
+    "¿Qué es el cálculo numérico? Python y Numpy para principiantes",
+    "Cómo analizar datos tabulares usando Python y Pandas",
+    "Visualización de datos usando Python, Matplotlib y Seaborn"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "Python",
+    "NumPy",
+    "Pandas",
+    "Matplotlib",
+    "Seaborn",
+    "Jupyter"
+   ],
+   "publico": "personas con bases de Python que empiezan en análisis de datos",
+   "requisitos": "fundamentos de Python",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes",
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  },
+  {
+   "URL": "https://www.freecodecamp.org/espanol/news/el-manual-de-python/",
+   "Título": "El Manual de Python",
+   "Institución": "freeCodeCamp",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "libro web",
+   "Temas_Específicos": "Instalación; variables y tipos de datos; operadores; cadenas; listas, tuplas, diccionarios y conjuntos; funciones; bucles; clases; módulos; excepciones; pip y entornos virtuales",
+   "Idioma": "traducción del inglés",
+   "Fecha_Publicación": "2021 (artículo del 29 de junio de 2021)",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Organización identificable: freeCodeCamp, organización sin ánimo de lucro de Estados Unidos. Se localizó en el mapa del sitio de freeCodeCamp en español (925 artículos) y se abrió el artículo. Lectura libre, sin registro y sin certificado. Es la traducción de un manual completo de Python (de Flavio Copes) publicado como un solo artículo largo, sin ejercicios ni video. De 2021 y sin actualización: los fundamentos del lenguaje siguen vigentes, pero dedica una sección a Python 2 frente a Python 3 que ya no hace falta. Sirve como texto de consulta junto a un curso con práctica. No enseña IA.",
+   "plataforma": "freeCodeCamp en español",
+   "area_guia": "Programación y automatización",
+   "descripcion": "Manual de referencia que recorre el núcleo de Python con explicaciones breves y ejemplos: de instalar y ejecutar programas a funciones, clases, módulos, excepciones y manejo de paquetes.",
+   "contenidos": [
+    "Introducción e instalación",
+    "Básicos: variables, tipos de datos y operadores",
+    "Cadenas, booleanos y números",
+    "Listas, tuplas, diccionarios y conjuntos",
+    "Funciones, objetos y bucles",
+    "Clases y módulos",
+    "Biblioteca estándar, PEP8 y depuración",
+    "Lambda, recursión, closures y decoradores",
+    "Excepciones y declaración with",
+    "pip, comprensiones de lista y entornos virtuales"
+   ],
+   "resultados_aprendizaje": [],
+   "herramientas": [
+    "Python"
+   ],
+   "publico": "principiantes en programación",
+   "requisitos": "ninguno",
+   "nivel": "inicial",
+   "horas": null,
+   "modalidad": "a ritmo propio",
+   "acceso": "libre",
+   "certificado": "no",
+   "pago_para_practicar": false,
+   "licencia": "sin dato",
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": false,
+   "verificacion": "abierto"
+  }
+ ],
+ "descartados": [
+  {
+   "Título": "Curso de automatización industrial (Edutin)",
+   "URL": "https://edutin.com/curso-de-automatizacion-industrial-4340",
+   "motivo": "Tema ajeno: automatización de planta (controladores y sensores), no automatización de oficina ni IA."
+  },
+  {
+   "Título": "Curso de PowerPoint (Edutin)",
+   "URL": "https://edutin.com/curso-de-powerpoint",
+   "motivo": "Ofimática sin datos ni IA; la regla solo admite hoja de cálculo."
+  },
+  {
+   "Título": "Introducción a la inteligencia artificial; Curso de inteligencia artificial; Curso de ciencia de datos; Curso de base de datos (Edutin)",
+   "URL": "https://edutin.com/curso-de-introduccion-a-la-inteligencia-artificial-4243",
+   "motivo": "Ya descartados en la tanda anterior por parecer contenidos de terceros reempaquetados; no se volvieron a abrir."
+  },
+  {
+   "Título": "Kaggle Learn (15 cursos y 9 guías)",
+   "URL": "https://www.kaggle.com/learn",
+   "motivo": "La página abrió renderizada con Chrome, sin control contra robots. Todo el catálogo está en inglés y no ofrece selector de idioma ni versión en español. Además, 11 de los 15 cursos llevan la etiqueta «Legacy: ya no se mantiene»."
+  },
+  {
+   "Título": "IA para la educación (Khan Academy)",
+   "URL": "https://es.khanacademy.org/college-careers-more/ai-for-education",
+   "motivo": "La dirección en español responde «Página no traducida»: el curso solo existe en inglés."
+  },
+  {
+   "Título": "Khan para Maestros (Khan Academy)",
+   "URL": "https://es.khanacademy.org/khan-for-educators",
+   "motivo": "Enseña a usar la plataforma Khan Academy en clase, no IA ni datos."
+  },
+  {
+   "Título": "Criptografía; Algoritmos; Teoría de la información (Khan Academy, Ciencias de la computación)",
+   "URL": "https://es.khanacademy.org/computing/computer-science",
+   "motivo": "Temas teóricos de ciencias de la computación, ajenos al público. De Criptografía se leyó la página; las otras dos solo en el listado."
+  },
+  {
+   "Título": "La Hora de Código (Khan Academy)",
+   "URL": "https://es.khanacademy.org/computing/hour-of-code/hour-of-code-lessons",
+   "motivo": "Son extractos de una hora de otros cursos de Khan Academy (dibujo con JavaScript, páginas web y las primeras lecciones de SQL, que ya está en el inventario)."
+  },
+  {
+   "Título": "Introducción a JS, HTML/CSS, JS avanzado, jQuery (Khan Academy, Programación de computadoras) y Animación digital de Pixar",
+   "URL": "https://es.khanacademy.org/computing/computer-programming",
+   "motivo": "Dibujo, animación y páginas web: temas ajenos. De ese curso solo interesa la unidad de SQL, ya incluida."
+  },
+  {
+   "Título": "Innovaciones en computación; Información digital; Internet; Algoritmos; Simulaciones (unidades de Principios de ciencias de la computación, Khan Academy)",
+   "URL": "https://es.khanacademy.org/computing/ap-computer-science-principles",
+   "motivo": "Cultura general de computación para el examen AP; sin IA, datos ni práctica aplicable al trabajo. De este curso se incluyeron Programación y Seguridad de datos en línea, y Análisis de datos ya estaba."
+  },
+  {
+   "Título": "Curso de IA generativa (Saturdays.AI)",
+   "URL": "https://cursos.saturdays.ai/courses/generative-multimodal-ai-course",
+   "motivo": "Ya está en el inventario, pero la ficha responde ahora «This course is private. Sign in to see it if you have access»: no es de acceso abierto. Conviene retirarlo o marcarlo."
+  },
+  {
+   "Título": "Curso de NumPy (Saturdays.AI)",
+   "URL": "https://cursos.saturdays.ai/courses/curso-numpy",
+   "motivo": "Ya está en el inventario, pero la ficha responde ahora «This course is private»: no es de acceso abierto. Conviene retirarlo o marcarlo."
+  },
+  {
+   "Título": "Data Mining y Hugging Face (Saturdays.AI)",
+   "URL": "https://cursos.saturdays.ai/courses/datamining",
+   "motivo": "La ficha responde «This course is private»."
+  },
+  {
+   "Título": "Pandas para ciencia de datos (Saturdays.AI)",
+   "URL": "https://cursos.saturdays.ai/courses/pandas",
+   "motivo": "La dirección que da saturdays.ai/online lleva al listado general: el curso no figura en la plataforma."
+  },
+  {
+   "Título": "Master SaturdaysAI",
+   "URL": "https://cursos.saturdays.ai/courses/master-ia",
+   "motivo": "De pago: 299 dólares."
+  },
+  {
+   "Título": "AI Saturdays Machine Learning; AI Saturdays Deep Learning; cinco módulos DAWIA (Saturdays.AI)",
+   "URL": "https://cursos.saturdays.ai/courses/machinelearning",
+   "motivo": "El listado los marca «invitation only»: solo se entra por invitación."
+  },
+  {
+   "Título": "Prompt Engineering + Context + Agents; Entrepreneurship with AI; Data Science Fundamentals (Saturdays.AI)",
+   "URL": "https://cursos.saturdays.ai/courses/prompt-engineering-ai",
+   "motivo": "Gratuitos, pero la ficha y las lecciones están en inglés (saturdays.ai/online anuncia el primero como «en español»; la ficha no lo confirma)."
+  },
+  {
+   "Título": "Curso de SciPy; IA para Videojuegos (Saturdays.AI)",
+   "URL": "https://cursos.saturdays.ai/courses/scipy",
+   "motivo": "Gratuitos y en español, pero de tema especializado ajeno al público (cálculo científico; Unity)."
+  },
+  {
+   "Título": "SaturdaysAI Community Onboarding",
+   "URL": "https://cursos.saturdays.ai/courses/saturdaysai-community-onboarding",
+   "motivo": "Es la bienvenida a la comunidad, no un curso."
+  },
+  {
+   "Título": "Fundamentos de IA (AI Foundations, Code.org)",
+   "URL": "https://code.org/es-LA/curriculum/artificial-intelligence-foundations",
+   "motivo": "El título del menú está traducido, pero la ficha dice «Languages supported: English» y toda la descripción está en inglés. Es un plan de estudios de un año para bachillerato dirigido por docente."
+  },
+  {
+   "Título": "IA 101 para docentes (AI 101 for Educators, Code.org)",
+   "URL": "https://code.org/es-LA/professional-learning/artificial-intelligence-101",
+   "motivo": "Gratuito y a ritmo propio (cinco módulos de una hora), pero la página y los módulos están en inglés."
+  },
+  {
+   "Título": "Descubrimientos de IA (AI Discoveries, Code.org)",
+   "URL": "https://code.org/es-LA/curriculum/artificial-intelligence-discoveries",
+   "motivo": "Página en español, pero es un plan de estudios de un semestre o un año para grados 6 a 8 (11 a 14 años) dirigido por docente: fuera del público de 15 a 45."
+  },
+  {
+   "Título": "Cómo Toma Decisiones la IA; Fiesta de baile: Edición IA (Code.org)",
+   "URL": "https://studio.code.org/s/k5-ai-data",
+   "motivo": "Actividades para primaria (grados 3 a 5 y 3 a 8)."
+  },
+  {
+   "Título": "Exploring Generative AI; Generative AI for Humanities; Coding with AI; Societal Impact of Generative AI; Computer Vision; How AI Works; AI and Machine Learning; Our AI Code of Ethics (Code.org)",
+   "URL": "https://code.org/es-LA/artificial-intelligence",
+   "motivo": "La página en español los lista con título y descripción en inglés; no se halló versión en español. Son unidades escolares dirigidas por docente."
+  },
+  {
+   "Título": "Building AI (Elements of AI)",
+   "URL": "https://buildingai.elementsofai.com/",
+   "motivo": "La portada en español de Elements of AI lo anuncia como «Curso disponible en inglés» y la página del curso está en inglés. El único curso de la serie en español es Introducción a la IA, ya incluido."
+  },
+  {
+   "Título": "Get AI Ready (MinnaLearn)",
+   "URL": "https://www.minnalearn.com/go/get-your-org-ai-ready",
+   "motivo": "Formación para empresas con «prueba gratis»: es un producto de pago. No se abrió."
+  },
+  {
+   "Título": "Coursera Project Network",
+   "URL": "",
+   "motivo": "Excluido por el encargo."
+  },
+  {
+   "Título": "Visualización y manipulación de datos con Tableau (Università degli Studi di Napoli Federico II, edX)",
+   "URL": "https://www.edx.org/learn/data-visualization/universita-degli-studi-di-napoli-federico-ii-visualizacion-y-manipulacion-de-datos-con-tableau",
+   "motivo": "La ficha ya no ofrece entrar como oyente: solo «Start 7-day free trial» y suscripción de 59 dólares al mes. De pago."
+  },
+  {
+   "Título": "Inteligencia empresarial con Tableau (Università degli Studi di Napoli Federico II, edX)",
+   "URL": "https://www.edx.org/learn/business-intelligence/universita-degli-studi-di-napoli-federico-ii-inteligencia-empresarial-con-tableau",
+   "motivo": "Igual que el anterior: solo prueba de 7 días y suscripción. De pago. Además es de nivel avanzado."
+  },
+  {
+   "Título": "Habilidades digitales básicas (LCI Education, edX)",
+   "URL": "https://www.edx.org/learn/computer-science/lci-education-habilidades-digitales-basicas",
+   "motivo": "Solo prueba de 7 días y suscripción, sin opción de oyente. Además trata trabajo colaborativo y reuniones en línea, sin datos ni IA. Los otros cinco cursos de LCI Education son de temas ajenos."
+  },
+  {
+   "Título": "Mejora tu Negocio con Inteligencia Artificial (Universidades Anáhuac, edX)",
+   "URL": "https://www.edx.org/learn/artificial-intelligence/universidades-anahuac-mejora-tu-negocio-con-inteligencia-artificial",
+   "motivo": "Sale en el buscador, pero la ficha sigue diciendo «This course is archived»: sin edición abierta."
+  },
+  {
+   "Título": "Neurociencias y movimiento humano con IA (Universidad del Rosario, edX)",
+   "URL": "https://www.edx.org/learn/medicine/universidad-del-rosario-neurociencias-y-movimiento-humano-con-ia",
+   "motivo": "IA aplicada a ciencias de la salud y el movimiento: tema ajeno a los oficios del inventario. No se abrió la ficha."
+  },
+  {
+   "Título": "Introducción a Ciencia de Datos en Salud (Universidades Anáhuac, edX); Probabilidad y estadística; Herramientas estadísticas y riesgos financiero (Universidad del Rosario, edX)",
+   "URL": "https://www.edx.org/learn/data-science/universidades-anahuac-introduccion-a-ciencia-de-datos-en-salud",
+   "motivo": "Datos de un sector ajeno o estadística teórica sin herramienta; no se abrieron las fichas."
+  },
+  {
+   "Título": "Introducción a la programación en Java (tres cursos, Universidad Carlos III de Madrid, edX) e Introducción a la programación en C (tres cursos, Universidad Autónoma de Madrid, edX)",
+   "URL": "https://www.edx.org/learn/java/universidad-carlos-iii-de-madrid-introduccion-a-la-programacion-en-java-empezando-a-programar",
+   "motivo": "Programación en Java y C: fuera de la prioridad del inventario (Python y automatización). No se abrieron las fichas."
+  },
+  {
+   "Título": "Cursos en español del Fondo Monetario Internacional en edX (22: estadísticas macroeconómicas, deuda pública, administración tributaria)",
+   "URL": "https://www.edx.org/es/search?tab=course&language=Spanish",
+   "motivo": "Institución no hispana que no se había visto. Son cursos para funcionarios de bancos centrales y ministerios de hacienda: tema ajeno."
+  },
+  {
+   "Título": "Cursos en español del BID en edX distintos de los ya incluidos (29: gestión de proyectos, agua, clima, gobierno digital, educación)",
+   "URL": "https://www.edx.org/es/search?tab=course&language=Spanish",
+   "motivo": "Temas de política pública y desarrollo, ajenos; los de IA, datos y ciberseguridad del BID ya están en el inventario."
+  },
+  {
+   "Título": "Otros cursos en español de instituciones no hispanas en edX: Università di Napoli Federico II (10 de ciencia política y robótica), Berklee (4 de música), HP (3 de videojuegos y deportes electrónicos), ISCEA (4 de cadena de suministro), Project University (5 de neuroeducación), TenarisUniversity (2), Stanford (2), HEC Montréal, Université de Montréal, Oxford, SDG Academy y New York Institute of Finance (1 cada una)",
+   "URL": "https://www.edx.org/es/search?tab=course&language=Spanish",
+   "motivo": "Temas ajenos (música, política, ingeniería, finanzas, educación); ninguno trata IA, datos, programación ni ciberseguridad."
+  },
+  {
+   "Título": "Harvard CS50 – Curso gratis de Ciencias de la Computación (freeCodeCamp)",
+   "URL": "https://www.freecodecamp.org/espanol/news/harvard-cs50-curso-gratis/",
+   "motivo": "El artículo está traducido, pero el curso (25 horas de video) es en inglés."
+  },
+  {
+   "Título": "Aprende SQL – Cursos gratis de Bases de Datos Relacionales para principiantes (freeCodeCamp)",
+   "URL": "https://www.freecodecamp.org/espanol/news/learn-sql-free-relational-database-courses-for-beginners/",
+   "motivo": "Lista traducida de ocho cursos que están en inglés. El curso de SQL en español del canal ya está en el inventario."
+  },
+  {
+   "Título": "Cómo empezar en el campo del análisis de datos: Guía para principiantes (freeCodeCamp)",
+   "URL": "https://www.freecodecamp.org/espanol/news/como-empezar-en-analisis-de-datos-guia-para-principiantes/",
+   "motivo": "Es una guía de orientación profesional en nueve pasos, no un curso."
+  },
+  {
+   "Título": "Aprendizaje Supervisado y Regresión Logística. Introducción (freeCodeCamp)",
+   "URL": "https://www.freecodecamp.org/espanol/news/introduccion-al-aprendizaje-automatico/",
+   "motivo": "Un solo artículo breve de 2021."
+  },
+  {
+   "Título": "Actualización del plan de estudios de Python 2024 (freeCodeCamp)",
+   "URL": "https://www.freecodecamp.org/espanol/news/actualizacion-del-plan-de-estudios-de-python/",
+   "motivo": "Anuncio de la certificación interactiva de Python, que ya está en el inventario en su versión actual."
+  },
+  {
+   "Título": "Aprende JavaScript - Curso Completo Desde Cero (freeCodeCamp, 2021)",
+   "URL": "https://www.freecodecamp.org/espanol/news/aprende-javascript-curso-completo-desde-cero/",
+   "motivo": "Mismo tema que el curso de JavaScript de 2023 que se incluyó; se dejó el más reciente."
+  },
+  {
+   "Título": "Cursos en video del canal en español de freeCodeCamp sobre desarrollo web y otros lenguajes: TypeScript, React (tres), Node.js y Express (dos), API con Node y MongoDB, HTML y CSS, Flexbox, Tailwind, Bootstrap, manipulación del DOM, Go, C# para Unity, Godot y Arduino",
+   "URL": "https://www.freecodecamp.org/espanol/news/aprende-typescript-curso-desde-cero/",
+   "motivo": "Desarrollo web, videojuegos y electrónica: fuera de las prioridades del inventario. De estos solo se abrió el artículo de TypeScript; el resto se identificó por el mapa del sitio."
+  },
+  {
+   "Título": "Conecta Empleo (Fundación Telefónica)",
+   "URL": "https://conectaempleo-formacion.fundaciontelefonica.com/",
+   "motivo": "Retirado: el dominio redirige (301) a la portada de Fundación Telefónica, igual que sus páginas internas. La página actual de formación (fundaciontelefonica.com/cursos-formacion/) solo ofrece becas de posgrado, Campus 42 (presencial, en España), Reconectados (personas mayores), talleres presenciales y ProFuturo (docentes): ya no hay cursos en línea abiertos de empleabilidad digital. No se halló a dónde se movieron los cursos."
+  }
+ ],
+ "no_se_pudo_recorrer": [
+  "es.khanacademy.org con curl (por ejemplo https://es.khanacademy.org/robots.txt): sigue respondiendo con el control «Client Challenge». No se saltó: las mismas páginas abrieron con normalidad renderizadas con Chrome sin ventana, que es como se leyeron. El buscador interno (/search) está vedado por robots.txt y no se usó, así que no se buscó «inteligencia artificial» dentro del sitio; se recorrió el menú de Computación completo.",
+  "https://cursos.saturdays.ai/courses/pythonbasic y https://cursos.saturdays.ai/courses/llm-especializacion: el temario solo muestra las dos primeras secciones; el resto pide pulsar «Load Next Section» o entrar con cuenta.",
+  "https://cursos.saturdays.ai/courses/generative-multimodal-ai-course, /courses/curso-numpy y /courses/datamining: «This course is private. Sign in to see it if you have access». No se inició sesión.",
+  "studio.code.org (actividades de La Hora de la IA y cursos de IA): no se abrió cada actividad; el idioma de cada una no quedó comprobado.",
+  "https://courses.minnalearn.com/es/: error 404; no se pudo ver si MinnaLearn tiene otros cursos gratuitos en español además de Elements of AI.",
+  "Fichas de edX: el temario se muestra recortado («Show More») y varias fichas no traen fechas de edición ni duración (Valoración y venta de empresas con IA; IA Generativa en el flujo de trabajo científico; Algoritmos y Programación en R).",
+  "Canal de YouTube de freeCodeCamp en español: no se recorrió YouTube; los cursos en video se tomaron de los artículos que los presentan. El mapa del sitio de artículos en español no registra cambios después de marzo de 2026 y no trae ningún curso completo de IA.",
+  "Fundación Telefónica por país: fundaciontelefonica.co responde 403 y fundaciontelefonica.com.ar no responde; las de México, Chile y Uruguay redirigen a discover.profuturo.education y la de Perú a educared.fundaciontelefonica.com.pe. No se recorrieron ProFuturo ni Educared (formación para docentes)."
+ ],
+ "revisiones_de_registros_ya_incluidos": [
+  {
+   "URL": "https://es.khanacademy.org/computing/computer-programming/sql",
+   "hallazgo": "Página abierta y leída (renderizada con Chrome). Confirma el contenido registrado: cinco bloques (Conceptos básicos de SQL; Consultas de SQL más avanzadas; Consultas relacionales en SQL; Modificar bases de datos con SQL; Más aprendizaje en SQL) con desafíos y cuatro proyectos. Puede pasar de «catalogo» a «abierto». La página no muestra fecha ni licencia."
+  },
+  {
+   "URL": "https://es.khanacademy.org/computing/ap-computer-science-principles/data-analysis-101",
+   "hallazgo": "Página abierta y leída. Tres lecciones (Herramientas para datos; «Big data»; Sesgo en el aprendizaje automático), cuatro habilidades con práctica y prueba de unidad. Puede pasar de «catalogo» a «abierto»."
+  },
+  {
+   "URL": "https://es.khanacademy.org/math/statistics-probability",
+   "hallazgo": "La página cargó renderizada (título y unidades visibles); no se revisó el detalle unidad por unidad."
+  },
+  {
+   "URL": "https://cursos.saturdays.ai/courses/introduction-to-ai-safety",
+   "hallazgo": "Ficha abierta y leída. Gratuito confirmado («free product»), en español, con certificado de finalización. La ficha declara diez unidades y entre ocho y diez horas de formación autónoma, con proyecto final; recomienda familiaridad básica con IA generativa. Toma como referencia el currículo de ARENA. Puede pasar a «abierto» con esas horas en Observaciones."
+  },
+  {
+   "URL": "https://cursos.saturdays.ai/courses/aprendizaje-refuerzo",
+   "hallazgo": "Ficha abierta y leída. Gratuito confirmado («free product»), en español, 46 lecciones (8 videos, 4 cuestionarios, 34 de texto), con certificado. Nueve módulos (introducción, algoritmos básicos, Q-Learning, agentes, sistemas multiagente, SARSA, técnicas avanzadas, aplicaciones, ética), proyectos (Pac-Man, tres en raya, Pong) y ejercicios resueltos. Puede pasar a «abierto»."
+  },
+  {
+   "URL": "https://cursos.saturdays.ai/courses/generative-multimodal-ai-course",
+   "hallazgo": "La ficha responde «This course is private. Sign in to see it if you have access». Ya no es de acceso abierto: conviene retirarlo del inventario o marcarlo."
+  },
+  {
+   "URL": "https://cursos.saturdays.ai/courses/curso-numpy",
+   "hallazgo": "La ficha responde «This course is private». Ya no es de acceso abierto: conviene retirarlo del inventario o marcarlo."
+  },
+  {
+   "URL": "https://www.edx.org/learn/data-visualization/universita-degli-studi-di-napoli-federico-ii-introduccion-a-la-visualizacion-de-datos-con-tableau",
+   "hallazgo": "Al comprobar la serie de Tableau, la ficha de este curso (ya en el inventario) contiene hoy el aviso «This course is archived» junto a la oferta de prueba de 7 días. Conviene revisarlo antes de recomendarlo."
+  }
+ ],
+ "notas": "Quedaron 55 cursos nuevos, todos con ficha propia abierta; 42 enseñan a usar o construir IA. Ninguno repite una dirección de cursos.csv. Edutin aporta 38: los 35 cursos de «IA para [oficio]» que faltaban, más Claude, Claude Code y SQL Server. En todos el campo horas queda vacío y Observaciones trae la cifra declarada (120 horas certificables en los 38) y el esfuerzo que estima la misma ficha (4 o 5 semanas de 1 a 2 horas, es decir, entre 4 y 10 horas): la diferencia es de más de diez veces. Los 28 cursos de Edutin de la tanda anterior siguen con la cifra declarada en horas; convendría vaciarla también. La serie es muy homogénea (cinco unidades, un caso guiado, cinco docentes de planta para 35 oficios): es amplia en cobertura de oficios pero conviene que alguien vea una o dos aulas por dentro antes de recomendarla. Khan Academy: el control contra robots solo afecta a curl; renderizado con Chrome el sitio abre, y con eso se confirmaron dos registros anteriores y se añadieron dos unidades. No tiene ningún curso de IA en español: «IA para la educación» no está traducido. Kaggle Learn: todo en inglés, descartado. Saturdays.AI: de los cuatro cursos que ya estaban, dos son gratuitos confirmados y dos pasaron a privados; se añaden dos gratuitos en español. El detalle está en revisiones_de_registros_ya_incluidos, una clave adicional de este archivo que el cargador no lee. Code.org: casi todo su material de IA está en inglés o es para primaria y secundaria básica; solo se añade la colección La Hora de la IA. Elements of AI: no hay más cursos en español que el ya incluido. edX: el buscador con filtro de idioma sí abre renderizado y lista 625 cursos en español de 26 instituciones; las no hispanas son 17 y casi todo lo suyo es de temas ajenos (FMI, BID, Napoli, Berklee). De ahí salen dos cursos de instituciones no hispanas (Linux Foundation y Michigan) y siete de instituciones hispanas que el recorrido anterior no registró o dejó fuera por el tope de 90. Las horas de edX son estimaciones (semanas por horas semanales), como en el archivo anterior de edX. Novedad que afecta a lo ya incluido: el segundo y el tercer curso de Tableau de Napoli solo se ofrecen con prueba de 7 días y suscripción, y la ficha del primero (ya en el inventario) trae un aviso de archivado. freeCodeCamp en español: no hay cursos completos de IA; se añaden un curso de JavaScript, un tutorial largo de análisis de datos y un manual de Python. Conecta Empleo fue retirado. El campo cursos_en_el_catalogo suma los listados recorridos (Edutin 734, edX en español 625, artículos de freeCodeCamp 925, Khan Computación 38 unidades, Kaggle 24, Saturdays.AI 18, Code.org IA 14), casi todos de temas ajenos. Los minutos son una estimación."
+}

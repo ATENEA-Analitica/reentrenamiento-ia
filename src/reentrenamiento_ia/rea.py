@@ -110,6 +110,9 @@ def _registro(r: dict, area: str, pasada: int, archivo: str = "") -> dict:
         "tipo": _tipo(r.get("Tipo_Recurso", "")),
         "pago_para_practicar": bool(pago),
     }
+    from datetime import date
+    if reg["Fecha_Búsqueda"] > date.today().isoformat():  # un buscador anotó el día siguiente
+        reg["Fecha_Búsqueda"] = date.today().isoformat()
     for c in CONTENIDO:
         v = r.get(c)
         reg[c] = _lista(v) if c in ("contenidos", "resultados_aprendizaje", "herramientas") else (str(v).strip() if v else "")
@@ -340,7 +343,7 @@ def ejecutivo(s: dict) -> str:
 # ---------------------------------------------------------------------------
 
 AREAS = [  # el primero que coincide, sobre el area que escribio el buscador
-    ("Habilidades de base sin IA", r"no usa ia|ninguna"),
+    ("Habilidades de base sin IA", r"no usa ia|ninguna|oficio sin ia|habilidades digitales de base|fuera de las seis"),
     ("Alfabetización en IA", r"alfabet|instruccion|prompt"),
     ("IA aplicada al trabajo", r"ia aplicada|ia de uso|aplicada al trabajo"),
     ("Ciberseguridad, privacidad y ética", r"ciber|segur|privac|etica"),

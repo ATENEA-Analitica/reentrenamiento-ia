@@ -2,9 +2,9 @@
  "nota": "Comprobación automática: se pide cada dirección una vez, sin iniciar sesión. Que responda no prueba que el curso siga vigente ni que sea gratuito; que bloquee robots no quiere decir que esté caído.",
  "fecha": "2026-12-14",
  "resumen": {
-  "responde": 762,
-  "redirige": 54,
-  "no responde": 1,
+  "responde": 1181,
+  "redirige": 150,
+  "no responde": 6,
   "bloquea robots": 1
  },
  "urls": {
@@ -1644,6 +1644,1065 @@
    "detalle": "",
    "fecha": "2026-12-14"
   },
+  "https://betowa.sena.edu.co/oferta/servicio-al-cliente?programId=155814&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Servicio al cliente - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/indicadores-criticos-en-contact-center-para-campanas-inbound?programId=155937&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Indicadores criticos en contact center para campañas inbound - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/servicio-al-cliente-desde-las-unidades-administrativas-de-la-organizacion?programId=184897&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Servicio al cliente desde las unidades administrativas de la organizacion. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/apropiacion-de-requerimientos-logisticos-en-el-e-commerce?programId=165894&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Apropiacion de requerimientos logisticos en el e-commerce. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/logistica-para-la-comercializacion-de-productos?programId=175175&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Logistica para la comercializacion de productos - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/recepcion-de-mercancias-en-bodega?programId=175614&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Recepcion de mercancias en bodega - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/planificacion-del-flujo-de-bienes-en-almacen?programId=227766&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Planificacion del flujo de bienes en almacen - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/medicion-del-desempeno-de-las-operaciones-logisticas-en-almacen?programId=228264&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Medicion del desempeño de las operaciones logisticas en almacen - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/preparacion-de-la-carga?programId=227118&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Preparacion de la carga - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/aplicacion-de-sistema-de-trazabilidad-en-la-operacion-del-transporte?programId=227359&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Aplicacion de sistema de trazabilidad en la operacion del transporte - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/evaluacion-de-la-operacion-del-transporte?programId=228387&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Evaluacion de la operacion del transporte - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/monitoreo-del-transporte-terrestre?programId=228260&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Monitoreo del transporte terrestre. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/contabilidad-reconocimiento-de-recursos-financieros?programId=171815&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Contabilidad: reconocimiento de recursos financieros. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/registro-contable-de-operaciones-comerciales?programId=228684&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Registro contable de operaciones comerciales - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/analisis-financiero-empresarial?programId=226673&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Analisis financiero empresarial - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/elaboracion-de-presupuestos-empresariales?programId=228136&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Elaboracion de presupuestos empresariales - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/aplicacion-de-normas-tributarias-en-micro-y-pequenas-empresas?programId=171414&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Aplicacion de normas tributarias en micro y pequeñas empresas. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/novedades-y-liquidacion-en-seguridad-social-integral?programId=171417&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Novedades y liquidacion en seguridad social integral. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/contratacion-y-afiliacion-a-seguridad-social-en-el-entorno-laboral?programId=184894&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Contratacion y afiliacion a seguridad social en el entorno laboral. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/reclutamiento-de-talento-humano-mediante-redes-sociales?programId=171419&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Reclutamiento de talento humano mediante redes sociales. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/herramientas-para-la-gestion-del-talento-humano?programId=148534&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Herramientas para la gestion del talento humano - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/venta-estrategica-de-productos-y-servicios?programId=226914&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Venta estrategica de productos y servicios - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/aplicacion-del-merchandising-en-puntos-de-venta?programId=228938&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Aplicacion del merchandising en puntos de venta - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/codigos-qr-como-estrategia-de-ventas?programId=177854&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Codigos qr como estrategia de ventas. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/formulacion-de-planes-de-mercadeo-estrategico?programId=228939&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Formulacion de planes de mercadeo estrategico - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/monitoreo-de-planes-de-mercadeo-estrategico?programId=228937&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Monitoreo de planes de mercadeo estrategico - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/emprendimiento-digital?programId=176095&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Emprendimiento digital. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/emprendimiento-digital-juvenil?programId=187615&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Emprendimiento digital juvenil - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/fotografia-basica-de-productos-para-redes-sociales?programId=192576&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Fotografia basica de productos para redes sociales. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/administracion-de-servicios-microsoft-365-y-herramientas-de-productividad-para-las-organizaciones-40?programId=192016&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Administracion de servicios microsoft 365 y herramientas de productividad para las organizaciones 4.0. - Programa SENA Virtual | SE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/manejo-de-suite-microsoft-365-en-entornos-empresariales?programId=229236&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Manejo de suite microsoft 365 en entornos empresariales - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/procesamiento-de-textos-con-microsoft-word-en-la-gestion-de-documentos?programId=230049&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Procesamiento de textos con microsoft word en la gestion de documentos - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/uso-de-microsoft-power-point-para-la-generacion-de-presentaciones-profesionales?programId=192538&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Uso de microsoft power point para la generacion de presentaciones profesionales - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/desarrollo-de-habilidades-digitales-para-la-comunicacion-y-colaboracion-en-linea?programId=177174&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Desarrollo de habilidades digitales para la comunicacion y colaboracion en linea. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/desarrollo-backend-con-nodejs-y-mongodb?programId=186534&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Desarrollo backend con node.js y mongodb. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/despliegue-de-aplicaciones-y-servicios-en-contenedores-docker?programId=178575&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Despliegue de aplicaciones y servicios en contenedores docker - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/aplicacion-del-marco-de-trabajo-scrum-para-proyectos-de-desarrollo-de-software?programId=183336&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Aplicacion del marco de trabajo scrum para proyectos de desarrollo de software - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/implementacion-de-seguridad-en-internet-de-las-cosas?programId=179016&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Implementacion de seguridad en internet de las cosas - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/manejo-de-herramientas-microsoft-office-2016-excel?programId=87325&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Manejo de herramientas microsoft office 2016: excel - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/uso-de-excel-y-access-para-el-desarrollo-de-aplicaciones-administrativas-empresariales?programId=67328&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Uso de excel y access para el desarrollo de aplicaciones administrativas empresariales - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/bases-de-datos-generalidades-y-sistemas-de-gestion?programId=73885&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Bases de datos generalidades y sistemas de gestion - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/indicadores-de-gestion?programId=2643&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Indicadores de gestion - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/metodologia-de-la-programacion-de-sistemas-informaticos?programId=71359&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Metodologia de la programacion de sistemas informaticos - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/manejo-de-pruebas-de-software?programId=103412&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Manejo de pruebas de software. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/procesos-de-soporte-tecnico-para-el-mantenimiento-de-equipos-de-computo?programId=90925&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Procesos de soporte tecnico para el mantenimiento de equipos de computo - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/controles-y-seguridad-informatica?programId=2595&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Controles y seguridad informatica - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/redes-y-seguridad?programId=48846&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Redes y seguridad - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/auditoria-informatica-conceptualizacion?programId=6584&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Auditoria informatica: conceptualizacion - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/contabilidad-en-las-organizaciones?programId=70838&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Contabilidad en las organizaciones. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/cuentas-contables?programId=68792&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Cuentas contables - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/analisis-financiero?programId=66647&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Analisis financiero. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/calculo-e-interpretacion-de-indicadores-financieros?programId=6633&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Calculo e interpretacion de indicadores financieros - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/administracion-y-recuperacion-de-la-cartera-de-creditos?programId=91725&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Administracion y recuperacion de la cartera de creditos - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/administracion-de-recursos-humanos?programId=63743&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Administracion de recursos humanos - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/administracion-y-control-de-inventarios?programId=6634&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Administracion y control de inventarios - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/establecer-estrategias-logisticas?programId=98647&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Establecer estrategias logisticas - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/recibo-y-despacho-de-objetos?programId=96288&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Recibo y despacho de objetos - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/sistemas-de-informacion-en-los-centros-de-distribucion?programId=76404&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Sistemas de informacion en los centros de distribucion - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/el-proceso-de-la-venta?programId=83765&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - El proceso de la venta - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/tecnicas-en-ventas?programId=96250&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Tecnicas en ventas - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/promotor-en-punto-de-ventas?programId=96249&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Promotor en punto de ventas - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/desarrollo-de-nuevas-estrategias-comerciales?programId=48760&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Desarrollo de nuevas estrategias comerciales - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/plan-de-mercadeo?programId=63630&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Plan de mercadeo. - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/mercadeo-conceptualizacion-metodologia-y-aplicabilidad?programId=72605&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Mercadeo: conceptualizacion, metodologia y aplicabilidad - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/enfoque-y-tendencias-de-los-negocios-electronicos?programId=6596&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Enfoque y tendencias de los negocios electronicos - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/desarrollo-de-un-modelo-de-planeacion-estrategica-de-negocios-electronicos?programId=6629&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Desarrollo de un modelo de planeacion estrategica de negocios electronicos - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/servicio-al-cliente-mediante-la-comunicacion-telefonica?programId=71639&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Servicio al cliente mediante la comunicacion telefonica - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/servicio-al-cliente-un-reto-personal?programId=65618&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Servicio al cliente: un reto personal, - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/crm-la-administracion-de-la-relacion-con-los-clientes?programId=70327&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Crm - la administracion de la relacion con los clientes - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://betowa.sena.edu.co/oferta/aprendiz-digital?programId=87445&modality=V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Betowa - Aprendiz digital - Programa SENA Virtual | SENA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1001": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=622": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=621": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=620": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=574": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=572": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=570": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=569": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=564": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=542": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=515": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=499": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=497": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1007": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1030": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1011": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=693": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=597": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=596": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=595": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=594": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=593": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=563": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=553": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=540": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=528": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=514": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=513": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=512": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=952": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1019": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=934": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=694": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=987": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1013": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=541": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=584": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=978": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=930": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=926": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=913": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=928": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=539": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=676": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=997": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1097": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=963": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=828": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=897": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=899": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=918": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=995": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=702": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=922": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=920": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://catalogocampus.ccb.org.co/courses/9b21b256-943b-4466-9b88-bf6135f46b10": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "E-learning: La logística del futuro: tendencias, retos y oportunidades | Portal CCB",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://catalogocampus.ccb.org.co/courses/7bb5ca29-a7bf-4f5e-9e19-db5bd5b02247": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "E-learning: Presta tus servicios de forma automatizada | Portal CCB",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://catalogocampus.ccb.org.co/courses/68c7ede9-0b1a-4f57-bfb8-52ebcb140d75": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "E-learning: Usa la tecnología para optimizar el trabajo en equipo | Portal CCB",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://catalogocampus.ccb.org.co/courses/c4a125a3-b842-47d5-a237-df240ac557f0": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "E-learning: Potencializa el uso del CRM en tu empresa | Portal CCB",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://catalogocampus.ccb.org.co/courses/e0741da7-116b-4fe2-b6b9-71454871370c": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "E-learning: Maneja eficientemente tus inventarios a través de la sistematización | Portal CCB",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://catalogocampus.ccb.org.co/courses/e3b28474-0a0d-4f91-8901-2b752b35d320": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "E-learning: Conoce los beneficios y herramientas de contar con tus inventarios automatizados | Portal CCB",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://catalogocampus.ccb.org.co/courses/a8b59df2-4121-45cf-ac62-d8b6d205c61b": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "E-learning: ¿Cómo sistematizar los procesos de tu negocio? | Portal CCB",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://catalogocampus.ccb.org.co/courses/6a6b4025-3e0f-41d6-a941-b12ae994be8b": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "E-learning: Optimiza la prestación de tus servicios usando la tecnología | Portal CCB",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://catalogocampus.ccb.org.co/courses/8fd17bbe-2d00-4e50-b457-9b82ab365314": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "E-learning: Mejora tu estrategia de marketing digital | Portal CCB",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://catalogocampus.ccb.org.co/courses/cdd2d99c-216d-4ac4-829e-1bfb16f20a0e": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "E-learning: Digitaliza tu empresa | Portal CCB",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://catalogocampus.ccb.org.co/courses/83616690-5134-4c3b-8cc2-f62ae5d05234": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "E-learning: Nuevas alterativas para vender por el canal digital | Portal CCB",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.unipamplona.edu.co/unipamplona/portalIG/home_310/recursos/general/15052026/curso_b_medios_democracia.jsp": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Ciberpaz Formaciones - Universidad de Pamplona - Inteligencia Artificial para Medios Alternativos y Comunitarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.unipamplona.edu.co/unipamplona/portalIG/home_310/recursos/general/15052026/curso_d_empoderamiento_lideraz.jsp": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Ciberpaz Formaciones - Universidad de Pamplona - Inteligencia Artificial para el Empoderamiento Femenino",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://campus.colombiaaprende.edu.co/course/view.php?id=476": {
+   "estado": "no responde",
+   "codigo": 302,
+   "detalle": "The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\n",
+   "fecha": "2026-12-14"
+  },
+  "https://campus.colombiaaprende.edu.co/course/view.php?id=475": {
+   "estado": "no responde",
+   "codigo": 302,
+   "detalle": "The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\n",
+   "fecha": "2026-12-14"
+  },
+  "https://campus.colombiaaprende.edu.co/course/view.php?id=474": {
+   "estado": "no responde",
+   "codigo": 302,
+   "detalle": "The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\n",
+   "fecha": "2026-12-14"
+  },
+  "https://campus.colombiaaprende.edu.co/course/view.php?id=473": {
+   "estado": "no responde",
+   "codigo": 302,
+   "detalle": "The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\n",
+   "fecha": "2026-12-14"
+  },
+  "https://campus.colombiaaprende.edu.co/course/view.php?id=472": {
+   "estado": "no responde",
+   "codigo": 302,
+   "detalle": "The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\n",
+   "fecha": "2026-12-14"
+  },
+  "https://www.sen.gov.co/servicios/aula-digital": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cursos virtuales - Aula digital | Sistema Estadístico Nacional",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://estudios.unad.edu.co/oferta-de-cursos/la-educacion-en-tiempo-de-la-inteligencia-artificial": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso MOOC - La educación en tiempo de la inteligencia artificial -",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://estudios.unad.edu.co/oferta-de-cursos/fundamentos-de-excel-y-su-aplicacion-a-la-toma-de-decisiones-financieras-segunda-edicion": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso MOOC - Fundamentos de Excel y su Aplicación a la Toma de Decisiones Financieras -",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://estudios.unad.edu.co/oferta-de-cursos/introduccion-al-marketing-digital-y-comercio-electronico-para-emprendedores-y-empresarios": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso MOOC - Introducción al Marketing Digital y Comercio Electrónico para Emprendedores y Empresarios -",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://estudios.unad.edu.co/oferta-de-cursos/estrategias-digitales-de-comunicacion": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso MOOC - Estrategias digitales de comunicación -",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://estudios.unad.edu.co/oferta-de-cursos/tecnicas-de-desarrollo-web-con-metodologia-agil": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso MOOC - Técnicas de Desarrollo Web con Metodología Ágil -",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://estudios.unad.edu.co/oferta-de-cursos/fundamentos-para-la-certificacion-big-data-profesional": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso MOOC - Fundamentos para la certificación big data profesional -",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://estudios.unad.edu.co/oferta-de-cursos/fundamentos-de-estadistica-y-programacion-en-python": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso MOOC - Fundamentos de Estadística y Programación en Python -",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://estudios.unad.edu.co/itp-cisco": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "ITP - Cisco -",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
   "https://www.coursera.org/learn/ensenar-aprender-en-tiempos-de-ia": {
    "estado": "responde",
    "codigo": 200,
@@ -3177,20 +4236,6 @@
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://www.netacad.com/courses/apply-ai-build-your-resume-ai?courseLang=es-XL": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Aplica IA: Actualiza tu currículum",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://www.netacad.com/courses/apply-ai-find-insights-ai?courseLang=es-XL": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Aplicar IA: Analizar opiniones de clientes",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
   "https://www.netacad.com/courses/data-analytics-essentials?courseLang=es-XL": {
    "estado": "responde",
    "codigo": 200,
@@ -3485,17 +4530,752 @@
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://academy.hubspot.com/es/courses/seo-training": {
-   "estado": "redirige",
+  "https://academy.hubspot.com/es/courses/aeo-fundamentals-certification": {
+   "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "HubSpot Academy",
-   "detalle": "https://academy.hubspot.com/es/courses/aeo-fundamentals-certification",
+   "detalle": "",
    "fecha": "2026-12-14"
   },
   "https://learning.sap.com/courses/infusing-sap-business-ai-into-finance-processes-es": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "Infusing SAP Business AI into Finance Processes | ES",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learning-plan/G8ENMJ5QBE/aws-artificial-intelligence-practitioner-learning-plan-espaol-latam/WGQ51HKDAP": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/5F9VWPE59T/aws-foundations-machine-learning-basics-espaol-latam/Z3Y7MWFFEY": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/63KTRM86DQ/amazon-bedrock-getting-started-espaol-latam/PDNGN1W3M7": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learning-plan/9JYMSW9A9J/amazon-quick-learning-plan-espaol-latam/UZ2HR425HU": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/XMB1ABYWER/amazon-quick-for-legal-professionals-espaol-latam/CUWEGHE7EM": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/49K2ZUFHB7/amazon-quick-for-operations-professionals-espaol-latam/D67B1G725U": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/W6TV6D2RP9/amazon-quick-for-sales-professionals-espaol-latam/38D23286JP": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/UQC8AS186F/how-amazon-quick-works-for-your-role-espaol-latam/3TN5SKATF3": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/D9PHJ3Y1A2/introduction-to-amazon-quick-espaol-latam/6AZVUKW8VA": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/BGU7U6SVM2/introduction-to-amazon-quick-on-desktop-espaol-latam/2W685APS2Q": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/JCZSDRA748/introduction-to-custom-agents-in-amazon-quick-espaol-latam/URUQ49ZUD1": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/1G3QCM1EHW/amazon-quick-automate--building-intelligent-workflows-espaol-latam/TZQAPF7A9H": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/K6BJNBNND7/automate-hr-onboarding-with-amazon-quick-flows-and-research-espaol-latam/D5XP3HDNYZ": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/2BS4H48DT3/create-an-hr-agent-with-amazon-quick-espaol-latam/ET1134Q2V9": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/332Q9KZYHH/an-executives-guide-to-generative-ai-success-espaol-latam/F5BC4MR1SW": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/8TQMK4EEBS/building-a-generative-aiready-organization-espaol-latam/GRZA1MEMCR": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/3MZSRMX8SF/generative-ai-for-executives-espaol-latam/KAHEY1HEVQ": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/PWJCMNXWHT/developing-generative-artificial-intelligence-solutions-espaol-latam/EUAMQ2CNJG": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/VSS1JQ8QWW/developing-machine-learning-solutions-espaol-latam/PSSQRPUUS5": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/A3U2U9VGMX/exploring-artificial-intelligence-use-cases-and-applications-espaol-latam/G1VQVGASC3": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/CDYTAJCKGY/optimizing-foundation-models-espaol-latam/5S18JF2B5C": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/XBNAVKA88J/essentials-of-prompt-engineering-espaol-latam/NRUQBHW1GM": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/TU33983VQ7/fundamentals-of-prompt-engineering-with-claude-espaol-latam/CR4XA7AYC3": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/HU1FQRGDDZ/planning-a-generative-ai-project-espaol-latam/TN2UZ7ZSX8": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/W5U4ZWMGAH/introduction-to-machine-learning-art-of-the-possible-espaol-latam/SFFEAYUVGA": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/GVZ97Y7P5R/planning-a-machine-learning-project-espaol-latam/CN53EKXW38": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/BS7FAJ9AG5/machine-learning-essentials-for-business-and-technical-decision-makers-espaol-latam/GEE9M2KNZ6": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/8U8G8MKUEK/machine-learning-terminology-and-process-espaol-latam/FU8FU6NHN3": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/4RTW7WHS2J/nocode-machine-learning-and-generative-ai-on-aws-espaol-latam/BQY7DUWG8T": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learning-plan/MVQZ8QE1WJ/machine-learning-learning-plan-espaol-latam/543UBWCYG4": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/4ZHZ3BRHJ1/implementacin-de-ia-en-el-sector-pblico-con-aws-espaol-latam/3K7D44Z2DX": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/KUNUJM1VD9/introduccin-a-partyrock-espaol-de-espaa/7Y4DZ7N258": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/2UE5PPMPPZ/introduction-to-amazon-bedrock-foundation-models-and-ai-applications-espaol-latam/FGYDHA86QP": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/XKGU982YMD/introduction-to-aidriven-development-lifecycle-espaol-latam/BW94DCZ9UK": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/CZ6AFW69H4/kiro-getting-started-espaol-latam/XWA7G7MSP2": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/3GD2CGPENW/specdriven-development-with-kiro-espaol-latam/M75SXV1S4T": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/5YB3FCEE1H/aws-cloud-quest-generative-ai-practitioner/T4MVKYQBNN": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/UBHK3M9YGK/fundamentals-of-analytics-on-aws--part-1-espaol-latam/DZSNA24X9S": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/3CYAKC9X7J/fundamentals-of-analytics-on-aws--part-2-espaol-latam/BUUYTM4AME": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/TQYK9FAWNA/amazon-quicksight--getting-started-espaol-latam/BBH7RXGUXY": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learning-plan/J38YWQY59M/data-analytics-learning-plan-includes-labs-espaol-latam/HE48D1RBAQ": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/C441JQQB8V/aws-database-offerings-espaol-latam/TC122S53G2": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/MCTSEY4ESQ/aws-cloud-essentials-for-business-leaders-espaol-latam/F7YHABU6SE": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/EMN6QJSA7Q/cloud-for-small-business-owners-espaol-latam/JS9Y7PDF7H": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/VTPP3S2SG8/job-roles-in-the-cloud-espaol-latam/QZCMP3Y3UK": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/FU5WCYVGKY/aws-cloud-quest-cloud-practitioner/UBG3N32DBX": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learning-plan/XKS3J4FAS7/cloud-essentials--knowledge-badge-readiness-path--includes-labs-espaol-latam/G15BBXQJYS": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/UQ8QN7VWU8/cloud-for-chros-espaol-latam/JUXY29F97V": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/YV25G7WUSE/introduction-to-amazon-q-developer-technical-espaol-latam/9YCD9NMTNB": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/ZUNND14QN5/prompt-engineering-with-amazon-q-developer-espaol-latam/BKWWE27VGJ": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/UZPTQZM7UT/software-development-with-amazon-q-developer-espaol-latam/PA42XD296E": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/building-an-ai-leading-organization": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/scaling-support-with-customer-agent": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/implementing-aeo-with-hubspot-certification": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/building-your-business-with-hubspot-smart-crm": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/building-your-business-with-marketing-hub-starter-es": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/building-your-business-with-sales-hub-starter-es": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/content-marketing": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/digital-marketing": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/email-marketing": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/frictionless-sales": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/how-to-use-the-whatsapp-native-integration-with-hubspot": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/hubspot-content-hub-software-es": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/hubspot-free-tools": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/hubspot-marketing-hub-software-es": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/hubspot-reporting": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/hubspot-sales-hub-software-es": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/hubspot-service-software": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/inbound-marketing-optimization": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/inbound-marketing": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/inbound-sales": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/inbound": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/sales-enablement": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/setting-up-hubspots-free-crm-features-for-growth": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/courses/social-media": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/lessons/training-managing-agents": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/lessons/enabling-sales-productivity-a-sales-leaders-ai-powered-guide": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/lessons/loop-marketing-fundamentals": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/lessons/building-an-ai-ready-data-foundation-in-hubspot": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.hubspot.com/es/lessons/data-cleanup-process-building-and-maintaining-a-clean-database": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "HubSpot Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.netacad.com/courses/ibm-foundations-understanding-ai?courseLang=es-XL": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AI Fundamentals: Foundations for Understanding AI",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.netacad.com/courses/ibm-language-vision-ai?courseLang=es-XL": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AI Fundamentals: Language and Vision in AI",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/ai-strategy": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Creating an Effective AI Strategy for Your Organization",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/ai-data-project-planning": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AI Project Planning: Data and Trust Strategies",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/artificial-intelligence-and-cybersecurity": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AI and Cybersecurity Ethics",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/artificial-intelligence-for-customer-service": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AI in Customer Service - Enhancing Support Experience",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/artificial-intelligence-for-marketing": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AI-Driven Marketing Strategies for Business Growth",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/change-management-for-ai-implementation": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AI Change Management Strategies &amp; Best Practices",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/critical-thinking-and-decision-making-with-data-and-ai": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Data-Driven Decision-Making Strategies",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/generative-ai-for-organizations": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Boost Productivity with Generative AI",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/prompt-engineering-techniques": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Advanced Techniques for Prompt Engineering",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/threat-modeling-for-ai-agents": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Understand AI Agent Risks and Mitigation Strategies",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/trusted-agentic-ai": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Understanding Trusted Agentic AI in Salesforce",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/machine-learning-predictions-quick-look": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Machine Learning Insights &amp; Decisions",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/knowledge-grounding-for-ai-quick-look": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Optimize Knowledge Content for AI Performance",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/model-fine-tuning": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Maximize Language Model Performance",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/image-generation-and-diffusion-models": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Learn Generative AI for Image Creation",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/data-analytics-fundamentals": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Data Analytics Basics for Beginners",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/modules/correlation-and-regression": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Correlation and Linear Regression Explained",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/trails/get-started-with-ai-data": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Introducción a la inteligencia artificial | Salesforce Trailhead",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/trails/gain-the-ai-skills-you-need-to-succeed": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Consiga las habilidades de IA que necesita para triunfar | Salesforce",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/trails/explore-generative-ai-tools": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Explorar herramientas de IA generativa | Salesforce Trailhead",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/trails/drive-ai-within-your-organization": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Fomentar el uso de IA en su organización | Salesforce Trailhead",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/trails/understand-data-for-ai": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Aprender sobre el uso de datos de la IA | Salesforce Trailhead",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://trailhead.salesforce.com/es/content/learn/trails/build-ai-productivity-and-prompting": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Desarrolle la productividad con IA y la elaboración de solicitudes",
    "detalle": "",
    "fecha": "2026-12-14"
   },
@@ -3861,6 +5641,1343 @@
    "codigo": 200,
    "titulo_pagina": "",
    "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/domina-la-ciberseguridad/digitalknowledge/seguridad-en-internet?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Navega de forma segura en internet",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/hablemos-de-comunicacion-digital/digitalknowledge/crea-documentos?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Crea tus propios documentos",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/colabora-en-la-red/digitalknowledge/herramientas-digitales-agenda-online?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Herramientas digitales para organizarte",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/actua-de-manera-digital/digitalknowledge/comercio-electronico?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Comercio electrónico",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-group/softskills/orialcli?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Orientación a la clientela",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillshop.exceedlms.com/student/collection/787525-ecommerce?sid=86b35405-14d9-453d-bbc7-844d69ee1fc3&sid_i=7": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Comercio electrónico : Google",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillshop.exceedlms.com/student/collection/798207-apps?sid=86b35405-14d9-453d-bbc7-844d69ee1fc3&sid_i=2": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de Desarrollo de Apps Móviles : Google",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://online.orangedigitalcenter.es/courses/19": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Búsqueda, acceso y uso de contenidos en Internet",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.sas.com/course/view.php?id=451": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso: Statistics 1: Introduction to ANOVA, Regression, and Logistic Regression",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/tm-threat-modeling-fundamentals/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Aspectos básicos de seguridad del modelado de las amenazas - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/get-started-cds/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Introducción al uso de Microsoft Dataverse - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/get-started-c-sharp-part-1/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Escribir el primer código con C# (Introducción a C#, parte 1) - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/describe-business-value-microsoft-power-platform/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Describir el valor empresarial de Microsoft Power Platform - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/get-started-c-sharp-part-3/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Adición de lógica a aplicaciones de consola de C# (Introducción a C#, parte 3) - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/get-started-c-sharp-part-4/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Trabajo con datos de variables en aplicaciones de consola de C# (Introducción a C#, parte 4) - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/intro-to-ml-with-python/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Introducción al aprendizaje automático con Python y Azure Notebooks - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/build-first-machine-operations-workflow/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Operacionalización de modelos de aprendizaje automático (MLOps) - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/ai-edge-engineer/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Ingeniero de inteligencia artificial en dispositivos perimetrales - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/create-powerapps/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Crear una aplicación de lienzo en Power Apps - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/work-power-virtual-agents/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Crear y publicar agentes con Microsoft Copilot Studio - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/develop-language-solutions-azure-ai/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Desarrollo de soluciones de lenguaje natural en Azure - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/create-app-models-business-processes/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Crear una aplicación basada en modelo en Power Apps - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/insight-visual-data/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Extracción de información de datos visuales en Azure - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/programacion/tec/introduccion-programacion?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Introducción a la programación",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/programacion/tec/introduccion-sql?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Introducción a SQL",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/programacion/tec/introduccion-pseint?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Introducción a PSeInt",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/programacion/tec/introduccion-java?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Introducción a Java",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/programacion/tec/java-I?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Java I",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/programacion/tec/java-II?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Java II",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://online.orangedigitalcenter.es/courses/34": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Protección de datos personales e identidad digital",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3825247?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3825251?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058922?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/atencion-al-cliente-y-ventas/tec/atencion-al-cliente?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Atención al cliente",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/atencion-al-cliente-y-ventas/tec/gestion-de-ventas?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Gestión de ventas",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/atencion-al-cliente-y-ventas/tec/canales-de-comunicacion?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Canales de comunicación",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/pathway-detail/es_ES/online-security?p=12345&content-lang=es-ES&locale=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Mi seguridad en la red",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/atencion-al-cliente-y-ventas/tec/introduccion-contact-center?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Introducción a los contact centers",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/empresas/tematicas/phishing?origen=TAL-FUNDAE": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "TemáTICas Phishing | Empresas | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/empresas/tematicas/iot?origen=TAL-FUNDAE": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "TemáTICas IoT | Empresas | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/empresas/tematicas/cloud?origen=TAL-FUNDAE": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "TemáTICas Cloud | Empresas | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/empresas/tematicas/malware?origen=TAL-FUNDAE": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "TemáTICas Malware | Empresas | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/empresas/tematicas/ransomware?origen=TAL-FUNDAE": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "TemáTICas Ransomware | Empresas | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/empresas/tematicas/ingenieria-social?origen=TAL-FUNDAE": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "TemáTICas Ingeniería social | Empresas | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/empresas/tematicas/gestion-incidentes-seguridad?origen=TAL-FUNDAE": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "TemáTICas Gestión de incidentes de seguridad | Empresas | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/empresas/tematicas/teletrabajo?origen=TAL-FUNDAE": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "TemáTICas Teletrabajo | Empresas | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/empresas/tematicas/autenticacion?origen=TAL-FUNDAE": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "TemáTICas Autenticación | Empresas | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/ciudadania/tematicas/virus-amenazas": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Virus y otras amenazas | Ciudadanía | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/ciudadania/tematicas/contrasenas-seguras": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Gestión de contraseñas seguras | Ciudadanía | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/ciudadania/tematicas/dispositivos-moviles": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Configuraciones en dispositivos móviles | Ciudadanía | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/ciudadania/tematicas/configuraciones-dispositivos": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Configuraciones básicas de seguridad | Ciudadanía | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/ciudadania/tematicas/copias-seguridad": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Copias de seguridad | Ciudadanía | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/ciudadania/tematicas/criptomonedas": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Criptomonedas | Ciudadanía | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/ciudadania/tematicas/ingenieria-social-fraudes-online": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Ingeniería social y fraudes online | Ciudadanía | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.incibe.es/ciudadania/tematicas/privacidad": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Privacidad, identidad digital y reputación online | Ciudadanía | INCIBE",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/ciberseguridad/tec/fundamentos-ciberseguridad-I?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Fundamentos de Ciberseguridad I",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/ciberseguridad/tec/fundamentos-ciberseguridad-II?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Fundamentos de Ciberseguridad II",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/ciberseguridad/tec/gestion-gobierno-de-seguridad?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Gestión y gobierno de la seguridad",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/ciberseguridad/tec/pentesting?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Pentesting",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/ciberseguridad/tec/analisis-forense?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Análisis forense",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/ciberseguridad/tec/Ciberseguridad-cloud?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Ciberseguridad en cloud",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/ciberseguridad/tec/Ciberseguridad-industrial?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Ciberseguridad industrial",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/ciberseguridad/tec/soc?p=12345&locale=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "SOC - Centro de Operaciones de Seguridad",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learning.lpi.org/es/learning-materials/010-160/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Linux Essentials",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learning.lpi.org/es/learning-materials/030-100/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Web Development Essentials",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/work-with-data-in-a-canvas-app/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Trabajar con datos en una aplicación de lienzo de Power Apps - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/paths/work-power-platform-teams/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Crear aplicaciones, copilotos y flujos con Microsoft Dataverse y Teams - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/modules/clean-data-power-bi/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Limpiar, transformar y cargar datos en Power BI - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://learn.microsoft.com/es-es/training/modules/configure-semantic-model-power-bi/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Configurar un modelo semántico en Power BI Desktop - Training | Microsoft Learn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/PLAN-BFB9EE6140A8?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/PLAN-9BC1575F55B8?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/contenidos/especialidades_programacion/es/frontend/landing/content/index_fe.html?content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Learning to Earning",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/contenidos/especialidades_programacion/es/backend/landing/content/index_be.html?content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Learning to Earning",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/contenidos/especialidades_programacion/es/bigdata/landing/content/index_big.html?content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Learning to Earning",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/contenidos/especialidades_ciber/es/pentester/landing/content/index_pent.html?content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Learning to Earning",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/contenidos/especialidades_ciber/es/ciber_cloud/landing/content/index_cd.html?content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Learning to Earning - Analista SOC Nivel 1",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/contenidos/especialidades_ciber/es/analista_soc/landing/content/index_soc.html?content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Learning to Earning - Analista SOC Nivel 1",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillshop.exceedlms.com/student/collection/686139-business-online?sid=9148a9c7-56d0-416c-87db-3ecbdba40634&sid_i=12": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Promociona una empresa online : Google",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillshop.exceedlms.com/student/collection/694693-promote-business-online?sid=9148a9c7-56d0-416c-87db-3ecbdba40634&sid_i=17": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Promociona una empresa con publicidad online : Google",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillshop.exceedlms.com/student/collection/672608-connect-with-mobile?locale=es": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Conecta con los clientes a través de los móviles : Google",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillshop.exceedlms.com/student/collection/711435-promote-with-content?sid=9148a9c7-56d0-416c-87db-3ecbdba40634&sid_i=23": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Promociona una empresa con contenido : Google",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.skills.google/paths/420": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Principiante: Certificado de Google Cloud Data Analytics | Google Skills",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.skills.google/paths/419": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Principiante: Certificado de Google Cloud Cybersecurity | Google Skills",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.skills.google/paths/708": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Centro de contacto como servicio (CCaaS) | Google Skills",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.skills.google/paths/183": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Avanzado: Ruta de aprendizaje IA generativa para desarrolladores | Google Skills",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/contenidos/especialidades_programacion/es/apptester/landing/content/index_app.html?content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Learning to Earning",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/contenidos/especialidades_programacion/es/mobileapps/landing/content/index_mapp.html?content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Learning to Earning",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/contenidos/especialidades_programacion/es/powerapps/landing/content/index_pa.html?content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Learning to Earning",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/data-analytics/tec/fundamentos-dataanalytics?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Fundamentos de data analytics",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/data-analytics/tec/consultasql-dataanalytics?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Consultas avanzadas con SQL",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/data-analytics/tec/metodosestadisticos-dataanalytics?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Métodos estadísticos en data analytics",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.netacad.com/courses/cybersecurity-essentials?courseLang=es-XL&instance_id=483705c9-e11c-42a5-a49e-49a2ed0de447": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Fundamentos de Ciberseguridad",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://share.articulate.com/Dj4YJa3Qccjh8cfDqGbGb": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://e.huawei.com/es/talent/ict-academy/#/ict-courses-detail?courseId=ApvDSOLqbyU5C1xO37sH-SLGCUg": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://e.huawei.com/en/talent/#/course/course-details?applicationId=1739531853365&courseType=ICT&invitedCode=zZ93oY&urlForm=myclass": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/inteligencia-artificial/digitalknowledge/introduction-gen-ai-es?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Introducción a la IA generativa",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/inteligencia-artificial/digitalknowledge/mastering-prompting-es?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Dominando el prompting",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/inteligencia-artificial/digitalknowledge/responsible-use-gen-ai-es?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Uso responsable de la IA generativa",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://online.orangedigitalcenter.es/courses/149": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Introducción a Scratch: primeros pasos de programación",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://online.orangedigitalcenter.es/courses/150": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Scratch para usuarios intermedios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://online.orangedigitalcenter.es/courses/21": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Introducción a AppInventor: crea aplicaciones móviles",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058915?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3946111?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058886?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058914?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058910?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3825461?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3826474?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/PLAN-8749C02A78EC?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058911?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3826580?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://iedra.uned.es/courses/course-v1:UNED-DigitAll+43404_CD_BusquedaA1+2025/about": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Competencias digitales. Búsqueda y gestión de información y datos. Básico 1 (A1) | UNED Abierta",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://iedra.uned.es/courses/course-v1:UNED-DigitAll+43562_CD_BusquedaA2+2025/about": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Competencias digitales. Búsqueda y gestión de información y datos. Básico 2 (A2) | UNED Abierta",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://iedra.uned.es/courses/course-v1:UNED-DigitAll+43564_CD_BusquedaB2+2025/about": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Competencias digitales. Búsqueda y gestión de información y datos. Intermedio 2 (B2) | UNED Abierta",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://iedra.uned.es/courses/course-v1:UNED-DigitAll+43568_CD_BusquedaC1+2025/about": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Competencias digitales. Búsqueda y gestión de información y datos. Avanzado 1 (C1) | UNED Abierta",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://iedra.uned.es/courses/course-v1:UNED-DigitAll+43570_CD_BusquedaC2+2025/about": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Competencias digitales. Búsqueda y gestión de información y datos. Avanzado 2 (C2) | UNED Abierta",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://iedra.uned.es/courses/course-v1:UNED-DigitAll+43598_CD_SeguridadA2+2025/about": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Competencias digitales. Seguridad. Básico 2 (A2) | UNED Abierta",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://iedra.uned.es/courses/course-v1:UNED-DigitAll+43602_CD_SeguridadB2+2025/about": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Competencias digitales. Seguridad. Intermedio 2 (B2) | UNED Abierta",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://iedra.uned.es/courses/course-v1:UNED-DigitAll+43604_CD_SeguridadC1+2025/about": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Competencias digitales. Seguridad. Avanzado 1 (C1) | UNED Abierta",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://iedra.uned.es/courses/course-v1:UNED-DigitAll+43606_CD_SeguridadC2+2025/about": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Competencias digitales. Seguridad. Avanzado 2 (C2) | UNED Abierta",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://dolphin.overlapdemo.com/fundae/ccptv/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://dolphin.overlapdemo.com/fundae/csoc/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://dolphin.overlapdemo.com/fundae/md/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://dolphin.overlapdemo.com/fundae/vce/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://dolphin.overlapdemo.com/fundae/nfrcc/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/iniciacion-a-la-inteligencia-artificial?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/productividad-google-docs?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/explora-3D-ia?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/branding-ia-marca?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/emprender-ia-idea-negocio?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/herramientas-ia-podcast?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/emprender-ia-estrategia-marca?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/ciberseguridad-cloud-normativa-forense?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/hacking-etico-pentesting-intermedio?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/mi-marca-en-internet?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/herramientas-digitales-pymes-y-autonomos?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/planificacion-analisis-meta-business?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/introduccion-comercio-electronico?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/mejora-empleabilidad-inteligencia-artificial?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/ia-marca-contenido-redes?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.cibervoluntarios.org/es/formacion-gratuita/aprende-a-tu-ritmo/cursos/herramientas-IA-marketing-digital?origin=fundae": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Cibervoluntarios",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/inteligencia-artificial/digitalknowledge/vision-generativa-ia?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Una visión de 360° de la IA generativa",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/inteligencia-artificial/digitalknowledge/inteligencia-artificial-agencial?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Inteligencia artificial agéntica",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/inteligencia-artificial/digitalknowledge/inteligencia-artificial-aprendizaje-automatico?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Inteligencia artificial y machine learning",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/inteligencia-artificial/digitalknowledge/aplicaciones-ia-sectores-industriales-clave?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Aplicaciones de la IA en sectores clave",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/inteligencia-artificial/digitalknowledge/responsabilidad-regulacion-ia?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Responsabilidad y regulación de la IA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://fundae.aulaslms.com/login/index.php": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "BABEL: Iniciar sesión en el sitio",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://founderz.com/es/skilling/ia-para-entidades-sociales/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "IA para entidades sociales | Founderz",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/inteligencia-artificial/digitalknowledge/using-generative-ai-for-job-seeking-es?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Uso de la IA generativa para buscar empleo",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/inteligencia-artificial/digitalknowledge/critical-thinking-identifying-ai-risks-es?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Pensamiento crítico: identificando los riesgos de la IA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.l2eportal.accenture.com/course-detail/learningcenter/es/courses/inteligencia-artificial/digitalknowledge/critical-thinking-evaluating-ai-outputs-es?p=12345&locale=es-ES&content-lang=es-ES": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Pensamiento crítico: evaluando las respuestas de la IA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learning-plan/G8ENMJ5QBE/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/5YB3FCEE1H/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/2UE5PPMPPZ/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/63KTRM86DQ/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/XBNAVKA88J/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/XDC51QHE4W/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/CZ6AFW69H4/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/HU1FQRGDDZ/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/TM4ZAXTGEZ/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/UBHK3M9YGK/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/3CYAKC9X7J/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/U6RG471X6Z/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/2VNY7PZH5D/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/FJ1W4H4Y4J/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/8XT2XRPFE8/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/KVPRK6263T/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/PBHFT7NDMR/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/D9PHJ3Y1A2/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/R9R8GZ9TJ1/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/X1H7K5U5VH/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/UJP5BWF9QA/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/W2KFDZAWAK/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/QUFKB7MN86/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skillbuilder.aws/learn/A3U2U9VGMX/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AWS Skill Builder",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4076311?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/URL-DE384A47103B?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://skills.yourlearning.ibm.com/activity/PLAN-243B970DFC51?utm_campaign=open-Digitalizate": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "IBM SkillsBuild",
+   "detalle": "a la portada o al inicio de sesión: https://sb-auth.skillsbuild.org/login?client_id=yl-internal-adopter&learning_path=https%3A%2F%2Fskills.yourlearning.ibm.com%2F&redirect_uri=https%3A%2F%2Fskills.yourlearning.ibm.com%2Foauth%2Fcallback",
+   "fecha": "2026-12-14"
+  },
+  "https://formacion.intef.es/abierta/course/view.php?id=121": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | INTEF FORMACION ABIERTA",
+   "detalle": "a la portada o al inicio de sesión: https://formacion.intef.es/abierta/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://formacion.intef.es/abierta/course/view.php?id=127": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | INTEF FORMACION ABIERTA",
+   "detalle": "a la portada o al inicio de sesión: https://formacion.intef.es/abierta/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://formacion.intef.es/abierta/course/view.php?id=129": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | INTEF FORMACION ABIERTA",
+   "detalle": "a la portada o al inicio de sesión: https://formacion.intef.es/abierta/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://formacion.intef.es/abierta/course/view.php?id=130": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | INTEF FORMACION ABIERTA",
+   "detalle": "a la portada o al inicio de sesión: https://formacion.intef.es/abierta/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://formacion.intef.es/abierta/course/view.php?id=144": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | INTEF FORMACION ABIERTA",
+   "detalle": "a la portada o al inicio de sesión: https://formacion.intef.es/abierta/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://formacion.intef.es/abierta/course/view.php?id=96": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | INTEF FORMACION ABIERTA",
+   "detalle": "a la portada o al inicio de sesión: https://formacion.intef.es/abierta/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://formacion.intef.es/abierta/course/view.php?id=99": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | INTEF FORMACION ABIERTA",
+   "detalle": "a la portada o al inicio de sesión: https://formacion.intef.es/abierta/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://formacion.intef.es/abierta/course/view.php?id=100": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | INTEF FORMACION ABIERTA",
+   "detalle": "a la portada o al inicio de sesión: https://formacion.intef.es/abierta/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://formacion.intef.es/abierta/course/view.php?id=103": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | INTEF FORMACION ABIERTA",
+   "detalle": "a la portada o al inicio de sesión: https://formacion.intef.es/abierta/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://formacion.intef.es/abierta/course/view.php?id=105": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | INTEF FORMACION ABIERTA",
+   "detalle": "a la portada o al inicio de sesión: https://formacion.intef.es/abierta/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://formacion.intef.es/abierta/course/view.php?id=114": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | INTEF FORMACION ABIERTA",
+   "detalle": "a la portada o al inicio de sesión: https://formacion.intef.es/abierta/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://formacion.intef.es/abierta/course/view.php?id=113": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | INTEF FORMACION ABIERTA",
+   "detalle": "a la portada o al inicio de sesión: https://formacion.intef.es/abierta/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://formacion.intef.es/abierta/course/view.php?id=98": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | INTEF FORMACION ABIERTA",
+   "detalle": "a la portada o al inicio de sesión: https://formacion.intef.es/abierta/login/index.php",
    "fecha": "2026-12-14"
   },
   "https://www.skills.google/course_templates/888?locale=es": {
@@ -4318,42 +7435,42 @@
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://skillbuilder.aws/learn/16ASDUHF86/fundamentals-of-machine-learning-and-artificial-intelligence/M7JZCTA94N": {
+  "https://skillbuilder.aws/learn/16ASDUHF86/fundamentals-of-machine-learning-and-artificial-intelligence-espaol-latam/H18JA3M4UU": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "AWS Skill Builder",
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://skillbuilder.aws/learn/ZEVZZ1D4AS/introduction-to-generative-ai--art-of-the-possible/Y7MTGJCW1U": {
+  "https://skillbuilder.aws/learn/ZEVZZ1D4AS/introduction-to-generative-ai--art-of-the-possible-espaol-latam/M9VYPUNTTN": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "AWS Skill Builder",
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://skillbuilder.aws/learn/FKXM21R555/fundamentals-of-generative-ai/ZFX96NREH4": {
+  "https://skillbuilder.aws/learn/FKXM21R555/fundamentals-of-generative-ai-espaol-latam/S3QSYSCJ52": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "AWS Skill Builder",
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://skillbuilder.aws/learn/9EBNY921AD/generative-ai-for-executives/YF6GW2BT1E": {
+  "https://skillbuilder.aws/learn/9EBNY921AD/generative-ai-for-executives-espaol-latam/S2G386WQ77": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "AWS Skill Builder",
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://skillbuilder.aws/learn/1H631ZWCTP/responsible-artificial-intelligence-practices/BN51NEFJNG": {
+  "https://skillbuilder.aws/learn/1H631ZWCTP/responsible-artificial-intelligence-practices-espaol-latam/UCPWCMQ9U6": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "AWS Skill Builder",
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://skillbuilder.aws/learn/VF6H4SZ1BU": {
+  "https://skillbuilder.aws/learn/VF6H4SZ1BU/foundations-of-prompt-engineering-espaol-latam/K2FCJTAX2B": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "AWS Skill Builder",
@@ -4367,21 +7484,21 @@
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://skillbuilder.aws/learn/PTE2HJ93MS/setup-amazon-q-developer-/3PJNRCN3BY": {
+  "https://skillbuilder.aws/learn/PTE2HJ93MS/setup-amazon-q-developer-espaol-latam/BC5QCGTZZA": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "AWS Skill Builder",
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://skillbuilder.aws/learn/MRAJEZFMW7/building-language-models-on-aws/HC76V3KSK4": {
+  "https://skillbuilder.aws/learn/MRAJEZFMW7/building-language-models-on-aws-espaol-latam/QNC8THQXN9": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "AWS Skill Builder",
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials-espaol-de-espaa/22YKTHGJVW": {
+  "https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials-espaol-latam/RX7XZB6CTM": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "AWS Skill Builder",
@@ -5228,6 +8345,153 @@
    "detalle": "",
    "fecha": "2026-12-14"
   },
+  "https://www.edx.org/learn/government/inter-american-development-bank-gobierno-digital": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "IDBx: Gobierno digital | edX",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.edx.org/learn/business-administration/inter-american-development-bank-diseno-de-proyectos-de-gobierno-digital": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "IDBx: Diseño de proyectos de gobierno digital | edX",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.caf.com/es/capacitaciones/rol-de-los-datos-y-las-innovaciones-digitales-en-la-integridad-de-las-contrataciones-publicas/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.caf.com/es/capacitaciones/govtech-y-el-futuro-del-gobierno/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://clad.org/cladcourse/curso-mooc-internacional-clad---caf-gobierno-del-futuro-prospectiva-datos-e-inteligencia-artificial-para-las-pol-ticas-p-blicas": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "CLAD",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://clad.org/cladcourse/curso-mooc-internacional-clad---pnud-innovaci-n-p-blica-en-la-era-digital-creatividad-y-herramientas-para-transformar-el-estado": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "CLAD",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.youthacademy.comcytcentral.org/ai-with-matlab?lang=es": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.youthacademy.comcytcentral.org/computer-vision-image-proc-matlab?lang=es": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.youthacademy.comcytcentral.org/cs-fundamentals-express?lang=es": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitacion.agesic.gub.uy/course/view.php?id=305": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Usuario gub.uy - Usuario Único del Estado",
+   "detalle": "a la portada o al inicio de sesión: https://mi.iduruguay.gub.uy/login?process_state=6NJ52Lq9BAv-5BmsC3S7mzv6sYuOIvGHdZjjA6TY5iY&minimalista=False",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitacion.agesic.gub.uy/course/view.php?id=353": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Usuario gub.uy - Usuario Único del Estado",
+   "detalle": "a la portada o al inicio de sesión: https://mi.iduruguay.gub.uy/login?process_state=wUXRm1jJA2FW2-v4Bxap26MmFzE0ooq6IQ-P_cU-fgA&minimalista=False",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitacion.agesic.gub.uy/course/view.php?id=379": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Usuario gub.uy - Usuario Único del Estado",
+   "detalle": "a la portada o al inicio de sesión: https://mi.iduruguay.gub.uy/login?process_state=z3p9qngTDtrRAq3JfX9GMEhcGZrJDEsI6ENMFTf294E&minimalista=False",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitacion.agesic.gub.uy/course/view.php?id=421": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Usuario gub.uy - Usuario Único del Estado",
+   "detalle": "a la portada o al inicio de sesión: https://mi.iduruguay.gub.uy/login?process_state=0VncxYWdlYUbVdxBcyM5dT10wh3K8_SPJX-7xIMt_qI&minimalista=False",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitacion.agesic.gub.uy/course/view.php?id=424": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Usuario gub.uy - Usuario Único del Estado",
+   "detalle": "a la portada o al inicio de sesión: https://mi.iduruguay.gub.uy/login?process_state=Rp_m1PdFrfLXERP9diyCrzMm5q3Dn1LLj6-snT0wuKc&minimalista=False",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitacion.agesic.gub.uy/course/view.php?id=423": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Usuario gub.uy - Usuario Único del Estado",
+   "detalle": "a la portada o al inicio de sesión: https://mi.iduruguay.gub.uy/login?process_state=RDKvBqCexq8gaNpo-rknX64gGqzcFtQXJprbJWgTLJQ&minimalista=False",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitacion.agesic.gub.uy/course/view.php?id=422": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Usuario gub.uy - Usuario Único del Estado",
+   "detalle": "a la portada o al inicio de sesión: https://mi.iduruguay.gub.uy/login?process_state=O8P8YKDUdZ6YRQR5-xFJtv1Egi1Txby2LCjvSWkZpTM&minimalista=False",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitacion.agesic.gub.uy/course/view.php?id=425": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Usuario gub.uy - Usuario Único del Estado",
+   "detalle": "a la portada o al inicio de sesión: https://mi.iduruguay.gub.uy/login?process_state=yC87NYlC9Ml34tDrUavhiYbDOYwoJG47fFktThq8XlU&minimalista=False",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitacion.agesic.gub.uy/course/view.php?id=428": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Usuario gub.uy - Usuario Único del Estado",
+   "detalle": "a la portada o al inicio de sesión: https://mi.iduruguay.gub.uy/login?process_state=f1pY5kd2ifq5Z6FKy6Lgb9V0RRhXpZqQ7fRG0UIBTs4&minimalista=False",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitacion.agesic.gub.uy/course/view.php?id=426": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Usuario gub.uy - Usuario Único del Estado",
+   "detalle": "a la portada o al inicio de sesión: https://mi.iduruguay.gub.uy/login?process_state=wH5RK08fVCR7TVZ6Xk71reqWGSf_G-dh43qw0-w1pLY&minimalista=False",
+   "fecha": "2026-12-14"
+  },
+  "https://academy.itu.int/training-courses/full-catalogue/ai-governance-fundamentals": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AI governance: fundamentals | ITU Academy",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.coursera.org/learn/global-mooc-on-the-ethics-of-ai": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "MOOC internacional sobre la ética de la IA | Coursera",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
   "https://edutin.com/curso-de-ia-para-analisis-de-datos": {
    "estado": "responde",
    "codigo": 200,
@@ -5690,24 +8954,10 @@
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://cursos.saturdays.ai/courses/generative-multimodal-ai-course": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "🌊 IA Generativa",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
   "https://cursos.saturdays.ai/courses/aprendizaje-refuerzo": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "Curso de Reinforcement Learning",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://cursos.saturdays.ai/courses/curso-numpy": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "🧮 Curso de NumPy",
    "detalle": "",
    "fecha": "2026-12-14"
   },
@@ -5729,6 +8979,391 @@
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "Inteligencia Artificial para océanos",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-claude-code": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de Claude Code [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-claude": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de Claude [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-abastecimiento-y-compras": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para abastecimiento y compra [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-analisis-de-metricas-de-marketing": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para análisis de métricas de marketing [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-analisis-y-control-financiero": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para análisis y control financiero [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-auditoria-y-analisis-contable": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para auditoría y análisis contable [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-cierre-de-ventas": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para cierre de ventas [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-clima-organizacional-y-comunicacion-interna": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para clima organizacional y comunicación interna [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-comunicacion-institucional-y-relaciones-internas": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para la comunicación institucional y las relaciones internas [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-direccion-comercial": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para dirección comercial [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-estrategia-de-marketing": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para estrategia de marketing [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-generacion-de-leads": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para generación de leads [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-gestion-de-proyectos-tecnologicos": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para gestión de proyectos tecnológicos [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-gestion-del-conocimiento-en-servicio-al-cliente": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para gestión del conocimiento en servicio al cliente [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-gestion-del-desempeno-y-desarrollo": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para gestión del desempeño y desarrollo [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-gestion-financiera": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para gestión financiera [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-impuestos-y-cumplimiento-fiscal": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para impuestos y cumplimiento fiscal [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-induccion-y-capacitacion": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para inducción y capacitación [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-informes-contables-y-estados-financieros": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para informes contables y estados financieros [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-la-experiencia-del-cliente": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para la experiencia del cliente [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-marketing-audiovisual": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para marketing audiovisual [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-negociacion-de-ventas": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para negociación de ventas [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-planeacion-y-control-administrativo": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para planeación y control administrativo [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-planeacion-y-presupuestacion": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para planeación y presupuestación [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-posproduccion": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para posproducción [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-preproduccion": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para preproducción [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-procesos-logisticos": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para procesos logísticos [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-produccion-audiovisual": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para producción audiovisual [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-produccion": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para producción [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-publicidad": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para publicidad [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-reclutamiento-y-seleccion": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para reclutamiento y selección [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-registro-financiero": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para registro financiero [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-registro-y-control-contable": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para registro y control contable [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-soporte-e-infraestructura": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para soporte e infraestructura [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-supervisores-de-servicio-al-cliente": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para supervisores de servicio al cliente [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-tecnologia": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para tecnología [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-ia-para-transporte-y-distribucion": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de IA para transporte y distribución [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://edutin.com/curso-de-sql-server": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de SQL Server [Gratis y Certificado]",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://es.khanacademy.org/computing/ap-computer-science-principles/x2d2f703b37b450a3:online-data-security": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Client Challenge",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://es.khanacademy.org/computing/ap-computer-science-principles/programming-101": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Client Challenge",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://cursos.saturdays.ai/courses/pythonbasic": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "🐍 Python 4 A.I.",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://cursos.saturdays.ai/courses/llm-especializacion": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "LLMs Especialización",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://code.org/es-LA/hour-of-ai": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "The Hour of AI | CodeAI",
+   "detalle": "https://code.org/es/hour-of-ai",
+   "fecha": "2026-12-14"
+  },
+  "https://www.edx.org/learn/linux/the-linux-foundation-introduccion-a-linux": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "LinuxFoundationX_UPValenciaX: Introducción a Linux | edX",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.edx.org/learn/python/the-university-of-michigan-estructuras-de-datos-con-python": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "MichiganX: Estructuras de Datos con Python | edX",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.edx.org/learn/engineering/logyca-inteligencia-artificial-en-la-logistica": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "logycaX: Inteligencia Artificial en la Logística | edX",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.edx.org/learn/artificial-intelligence/universidad-del-rosario-ia-generativa-en-el-flujo-de-trabajo-cientifico": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "URosarioX: IA Generativa en el flujo de trabajo científico | edX",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.edx.org/learn/economics-finance/universidad-del-rosario-valoracion-y-venta-de-empresas-con-herramientas-de-ia": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "URosarioX: Valoración y venta de empresas con herramientas de IA | edX",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.edx.org/learn/data-analysis/universidad-del-rosario-introduccion-a-data-analytics-para-economistas": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "URosarioX: Introducción a data analytics para economistas | edX",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.edx.org/learn/data-mining/universidades-anahuac-mineria-de-datos-analisis-de-la-canasta-de-compra": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "AnahuacX: Minería de Datos: Análisis de la Canasta de Compra | edX",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.edx.org/learn/data-analysis/universidad-galileo-estadistica-aplicada-a-los-negocios": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "GalileoX: Estadística Aplicada a los Negocios | edX",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.edx.org/learn/r-programming/tecnologico-de-monterrey-algoritmos-y-programacion-en-r": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "TecdeMonterreyX: Algoritmos y Programación en R | edX",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.freecodecamp.org/espanol/news/curso-de-javascript-desde-cero-aprende-javascript/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Curso de JavaScript desde cero - Aprende JavaScript",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.freecodecamp.org/espanol/news/tutorial-que-es-analisis-de-datos-como-visualizar-datos-con-python-numpy-pandas-matplotlib-y-seaborn/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Tutorial: ¿Qué es el Análisis de Datos? Cómo visualizar datos con Python, Numpy, Pandas, Matplotlib y Seaborn",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://www.freecodecamp.org/espanol/news/el-manual-de-python/": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "El Manual de Python",
    "detalle": "",
    "fecha": "2026-12-14"
   }

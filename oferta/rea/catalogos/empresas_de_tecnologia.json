@@ -1700,75 +1700,6 @@
    "verificacion": "catalogo"
   },
   {
-   "URL": "https://www.netacad.com/courses/apply-ai-build-your-resume-ai?courseLang=es-XL",
-   "Título": "Aplica IA: Actualiza tu currículum",
-   "Institución": "Cisco (Cisco Networking Academy)",
-   "País": "Estados Unidos",
-   "Tipo_Recurso": "curso en línea",
-   "Temas_Específicos": "Hoja de vida con IA; sistemas de filtrado de candidatos (ATS); privacidad",
-   "Idioma": "traducción del inglés",
-   "Fecha_Publicación": "N/D",
-   "Calidad": "B",
-   "Fecha_Búsqueda": "2026-12-15",
-   "Observaciones": "Curso gratuito de Cisco Networking Academy con registro. La ficha es una aplicación que solo muestra contenido con JavaScript; se leyeron el título y la descripción en español de la propia ficha. Serie «Aplica IA» de cursos cortos. Horas y módulos: sin dato.",
-   "plataforma": "Cisco Networking Academy (netacad.com)",
-   "area_guia": "IA aplicada al trabajo",
-   "descripcion": "Enseña a usar herramientas de IA para redactar una hoja de vida que supere los filtros automáticos de selección y llame la atención de quien contrata, cuidando la privacidad de los datos propios.",
-   "contenidos": [],
-   "resultados_aprendizaje": [],
-   "herramientas": [],
-   "publico": "sin dato",
-   "requisitos": "sin dato",
-   "nivel": "inicial",
-   "horas": null,
-   "modalidad": "a ritmo propio",
-   "acceso": "registro gratuito",
-   "certificado": "sin dato",
-   "pago_para_practicar": false,
-   "licencia": "sin dato",
-   "tema_demanda": [
-    "redactar, resumir y manejar documentos"
-   ],
-   "competencia_unesco": "Gestión y ejecución digital",
-   "usa_ia": true,
-   "verificacion": "catalogo"
-  },
-  {
-   "URL": "https://www.netacad.com/courses/apply-ai-find-insights-ai?courseLang=es-XL",
-   "Título": "Aplicar IA: Analizar opiniones de clientes",
-   "Institución": "Cisco (Cisco Networking Academy)",
-   "País": "Estados Unidos",
-   "Tipo_Recurso": "curso en línea",
-   "Temas_Específicos": "Análisis de opiniones de clientes con IA",
-   "Idioma": "traducción del inglés",
-   "Fecha_Publicación": "N/D",
-   "Calidad": "B",
-   "Fecha_Búsqueda": "2026-12-15",
-   "Observaciones": "Curso gratuito de Cisco Networking Academy con registro. La ficha es una aplicación que solo muestra contenido con JavaScript; se leyeron el título y la descripción en español de la propia ficha. Serie «Aplica IA» de cursos cortos. Horas y módulos: sin dato.",
-   "plataforma": "Cisco Networking Academy (netacad.com)",
-   "area_guia": "IA aplicada al trabajo",
-   "descripcion": "Curso corto para aprender a analizar opiniones de clientes con herramientas de IA.",
-   "contenidos": [],
-   "resultados_aprendizaje": [],
-   "herramientas": [],
-   "publico": "sin dato",
-   "requisitos": "sin dato",
-   "nivel": "inicial",
-   "horas": null,
-   "modalidad": "a ritmo propio",
-   "acceso": "registro gratuito",
-   "certificado": "sin dato",
-   "pago_para_practicar": false,
-   "licencia": "sin dato",
-   "tema_demanda": [
-    "atender y responder a clientes",
-    "hojas de cálculo, datos y reportes"
-   ],
-   "competencia_unesco": "Gobernanza y uso de los datos",
-   "usa_ia": true,
-   "verificacion": "catalogo"
-  },
-  {
    "URL": "https://www.netacad.com/courses/data-analytics-essentials?courseLang=es-XL",
    "Título": "Introducción a los conceptos básicos del análisis de datos (Data Analytics Essentials)",
    "Institución": "Cisco (Cisco Networking Academy)",
@@ -3650,7 +3581,7 @@
    "verificacion": "abierto"
   },
   {
-   "URL": "https://academy.hubspot.com/es/courses/seo-training",
+   "URL": "https://academy.hubspot.com/es/courses/aeo-fundamentals-certification",
    "Título": "Certificación en optimización para motores de respuesta (AEO)",
    "Institución": "HubSpot (HubSpot Academy)",
    "País": "Estados Unidos",
@@ -3660,7 +3591,7 @@
    "Fecha_Publicación": "N/D",
    "Calidad": "A",
    "Fecha_Búsqueda": "2026-12-15",
-   "Observaciones": "Curso con certificación gratuita, producido en español por profesores de HubSpot para Latinoamérica e Iberia. Pide cuenta gratuita de HubSpot Academy. No depende del software de HubSpot; usa Google Search Console y GA4, que son gratuitos.",
+   "Observaciones": "Curso con certificación gratuita, producido en español por profesores de HubSpot para Latinoamérica e Iberia. Pide cuenta gratuita de HubSpot Academy. No depende del software de HubSpot; usa Google Search Console y GA4, que son gratuitos. La dirección anterior (seo-training) redirige a esta.",
    "plataforma": "HubSpot Academy",
    "area_guia": "IA aplicada al trabajo",
    "descripcion": "Enseña a lograr que el contenido de una empresa aparezca en buscadores y sea citado por los asistentes de IA que responden preguntas. Parte de los fundamentos de posicionamiento web y sigue con planeación, optimización y medición para ambos entornos.",
@@ -3893,6 +3824,16 @@
    "Título": "Formación de BBVA en IA",
    "URL": "https://www.bbva.com/es/trabajo-empleo-empresa/formacion-trabajo/",
    "motivo": "No se halló catálogo de cursos abiertos: la formación en IA de BBVA es interna para empleados o se hace con terceros (FAD Juventud, 2024)"
+  },
+  {
+   "Título": "Aplica IA: Actualiza tu currículum",
+   "URL": "https://www.netacad.com/courses/apply-ai-build-your-resume-ai?courseLang=es-XL",
+   "motivo": "Retirado en la revisión del 14 de diciembre de 2026: la ficha lista alemán, inglés, francés e italiano; no hay versión en español."
+  },
+  {
+   "Título": "Aplicar IA: Analizar opiniones de clientes",
+   "URL": "https://www.netacad.com/courses/apply-ai-find-insights-ai?courseLang=es-XL",
+   "motivo": "Retirado en la revisión del 14 de diciembre de 2026: la ficha lista alemán, inglés, francés e italiano; no hay versión en español."
   }
  ],
  "no_se_pudo_recorrer": [
@@ -3908,5 +3849,5 @@
   "https://www.intel.la/content/www/xl/es/corporate/artificial-intelligence/digital-readiness-home.html (Intel): respondió 403 a la descarga directa; solo se leyó la página de AI for Citizens",
   "https://trailhead.salesforce.com/es/search?keywords=... (buscador de Trailhead): solo con JavaScript; se recorrieron las rutas «Conviértase en Agentblazer Champion 2026» e «Impulsar la productividad con Salesforce AI» y sus módulos"
  ],
- "notas": "cursos_en_el_catalogo es una suma aproximada de lo que cada catálogo declara o deja contar: 550 fichas en IBM SkillsBuild (227 en español), 469 resultados en HubSpot Academy en español, 43 cursos con versión en español en el mapa de Cisco NetAcad, unos 65 cursos en el mapa de Santander Open Academy, 13 cursos en Hugging Face Learn y 14 en la portada de Anthropic Academy; Trailhead, OpenAI, SAP, Meta, Oracle y NVIDIA no dan un total legible. IBM SkillsBuild es la mayor fuente: sus 30 fichas quedan como «catalogo» porque el aula pide sesión, pero la API trae temario y resultados de aprendizaje. Casi todo es traducción del inglés; son originales en español el curso de HubSpot y, según parece, los propios de Santander. Todos los cursos de Santander Open Academy muestran «Abierto hasta el 31 de diciembre de 2026»: suele ser una vigencia anual que se renueva, pero hay que confirmarlo en enero de 2027. En Cisco NetAcad los datos de horas y módulos vienen de un catálogo de abril de 2024 alojado por una academia Cisco universitaria, no de la ficha viva. En Trailhead se dejaron fuera los módulos que solo sirven para operar productos de Salesforce; los que quedan con calidad C están muy ligados a la marca. Fecha_Publicación queda en N/D casi siempre porque las fichas no la muestran. Las horas de Trailhead y HubSpot se pasaron de minutos a horas. En IBM la duración viene por rangos, así que horas queda en null y el rango va en Observaciones. Conteo por plataforma: IBM SkillsBuild 30; Cisco Networking Academy (netacad.com) 13; Salesforce Trailhead 17; Santander Open Academy 14; OpenAI Academy (openai.com/es-419/academy) 5; Hugging Face Learn 3; HubSpot Academy 1; SAP Learning (learning.sap.com) 1."
+ "notas": "cursos_en_el_catalogo es una suma aproximada de lo que cada catálogo declara o deja contar: 550 fichas en IBM SkillsBuild (227 en español), 469 resultados en HubSpot Academy en español, 43 cursos con versión en español en el mapa de Cisco NetAcad, unos 65 cursos en el mapa de Santander Open Academy, 13 cursos en Hugging Face Learn y 14 en la portada de Anthropic Academy; Trailhead, OpenAI, SAP, Meta, Oracle y NVIDIA no dan un total legible. IBM SkillsBuild es la mayor fuente: sus 30 fichas quedan como «catalogo» porque el aula pide sesión, pero la API trae temario y resultados de aprendizaje. Casi todo es traducción del inglés; son originales en español el curso de HubSpot y, según parece, los propios de Santander. Todos los cursos de Santander Open Academy muestran «Abierto hasta el 31 de diciembre de 2026»: suele ser una vigencia anual que se renueva, pero hay que confirmarlo en enero de 2027. En Cisco NetAcad los datos de horas y módulos vienen de un catálogo de abril de 2024 alojado por una academia Cisco universitaria, no de la ficha viva. En Trailhead se dejaron fuera los módulos que solo sirven para operar productos de Salesforce; los que quedan con calidad C están muy ligados a la marca. Fecha_Publicación queda en N/D casi siempre porque las fichas no la muestran. Las horas de Trailhead y HubSpot se pasaron de minutos a horas. En IBM la duración viene por rangos, así que horas queda en null y el rango va en Observaciones. Conteo por plataforma: IBM SkillsBuild 30; Cisco Networking Academy (netacad.com) 13; Salesforce Trailhead 17; Santander Open Academy 14; OpenAI Academy (openai.com/es-419/academy) 5; Hugging Face Learn 3; HubSpot Academy 1; SAP Learning (learning.sap.com) 1. Revisión del 14 de diciembre de 2026: se retiraron 2 cursos de Cisco sin versión en español y se actualizó la dirección de 1 curso de HubSpot."
 }

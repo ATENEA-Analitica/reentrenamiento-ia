@@ -2,7 +2,7 @@
 
 Inventario de cursos y recursos educativos gratuitos en español, reunido para orientar la oferta de Academia Atenea frente a lo que piden las vacantes de Bogotá y Cundinamarca.
 
-Registros: 819. Enseñan IA: 455. Habilidades de base sin IA: 364. Fecha de corte: 2026-12-15.
+Registros: 1339. Enseñan IA: 653. Habilidades de base sin IA: 686. Fecha de corte: 2026-12-14.
 
 Unidad de observación: Un curso o recurso, identificado por la dirección de su página propia.
 
@@ -40,45 +40,45 @@ Método: Dos pasadas hechas por agentes de IA con la guía de búsqueda de Acade
 | `url` | texto | guía | Dirección de la página propia del curso, no de la portada del proveedor. Unos pocos cursos comparten dirección porque el proveedor los publica en una sola página. | texto libre | 100.0 % |
 | `titulo` | texto | guía | Título del curso tal como lo publica la fuente. | texto libre | 100.0 % |
 | `institucion` | texto | guía | Entidad que ofrece o firma el curso. | texto libre | 100.0 % |
-| `pais` | texto | guía | País de la institución. | texto libre | 96.6 % |
-| `region` | categoría | calculado | Agrupación del país. | Colombia (137); Resto de América Latina (176); España (133); Internacional (373) | 100.0 % |
-| `plataforma` | texto | catálogo | Sitio donde se toma el curso, cuando es distinto de la institución. | texto libre | 91.6 % |
-| `tipo_recurso` | categoría | calculado | Tipo de recurso, normalizado a partir del texto de la guía. | Simulador (3); Video (15); Ruta o módulo interactivo (142); Curso en línea (498); Tutorial o ejercicios con código (5); Libro web (33); Guía o material descargable (8); Otro (115) | 100.0 % |
-| `idioma` | categoría | calculado | Cómo está en español. El texto original de la fuente va en idioma_detalle. | original en español (496); traducción (224); traducción automática (99); sin dato (0) | 100.0 % |
+| `pais` | texto | guía | País de la institución. | texto libre | 95.1 % |
+| `region` | categoría | calculado | Agrupación del país. | Colombia (293); Resto de América Latina (198); España (254); Internacional (594) | 100.0 % |
+| `plataforma` | texto | catálogo | Sitio donde se toma el curso, cuando es distinto de la institución. | texto libre | 94.8 % |
+| `tipo_recurso` | categoría | calculado | Tipo de recurso, normalizado a partir del texto de la guía. | Simulador (5); Video (16); Ruta o módulo interactivo (184); Curso en línea (923); Tutorial o ejercicios con código (6); Libro web (34); Guía o material descargable (8); Otro (163) | 100.0 % |
+| `idioma` | categoría | calculado | Cómo está en español. El texto original de la fuente va en idioma_detalle. | original en español (866); traducción (374); traducción automática (99); sin dato (0) | 100.0 % |
 | `idioma_detalle` | texto | guía | Idioma tal como lo anotó quien revisó el curso. | texto libre | 100.0 % |
-| `fecha_publicacion` | texto | guía | Fecha de publicación o de última actualización que declara la fuente. N/D si no la publica. | texto libre | 66.9 % |
-| `ensena_ia` | sí o no | clasificación | Sí cuando el curso enseña a usar o a construir IA. No cuando es una habilidad de base (hojas de cálculo, contabilidad, ventas, programación) sin IA. | sí (455); no (364) | 100.0 % |
-| `area_tematica` | categoría | calculado | Área del curso, normalizada. El texto original va en area_detalle. | Habilidades de base sin IA (18); Alfabetización en IA (90); IA aplicada al trabajo (200); Ciberseguridad, privacidad y ética (125); Aprendizaje automático (73); Programación y automatización (112); Datos (199); sin clasificar (2) | 100.0 % |
+| `fecha_publicacion` | texto | guía | Fecha de publicación o de última actualización que declara la fuente. N/D si no la publica. | texto libre | 55.3 % |
+| `ensena_ia` | sí o no | clasificación | Sí cuando el curso enseña a usar o a construir IA. No cuando es una habilidad de base (hojas de cálculo, contabilidad, ventas, programación) sin IA. | sí (653); no (686) | 100.0 % |
+| `area_tematica` | categoría | calculado | Área del curso, normalizada. El texto original va en area_detalle. | Habilidades de base sin IA (131); Alfabetización en IA (130); IA aplicada al trabajo (306); Ciberseguridad, privacidad y ética (204); Aprendizaje automático (116); Programación y automatización (185); Datos (265); sin clasificar (2) | 100.0 % |
 | `area_detalle` | texto | clasificación | Área tal como la anotó quien revisó el curso. | texto libre | 100.0 % |
 | `temas_demanda` | lista | clasificación | Temas de la demanda (vacantes) a los que responde. Separados por punto y coma. | texto libre | 100.0 % |
-| `competencia_unesco` | categoría | clasificación | Competencia del marco de Unesco que más trabaja. | Planificación y diseño digital (150); Gobernanza y uso de los datos (279); Gestión y ejecución digital (390); sin dato (0) | 100.0 % |
-| `nivel` | categoría | clasificación | Nivel de entrada. | inicial (621); intermedio (159); avanzado (25); sin dato (14) | 98.3 % |
-| `horas` | número | fuente | Horas que declara la fuente. Vacío si no las publica. | texto libre | 72.2 % |
-| `modalidad` | categoría | fuente | Cómo se cursa. | a ritmo propio (698); con tutor (42); sincrónico (11); sin dato (68) | 91.7 % |
-| `acceso` | categoría | fuente | Qué hay que hacer para entrar. Convocatoria quiere decir que solo abre por temporadas. | libre (223); registro gratuito (289); oyente (162); convocatoria (77); sin dato (68) | 91.7 % |
-| `gratuidad` | categoría | calculado | confirmada cuando la fuente deja entrar sin pagar (libre, registro gratuito o convocatoria pública). sin confirmar cuando depende de una opción de oyente que la ficha no garantiza, o cuando no hay dato de acceso. | confirmada (657); sin confirmar (162) | 100.0 % |
-| `certificado` | categoría | fuente | Si entrega certificado y si cuesta. | gratuito (263); de pago (200); no (262); sin dato (94) | 88.5 % |
-| `pago_para_practicar` | sí o no | clasificación | Sí cuando leer es gratis pero practicar exige una herramienta o licencia de pago. | sí (86); no (733) | 100.0 % |
-| `licencia` | texto | fuente | Licencia de uso que declara la fuente. La mayoría son gratuitos pero no abiertos. | texto libre | 7.2 % |
-| `publico` | texto | fuente | A quién se dirige. | texto libre | 86.3 % |
-| `requisitos` | texto | fuente | Conocimientos o condiciones previas, incluido el país de residencia si lo exige. | texto libre | 75.0 % |
-| `herramientas` | lista | fuente | Herramientas que se usan en el curso. | texto libre | 59.3 % |
-| `descripcion` | texto | redactado | De qué trata, con palabras propias de quien revisó. | texto libre | 91.7 % |
-| `contenidos` | lista | fuente | Temario: módulos o unidades. | texto libre | 79.4 % |
-| `resultados_aprendizaje` | lista | fuente | Lo que la persona sabrá hacer al terminar. | texto libre | 64.3 % |
-| `calidad` | categoría | guía | Calificación de la guía de Academia Atenea. | A (199); B (484); C (136) | 100.0 % |
+| `competencia_unesco` | categoría | clasificación | Competencia del marco de Unesco que más trabaja. | Planificación y diseño digital (225); Gobernanza y uso de los datos (432); Gestión y ejecución digital (682); sin dato (0) | 100.0 % |
+| `nivel` | categoría | clasificación | Nivel de entrada. | inicial (1037); intermedio (247); avanzado (36); sin dato (19) | 98.6 % |
+| `horas` | número | fuente | Horas que declara la fuente. Vacío si no las publica. | texto libre | 70.3 % |
+| `modalidad` | categoría | fuente | Cómo se cursa. | a ritmo propio (1148); con tutor (112); sincrónico (11); sin dato (68) | 94.9 % |
+| `acceso` | categoría | fuente | Qué hay que hacer para entrar. Convocatoria quiere decir que solo abre por temporadas. | libre (311); registro gratuito (619); oyente (189); convocatoria (152); sin dato (68) | 94.9 % |
+| `gratuidad` | categoría | calculado | confirmada cuando la fuente deja entrar sin pagar (libre, registro gratuito o convocatoria pública). sin confirmar cuando depende de una opción de oyente que la ficha no garantiza, o cuando no hay dato de acceso. | confirmada (1150); sin confirmar (189) | 100.0 % |
+| `certificado` | categoría | fuente | Si entrega certificado y si cuesta. | gratuito (396); de pago (269); no (321); sin dato (353) | 73.6 % |
+| `pago_para_practicar` | sí o no | clasificación | Sí cuando leer es gratis pero practicar exige una herramienta o licencia de pago. | sí (135); no (1204) | 100.0 % |
+| `licencia` | texto | fuente | Licencia de uso que declara la fuente. La mayoría son gratuitos pero no abiertos. | texto libre | 5.4 % |
+| `publico` | texto | fuente | A quién se dirige. | texto libre | 77.1 % |
+| `requisitos` | texto | fuente | Conocimientos o condiciones previas, incluido el país de residencia si lo exige. | texto libre | 62.5 % |
+| `herramientas` | lista | fuente | Herramientas que se usan en el curso. | texto libre | 48.5 % |
+| `descripcion` | texto | redactado | De qué trata, con palabras propias de quien revisó. | texto libre | 94.9 % |
+| `contenidos` | lista | fuente | Temario: módulos o unidades. | texto libre | 67.1 % |
+| `resultados_aprendizaje` | lista | fuente | Lo que la persona sabrá hacer al terminar. | texto libre | 57.3 % |
+| `calidad` | categoría | guía | Calificación de la guía de Academia Atenea. | A (331); B (777); C (231) | 100.0 % |
 | `observaciones` | texto | guía | Justificación de la calidad y advertencias. | texto libre | 100.0 % |
-| `pasada` | categoría | proceso | 1: búsqueda con la guía, recurso por recurso. 2: recorrido de catálogos. | 1 (68); 2 (751) | 100.0 % |
+| `pasada` | categoría | proceso | 1: búsqueda con la guía, recurso por recurso. 2: recorrido de catálogos. | 1 (68); 2 (1271) | 100.0 % |
 | `origen` | texto | proceso | Área de la búsqueda o catálogo del que salió el registro. | texto libre | 100.0 % |
 | `archivo_origen` | texto | proceso | Archivo del repositorio donde está el registro original. | texto libre | 100.0 % |
-| `verificacion` | categoría | proceso | abierto: quien lo registró abrió la página propia del curso. catalogo: los datos salen del listado del proveedor. | abierto (680); catalogo (139) | 100.0 % |
+| `verificacion` | categoría | proceso | abierto: quien lo registró abrió la página propia del curso. catalogo: los datos salen del listado del proveedor. | abierto (1056); catalogo (283) | 100.0 % |
 | `fecha_busqueda` | texto | guía | Día en que se registró. | texto libre | 100.0 % |
-| `validacion_estado` | categoría | validación | Resultado de volver a pedir la dirección después de reunir los catálogos. | responde (763); redirige (54); bloquea robots (1); no responde (1); sin validar (0) | 100.0 % |
-| `validacion_titulo` | categoría | validación | Si el título de la página que respondió comparte palabras con el título del curso. genérico o distinto es frecuente en sitios que se arman con JavaScript y no prueba que el curso falte; pide revisión con navegador. | coincide (658); genérico o distinto (97); sin comparar (64) | 92.2 % |
-| `validacion_titulo_pagina` | texto | validación | Título de la página que respondió. | texto libre | 98.8 % |
+| `validacion_estado` | categoría | validación | Resultado de volver a pedir la dirección después de reunir los catálogos. | responde (1182); redirige (150); bloquea robots (1); no responde (6); sin validar (0) | 100.0 % |
+| `validacion_titulo` | categoría | validación | Si el título de la página que respondió comparte palabras con el título del curso. genérico o distinto es frecuente en sitios que se arman con JavaScript y no prueba que el curso falte; pide revisión con navegador. | coincide (919); genérico o distinto (242); sin comparar (178) | 86.7 % |
+| `validacion_titulo_pagina` | texto | validación | Título de la página que respondió. | texto libre | 97.9 % |
 | `validacion_codigo` | número | validación | Código de respuesta del servidor. | texto libre | 99.9 % |
 | `validacion_fecha` | texto | validación | Día de la validación. | texto libre | 100.0 % |
-| `validacion_detalle` | texto | validación | Dirección final si redirige, o el error. | texto libre | 6.8 % |
+| `validacion_detalle` | texto | validación | Dirección final si redirige, o el error. | texto libre | 11.7 % |
 
 ## Límites
 

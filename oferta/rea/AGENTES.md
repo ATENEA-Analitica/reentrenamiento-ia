@@ -35,9 +35,8 @@ y acepta la ficha del catálogo. La especificación está en
 | España | `catalogos/espana.json` | CATEDU, datos.gob.es, INTEF, INCIBE, Fundación Orange, AESIA | 52 | 45 |
 | Plataformas abiertas | `catalogos/plataformas_abiertas.json` | Edutin, Código Facilito, freeCodeCamp, Programming Historian, The Carpentries, Khan Academy y otras | 72 | 65 |
 
-Las cifras son las que quedan después de quitar repetidos entre catálogos. Con
-la primera pasada suman 819 cursos: 455 enseñan IA y 364 son habilidades de
-base sin IA.
+Las cifras son las que quedaron después de quitar repetidos entre catálogos.
+Con la primera pasada sumaban 819 cursos, 455 de ellos con IA.
 
 Dos ajustes hechos al reunir los catálogos, anotados en cada archivo: los 37
 cursos de Capacítate para el Empleo pasaron de `abierto` a `catalogo`, porque
@@ -45,23 +44,53 @@ se leyeron por la interfaz de datos del proveedor y no por la página del
 curso; y a dos cursos de Talento Capital se les quitó un ancla que el agente
 había añadido a la dirección para distinguirlos.
 
-No se pudieron recorrer: Fundae Digitalízate, los cursos del BID, MiríadaX,
-Khan Academy, Kaggle, Sofía Plus y Conecta Empleo de Fundación Telefónica.
-AWS Skill Builder y HubSpot Academy quedaron a medias. El detalle, con la
-dirección exacta, está en la clave `no_se_pudo_recorrer` de cada archivo.
+Lo que no se pudo recorrer en esta pasada se retomó en la tanda siguiente. El
+detalle, con la dirección exacta, está en la clave `no_se_pudo_recorrer` de
+cada archivo.
+
+## Catálogos que habían faltado (14 de diciembre de 2026)
+
+Agente `catalogador-rea`, una instancia por grupo. Esta vez con un navegador
+sin ventana para los sitios que se arman con JavaScript, y con la orden de no
+iniciar sesión ni saltar controles contra robots.
+
+| Catálogo | Archivo | Qué recorre | Incluidos | Enseñan IA |
+|---|---|---|---|---|
+| España, segunda tanda | `catalogos/espana_2.json` | Fundae Digitalízate (1.491 recursos) e INTEF | 191 | 62 |
+| Colombia, segunda tanda | `catalogos/colombia_2.json` | Resto del SENA, tarjetas públicas de Academia Atenea, Cámara de Comercio, UNAD, Colombia Aprende, CiberPaz, DANE | 152 | 20 |
+| Empresas de tecnología, segunda tanda | `catalogos/empresas_de_tecnologia_2.json` | AWS Skill Builder, HubSpot Academy completo, Salesforce, Cisco | 105 | 73 |
+| Plataformas abiertas, segunda tanda | `catalogos/plataformas_abiertas_2.json` | Edutin, edX con filtro de idioma, freeCodeCamp, Khan Academy, Saturdays.AI | 55 | 42 |
+| Organismos regionales | `catalogos/organismos_regionales.json` | BID en edX, CAF, CLAD, OEA, Agesic, UIT, Unesco | 21 | 4 |
+
+Con esto el conjunto llega a 1.339 cursos: 653 enseñan IA y 686 son
+habilidades de base sin IA.
+
+Correcciones a registros anteriores que salieron de esta tanda, anotadas en
+cada archivo: se retiraron dos cursos de Saturdays.AI que pasaron a privados y
+dos de Cisco que no tienen versión en español; nueve direcciones de AWS
+pasaron a la versión en español de Latinoamérica; se actualizó la dirección de
+un curso de HubSpot; se vació el campo de horas de 27 cursos de Edutin, cuya
+cifra declarada no cuadra con el esfuerzo que estima la ficha; y un curso de
+Tableau en edX quedó con calidad C porque hoy figura archivado.
+
+Siguen sin recorrerse: el portal de oportunidades de Bogotá TIC (su
+`robots.txt` prohíbe la interfaz de datos y el cortafuegos bloqueó el
+navegador), los cursos propios del BID (el sitio respondió «no disponible»),
+CAF y Acelera pyme (control contra robots), Sofía Plus (certificado revocado)
+y datos.gob.es más allá de lo ya tomado. MiríadaX no resuelve y Conecta Empleo
+de Fundación Telefónica fue retirado.
+
+La tanda de España clasificó con reglas sobre el título y no curso por curso:
+es la que más necesita revisión.
 
 ## Validación de direcciones (14 de diciembre de 2026)
 
 No la hace un agente: `reia validar` vuelve a pedir la dirección de cada
 curso, una vez y sin iniciar sesión, y guarda el resultado en
-`validacion.json`. De 819 registros, 763 responden, 54 redirigen (casi todos
-al inicio de sesión del proveedor), uno bloquea la consulta automática y uno
-no respondió. En 97 la página responde con un título genérico y pide revisión
-con navegador.
-
-El detalle de cada catálogo queda en `informes/datos/oferta.json` (bloque
-`catalogos`) después de correr `reia oferta`. El conjunto de datos y su
-diccionario están en `cursos.csv` y `DICCIONARIO.md`.
+`validacion.json`. De 1.339 registros, 1.182 responden, 150 redirigen (casi
+todos al inicio de sesión del proveedor), uno bloquea la consulta automática
+y seis no respondieron. En 242 la página responde con un título genérico y
+pide revisión con navegador.
 
 ## Visión de futuro
 

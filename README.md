@@ -32,8 +32,9 @@ abre con doble clic y no necesita conexión.
 
 ### El conjunto de datos de cursos
 
-`oferta/rea/cursos.csv` (y `cursos.json`) tiene un registro por curso: 819
-después de las dos pasadas, de los que 455 enseñan IA. Su ficha y su
+`oferta/rea/cursos.csv` (y `cursos.json`) tiene un registro por curso: 1.339
+después de las dos pasadas y del recorrido de los catálogos que habían
+faltado, de los que 653 enseñan IA. Su ficha y su
 diccionario de campos están en [oferta/rea/DICCIONARIO.md](oferta/rea/DICCIONARIO.md)
 y en `cursos_metadatos.json`: cada campo con su tipo, de dónde sale, sus
 valores permitidos y qué porcentaje tiene dato. Los que enseñan IA y los de

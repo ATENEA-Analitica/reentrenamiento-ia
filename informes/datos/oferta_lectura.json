@@ -1,43 +1,43 @@
 {
- "nota": "Lecturas candidatas después de las dos pasadas de búsqueda y de validar cada dirección. Son propuestas para discutir con el equipo pedagógico, no decisiones.",
+ "nota": "Lecturas candidatas después de las dos pasadas de búsqueda, del recorrido de los catálogos que habían faltado y de validar cada dirección. Son propuestas para discutir con el equipo pedagógico, no decisiones.",
  "lecturas": [
   [
-   "El inventario creció, pero poco más de la mitad enseña IA",
-   "Las dos pasadas reúnen 819 cursos y recursos gratuitos en español. De ellos, 455 enseñan a usar o construir IA. Los otros 364 son habilidades de base (hojas de cálculo, programación, seguridad, contabilidad, ventas) sin IA; quedan en un archivo aparte porque sirven de escalón previo, no de formación en IA."
+   "El inventario pasó de mil, pero la mitad no enseña IA",
+   "Se reunieron 1.339 cursos y recursos gratuitos en español. De ellos, 653 enseñan a usar o construir IA. Los otros 686 son habilidades de base (hojas de cálculo, programación, seguridad, contabilidad, ventas) sin IA; quedan en un archivo aparte porque sirven de escalón previo, no de formación en IA."
   ],
   [
-   "Lo que se puede usar mañana sin reparos son unos 239",
-   "De los 455 que enseñan IA, 239 cumplen todo a la vez: la gratuidad está confirmada, no dependen de una convocatoria, se pueden practicar sin pagar una herramienta y su dirección respondió en la validación. En 71 la gratuidad no está confirmada (cursos de Coursera cuya ficha ya no garantiza la opción de oyente), 39 son por convocatoria y 69 piden una herramienta de pago para practicar."
+   "Lo que se puede usar sin reparos son 371",
+   "De los 653 que enseñan IA, 371 cumplen todo a la vez: la gratuidad está confirmada, no dependen de una convocatoria, se pueden practicar sin pagar una herramienta y su dirección respondió en la validación. En 74 la gratuidad no está confirmada (cursos cuya ficha ya no garantiza la opción de oyente), 41 son por convocatoria y 100 piden una herramienta de pago para practicar."
   ],
   [
-   "La oferta de IA para el oficio existe, pero es de fabricantes y es traducida",
-   "Microsoft, Google e IBM firman 160 de los 455 cursos de IA. La mitad del total (227) es traducción del inglés y 72 de esas son traducción automática. Enseñan la herramienta del fabricante, no la tarea del oficio en el contexto colombiano."
+   "La oferta de IA para el oficio es de fabricantes y es traducida",
+   "Microsoft, Amazon, Google, IBM y Salesforce firman 282 de los 653 cursos de IA. La mitad del total (327) es traducción del inglés y 72 de esas son traducción automática. Enseñan la herramienta del fabricante, no la tarea del oficio en el contexto colombiano."
   ],
   [
    "Para contabilidad y logística hay títulos, no respaldo",
-   "Contabilidad, nómina y personal tiene 18 cursos con IA y logística 6. Buena parte es de una sola plataforma (Edutin) cuyas horas declaradas no cuadran con el esfuerzo que estima la misma ficha, o son cursos de fabricante que piden licencia. Ninguno trata la norma colombiana."
+   "Contabilidad, nómina y personal tiene 35 cursos con IA y logística 12. La mitad de los de contabilidad es de una sola plataforma (Edutin), que publica 56 cursos de «IA para» cada oficio con la misma estructura y unas horas declaradas que no cuadran con el esfuerzo que estima la misma ficha. Ninguno trata la norma colombiana."
   ],
   [
-   "Colombia forma por convocatoria",
-   "De los 63 cursos colombianos que enseñan IA, 29 abren solo por temporadas (SENA, Ministerio TIC, Talento Capital) y 13 son de universidades colombianas en Coursera, con la gratuidad sin confirmar. Como recurso permanente quedan sobre todo los que ya aloja Academia Atenea, cuyas fichas piden iniciar sesión y no dejan ver horas ni temario."
+   "Colombia forma por convocatoria, y lo permanente ya está en Academia Atenea",
+   "De los 86 cursos colombianos que enseñan IA, 31 abren solo por temporadas (SENA, Ministerio TIC, Talento Capital) y 16 son de universidades colombianas con la gratuidad sin confirmar. Como recurso permanente quedan sobre todo los que ya aloja Academia Atenea, cuyas fichas piden iniciar sesión y no dejan ver horas ni temario. El SENA no tiene más cursos de IA que los ocho ya registrados: sus otros 70 cursos virtuales afines son de oficio sin IA."
   ],
   [
-   "La oferta pública de otros países no se puede tomar prestada",
-   "Argentina y Chile piden documento nacional para inscribirse; el mejor catálogo de España para oficios (Cibernàrium) está en catalán y los programas del SEPE, EOI y las comunidades exigen residencia. Sirven como referencia de contenidos, no como oferta para Bogotá."
+   "La oferta pública de otros países sirve de referencia, no de oferta",
+   "Argentina y Chile piden documento nacional para inscribirse y el mejor catálogo de España para oficios (Cibernàrium) está en catalán. Fundae Digitalízate sí se deja seguir sin sesión, pero es un agregador: sus cursos son de fundaciones y fabricantes, y no se comprobó si el registro exige residencia. Los organismos regionales (BID, CAF, OEA, Agesic) forman sobre todo a servidores públicos."
   ],
   [
    "Hay con qué armar la alfabetización general y la IA para la oficina",
-   "Alfabetización en IA (90 cursos) e IA aplicada al trabajo (199) son las áreas con más oferta y con más cursos de nivel inicial. El primer escalón se puede armar con lo que ya existe, eligiendo entre los 239 firmes."
+   "IA aplicada al trabajo (288 cursos) y alfabetización en IA (128) son las áreas con más oferta y con más cursos de nivel inicial. El primer escalón se puede armar con lo que ya existe, eligiendo entre los 371 sin reparos."
   ],
   [
    "La validación automática confirma direcciones, no cursos",
-   "De las 819 direcciones, 763 responden, 54 redirigen (casi todas al inicio de sesión del proveedor), una bloquea robots y una no respondió. En 97 la página responde con un título genérico, propio de sitios que se arman con JavaScript, y pide revisión con navegador. Tampoco se pudieron recorrer Fundae, los cursos del BID, MiríadaX, Khan Academy ni Kaggle, y AWS y HubSpot quedaron a medias."
+   "De las 1.339 direcciones, 1.182 responden, 150 redirigen (casi todas al inicio de sesión del proveedor), una bloquea la consulta automática y seis no respondieron. En 242 la página responde con un título genérico, propio de sitios que se arman en el navegador, y pide revisión manual. Siguen sin recorrerse el portal de oportunidades de Bogotá TIC, los cursos propios del BID, CAF, Acelera pyme y Sofía Plus; MiríadaX y Conecta Empleo de Fundación Telefónica ya no existen en su dirección."
   ]
  ],
  "preguntas": [
   "¿Se acepta un recurso que se lee gratis pero pide una herramienta de pago para practicar?",
-  "¿Los fabricantes de los asistentes (Microsoft, Google, OpenAI, IBM) cuentan como fuente institucional?",
-  "¿Los cursos de Coursera se retiran mientras no se confirme que se pueden cursar sin pagar?",
+  "¿Los fabricantes de los asistentes (Microsoft, Google, Amazon, OpenAI, IBM) cuentan como fuente institucional?",
+  "¿Los cursos con la gratuidad sin confirmar se retiran mientras nadie compruebe que se pueden cursar sin pagar?",
   "¿Una convocatoria con fecha de cierre es un recurso abierto, o va en una lista aparte que se revise cada trimestre?",
   "¿Los cursos de habilidades de base sin IA hacen parte de la ruta, como escalón previo, o quedan fuera?",
   "¿La ventana de fechas es 2020 a 2025, como dice la guía, o los últimos cinco años contados desde hoy?",
