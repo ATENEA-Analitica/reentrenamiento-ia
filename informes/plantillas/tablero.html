@@ -124,8 +124,8 @@ a{color:var(--acento)}
       <a href="#inicio" data-s="inicio">Inicio</a>
       <a href="#potencial" data-s="potencial">Vacantes</a>
       <a href="#futuro" data-s="futuro">Prospectiva</a>
-      <a href="#recursos" data-s="recursos">Recursos</a>
-      <a href="#metodo" data-s="metodo">Metodología</a>
+      <a href="#cursos" data-s="cursos">Oferta formativa</a>
+      <a href="#recursos" data-s="recursos">Catálogo</a>
     </nav>
     <button id="menu" aria-controls="indice" aria-expanded="false"><span aria-hidden="true">☰</span> Índice</button>
   </div>
@@ -141,10 +141,10 @@ a{color:var(--acento)}
       <div>
         <div class="sobre">Bogotá y Cundinamarca</div>
         <h1>¿En qué tareas<br>puede ayudar <em>la IA?</em></h1>
-        <p>Explora las habilidades que piden los empleadores y encuentra recursos para aplicar inteligencia artificial en el trabajo.</p>
+        <p>Los avisos piden manejar Excel y preparar informes. ¿Qué podría hacer la IA, qué tendría que verificar la persona y dónde podría aprenderlo?</p>
         <div class="acciones">
-          <a href="#potencial" data-s="potencial">Explorar vacantes <span aria-hidden="true">→</span></a>
-          <a href="#recursos" data-s="recursos">Buscar recursos</a>
+          <a href="#potencial" data-s="potencial">Seguir el análisis <span aria-hidden="true">→</span></a>
+          <a href="#recursos" data-s="recursos">Ver cursos y recursos</a>
         </div>
       </div>
       <img src="{{plantillas/bogota.webp}}" alt="" width="1200" height="800">
@@ -154,12 +154,14 @@ a{color:var(--acento)}
 </section>
 
 <section id="recursos"><div class="ancho">
-  <div class="paso-n">Academia Atenea</div>
-  <h2>Explora los recursos de formación</h2>
+  <div class="paso-n">Catálogo externo</div>
+  <h2>Cursos y materiales para aprender</h2>
   <p class="bajada" id="origen-recursos"></p>
+  <div id="atajos"></div>
   <form id="filtros" class="tar">
     <label>Buscar<input type="search" name="buscar" placeholder="Excel, escritura, Microsoft…"></label>
     <label>Tema<select id="filtro-tema"><option value="">Todos los temas</option></select></label>
+    <label>Formato<select id="formato" name="formato"><option value="">Todos los formatos</option></select></label>
     <label>Nivel<select id="filtro-nivel"><option value="">Todos los niveles</option></select></label>
     <div class="opciones">
       <label><input type="checkbox" name="ia"> Enseña IA</label>
@@ -170,7 +172,7 @@ a{color:var(--acento)}
   <p id="conteo" role="status"></p>
   <div id="resultados"></div>
   <button id="mostrar-mas" hidden>Ver más recursos</button>
-  <a href="#cursos" data-s="cursos" class="cruce">Ver cobertura por tema de formación →</a>
+  <a href="#cursos" data-s="cursos" class="cruce">Comparar la oferta con las tareas de los avisos →</a>
 </div></section>
 
 <section id="potencial"><div class="ancho">
@@ -216,9 +218,9 @@ a{color:var(--acento)}
 </div></section>
 
 <section id="cursos"><div class="ancho">
-  <div class="paso-n">La oferta</div>
-  <h2>¿Qué temas cubren los recursos abiertos?</h2>
-  <p class="bajada">Se aplicó la guía de búsqueda de recursos educativos abiertos de Academia Atenea y cada recurso se puso al lado de la demanda. Falta el catálogo de cursos propio para medir la brecha completa.</p>
+  <div class="paso-n">Oferta formativa externa</div>
+  <h2>¿Dónde se puede aprender a hacer estas tareas?</h2>
+  <p class="bajada">El equipo identificó opciones de otras instituciones que Academia Atenea puede evaluar. Aún falta contrastarlas con su catálogo propio para saber qué conviene adaptar, crear o recomendar.</p>
   <div id="cursos-c"></div>
 </div></section>
 
@@ -296,6 +298,13 @@ a{color:var(--acento)}
 
 <footer><div class="ancho" id="pie"></div></footer>
 </main>
+<dialog id="detalle" aria-labelledby="nombre-detalle">
+  <div class="barra-detalle">
+    <strong id="nombre-detalle"></strong>
+    <button type="button" id="cerrar" autofocus>Cerrar <span aria-hidden="true">×</span></button>
+  </div>
+  <div id="contenido-detalle"></div>
+</dialog>
 
 <script>
 const D = /*DATOS*/null;
@@ -318,18 +327,38 @@ const d = D.descriptivo, k = d.kpi;
 
 /* cabecera y cifras */
 /*EXPLORADOR*/
-const historia = [['inicio','Inicio'],['potencial','Tareas con potencial de apoyo'],['futuro','Hacia dónde va: 2032'],['ia','Quién nombra la IA'],['masivo','Todo lo que se pide'],['prospectiva','Qué dicen los informes'],['metodo','Cómo se hizo'],['cursos','Cobertura de la oferta'],['recursos','Explorar recursos']];
-const apoyo = [['fechas','Fechas'],['perfil','A quién se busca'],['donde','Dónde y quién publica'],['cargos','Cargos y palabras'],['habilidades','Categorías de habilidades'],['contraste','Contraste con informes'],['fuentes','Otras fuentes']];
-const secciones = [...historia, ...apoyo];
-$('nav').innerHTML = '<div class="grupo">Estudio</div>' + historia.map(([i,t],j) => `<a href="#${i}" data-s="${i}"><span class="nm">${j+1}</span>${t}</a>`).join('') +
-  '<div class="grupo">Datos de apoyo</div>' + apoyo.map(([i,t]) => `<a href="#${i}" data-s="${i}"><span class="nm">·</span>${t}</a>`).join('');
+const historia = [
+  ['inicio','Inicio'], ['potencial','Del aviso a la tarea'], ['futuro','Los cambios previstos a 2032'],
+  ['cursos','De la tarea a la formación'], ['recursos','Cursos y materiales']
+];
+const apoyo = [
+  ['fechas','Periodo de los avisos'], ['perfil','Estudios, salarios y contratos'],
+  ['donde','Territorios y prestadores'], ['cargos','Cargos más frecuentes'],
+  ['habilidades','Categorías de habilidades'], ['contraste','Contraste con informes'],
+  ['fuentes','Otras fuentes para Bogotá']
+];
+const anexos = [
+  ['ia','Menciones de IA'], ['masivo','Mapa de habilidades'],
+  ['prospectiva','Informes de referencia'], ['metodo','Metodología'], ...apoyo
+];
+const nombres = new Map([...historia, ...anexos]);
+const esAnexo = id => anexos.some(([clave]) => clave === id);
+function enlacesDatos(...claves) {
+  return `<div class="datos-contexto">${claves.map(id =>
+    `<a href="#${id}" data-s="${id}" aria-haspopup="dialog">${nombres.get(id)} <span aria-hidden="true">↗</span></a>`
+  ).join('')}</div>`;
+}
+$('nav').innerHTML = '<div class="grupo">Recorrido</div>' + historia.map(([i,t],j) =>
+  `<a href="#${i}" data-s="${i}"><span class="nm">${j+1}</span>${t}</a>`).join('') +
+  '<div class="grupo">Consultar datos</div>' + anexos.map(([i,t]) =>
+  `<a href="#${i}" data-s="${i}" aria-haspopup="dialog"><span class="nm">↗</span>${t}</a>`).join('');
 $('kpis').innerHTML = [
   ['Vacantes vigentes', n(k.ofertas), `${n(k.ofertas_bogota)} en Bogotá, ${n(k.ofertas-k.ofertas_bogota)} en Cundinamarca`],
   ['Puestos ofrecidos', comp(k.puestos), `${p1(k.puestos_en_avisos_de_100_o_mas_pct)}% sale del ${p1(k.avisos_de_100_o_mas_pct)}% de avisos con 100 puestos o más`],
   ['No exigen educación superior', k.sin_educacion_superior_pct.toLocaleString('es-CO')+'%', 'Piden primaria, secundaria o media'],
   ['Pagan hasta 2 millones', k.hasta_2_millones_pct.toLocaleString('es-CO')+'%', `De las que informan salario; ${p1(k.salario_a_convenir_pct)}% dice «a convenir»`],
 ].map(([e,v,t]) => `<div class="kpi"><div class="et">${e}</div><div class="val">${v}</div><div class="nota">${t}</div></div>`).join('');
-$('aviso-fechas').innerHTML = `<b>Es una foto, no una película.</b> El archivo trae solo las vacantes que seguían abiertas el ${fecha(d.corte)}. El ${p1(k.vigencia_60_dias_pct)}% dura exactamente 60 días, así que casi todo lo que vemos se publicó entre el ${fecha(d.ventana[0])} y el ${fecha(d.ventana[1])}. Solo ${n(k.ofertas_antes_de_ventana)} vacantes son anteriores, con vigencias largas. Con estos datos se puede describir bien la demanda abierta en ese momento y comparar semanas dentro de la ventana; no se puede hablar de tendencias anuales ni de estacionalidad. A las vacantes les quedan en mediana ${k.mediana_dias_restantes} días de vigencia.`;
+$('aviso-fechas').innerHTML = `<b>Vigencia de los avisos.</b> El archivo trae solo las vacantes que seguían abiertas el ${fecha(d.corte)}. El ${p1(k.vigencia_60_dias_pct)}% dura exactamente 60 días, así que casi todo lo que vemos se publicó entre el ${fecha(d.ventana[0])} y el ${fecha(d.ventana[1])}. Solo ${n(k.ofertas_antes_de_ventana)} vacantes son anteriores, con vigencias largas. Con estos datos se puede describir bien la demanda abierta en ese momento y comparar semanas dentro de la ventana; no se puede hablar de tendencias anuales ni de estacionalidad. A las vacantes les quedan en mediana ${k.mediana_dias_restantes} días de vigencia.`;
 $('pie').innerHTML = `Fuente: Servicio Público de Empleo, descarga del ${fecha(d.corte)}. Una fila por código de vacante. La descripción llega cortada a unos 1.000 caracteres en el ${p1(k.descripcion_cortada_pct)}% de los avisos y el ${p1(k.texto_repetido_pct)}% repite el texto de otro aviso. El ${p1(k.primer_prestador_pct)}% llega por un solo prestador (${esc(k.primer_prestador)}).`;
 
 /* utilidades de gráficos */
@@ -559,26 +588,19 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
         <strong>${valor}</strong><b>${titulo}</b><p>${detalle}</p>
       </a>`).join('')}
     </div>
-    <p class="nota-inicio">El potencial de apoyo es una estimación de los agentes que clasificaron las tareas. Su validación con trabajadores está pendiente. <a href="#metodo" data-s="metodo">Cómo se estimó</a></p>
-    ${T.length ? `<div class="cab-datos"><h2>¿Qué formación explorar?</h2><a href="#cursos" data-s="cursos">Ver análisis de la oferta →</a></div>
-    <p>Estos temas agrupan las tareas con alto potencial de apoyo. Un mismo aviso puede aparecer en varios temas.</p>
-    <div class="rutas">${T.map(t => {
-      const tema = t.tema.replace(/^IA (para|en) /,'');
-      const disponible = D.oferta?.recursos.some(r => r.temas_demanda.includes(tema));
-      return `<div>
+    <p class="nota-inicio">La diferencia entre las dos cifras cambia la pregunta. Además de contar los avisos que nombran la IA, ¿qué tareas convendría practicar con ella? Los agentes estimaron el potencial de apoyo. Falta validarlo con trabajadores. <a href="#metodo" data-s="metodo">Cómo se estimó</a></p>
+    ${enlacesDatos('fechas','perfil','donde','fuentes')}
+    ${T.length ? `<div class="cab-datos"><h2>Del aviso a la formación</h2><a href="#cursos" data-s="cursos">Comparar la oferta →</a></div>
+    <p>Preparar reportes, redactar documentos y liquidar nómina son tareas distintas. Elige una para ver qué se pide y con qué recursos se podría practicar. Un aviso puede incluir varias tareas.</p>
+    <div class="rutas">${T.map(t => `<div>
       <b>${esc(corto(t.tema))}</b>
-      <span>${n(t.vacantes_alto)} avisos</span>
+      <span>${n(t.vacantes_alto)} avisos con apoyo alto</span>
       <strong>${p1(t.pct_alto)} %</strong>
-      ${disponible ? `<a href="#recursos" data-s="recursos" data-tema="${esc(tema)}">Buscar recursos →</a>` : ''}
-    </div>`}).join('')}</div>` : ''}
-    <div class="enlaces">
-      <a href="#masivo" data-s="masivo">Mapa de habilidades →</a>
-      <a href="#futuro" data-s="futuro">Perspectivas a 2032 →</a>
-      <a href="#fuentes" data-s="fuentes">Fuentes de información →</a>
-    </div>`;
+      <a href="#cursos" data-s="cursos" data-ruta="${esc(t.tema)}">Ver opciones de formación →</a>
+    </div>`).join('')}</div>` : ''}`;
   const oferta = D.oferta;
   $('origen-recursos').textContent = oferta
-    ? `${oferta.segunda_pasada ? 'Recursos de la búsqueda inicial y de los catálogos' : 'Primera búsqueda de recursos abiertos en español'} del ${fecha(oferta.fecha_busqueda)}. Los enlaces abren los sitios de las instituciones en otra pestaña.`
+    ? `Esta selección reúne recursos externos en español al ${fecha(oferta.fecha_busqueda)}. Consulta la ficha para revisar contenidos y condiciones. La inscripción se realiza en el sitio del proveedor.`
     : 'La búsqueda de recursos está pendiente.';
   $('filtros').hidden = !oferta;
   if (oferta && !IMP) prepararExplorador(oferta.recursos);
@@ -609,53 +631,122 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     <p>La lectura de los avisos la hizo un modelo de lenguaje (${esc(M.modelo)}) con una instrucción de codificación abierta y salida estructurada: código, cita literal, nivel de exigencia y tipo de saber. Todos los textos se procesaron sin fallos y las citas se verificaron por programa contra el texto del aviso. La agrupación usa vectores de significado en español y un agrupamiento en ${n(M.conceptos)} grupos. La comparación con las categorías la hicieron lectores automáticos por tramos, con estas decisiones: ${n(dec.encaja)} grupos encajan en una categoría conocida, ${n(dec.amplia)} la amplían, ${n(dec.nueva)} son nuevas, ${n(dec.mezcla)} mezclan cosas distintas y ${n(dec.no_es_habilidad)} no son habilidades. Las decisiones de los lectores no han tenido revisión humana completa. Todo el proceso está en el repositorio y se repite con comandos.</p></details>`; }
 
   const O = D.oferta;
-  const estCol = {'con cobertura':'--s3','cobertura escasa':'--s4','solo con herramienta de pago':'--s2','solo sin IA':'--s2','sin recurso':'--s8'};
-  const cruce = O ? Object.fromEntries(O.cruce.map(c=>[c.tema,c])) : {};
-  const fila = t => { const nv = Object.entries(t.nivel).sort((a,b)=>b[1]-a[1]).slice(0,2).map(q=>q[0]).join(' y '), c = cruce[t.tema];
-    return `<tr><td><b>${esc(corto(t.tema))}</b></td><td class="n">${p1(t.pct_alto)}%</td><td>${esc(nv)}</td>` +
-      (c?`<td class="n">${c.con_ia}</td><td class="n">${c.con_ia_sin_pago}</td><td><span class="pto" style="background:var(${estCol[c.estado]||'--neutro'})"></span>${esc(c.estado)}</td>`:'<td class="vacio" colspan="3">sin búsqueda</td>') +
-      `<td class="vacio">por levantar</td></tr>`; };
-  const lista = a => `<ul>${a.map(x=>`<li>${Array.isArray(x)?`<b>${esc(x[0])}.</b> ${esc(x[1])}`:esc(x)}</li>`).join('')}</ul>`;
-  $('cursos-c').innerHTML = `<div class="dos">
-    <div class="tarea"><span class="est">Tarea 1 · lo que ya se tiene</span><h3>La demanda</h3><p>Qué habilidades pide el mercado, cuáles puede mejorar la IA y hacia dónde van a 2032, agrupadas en temas de formación con su tamaño, sus cargos y su nivel de estudios.</p></div>
-    <div class="tarea ${O?'':'pend'}"><span class="est">Tarea 2 · ${O?'empezada':'lo que falta'}</span><h3>La oferta</h3><p>${O?`Primer paso: se aplicó la guía de búsqueda de recursos educativos abiertos de Academia Atenea. Sigue faltando el catálogo de cursos propio, que es lo que permite medir la brecha.`:'Qué enseña cada curso, a quién, en qué nivel y con qué resultados. Sin esto no se puede decir si la demanda está cubierta.'}</p></div>
-  </div>` + (O?`
-  <div class="tres">
-    <div class="kpi"><div class="et">Recursos incluidos</div><div class="grande">${n(O.total)}</div><div class="nota">${n(O.primera_pasada ?? O.total)} de ${n(O.revisados)} revisados en la primera búsqueda${O.segunda_pasada ? ` y ${n(O.segunda_pasada)} de catálogos` : ''}</div></div>
-    <div class="kpi"><div class="et">Enseñan a usar o construir IA</div><div class="grande">${n(O.usa_ia)}</div><div class="nota">El resto enseña la tarea sin IA, por ejemplo Excel o Python a secas</div></div>
-    <div class="kpi"><div class="et">Son colombianos</div><div class="grande" style="color:var(--s2)">${n((O.por_region.find(x=>x[0]==='Colombia')||[0,0])[1])}</div><div class="nota">La oferta pública del país funciona por convocatorias con cierre, no como recurso abierto</div></div>
-  </div>
-  <div class="aviso">${esc(O.nota)}</div>
-  <div class="rej">
-   <div class="tar c12"><h3>La demanda frente a lo que ya existe abierto</h3><div class="sub">Por cada tema de formación: cuántos recursos abiertos en español enseñan a hacer esa tarea con IA, y cuántos se pueden practicar sin pagar una herramienta. La última columna sigue vacía: es el catálogo de Academia Atenea</div>
-    <table><thead><tr><th>Tema de formación</th><th class="n">Vacantes que lo piden</th><th>Quién lo necesita</th><th class="n">Recursos con IA</th><th class="n">Sin herramienta de pago</th><th>Cobertura abierta</th><th>Cursos de Academia Atenea</th></tr></thead><tbody>${T.map(fila).join('')}</tbody></table></div>
-   <div class="tar c4"><h3>Dónde se buscó</h3><div class="sub">Recursos incluidos por área. Las cuatro primeras son las de la guía; la quinta es una ampliación en prueba</div><div class="graf" id="g-oarea" style="height:230px"></div></div>
+  if (!O) {
+    $('cursos-c').textContent = 'El inventario de formación está pendiente.';
+    return;
+  }
+  const cursos = O.recursos.filter(r => r.tipo === 'Curso en línea');
+  const cursosIA = cursos.filter(r => r.usa_ia);
+  const opciones = [
+    ['todos', O.recursos.length, 'Recursos externos', 'Cursos, módulos, guías y otros formatos'],
+    ['cursos', cursos.length, 'Cursos en línea', 'Registros clasificados en este formato'],
+    ['ia', cursosIA.length, 'Cursos que enseñan IA', 'Incluidos en el total de cursos en línea']
+  ];
+  const accesos = opciones.map(([tipo,total,titulo,nota]) =>
+    `<a href="#recursos" data-s="recursos" data-seleccion="${tipo}"><strong>${n(total)}</strong><b>${titulo} →</b><small>${nota}</small></a>`
+  ).join('');
+  $('atajos').innerHTML = accesos;
+  const lista = filas => `<ul>${filas.map(([titulo, texto]) =>
+    `<li><b>${esc(titulo)}.</b> ${esc(texto)}</li>`).join('')}</ul>`;
+  $('cursos-c').innerHTML = `
+    <div class="accesos">${accesos}</div>
+    <p class="nota-inicio">En todos los formatos, ${n(O.usa_ia)} recursos enseñan a usar o construir IA. La clasificación está pendiente de revisión pedagógica.</p>
+    ${O.cruce.length ? `<div class="comparador">
+      <div class="elegir">
+        <label for="tarea">¿Qué tarea quieres explorar?</label>
+        <select id="tarea">${O.cruce.map(t => `<option value="${esc(t.tema)}">${esc(corto(t.tema))}</option>`).join('')}</select>
+      </div>
+      <div id="comparacion" aria-live="polite"></div>
+    </div>` : ''}
+    <div class="cab-datos"><h2>Comparar las opciones por tarea</h2></div>
+    <p>La columna de avisos cuenta los que incluyen al menos una tarea con alto potencial de apoyo. Los recursos se agrupan por afinidad temática. La última columna cuenta los que enseñan IA y permiten practicar sin una herramienta de pago. Cada aviso o recurso puede aparecer en varios temas.</p>
+    <div class="tar desl"><table id="comparativa"><thead><tr>
+      <th>Tema</th><th class="n">Avisos</th><th class="n">Recursos</th><th class="n">Enseñan IA</th><th class="n">IA sin herramienta de pago</th>
+    </tr></thead><tbody>${O.cruce.map(t => `<tr>
+      <td><button type="button" data-comparar="${esc(t.tema)}">${esc(corto(t.tema))}</button></td>
+      <td class="n">${n(t.vacantes_alto)}</td><td class="n">${n(t.recursos)}</td>
+      <td class="n">${n(t.con_ia)}</td><td class="n">${n(t.con_ia_sin_pago)}</td>
+    </tr>`).join('')}</tbody></table></div>
+    <p class="nota-inicio">Un cero indica que la búsqueda no identificó opciones con ese criterio. La cobertura real de cada tarea requiere revisar los ejercicios del recurso.</p>
+    <details class="cat respaldo">
+      <summary><b>Cómo se seleccionaron los recursos y de dónde vienen</b><span>Ver gráficos y criterios</span></summary>
+      <p>En la búsqueda inicial se seleccionaron ${n(O.primera_pasada ?? O.total)} recursos de ${n(O.revisados)} revisados. ${O.segunda_pasada ? `Se añadieron ${n(O.segunda_pasada)} al recorrer catálogos. Cada ficha indica si solo se consultó el listado del proveedor.` : ''}</p>
+      <div class="rej">
+   <div class="tar c4"><h3>Áreas de la búsqueda inicial</h3><div class="sub">Recursos incluidos al aplicar la guía y explorar la IA en los oficios</div><div class="graf" id="g-oarea" style="height:230px"></div></div>
    <div class="tar c4"><h3>Qué competencia desarrollan</h3><div class="sub">Las tres áreas del marco de Unesco que usa Academia Atenea</div><div class="graf" id="g-ocomp" style="height:230px"></div></div>
    <div class="tar c4"><h3>De dónde vienen</h3><div class="sub">Recursos incluidos por origen</div><div class="graf" id="g-oreg" style="height:230px"></div></div>
-   ${O.lectura?`<div class="tar c12 lect"><h3>Qué deja ver esta primera búsqueda</h3><div class="sub">${esc(O.lectura.nota)}</div>${lista(O.lectura.lecturas)}</div>
-   <div class="tar c12 lect"><h3>Preguntas para el equipo pedagógico</h3><div class="sub">Ambigüedades de la guía que cambian el resultado</div>${lista(O.lectura.preguntas)}</div>`:''}
-   <div class="tar c12"><h3>Los ${n(O.total)} recursos</h3><div class="sub">Ordenados por calidad. A: excelente, B: bueno, C: aceptable. La justificación de cada uno está en el archivo de la guía</div>
-    <div class="desl" style="max-height:520px"><table><thead><tr><th>Recurso</th><th>Institución</th><th>País</th><th>Tipo</th><th>Nivel</th><th>Enseña IA</th><th>Calidad</th><th>Tema de demanda</th></tr></thead><tbody>${[...O.recursos].sort((a,b)=>a.Calidad.localeCompare(b.Calidad)).map(r=>`<tr><td><a href="${esc(r.URL)}" target="_blank" rel="noopener">${esc(r['Título'])}</a>${r.pago_para_practicar?'<span class="marca">práctica de pago</span>':''}</td><td>${esc(r['Institución'])}</td><td>${esc(r['País'])}</td><td>${esc(r.tipo)}</td><td>${esc(r.nivel)}</td><td>${r.usa_ia?'sí':'no'}</td><td>${esc(r.Calidad.slice(0,1))}</td><td>${esc(r.temas_demanda.join('; '))}</td></tr>`).join('')}</tbody></table></div></div>
-  </div>`:'') + `
-  <div class="rej" style="margin-top:16px">
-   <div class="tar c6"><h3>Qué información falta</h3><div class="sub">Por cada curso de la oferta propia</div><ul style="margin:6px 0 10px;padding-left:18px;font-size:14px"><li>Nombre, contenidos y resultados de aprendizaje</li><li>A quién va dirigido y qué nivel de estudios supone</li><li>Duración y modalidad</li><li>Cupos, inscritos y personas que terminan</li><li>Quién lo dicta y desde cuándo</li></ul></div>
-   <div class="tar c6"><h3>Qué se haría con ella</h3><div class="sub">El mismo método, aplicado a los cursos</div><ul style="margin:6px 0 10px;padding-left:18px;font-size:14px"><li>Leer cada curso con una pregunta abierta: ¿qué enseña a hacer?</li><li>Poner cada curso al lado de los temas de demanda y de los recursos abiertos</li><li>Marcar qué demanda tiene curso, cuál se puede cubrir con un recurso abierto y cuál hay que producir</li><li>Ver si el nivel del curso coincide con el nivel de quienes piden la habilidad</li></ul></div>
-   <div class="tar c12 lect"><h3>Preguntas que la segunda tarea permitiría responder</h3><div class="sub">Candidatas a discutir, no decisiones</div><ul>
-    <li>¿Qué parte de la demanda de habilidades con apoyo de IA ya tiene un curso que la atienda?</li>
-    <li>¿Qué temas con demanda grande no tienen ningún curso ni recurso abierto?</li>
-    <li>¿Hay cursos de IA pensados para universitarios cuando una parte grande de la demanda es de técnicos, tecnólogos y educación media?</li>
-    <li>¿Conviene crear cursos nuevos o agregar un módulo de IA a cursos que ya existen, como los de Excel, contabilidad o servicio al cliente?</li>
-    <li>¿Qué cursos enseñan IA en abstracto, sin conectarla con una tarea que el mercado pida?</li></ul></div>
-  </div>`;
+      ${O.lectura ? `<div class="tar c12 lect"><h3>Hallazgos de la primera búsqueda</h3>${lista(O.lectura.lecturas)}</div>
+        <div class="tar c12 lect"><h3>Preguntas para la revisión pedagógica</h3><ul>${O.lectura.preguntas.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>` : ''}
+      </div>
+    </details>
+    <div class="relato"><h3>¿Qué quedaría por probar con Academia Atenea?</h3>
+      <p>Para un piloto de reportes, el equipo podría pedir a cada participante que limpie una hoja de ventas, genere un resumen con IA y detecte un error introducido en los totales. Conviene revisar cuáles de estos materiales enseñan los tres pasos y si se pueden practicar con las herramientas disponibles.</p>
+      <p>Para decidir si hace falta un curso propio, falta contrastar contenidos, requisitos, duración y cupos con la oferta institucional.</p>
+      ${enlacesDatos('perfil','habilidades','metodo')}
+    </div>`;
+  if (!O.cruce.length) return;
+
+  function comparar() {
+    const cruce = O.cruce.find(t => t.tema === $('tarea').value);
+    const tarea = P?.temas.find(t => t.tema === cruce.tema);
+    const ejemplo = tarea?.principales.find(h => h.potencial === 'alto' && h.cita) || tarea?.principales[0];
+    const tema = cruce.tema.replace(/^IA (para|en) /,'');
+    const relacionados = O.recursos.filter(r => coincideTema(r, tema));
+    const conIA = relacionados.filter(r => r.usa_ia);
+    const sinPago = conIA.filter(r => !r.pago_para_practicar);
+    const cantidadCursos = conIA.filter(r => r.tipo === 'Curso en línea').length;
+    const ejemploRecurso = sinPago.find(r => r.nivel === 'inicial') || sinPago[0] || conIA[0] || relacionados[0];
+    const buscar = (filtro, texto) =>
+      `<a href="#recursos" data-s="recursos" data-tema="${esc(tema)}" data-seleccion="${filtro}">${texto} →</a>`;
+    $('comparacion').innerHTML = `
+      <div class="caso">
+        <h3>Lo que pide el aviso</h3>
+        ${ejemplo?.cita ? `<blockquote>«${esc(ejemplo.cita)}»</blockquote>` : ''}
+        <p><strong>${n(cruce.vacantes_alto)} avisos</strong> incluyen tareas de este tema con alto potencial de apoyo.</p>
+        ${ejemplo?.uso ? `<p><b>Una práctica posible</b><br>${esc(ejemplo.uso)}</p>` : ''}
+      </div>
+      <div class="opciones-tema">
+        <h3>Lo que se puede estudiar</h3>
+        <p>Recursos relacionados <b>${n(relacionados.length)}</b> · Con IA <b>${n(conIA.length)}</b> · Cursos en línea con IA <b>${n(cantidadCursos)}</b></p>
+        ${ejemploRecurso ? `<button type="button" class="muestra" data-ficha="${O.recursos.indexOf(ejemploRecurso)}">
+          <small>${esc(ejemploRecurso.tipo)} · ${esc(ejemploRecurso.nivel)}</small>
+          <b>${esc(ejemploRecurso.Título)} ↗</b>
+          <span>${esc(ejemploRecurso.Institución)}</span></button>` : '<p>La búsqueda dejó este tema sin recursos identificados.</p>'}
+        ${cantidadCursos ? buscar('ia', `Ver cursos en línea con IA (${n(cantidadCursos)})`) : ''}
+        ${sinPago.length ? buscar('sin-pago', `Ver opciones con IA sin herramienta de pago (${n(sinPago.length)})`) :
+          conIA.length ? '<p>Las opciones con IA requieren una herramienta de pago para practicar.</p>' : ''}
+        ${relacionados.length ? buscar('todos','Ver todos los formatos de este tema') : '<a href="#recursos" data-s="recursos" data-seleccion="todos">Explorar el catálogo completo →</a>'}
+      </div>`;
+  }
+  $('tarea').addEventListener('change', comparar);
+  $('comparativa').addEventListener('click', evento => {
+    const boton = evento.target.closest('[data-comparar]');
+    if (!boton) return;
+    $('tarea').value = boton.dataset.comparar;
+    comparar();
+    $('tarea').focus({preventScroll:true});
+    $('tarea').scrollIntoView({block:'center'});
+  });
+  comparar();
+  const respaldo = document.querySelector('.respaldo');
+  respaldo.addEventListener('toggle', () => {
+    if (respaldo.open) ajustarGraficos();
+  });
+  if (IMP) respaldo.open = true;
 })();
 
 /* habilidades que la IA puede mejorar */
 (function(){ const x = D.potencial, c = $('pot-c'); if(!x){ c.innerHTML = '<div class="aviso">Pendiente: falta la lectura de potencial de IA.</div>'; return; }
   const r = x.resumen, corto = t => t.replace(/^IA (para|en) /,'').replace(/^./,m=>m.toUpperCase());
   const chip = v => `<span class="marca" style="margin-left:0;margin-right:6px">${v==='alto'?'apoyo alto':'apoyo medio'}</span>`;
-  c.innerHTML = `<div class="aviso"><b>¿Qué tareas podrían recibir apoyo de la IA?, no en la palabra.</b> Solo ${n(r.nombra_ia.vacantes)} vacantes (${p1(r.nombra_ia.pct_vacantes)}%) nombran la IA. Pero ${n(r.alto.vacantes)} (${p1(r.alto.pct_vacantes)}%) piden al menos una habilidad en la que la IA de uso general hace hoy buena parte del trabajo, como redactar, hacer reportes, trabajar con hojas de cálculo o responder por canales escritos. Son ${n(r.razon)} veces más. ${esc(x.nota)}</div>
+  c.innerHTML = `<div class="relato"><h3>Preparar un reporte de ventas</h3>
+    <p>Un auxiliar recibe una hoja de cálculo con las ventas del mes. Un asistente puede proponer una fórmula para agruparlas por sede y redactar un resumen. Al auxiliar le corresponde comprobar los totales contra los registros y explicar las diferencias.</p>
+    <p>Este ejemplo ilustra cómo pasamos de una habilidad solicitada a una hipótesis de formación. ${esc(x.nota)}</p>
+    ${enlacesDatos('cargos','habilidades','masivo','ia','metodo')}
+    <a class="avanzar" href="#futuro" data-s="futuro">¿Cómo podrían cambiar estos empleos? →</a>
+  </div>
   <div class="tres">
-   <div class="kpi"><div class="et">Piden una habilidad con apoyo alto de IA</div><div class="val">${p1(r.alto.pct_vacantes)}%</div><div class="nota">${n(r.alto.vacantes)} vacantes · ${n(r.alto.puestos)} puestos<br>La IA hace buena parte de la tarea; la persona revisa y decide</div></div>
+   <div class="kpi"><div class="et">Piden una habilidad con apoyo alto de IA</div><div class="val">${p1(r.alto.pct_vacantes)}%</div><div class="nota">${n(r.alto.vacantes)} vacantes · ${n(r.alto.puestos)} puestos<br>La IA podría hacer parte de la tarea. La persona revisa y decide.</div></div>
    <div class="kpi"><div class="et">Con apoyo alto o medio</div><div class="val">${p1(r.alto_o_medio.pct_vacantes)}%</div><div class="nota">${n(r.alto_o_medio.vacantes)} vacantes<br>Medio: la IA ayuda a preparar, consultar o revisar, pero el núcleo sigue siendo de la persona</div></div>
    <div class="kpi"><div class="et">Nombran la IA en el aviso</div><div class="val">${p1(r.nombra_ia.pct_vacantes)}%</div><div class="nota">${n(r.nombra_ia.vacantes)} vacantes<br>La demanda explícita, que es la que ven los conteos por palabra</div></div>
   </div>
@@ -700,14 +791,18 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
   const sin = F.habilidades.filter(h=>h.hoy_pct==null).sort((a,b)=>b.neto_2032-a.neto_2032);
   const fo = F.formacion.colombia, fg = F.formacion.global;
   c.innerHTML = `<div class="tres">
-    <div class="kpi"><div class="et">Vacantes de hoy en cargos que se van a reducir</div><div class="grande" style="color:var(--s2)">${p1(r.cae.pct_vacantes)}%</div><div class="nota">${n(r.cae.vacantes)} vacantes y el ${p1(r.cae.pct_puestos)}% de los puestos ofrecidos</div></div>
-    <div class="kpi"><div class="et">De ellas, piden una tarea que la IA ya hace bien</div><div class="grande">${p1(r.cae.pct_alto)}%</div><div class="nota">Frente al ${p1(r.crece.pct_alto)}% en los cargos que crecen</div></div>
-    <div class="kpi"><div class="et">Habilidades base que cambiarán en Colombia a 2032</div><div class="grande">${col.habilidades_que_cambian_pct}%</div><div class="nota">${cab.habilidades_que_cambian_pct.global}% en el mundo, según los empleadores</div></div>
+    <div class="kpi"><div class="et">Avisos en familias de cargos con reducción prevista</div><div class="grande" style="color:var(--s2)">${p1(r.cae.pct_vacantes)}%</div><div class="nota">${n(r.cae.vacantes)} vacantes y el ${p1(r.cae.pct_puestos)}% de los puestos ofrecidos</div></div>
+    <div class="kpi"><div class="et">De esos avisos, tareas con alto potencial de apoyo</div><div class="grande">${p1(r.cae.pct_alto)}%</div><div class="nota">Frente al ${p1(r.crece.pct_alto)}% en los cargos que crecen</div></div>
+    <div class="kpi"><div class="et">Habilidades que los empleadores esperan que cambien en Colombia</div><div class="grande">${col.habilidades_que_cambian_pct}%</div><div class="nota">${cab.habilidades_que_cambian_pct.global}% en el mundo, según los empleadores</div></div>
   </div>
-  <div class="aviso"><b>Cómo leer esta pestaña.</b> ${esc(F.nota)}</div>
+  <div class="relato"><h3>¿Por qué enseñar a verificar un reporte?</h3>
+    <p>Si cambian las tareas administrativas, saber revisar una fórmula o detectar un dato incoherente puede ser tan importante como producir el informe. La encuesta recoge expectativas de empleadores. En el cruce local, el ${p1(r.sin_familia.pct_vacantes)} % de los avisos quedó sin familia ocupacional asignada.</p>
+    ${enlacesDatos('prospectiva','contraste','fuentes')}
+    <a class="avanzar" href="#cursos" data-s="cursos">Ver qué opciones hay para aprender →</a>
+  </div>
   <div class="rej">
    <div class="tar c12"><h3>Los cargos de hoy, según lo que se espera de ellos a 2032</h3><div class="sub">Cambio neto esperado del empleo en cada cargo, en porcentaje (creación menos desplazamiento). Se usa la cifra de Colombia cuando el informe la trae, marcada con (Col.); si no, la global. Al lado, cuántas vacantes hay hoy en Bogotá y Cundinamarca</div><div class="graf" id="g-futrol" style="height:${F.roles.filter(x=>x.vacantes>=100).length*25+50}px"></div></div>
-   <div class="tar c7"><h3>Dónde ayuda más la IA: en los cargos que caen</h3><div class="sub">Cada punto es una familia de cargos. Hacia la izquierda, los que se espera que se reduzcan; hacia arriba, los que más piden tareas con apoyo alto de la IA. El tamaño es el número de vacantes</div><div class="graf" id="g-futdisp" style="height:400px"></div></div>
+   <div class="tar c7"><h3>Potencial de apoyo según el cambio previsto en el empleo</h3><div class="sub">Cada punto es una familia de cargos. Hacia la izquierda, los que se espera que se reduzcan; hacia arriba, los que más piden tareas con apoyo alto de la IA. El tamaño es el número de vacantes</div><div class="graf" id="g-futdisp" style="height:400px"></div></div>
    <div class="tar c5"><h3>Colombia frente al mundo</h3><div class="sub">Cambio neto esperado a 2032 en los seis cargos que el informe mide para el país</div>
     <table><thead><tr><th>Cargo</th><th class="n">Colombia</th><th class="n">Mundo</th></tr></thead><tbody>${col.roles.map(x=>`<tr><td>${esc(x[0])}</td><td class="n"><b>${sg(x[1])}%</b></td><td class="n">${sg(x[2])}%</td></tr>`).join('')}</tbody></table>
     <p style="font-size:13.5px;color:var(--tinta2);margin:12px 0 0">De cada 100 trabajadores en Colombia a 2032: <b>${fo.no_necesita}</b> no necesitan formación, <b>${fo.se_actualiza_en_su_cargo}</b> se actualizan en su cargo, <b>${fo.se_actualiza_y_se_reubica}</b> se actualizan y cambian de cargo y <b>${fo.no_la_recibira}</b> la necesitan y no la recibirán (${fg.no_la_recibira} en el mundo).</p></div>
@@ -723,7 +818,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     <p style="font-size:13px;color:var(--tinta2);margin:10px 0 0">En el mundo se espera que la IA cree ${cab.ia_empleo.creados_millones} millones de empleos y desplace ${cab.ia_empleo.desplazados_millones}: casi ningún cambio neto y mucha rotación.</p></div>
    <div class="tar c12"><h3>Todas las familias de cargos</h3><div class="sub">La asignación se hace por palabras del título del aviso. El ${p1(r.sin_familia.pct_vacantes)}% de las vacantes no cae en ninguna familia</div>
     <div class="desl" style="max-height:460px"><table><thead><tr><th>Cargos en los avisos</th><th>Cargo del informe</th><th class="n">Neto mundo</th><th class="n">Neto Colombia</th><th>Dirección</th><th class="n">Vacantes</th><th class="n">Puestos</th><th class="n">Con apoyo alto de IA</th><th>Nivel más pedido</th></tr></thead><tbody>${[...F.roles].sort((a,b)=>a.neto_global-b.neto_global).map(x=>`<tr><td><b>${esc(x.familia)}</b></td><td>${esc(x.rol_informe)}</td><td class="n">${sg(x.neto_global)}%</td><td class="n">${x.neto_colombia==null?'·':sg(x.neto_colombia)+'%'}</td><td><span class="pto" style="background:var(${dcol[x.direccion]})"></span>${dir[x.direccion]}</td><td class="n">${n(x.vacantes)}</td><td class="n">${n(x.puestos)}</td><td class="n">${p1(x.pct_alto)}%</td><td>${esc(Object.entries(x.nivel).sort((a,b)=>b[1]-a[1])[0][0])}</td></tr>`).join('')}</tbody></table></div></div>
-   <div class="tar c12 lect"><h3>Qué no dice este cruce</h3><div class="sub">${esc(F.fuente)}</div><ul>${F.limites.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+   <div class="tar c12 lect"><h3>Alcance del cruce</h3><div class="sub">${esc(F.fuente)}</div><p>${esc(F.nota)}</p><ul>${F.limites.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
   </div>`;
 })();
 
@@ -781,7 +876,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
 /* render */
 function pintar(){ textos(); opciones().forEach(([id,op])=>{ const el = $(id); if(!el) return; let g = echarts.getInstanceByDom(el) || echarts.init(el,null,{renderer:'svg'}); g.setOption({animationDuration:400,...op,animation:!IMP,textStyle:op.textStyle||base().textStyle},true); if(!graficos.includes(g)) graficos.push(g); }); }
 pintar();
-addEventListener('resize',()=>graficos.forEach(g=>g.resize()));
+addEventListener('resize', ajustarGraficos);
 $('medida').addEventListener('click',e=>{ const b = e.target.closest('button'); if(!b) return; medida = b.dataset.m; [...$('medida').children].forEach(x=>x.classList.toggle('on',x===b)); pintar(); });
 $('tema').addEventListener('click',()=>{ const o = document.documentElement.dataset.theme==='dark'; document.documentElement.dataset.theme = o?'light':'dark'; $('tema').textContent = o?'Modo oscuro':'Modo claro'; pintar(); });
 /* pestañas: una sección a la vez, como diapositivas */
@@ -802,47 +897,160 @@ document.addEventListener('keydown', evento => {
     menu.focus();
   }
 });
+const detalle = $('detalle');
+const contenido = $('contenido-detalle');
+const principal = document.querySelector('main');
+
+function ajustarGraficos() {
+  for (const grafico of graficos) {
+    if (grafico.getDom().offsetParent) grafico.resize();
+  }
+}
+
+function abrirDetalle(nombre, elemento) {
+  $('nombre-detalle').textContent = nombre;
+  contenido.replaceChildren(elemento);
+  detalle.showModal();
+  detalle.scrollTop = 0;
+  ajustarGraficos();
+}
+
+function mostrarFicha(recurso) {
+  const articulo = document.createElement('article');
+  articulo.className = 'ficha-completa';
+  const campos = [
+    ['Formato', recurso.tipo], ['Nivel', recurso.nivel],
+    ['Duración', recurso.horas ? `${p1(recurso.horas)} h` : 'Sin dato'],
+    ['Uso de IA', recurso.usa_ia ? 'Enseña IA' : 'Formación complementaria'],
+    ['Práctica', recurso.pago_para_practicar ? 'Requiere herramienta de pago' : 'Sin herramienta de pago identificada'],
+    ['Acceso', recurso.acceso], ['Modalidad', recurso.modalidad],
+    ['Certificado', typeof recurso.certificado === 'boolean' ? (recurso.certificado ? 'Disponible' : 'Sin certificado registrado') : recurso.certificado],
+    ['Dirigido a', recurso.publico], ['Requisitos', recurso.requisitos],
+    ['Herramientas', recurso.herramientas?.join(', ')],
+    ['Temas relacionados', recurso.temas_demanda.join(' · ')],
+    ['Calidad según la guía', recurso.Calidad]
+  ];
+  const contenidos = recurso.contenidos?.length ? recurso.contenidos.join(' · ') : recurso.Temas_Específicos;
+  articulo.innerHTML = `
+    <h2>${esc(recurso.Título)}</h2>
+    <p>${esc(recurso.Institución)} · ${esc(recurso.País)}</p>
+    <h3>Qué se estudia</h3><p>${esc(contenidos || recurso.descripcion || 'Contenido pendiente de verificar.')}</p>
+    ${recurso.resultados_aprendizaje?.length ? `<h3>Resultados de aprendizaje</h3><ul>${recurso.resultados_aprendizaje.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+    <dl>${campos.filter(([,valor]) => valor).map(([nombre,valor]) =>
+      `<div><dt>${nombre}</dt><dd>${esc(valor)}</dd></div>`).join('')}</dl>
+    <p>${recurso.verificacion === 'catalogo' ? 'Información tomada del listado del proveedor.' : 'Se consultó la página del recurso.'} ${esc(recurso.Observaciones)}</p>
+    ${/^https?:\/\//i.test(recurso.URL) ? `<a class="avanzar" href="${esc(recurso.URL)}" target="_blank" rel="noopener">Abrir en el sitio del proveedor ↗</a>` : ''}`;
+  abrirDetalle('Ficha de formación', articulo);
+}
+
+function cerrarDetalle() {
+  const seccion = contenido.querySelector('section');
+  if (seccion) principal.insertBefore(seccion, principal.querySelector('footer'));
+  detalle.close();
+  contenido.replaceChildren();
+}
+
+function volverAlInforme() {
+  if (history.state?.anexo) {
+    history.back();
+  } else {
+    cerrarDetalle();
+    if (esAnexo(location.hash.slice(1))) history.replaceState(null, '', '#' + actual);
+  }
+}
+$('cerrar').addEventListener('click', volverAlInforme);
+detalle.addEventListener('cancel', evento => {
+  evento.preventDefault();
+  volverAlInforme();
+});
+detalle.addEventListener('click', evento => {
+  if (evento.target === detalle) volverAlInforme();
+});
+
 function ir(id, mover = true) {
-  if (!secciones.some(([clave]) => clave === id)) id = 'inicio';
-  actual = id;
+  if (!nombres.has(id)) id = 'inicio';
+  if (indice.contains(document.activeElement)) menu.focus();
   abrirIndice(false);
+  if (detalle.open) cerrarDetalle();
+  if (esAnexo(id)) {
+    if (!actual) ir('inicio', false);
+    if (location.hash.slice(1) !== id) history.pushState({anexo:id}, '', '#' + id);
+    abrirDetalle(nombres.get(id), $(id));
+    return;
+  }
+  const misma = actual === id;
+  actual = id;
   document.querySelectorAll('main>section').forEach(seccion => seccion.classList.toggle('act', seccion.id === id));
   document.querySelectorAll('.barra a[data-s]').forEach(enlace => {
     if (enlace.dataset.s === id) enlace.setAttribute('aria-current', 'page');
     else enlace.removeAttribute('aria-current');
   });
-  if (location.hash.slice(1) !== id) {
-    if (mover) history.pushState(null, '', '#' + id);
-    else history.replaceState(null, '', '#' + id);
-  }
-  for (const grafico of graficos) {
-    if (grafico.getDom().offsetParent) grafico.resize();
-  }
-  if (mover) {
+  if (location.hash.slice(1) !== id && mover) history.pushState(null, '', '#' + id);
+  ajustarGraficos();
+  if (mover && !misma) {
     const titulo = $(id).querySelector('h1, h2');
     titulo.tabIndex = -1;
     titulo.focus({preventScroll:true});
     scrollTo({top:0, behavior:'instant'});
   }
 }
-secciones.forEach(([id],i)=>{ const s = $(id), a = secciones[i-1], b = secciones[i+1]; if(!s) return;
-  s.querySelector(':scope > .ancho').insertAdjacentHTML('beforeend', `<div class="pasan">${a?`<button data-ir="${a[0]}"><small>Anterior</small>${a[1]}</button>`:''}${b?`<button class="sig" data-ir="${b[0]}"><small>Siguiente</small>${b[1]}</button>`:''}</div>`); });
+
+historia.forEach(([id], i) => {
+  const anterior = historia[i - 1], siguiente = historia[i + 1];
+  $(id).querySelector(':scope > .ancho').insertAdjacentHTML('beforeend', `<div class="pasan">
+    ${anterior ? `<button data-ir="${anterior[0]}"><small>Anterior</small>${anterior[1]}</button>` : ''}
+    ${siguiente ? `<button class="sig" data-ir="${siguiente[0]}"><small>Siguiente</small>${siguiente[1]} →</button>` : ''}
+  </div>`);
+});
+
+function seleccionarRecursos(seleccion, tema) {
+  $('filtros').reset();
+  if (tema) {
+    const selector = $('filtro-tema');
+    if (![...selector.options].some(opcion => opcion.value === tema)) selector.add(new Option(tema, tema));
+    selector.value = tema;
+  }
+  if (seleccion === 'cursos' || seleccion === 'ia') $('formato').value = 'Curso en línea';
+  $('filtros').elements.ia.checked = seleccion === 'ia' || seleccion === 'sin-pago';
+  $('filtros').elements.gratis.checked = seleccion === 'sin-pago';
+}
+
 document.addEventListener('click', evento => {
   if (!evento.target.closest('.barra')) abrirIndice(false);
+  const ficha = evento.target.closest('[data-ficha]');
+  if (ficha) {
+    mostrarFicha(D.oferta.recursos[Number(ficha.dataset.ficha)]);
+    return;
+  }
   const enlace = evento.target.closest('[data-s],[data-ir]');
   if (!enlace || evento.ctrlKey || evento.metaKey || evento.shiftKey || evento.altKey) return;
   evento.preventDefault();
-  if (enlace.dataset.tema) {
-    $('filtros').reset();
-    $('filtro-tema').value = enlace.dataset.tema;
+  const {ruta, seleccion, tema, s, ir:destino} = enlace.dataset;
+  if (ruta && $('tarea')) {
+    $('tarea').value = ruta;
+    $('tarea').dispatchEvent(new Event('change'));
   }
-  ir(enlace.dataset.s || enlace.dataset.ir);
+  if (seleccion) seleccionarRecursos(seleccion, tema);
+  ir(s || destino);
+  if (seleccion && enlace.closest('#atajos')) $('filtros').scrollIntoView({block:'start'});
 });
-addEventListener('keydown',e=>{ if(!indice.hidden || IMP || e.target.closest('input,textarea,select,summary')) return; const i = secciones.findIndex(s=>s[0]===actual);
-  if(e.key==='ArrowRight'){ if(secciones[i+1]){ e.preventDefault(); ir(secciones[i+1][0]); } }
-  if(e.key==='ArrowLeft'){ if(secciones[i-1]){ e.preventDefault(); ir(secciones[i-1][0]); } } });
-addEventListener('hashchange',()=>ir(location.hash.slice(1)));
-if(IMP){ $('recursos').remove(); document.querySelectorAll('#metodo details').forEach(d=>d.open=true); if(new URLSearchParams(location.search).get('imprimir')!=='todo') apoyo.forEach(([id])=>$(id)?.remove()); } else ir(location.hash.slice(1) || 'inicio', false);
+addEventListener('keydown', evento => {
+  if (detalle.open || !indice.hidden || IMP || evento.target.closest('input,textarea,select,summary')) return;
+  const posicion = historia.findIndex(([id]) => id === actual);
+  const avance = evento.key === 'ArrowRight' ? 1 : evento.key === 'ArrowLeft' ? -1 : 0;
+  if (avance && historia[posicion + avance]) {
+    evento.preventDefault();
+    ir(historia[posicion + avance][0]);
+  }
+});
+addEventListener('hashchange', () => ir(location.hash.slice(1)));
+if (IMP) {
+  $('recursos').remove();
+  document.querySelectorAll('#metodo details').forEach(d => d.open = true);
+  if (new URLSearchParams(location.search).get('imprimir') !== 'todo') apoyo.forEach(([id]) => $(id)?.remove());
+} else {
+  ir(location.hash.slice(1) || 'inicio', false);
+}
 </script>
 </body>
 </html>
