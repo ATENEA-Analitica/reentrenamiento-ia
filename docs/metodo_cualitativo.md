@@ -51,6 +51,31 @@ primera vez. Se considera que hay saturación cuando varios lotes seguidos no
 aportan categorías nuevas ni cambian las propiedades de las existentes. La
 curva está en el tablero.
 
+## Comparación de vuelta (corrección del 15 de diciembre de 2026)
+
+La primera versión tenía dos fallas. Los temas de formación se escogían de una
+lista cerrada de doce, escrita a mano, lo que contradice el principio de este
+método. Y las categorías de los primeros 200 avisos absorbieron campos que solo
+se distinguen al leerlos todos: la seguridad de la información quedó dentro del
+uso de programas informáticos.
+
+| Paso | Quién | Qué hace | Salida |
+|---|---|---|---|
+| Revisar categorías | Agente `revisor-de-categorias` | Lee todo lo que reunió cada categoría y separa lo que tiene saber, público y consecuencias propias | `cualitativo/masivo/revision/categorias.json` |
+| Recodificar | Agente `recodificador` | Reparte los códigos de los conceptos que mezclaban seguridad de la información con otras cosas | `cualitativo/masivo/revision/recodificacion_seguridad.json` |
+| Agrupar en temas | Dos agentes `axial-de-temas`, por separado | Agrupan las habilidades con potencial sin conocer ninguna lista | `cualitativo/masivo/revision/` |
+| Integrar | Agente `integrador-de-temas` | Compara las dos lecturas y arma un solo conjunto de temas | `cualitativo/masivo/temas.json` |
+| Aplicar | `reia revisar` | Aplica las decisiones y se detiene si una habilidad con potencial queda sin tema | Conceptos, categorías y potencial |
+
+Las dos lecturas de temas coincidieron (información mutua normalizada 0,92;
+índice de Rand ajustado 0,71). Salieron 66 temas y 80 categorías (30 de la
+lectura inicial y 50 nuevas). El porcentaje de vacantes con apoyo alto de la IA
+no cambió: 30,6 %.
+
+Reglas que quedan: ningún paso recibe una lista cerrada, toda categoría se
+vuelve a comparar con el corpus completo y un tema pequeño no se descarta por
+tener pocos avisos.
+
 ## Qué significa «habilidad emergente»
 
 Dos sentidos que conviene no mezclar. Emergente por método: toda categoría que

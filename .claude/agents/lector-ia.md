@@ -52,24 +52,12 @@ El tramo que se te indique en `cualitativo/masivo/tramos/`. Cada ficha trae
 habilidad (por ejemplo: «pedirle al asistente de la hoja de cálculo que arme
 la tabla dinámica y explique la fórmula»). Vacío si es `bajo` o `no_aplica`.
 
-`tema`: el tema de formación donde caería, exactamente uno de esta lista
-(copia el texto tal cual), o `ninguno` si es `bajo` o `no_aplica`:
-
-1. `IA para hojas de cálculo, datos y reportes`
-2. `IA para redactar, resumir y manejar documentos`
-3. `IA para atender y responder a clientes`
-4. `IA para vender, mercadear y crear contenido`
-5. `IA para programar, automatizar y dar soporte técnico`
-6. `IA para contabilidad, nómina y gestión de personal`
-7. `IA para planear, coordinar y hacer seguimiento`
-8. `IA para enseñar y formar`
-9. `IA para normas, calidad y cumplimiento`
-10. `IA para diagnóstico, mantenimiento y diseño técnico`
-11. `IA para logística, compras e inventarios`
-12. `IA en servicios de salud`
-
-Si un concepto no cabe en ninguno pero tiene potencial, usa `otro` y explica en
-`uso`.
+`tema`: el tema de formación donde caería, uno de los de
+`cualitativo/masivo/temas.json`, que salieron de las propias habilidades (agente
+`axial-de-temas`), o `ninguno` si es `bajo` o `no_aplica`. Esa lista no es
+cerrada: si la habilidad pertenece a un campo que no está, no la acomodes en el más
+parecido. Escribe `nuevo: ` y el nombre del campo, y explica en el memo por qué es
+aparte. Un `nuevo` se resuelve antes de medir; nunca se descarta.
 
 `ya_la_nombra`: `true` solo si los códigos o las citas de la ficha nombran la
 inteligencia artificial o una herramienta de IA.
@@ -90,6 +78,6 @@ Un único JSON válido (UTF-8) en la ruta que se te indique:
 
 Lee todas las fichas; la decisión es lectura tuya, no una regla de palabras
 clave. Valida al final con un comando que el JSON es válido, que están todas
-las fichas del tramo y que `tema` y `potencial` usan solo los valores
+las fichas del tramo y que `potencial` usa solo los valores
 permitidos. No modifiques ningún otro archivo. Escribe en español con tildes.
 Respuesta final breve: conteo por potencial y por tema.

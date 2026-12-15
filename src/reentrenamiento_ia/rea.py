@@ -164,6 +164,20 @@ def leer() -> dict:
                           "descartados": len(b.get("descartados", [])), "busquedas": len(b.get("busquedas", [])),
                           "minutos": b.get("minutos"), "no_se_pudo_recorrer": b.get("no_se_pudo_recorrer", []),
                           "notas": b.get("notas", "")})
+    from . import academia
+
+    recursos = academia.integrar(recursos)
+    ruta = REA / "temas_cursos.json"
+    if ruta.exists():  # los buscadores etiquetaron con una lista cerrada: mandan los temas que salieron de las vacantes
+        temas = json.loads(ruta.read_text(encoding="utf-8"))
+        for r in recursos:
+            general = [t for t in r["temas_demanda"] if normalizar(t).startswith("general")]
+            r["temas_demanda"] = temas.get(_id(r["URL"], r["Título"]), []) + general
+    for c in catalogos:  # lo que quedó de cada catálogo después de fundir los cursos de la casa
+        suyos = [r for r in recursos if r["archivo"] == c["archivo"]]
+        c.update(incluidos=len(suyos), abiertos=sum(r["verificacion"] == "abierto" for r in suyos))
+    for a in areas:
+        a["incluidos"] = sum(r["archivo"] == a["archivo"] for r in recursos)
     return {"recursos": recursos, "excluidos": excluidos, "busquedas": busquedas, "areas": areas, "catalogos": catalogos}
 
 
@@ -204,6 +218,10 @@ def cruce(recursos: list[dict]) -> list[dict]:
     return filas
 
 
+def _calidad(t: str) -> str:
+    return t[:1].upper() if t[:1].upper() in {"A", "B", "C"} else "sin calificar"
+
+
 def _cuenta(valores) -> list[list]:
     return [[k, v] for k, v in Counter(valores).most_common()]
 
@@ -216,11 +234,17 @@ def resumen(d: dict) -> dict:
     return {
         "nota": ("Recursos educativos abiertos y cursos gratuitos en español, buscados con la guía de Academia Atenea "
                  "en dos pasadas: una al pie de la letra, abriendo cada recurso, y otra recorriendo catálogos curso por "
-                 "curso. La clasificación es de lectura y no ha sido revisada por el equipo pedagógico. Que exista un "
-                 "recurso abierto no significa que Academia Atenea ya lo ofrezca."),
+                 "curso. La clasificación es de lectura y no ha sido revisada por el equipo pedagógico. Los cursos de "
+                 "Academia Atenea se tomaron de su matriz y van marcados; los demás son de otras entidades."),
         "fecha_busqueda": max((r["Fecha_Búsqueda"] for r in rec), default=""),
         "total": len(rec), "revisados": revisados, "primera_pasada": len(primera),
-        "segunda_pasada": len(rec) - len(primera),
+        "segunda_pasada": sum(r["pasada"] == 2 for r in rec), "matriz_academia": sum(r["pasada"] == 3 for r in rec),
+        "academia": {
+            "consulta": max((r["Fecha_Búsqueda"] for r in rec if r["pasada"] == 3), default=""),
+            "total": sum(r["academia"] != "no" for r in rec), "por_grupo": _cuenta(r["academia"] for r in rec if r["academia"] != "no"),
+            "en_catalogo": _cuenta(f'{r["academia"]}|{r["en_catalogo"]}' for r in rec if r["academia"] != "no"),
+            "seleccion_por_eje": _cuenta(r["eje"] for r in rec if r["academia"] == "selección TIC"),
+            "ia": _cuenta(r["academia"] for r in rec if r["academia"] != "no" and r["usa_ia"])},
         "tasa_validacion": round(100 * len(primera) / revisados, 1) if revisados else None,
         "busquedas": len(d["busquedas"]),
         "minutos": sum(a["minutos"] or 0 for a in d["areas"]),
@@ -232,7 +256,7 @@ def resumen(d: dict) -> dict:
         "pago_para_practicar": sum(r["pago_para_practicar"] for r in rec),
         "por_region": _cuenta(r["region"] for r in rec),
         "por_pais": _cuenta(r["País"] for r in rec),
-        "por_calidad": _cuenta(r["Calidad"][:1].upper() for r in rec),
+        "por_calidad": _cuenta(_calidad(r["Calidad"]) for r in rec),
         "por_nivel": _cuenta(r["nivel"] for r in rec),
         "por_competencia": [[c, sum(r["competencia"] == c for r in rec)] for c in COMPETENCIAS],
         "por_area": _cuenta(r["area"] for r in rec),
@@ -240,7 +264,7 @@ def resumen(d: dict) -> dict:
         "usa_ia": sum(r["usa_ia"] for r in rec),
         "sin_ia": sum(not r["usa_ia"] for r in rec),
         "ia_por_pasada": [[p, sum(r["usa_ia"] for r in rec if r["pasada"] == p),
-                           sum(not r["usa_ia"] for r in rec if r["pasada"] == p)] for p in (1, 2)],
+                           sum(not r["usa_ia"] for r in rec if r["pasada"] == p)] for p in (1, 2, 3)],
         "ia_por_verificacion": _cuenta(r["verificacion"] for r in rec if r["usa_ia"]),
         "ia_por_acceso": _cuenta(r["acceso"] for r in rec if r["usa_ia"]),
         "ia_por_region": _cuenta(r["region"] for r in rec if r["usa_ia"]),
@@ -253,14 +277,15 @@ def resumen(d: dict) -> dict:
 
 
 def _csv(rec: list[dict]):
+    # Los cursos de la matriz de Academia no pasaron por la guia y no tienen calidad: no entran aqui.
     # Dos archivos con las columnas de la guia: los que enseñan IA y, aparte, los de habilidades de base sin IA.
     for nombre, con_ia in (("rea_inteligencia_artificial.csv", True), ("rea_habilidades_de_base.csv", False)):
         with (REA / nombre).open("w", encoding="utf-8-sig", newline="") as f:
             w = csv.DictWriter(f, fieldnames=COLUMNAS, extrasaction="ignore")
             w.writeheader()
-            w.writerows(sorted((r for r in rec if r["usa_ia"] == con_ia),
+            w.writerows(sorted((r for r in rec if r["usa_ia"] == con_ia and r["Calidad"]),
                                key=lambda r: (r["pasada"], r["Calidad"], r["area"], r["Título"])))
-    extra = ["pasada", "verificacion", "area", "plataforma", "tipo", "acceso", "pago_para_practicar", "nivel", "horas",
+    extra = ["academia", "en_catalogo", "aliado", "url_aliado", "eje", "pasada", "verificacion", "area", "plataforma", "tipo", "acceso", "pago_para_practicar", "nivel", "horas",
              "modalidad", "certificado", "licencia", "temas_demanda", "competencia", "usa_ia", "region", "publico",
              "requisitos", "herramientas", "descripcion", "contenidos", "resultados_aprendizaje"]
     with (REA / "rea_clasificacion.csv").open("w", encoding="utf-8-sig", newline="") as f:
@@ -276,13 +301,15 @@ def _linea(pares) -> str:
 
 def ejecutivo(s: dict) -> str:
     rec = s["recursos"]
-    mejores = sorted(rec, key=lambda r: (r["Calidad"], not r["usa_ia"], r["region"] != "Colombia"))[:5]
+    mejores = sorted(rec, key=lambda r: (_calidad(r["Calidad"]), not r["usa_ia"], r["region"] != "Colombia"))[:5]
     t = ["GUÍA DE BÚSQUEDA DE RECURSOS EDUCATIVOS ABIERTOS EN INTELIGENCIA ARTIFICIAL",
          "Documento ejecutivo. Academia Atenea, Agencia Distrital Atenea",
          f"Fecha de búsqueda: {s['fecha_busqueda']}", "",
          "RESUMEN EJECUTIVO",
          f"Total de recursos incluidos: {s['total']}. Primera pasada, con la guía al pie de la letra: {s['primera_pasada']} de "
-         f"{s['revisados']} revisados. Segunda pasada, recorriendo catálogos curso por curso: {s['segunda_pasada']}.",
+         f"{s['revisados']} revisados. Segunda pasada, recorriendo catálogos curso por curso: {s['segunda_pasada']}. "
+         f"Matriz de Academia Atenea: {s['matriz_academia']} que no estaban en las pasadas.",
+         f"Cursos de la casa: {s['academia']['total']} ({_linea(s['academia']['por_grupo'])}).",
          f"Verificación. {_linea(s['por_verificacion'])} (abierto: se abrió la página del curso; catalogo: datos de la ficha del catálogo).",
          f"Acceso. {_linea(s['por_acceso'])}.",
          f"Distribución por tipo de recurso. {_linea(s['por_tipo'])}.",
@@ -343,7 +370,7 @@ def ejecutivo(s: dict) -> str:
 # ---------------------------------------------------------------------------
 
 AREAS = [  # el primero que coincide, sobre el area que escribio el buscador
-    ("Habilidades de base sin IA", r"no usa ia|ninguna|oficio sin ia|habilidades digitales de base|fuera de las seis"),
+    ("Habilidades de base sin IA", r"no usa ia|ninguna|habilidades de base sin ia|oficio sin ia|habilidades digitales de base|fuera de las seis"),
     ("Alfabetización en IA", r"alfabet|instruccion|prompt"),
     ("IA aplicada al trabajo", r"ia aplicada|ia de uso|aplicada al trabajo"),
     ("Ciberseguridad, privacidad y ética", r"ciber|segur|privac|etica"),
@@ -379,6 +406,14 @@ CAMPOS = [
      "dirección porque el proveedor los publica en una sola página.", None),
     ("titulo", "texto", "guía", "Título del curso tal como lo publica la fuente.", None),
     ("institucion", "texto", "guía", "Entidad que ofrece o firma el curso.", None),
+    ("academia_atenea", "categoría", "Academia", "Si el curso es de la casa. selección TIC: hoja TIC de la matriz, la que curó "
+     "Academia Atenea. otros de la matriz: las demás hojas. otros de su catálogo: están en el catálogo público y no en la matriz.",
+     ["selección TIC", "otros de la matriz", "otros de su catálogo", "no"]),
+    ("en_catalogo_academia", "categoría", "Academia", "Si el curso de la casa aparecía en el catálogo público de Academia el día "
+     "de la consulta.", ["sí", "no", "no aplica"]),
+    ("aliado", "texto", "Academia", "Entidad que produce el curso que ofrece Academia.", None),
+    ("url_aliado", "texto", "Academia", "Página del curso en el sitio del aliado.", None),
+    ("eje_academia", "texto", "Academia", "Eje temático que le asigna la matriz.", None),
     ("pais", "texto", "guía", "País de la institución.", None),
     ("region", "categoría", "calculado", "Agrupación del país.",
      ["Colombia", "Resto de América Latina", "España", "Internacional"]),
@@ -416,9 +451,10 @@ CAMPOS = [
     ("descripcion", "texto", "redactado", "De qué trata, con palabras propias de quien revisó.", None),
     ("contenidos", "lista", "fuente", "Temario: módulos o unidades.", None),
     ("resultados_aprendizaje", "lista", "fuente", "Lo que la persona sabrá hacer al terminar.", None),
-    ("calidad", "categoría", "guía", "Calificación de la guía de Academia Atenea.", ["A", "B", "C"]),
+    ("calidad", "categoría", "guía", "Calificación de la guía de Academia Atenea. sin calificar: llegó por la matriz y no pasó por la guía.", ["A", "B", "C", "sin calificar"]),
     ("observaciones", "texto", "guía", "Justificación de la calidad y advertencias.", None),
-    ("pasada", "categoría", "proceso", "1: búsqueda con la guía, recurso por recurso. 2: recorrido de catálogos.", ["1", "2"]),
+    ("pasada", "categoría", "proceso", "1: búsqueda con la guía, recurso por recurso. 2: recorrido de catálogos. "
+     "3: matriz de Academia Atenea.", ["1", "2", "3"]),
     ("origen", "texto", "proceso", "Área de la búsqueda o catálogo del que salió el registro.", None),
     ("archivo_origen", "texto", "proceso", "Archivo del repositorio donde está el registro original.", None),
     ("verificacion", "categoría", "proceso", "abierto: quien lo registró abrió la página propia del curso. catalogo: "
@@ -456,7 +492,8 @@ def conjunto(rec: list[dict]) -> list[dict]:
         v = val.get(r["URL"], {})
         filas.append({
             "id": _id(r["URL"], r["Título"]), "url": r["URL"], "titulo": r["Título"], "institucion": r["Institución"],
-            "pais": r["País"], "region": r["region"], "plataforma": r["plataforma"], "tipo_recurso": r["tipo"],
+            "academia_atenea": r["academia"], "en_catalogo_academia": r["en_catalogo"], "aliado": r["aliado"], "url_aliado": r["url_aliado"],
+            "eje_academia": r["eje"], "pais": r["País"], "region": r["region"], "plataforma": r["plataforma"], "tipo_recurso": r["tipo"],
             "idioma": _idioma(r["Idioma"]), "idioma_detalle": r["Idioma"], "fecha_publicacion": r["Fecha_Publicación"],
             "ensena_ia": sn(r["usa_ia"]),
             "area_tematica": _area(r["area"]),
@@ -466,7 +503,7 @@ def conjunto(rec: list[dict]) -> list[dict]:
             "certificado": r["certificado"], "pago_para_practicar": sn(r["pago_para_practicar"]),
             "licencia": r["licencia"] or "sin dato", "publico": r["publico"], "requisitos": r["requisitos"],
             "herramientas": r["herramientas"], "descripcion": r["descripcion"], "contenidos": r["contenidos"],
-            "resultados_aprendizaje": r["resultados_aprendizaje"], "calidad": r["Calidad"][:1].upper(),
+            "resultados_aprendizaje": r["resultados_aprendizaje"], "calidad": _calidad(r["Calidad"]),
             "observaciones": r["Observaciones"], "pasada": str(r["pasada"]), "origen": r["origen"],
             "archivo_origen": r["archivo"], "verificacion": r["verificacion"], "fecha_busqueda": r["Fecha_Búsqueda"],
             "validacion_estado": v.get("estado", "sin validar"), "validacion_titulo": _coincide(r["Título"], v),
@@ -500,7 +537,7 @@ def metadatos(filas: list[dict]) -> dict:
         "habilidades_de_base_sin_ia": sum(f["ensena_ia"] == "no" for f in filas),
         "fecha_de_corte": max((f["fecha_busqueda"] for f in filas), default=""),
         "cobertura": "Oferta en español de Colombia, América Latina, España y proveedores internacionales.",
-        "metodo": ("Dos pasadas hechas por agentes de IA con la guía de búsqueda de Academia Atenea. La primera abre "
+        "metodo": ("Cursos de la matriz de Academia Atenea y dos pasadas hechas por agentes de IA con la guía de búsqueda de Academia Atenea. La primera abre "
                    "cada recurso. La segunda recorre catálogos completos, curso por curso. Después se vuelve a pedir "
                    "cada dirección para comprobar que responde (campos validacion)."),
         "archivos": {
@@ -513,6 +550,7 @@ def metadatos(filas: list[dict]) -> dict:
             "DICCIONARIO.md": "El diccionario, para leer.",
         },
         "fuentes_de_los_campos": {
+            "Academia": "Matriz de cursos y catálogo público de Academia Atenea.",
             "guía": "Columna que pide la guía de búsqueda de Academia Atenea.",
             "fuente": "Dato que publica el proveedor del curso.",
             "catálogo": "Dato del listado del proveedor.",
@@ -528,7 +566,8 @@ def metadatos(filas: list[dict]) -> dict:
             "Gratuito no es lo mismo que abierto: pocos cursos declaran una licencia que permita reutilizarlos.",
             "Los cursos por convocatoria pueden estar cerrados el día en que se consulte.",
             "Que una dirección responda no prueba que el curso siga vigente ni que sea gratuito.",
-            "Que un curso exista no significa que Academia Atenea ya lo ofrezca.",
+            "Que un curso de otra entidad exista no significa que Academia Atenea lo ofrezca: los de la casa están marcados en "
+            "academia_atenea.",
         ],
         "campos": campos,
     }
@@ -599,14 +638,15 @@ def validar(solo_faltantes: bool = False) -> dict:
     ruta = REA / "validacion.json"
     previo = json.loads(ruta.read_text(encoding="utf-8")).get("urls", {}) if ruta.exists() else {}
     urls = [r["URL"] for r in leer()["recursos"]]
-    pedir = [u for u in urls if not (solo_faltantes and previo.get(u, {}).get("estado") in ("responde", "redirige"))]
+    # el aula de Academia pide que no la recorran robots: de sus cursos vale el catálogo público del día
+    pedir = [u for u in urls if "academialms" not in u and not (solo_faltantes and previo.get(u, {}).get("estado") in ("responde", "redirige"))]
     hoy = date.today().isoformat()
     with ThreadPoolExecutor(8) as ej:
         nuevos = dict(zip(pedir, ej.map(_pedir, pedir)))
     for u in pedir:  # segundo intento, de a uno, para lo que no respondio
         if nuevos[u]["estado"] == "no responde" and nuevos[u]["codigo"] is None:
             nuevos[u] = _pedir(u)
-    res = {u: ({**nuevos[u], "fecha": hoy} if u in nuevos else previo[u]) for u in urls}
+    res = {u: ({**nuevos[u], "fecha": hoy} if u in nuevos else previo[u]) for u in urls if u in nuevos or u in previo}
     cuenta = Counter(v["estado"] for v in res.values())
     ruta.write_text(json.dumps({
         "nota": ("Comprobación automática: se pide cada dirección una vez, sin iniciar sesión. Que responda no prueba "
@@ -636,7 +676,7 @@ def construir() -> dict:
         "pago_para_practicar": sum(f["pago_para_practicar"] == "sí" for f in ia),
         # firmes: gratuidad confirmada, permanentes, sin herramienta de pago y con direccion que responde
         "firmes": sum(f["gratuidad"] == "confirmada" and f["acceso"] != "convocatoria"
-                      and f["pago_para_practicar"] == "no" and f["validacion_estado"] == "responde" for f in ia),
+                      and f["pago_para_practicar"] == "no" and (f["validacion_estado"] == "responde" or f["en_catalogo_academia"] == "sí") for f in ia),
         "por_area": _cuenta(f["area_tematica"] for f in ia),
         "por_idioma": _cuenta(f["idioma"] for f in ia),
     }

@@ -24,17 +24,18 @@ Sobre esas tres lecturas se montan dos piezas más:
 | Oferta | Aplica la guía de búsqueda de recursos educativos abiertos de Academia Atenea y pone cada recurso al lado de la demanda | `reia oferta`, [docs/guia_rea.md](docs/guia_rea.md), [oferta/rea/](oferta/rea/) |
 
 La visión de futuro es un contraste, no un pronóstico: la expectativa viene de
-una encuesta a grandes empleadores. La oferta es un primer paso: falta el
-catálogo de cursos propio para medir la brecha.
+una encuesta a grandes empleadores. La oferta incluye la
+matriz de cursos de Academia Atenea, marcada en todos los archivos.
 
 El resultado se lee en [informes/tablero.html](informes/tablero.html), que se
 abre con doble clic y no necesita conexión.
 
 ### El conjunto de datos de cursos
 
-`oferta/rea/cursos.csv` (y `cursos.json`) tiene un registro por curso: 1.339
-después de las dos pasadas y del recorrido de los catálogos que habían
-faltado, de los que 653 enseñan IA. Su ficha y su
+`oferta/rea/cursos.csv` (y `cursos.json`) tiene un registro por curso: 1.552,
+de los que 652 enseñan IA. Los 314 de Academia Atenea llevan el campo
+`academia_atenea`, y los 125 que escogió Academia están marcados como
+«selección TIC». Los demás vienen de las dos pasadas de búsqueda. Su ficha y su
 diccionario de campos están en [oferta/rea/DICCIONARIO.md](oferta/rea/DICCIONARIO.md)
 y en `cursos_metadatos.json`: cada campo con su tipo, de dónde sale, sus
 valores permitidos y qué porcentaje tiene dato. Los que enseñan IA y los de
@@ -66,8 +67,11 @@ reia integrar              # une conceptos y decisiones de los agentes lectores;
 reia clasificar   # contraste: herramientas y temáticas del borrador por palabras clave
 reia resumen      # contraste: tablas de demanda por temática
 reia alinear      # contraste: puntúa un catálogo de cursos
+reia revisar      # comparación de vuelta: separa lo que una categoría absorbió y arma los temas
 reia prospectiva  # visión de futuro: vacantes frente al Future of Jobs Report 2027
 reia oferta       # une las dos pasadas de búsqueda, separa los que no enseñan IA y escribe el conjunto de datos
+reia academia     # lee la matriz de cursos de Academia Atenea y la funde con el resto
+reia etiquetar    # asigna a cada curso los temas que surgieron de los avisos
 reia validar      # vuelve a pedir la dirección de cada curso y anota si responde
 reia verificar    # comprueba los datos publicados y el CSV de recursos
 reia tablero      # arma informes/tablero.html

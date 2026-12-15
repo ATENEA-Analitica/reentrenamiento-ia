@@ -294,8 +294,8 @@
    "pct_vacantes": 0.2,
    "puestos": 393,
    "pct_puestos": 0.0,
-   "pct_alto": 54.3,
-   "vacantes_alto": 76,
+   "pct_alto": 48.6,
+   "vacantes_alto": 68,
    "nivel": {
     "universitario": 0.693,
     "posgrado": 0.25,
@@ -1093,7 +1093,7 @@
    "puestos": 112205,
    "pct_puestos": 9.0,
    "pct_alto": 16.8,
-   "vacantes_alto": 1092,
+   "vacantes_alto": 1091,
    "nivel": {
     "media": 0.666,
     "técnico o tecnólogo": 0.183,
@@ -2094,7 +2094,7 @@
    "base_2027": 45,
    "neto_2032": 53,
    "dificil": 21,
-   "hoy_pct": 13.0,
+   "hoy_pct": 11.3,
    "se_mide_con": "Analizar información y hacer seguimiento",
    "nota": null
   },
@@ -2114,7 +2114,7 @@
    "base_2027": 39,
    "neto_2032": 49,
    "dificil": 21,
-   "hoy_pct": 16.1,
+   "hoy_pct": 14.1,
    "se_mide_con": "Mandar, planear y coordinar",
    "nota": null
   },
@@ -2144,7 +2144,7 @@
    "base_2027": 33,
    "neto_2032": 58,
    "dificil": 16,
-   "hoy_pct": 19.5,
+   "hoy_pct": 15.3,
    "se_mide_con": "Usar y construir programas informáticos",
    "nota": null
   },
@@ -2154,7 +2154,7 @@
    "base_2027": 31,
    "neto_2032": 35,
    "dificil": 6,
-   "hoy_pct": 27.4,
+   "hoy_pct": 26.6,
    "se_mide_con": "Atender y orientar al cliente",
    "nota": null
   },
@@ -2184,9 +2184,9 @@
    "base_2027": 29,
    "neto_2032": 42,
    "dificil": 12,
-   "hoy_pct": 14.5,
-   "se_mide_con": "Procesos contables, de nómina y de personal",
-   "nota": "en los avisos es el trámite de personal más que la gestión del talento"
+   "hoy_pct": 1.6,
+   "se_mide_con": "Buscar, seleccionar y contratar personal",
+   "nota": "equivalencia parcial"
   },
   {
    "habilidad": "Ética y gobierno empresarial",
@@ -2194,7 +2194,7 @@
    "base_2027": 29,
    "neto_2032": 38,
    "dificil": 7,
-   "hoy_pct": 15.5,
+   "hoy_pct": 15.1,
    "se_mide_con": "Cumplir normas, protocolos y procedimientos",
    "nota": null
   },
@@ -2214,9 +2214,9 @@
    "base_2027": 27,
    "neto_2032": 63,
    "dificil": 22,
-   "hoy_pct": 0.9,
-   "se_mide_con": "Monitorear alertas y responder a incidentes",
-   "nota": "equivalencia parcial"
+   "hoy_pct": 0.6,
+   "se_mide_con": "Proteger la seguridad de la información",
+   "nota": "equivalencia parcial: las redes van en otra categoría"
   },
   {
    "habilidad": "Atención al detalle y confiabilidad",
@@ -2224,7 +2224,7 @@
    "base_2027": 26,
    "neto_2032": 29,
    "dificil": 8,
-   "hoy_pct": 6.5,
+   "hoy_pct": 5.6,
    "se_mide_con": "Trabajo bien hecho y sin errores",
    "nota": null
   },
@@ -2234,7 +2234,7 @@
    "base_2027": 26,
    "neto_2032": 41,
    "dificil": 10,
-   "hoy_pct": 12.6,
+   "hoy_pct": 6.7,
    "se_mide_con": "Dominar la norma y administrar sistemas de gestión",
    "nota": null
   },
@@ -2244,7 +2244,7 @@
    "base_2027": 20,
    "neto_2032": 23,
    "dificil": 5,
-   "hoy_pct": 14.5,
+   "hoy_pct": 8.4,
    "se_mide_con": "Procesos contables, de nómina y de personal",
    "nota": null
   },
@@ -2254,7 +2254,7 @@
    "base_2027": 20,
    "neto_2032": 27,
    "dificil": 4,
-   "hoy_pct": 6.0,
+   "hoy_pct": 4.1,
    "se_mide_con": "Manejar dinero y custodiar bienes",
    "nota": "equivalencia parcial"
   },
@@ -2314,9 +2314,9 @@
    "base_2027": 13,
    "neto_2032": 12,
    "dificil": 11,
-   "hoy_pct": null,
-   "se_mide_con": null,
-   "nota": "queda dentro de «Usar y construir programas informáticos», que es sobre todo Excel"
+   "hoy_pct": 1.7,
+   "se_mide_con": "Desarrollar software",
+   "nota": null
   },
   {
    "habilidad": "Mercadeo y medios",
@@ -2324,7 +2324,7 @@
    "base_2027": 12,
    "neto_2032": 17,
    "dificil": 4,
-   "hoy_pct": 5.5,
+   "hoy_pct": 2.5,
    "se_mide_con": "Leer el mercado y cuidar la marca",
    "nota": null
   },
@@ -2334,7 +2334,7 @@
    "base_2027": 11,
    "neto_2032": 3,
    "dificil": 5,
-   "hoy_pct": 12.1,
+   "hoy_pct": 2.9,
    "se_mide_con": "Operar máquinas y conducir vehículos",
    "nota": null
   },
@@ -2364,7 +2364,7 @@
    "base_2027": 9,
    "neto_2032": 11,
    "dificil": 4,
-   "hoy_pct": 6.5,
+   "hoy_pct": 4.6,
    "se_mide_con": "Atender y cuidar pacientes",
    "nota": null
   },
@@ -2384,7 +2384,7 @@
    "base_2027": 6,
    "neto_2032": 0,
    "dificil": 3,
-   "hoy_pct": 23.9,
+   "hoy_pct": 20.2,
    "se_mide_con": "Abastecer, mover y contar mercancía",
    "nota": null
   },
@@ -2394,9 +2394,9 @@
    "base_2027": 6,
    "neto_2032": 0,
    "dificil": 4,
-   "hoy_pct": 13.5,
-   "se_mide_con": "Oficios de manos y materiales",
-   "nota": null
+   "hoy_pct": 2.3,
+   "se_mide_con": "Construir y terminar obra",
+   "nota": "equivalencia parcial"
   }
  ],
  "lectura": {

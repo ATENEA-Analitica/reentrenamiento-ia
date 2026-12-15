@@ -137,6 +137,124 @@ def conceptos(k: int | None = None, modelo: str = MODELO) -> dict:
     return meta
 
 
+def revisar() -> dict:
+    """Aplica la comparación de vuelta, encima de las lecturas y sin borrarlas.
+
+    cualitativo/masivo/revision/ trae lo que decidieron los agentes:
+      categorias.json         lo que creció dentro de una categoría y se separa
+      recodificacion_*.json   campos que el agrupamiento dejó regados, reunidos en conceptos nuevos
+    cualitativo/masivo/temas.json, los temas de formación que salieron de las habilidades.
+
+    Deja un tramo 99 en lectura/ y en ia/: como es el último, manda sobre los anteriores.
+    """
+    rev = MASIVO / "revision"
+    doc = json.loads((MASIVO / "conceptos.json").read_text(encoding="utf-8"))
+    fichas = {f["id"]: f for f in doc["conceptos"]}
+    ruta = config.INTERMEDIO / "extraccion" / "codigos_conceptos.parquet"
+    cc = pd.read_parquet(ruta)
+    if "concepto_original" not in cc:
+        cc["concepto_original"] = cc["concepto"]
+    cc["concepto"] = cc["concepto_original"]
+    dec, ia = {}, {}
+    for r in sorted((MASIVO / "lectura").glob("tramo_*.json")):
+        if r.stem != "tramo_99":
+            dec |= {d["id"]: d for d in json.loads(r.read_text(encoding="utf-8"))["decisiones"]}
+    for r in sorted((MASIVO / "ia").glob("tramo_*.json")):
+        if r.stem != "tramo_99":
+            ia |= {d["id"]: d for d in json.loads(r.read_text(encoding="utf-8"))["lectura"]}
+    cambian, cambian_ia = {}, {}
+
+    # 1. campos reunidos
+    nuevos, tocados = [], set()
+    for r in sorted(rev.glob("recodificacion_*.json")):
+        campo = json.loads(r.read_text(encoding="utf-8"))
+        for c in campo["conceptos"]:
+            m = cc["norma"].isin(set(c["codigos"]))
+            tocados |= set(cc.loc[m, "concepto"])
+            cc.loc[m, "concepto"] = int(c["id"][1:])
+            nuevos.append(c["id"])
+            cambian[c["id"]] = {"id": c["id"], "nombre": c["nombre"], "decision": "nueva", "categoria": c.get("categoria", campo["categoria"]),
+                                "nota": c["definicion"], "incipiente": False}
+            if "categoria" in c:
+                cambian[c["id"]]["decision"] = "encaja"
+            cambian_ia[c["id"]] = {"id": c["id"], "potencial": c["potencial"], "uso": c["uso"], "tema": "ninguno", "ya_la_nombra": False}
+        for i in campo["deja_sin_nucleo"]:  # lo que queda del grupo ya no nombra una habilidad
+            cambian[i] = {**dec[i], "decision": "mezcla", "categoria": "", "nota": f"Su núcleo pasó a {campo['campo'].lower()}."}
+            cambian_ia[i] = {**ia[i], "potencial": "no_aplica", "uso": "", "tema": "ninguno"}
+    ctx = _contexto()
+    d = cc.join(ctx, on="clave")
+    for i in [*nuevos, *(f"c{t:04d}" for t in tocados)]:
+        fichas[i] = _medir(i, d[d["concepto"] == int(i[1:])], ctx, fichas.get(i))
+
+    # 2. categorías que crecieron dentro de otras
+    cat = json.loads((rev / "categorias.json").read_text(encoding="utf-8"))
+    defs = {}
+    for c in cat["separar"]:
+        defs[c["categoria_nueva"]] = {"categoria": c["categoria_nueva"], "definicion": c["definicion"], "cita_ejemplar": c["cita_ejemplar"],
+                                      "sale_de": c["sale_de"], "por_que": c["por_que"], "seguridad": c["seguridad"], "alias": []}
+        for i in c["conceptos"]:
+            if cambian.get(i, {}).get("decision") != "mezcla":
+                cambian[i] = {**dec[i], "decision": "nueva", "categoria": c["categoria_nueva"]}
+    for j in cat["juntar_nuevas"]:
+        defs.setdefault(j["categoria"], {"categoria": j["categoria"], "alias": []})["alias"] = [n.removeprefix("nueva: ") for n in j["nombres"]]
+
+    # 3. temas que salieron de las habilidades
+    temas = json.loads((MASIVO / "temas.json").read_text(encoding="utf-8"))
+    de_campo = {c: t["tema"] for t in temas["temas"] for c in t["campos"]}
+    for campo, x in temas["campos"].items():
+        for i in x["ids"]:
+            base = cambian_ia.get(i) or ia[i]
+            if base["potencial"] in ("alto", "medio"):
+                cambian_ia[i] = {**base, "tema": de_campo[campo], "campo": campo}
+    for i, motivo in temas["sin_tema"].items():
+        base = cambian_ia.get(i) or ia[i]
+        cambian_ia[i] = {**base, "tema": "ninguno", "motivo": motivo}
+    todos = {**ia, **cambian_ia}
+    ids_dec = {**dec, **cambian}
+    sueltos = [i for i, x in todos.items() if x["potencial"] in ("alto", "medio") and x["tema"] not in set(de_campo.values())
+               and i not in temas["sin_tema"] and ids_dec[i]["decision"] != "mezcla"]
+    if sueltos:
+        raise ValueError(f"habilidades con potencial y sin tema: {sueltos[:8]}")
+    # los grupos mezclados no nombran una habilidad: conservan su potencial y quedan sin tema
+    for i, x in todos.items():
+        if x["tema"] not in ("ninguno", "", None) and x["tema"] not in set(de_campo.values()):
+            cambian_ia[i] = {**x, "tema": "ninguno"}
+
+    def escribir(destino, x):
+        destino.write_text(json.dumps(x, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    doc["conceptos"] = sorted(fichas.values(), key=lambda f: -f["vacantes"])
+    escribir(MASIVO / "conceptos.json", doc)
+    cc.to_parquet(ruta, index=False)
+    escribir(MASIVO / "lectura" / "tramo_99.json", {"tramo": "revision", "decisiones": list(cambian.values()), "memo": cat["memo"]})
+    escribir(MASIVO / "ia" / "tramo_99.json", {"tramo": "revision", "lectura": list(cambian_ia.values()), "memo": temas["memo"]})
+    previas = json.loads((MASIVO / "categorias_nuevas.json").read_text(encoding="utf-8"))
+    escribir(MASIVO / "categorias_nuevas.json", [{**c, **{k: v for k, v in defs.pop(c["categoria"], {}).items() if v}} for c in previas] + list(defs.values()))
+    return {"conceptos_nuevos": len(nuevos), "conceptos_recategorizados": sum(x["decision"] == "nueva" for x in cambian.values()),
+            "temas": len(temas["temas"]), "campos": len(temas["campos"]), "sin_tema": len(temas["sin_tema"])}
+
+
+def _medir(i: str, g: pd.DataFrame, ctx: pd.DataFrame, previa: dict | None) -> dict:
+    """La ficha de un concepto cuyos códigos cambiaron."""
+    por = g.drop_duplicates("clave")
+    cod = g.groupby("norma").agg(codigo=("codigo", lambda s: s.mode().iat[0]), textos=("clave", "nunique")).sort_values("textos", ascending=False)
+    if previa is None or not previa.get("mas_centrales"):
+        v = _vectores(cod["codigo"].tolist())
+        centro = v.mean(axis=0) / np.linalg.norm(v.mean(axis=0))
+        cerca = v @ centro
+        previa = {"mas_centrales": [cod["codigo"].iat[int(k)] for k in np.argsort(-cerca)[:3]], "cohesion": round(float(cerca.mean()), 3)}
+    rec, vac = por["recientes"].sum(), por["vacantes"].sum()
+    total_v, total_rec = ctx["vacantes"].sum(), ctx["recientes"].sum()
+    return {"id": i, "codigos": [f"{f.codigo} ({f.textos})" for f in cod.head(10).itertuples()], "mas_centrales": previa["mas_centrales"],
+            "codigos_distintos": int(len(cod)), "cohesion": previa["cohesion"], "textos": int(len(por)), "vacantes": int(vac),
+            "puestos": int(por["puestos"].sum()), "pct_vacantes": round(100 * vac / total_v, 2),
+            "tipo": g["tipo"].value_counts(normalize=True).round(2).to_dict(), "exigencia": g["exigencia"].value_counts(normalize=True).round(2).to_dict(),
+            "nivel": por.groupby("grupo")["vacantes"].sum().div(vac).round(2).to_dict(),
+            "razon_reciente": round(float((rec / total_rec) / max((vac - rec) / (total_v - total_rec), 1e-9)), 2),
+            "cargos": por["cargo"].value_counts().head(5).index.tolist(),
+            "citas": g.sort_values("vacantes", ascending=False).drop_duplicates("norma")["cita"].head(4).tolist()}
+
+
 def integrar(modelo: str = MODELO) -> dict:
     """Une las fichas, las decisiones de los agentes lectores y el peso real en las vacantes.
 

@@ -10,13 +10,17 @@ API de Claude y Ollama con `jina/jina-embeddings-v2-base-es`. La corrida complet
 cuesta unos dólares: pedir permiso antes.
 
 1. `reia temarios`: lee la página pública de los cursos sin temario completo. El
-   texto queda en `data/`, que no se publica.
+   texto queda en `data/`, que no se publica. Después `reia etiquetar`, que
+   asigna a cada curso los temas que surgieron de los avisos.
 2. `reia pertinencia`: extrae lo que enseña cada curso con cita, lo empareja y
    escribe las tablas y los JSON de `oferta/rea/pertinencia/`. Se reanuda sola. Si
    cambia una instrucción, apartar antes el `.jsonl` de ese paso en
    `data/intermedio/cursos/`.
+   Si cambia el texto de un curso que ya estaba, quitar sus líneas de
+   `ensena.jsonl` y `pares.jsonl`.
 3. `reia muestras --ronda N`, con un N nuevo si cambió la instrucción: una pareja
-   usada para corregir no sirve para calificar.
+   usada para corregir no sirve para calificar. Con `--casa` la muestra sale solo
+   de la matriz de Academia Atenea.
 4. En paralelo, cada uno con su carpeta de `data/intermedio/cursos/validacionN/` y
    sin que pueda ver `clave.json`:
    - dos `validador-de-parejas`: `v1/parejas.json` (de la 1 a la 200) y

@@ -134,6 +134,21 @@ Pendiente que dejó el árbitro: aclarar en la instrucción que, si cambia la
 acción, el grado es 0 aunque el objeto sea el mismo. De esta ronda salió también
 quitar de la comparación los 37 grupos de la demanda marcados como mezcla.
 
+## Matriz de Academia Atenea y temas que surgen de los avisos (15 de diciembre de 2026)
+
+| Agente | Encargo | Resultado |
+|---|---|---|
+| `clasificador-de-academia`, dos instancias | Clasificar curso por curso la matriz de Academia | 293 cursos publicados, 125 de la selección TIC |
+| `axial-de-temas`, dos instancias | Agrupar a ciegas las habilidades con potencial | 84 y 72 campos; las dos separan seguridad de la información, inglés e IA |
+| `revisor-de-categorias` | Volver a comparar cada categoría con todo lo que reunió | 41 entradas separadas, 32 campos nuevos |
+| `recodificador` | Repartir los códigos de conceptos mezclados | 686 de 778 códigos en 19 conceptos |
+| `integrador-de-temas` | Unir las dos lecturas | 66 temas |
+
+El tema de cada curso lo asigna Claude Haiku 5.5 (`reia etiquetar`) con los temas
+que surgieron de los avisos. Con la matriz, el conjunto queda en 1.552 cursos:
+652 enseñan IA y 314 son de Academia Atenea. Los conteos de las secciones
+anteriores son los de su momento.
+
 ## Visión de futuro
 
 Agente `extractor-prospectiva`, una instancia sobre

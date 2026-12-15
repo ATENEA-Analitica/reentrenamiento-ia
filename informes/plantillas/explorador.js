@@ -5,7 +5,8 @@
  * usa_ia:boolean, pago_para_practicar:boolean, verificacion?:string, area:string,
  * plataforma?:string, horas?:number|null, herramientas?:string[], contenidos?:string[],
  * resultados_aprendizaje?:string[], descripcion?:string, certificado?:boolean|string,
- * acceso?:string, publico?:string, requisitos?:string}} Recurso
+ * acceso?:string, publico?:string, requisitos?:string, academia?:string, aliado?:string,
+ * en_catalogo?:string}} Recurso
  */
 
 /** @param {unknown} valor */
@@ -81,7 +82,22 @@ function franja(r) {
 
 /** @param {Recurso} r */
 function esAtenea(r) {
-  return /\batenea\b/i.test(r.Institución);
+  return (r.academia ?? 'no') !== 'no';
+}
+
+/** La hoja TIC de la matriz es la que curó Academia Atenea. @param {Recurso} r */
+function esSeleccion(r) {
+  return r.academia === 'selección TIC';
+}
+
+/** @param {Recurso} r */
+function selloAcademia(r) {
+  return esAtenea(r) ? `<span class="sello-academia"><i class="logo-academia" role="img" aria-label="Academia Atenea"></i>${esSeleccion(r) ? '<b>Selección TIC</b>' : ''}</span>` : '';
+}
+
+/** @param {Recurso} r */
+function proveedorCurso(r) {
+  return r.Institución + (r.aliado && r.aliado !== r.Institución ? ', con ' + r.aliado : '');
 }
 
 /** @param {string} texto */
@@ -122,7 +138,9 @@ function prepararExplorador(recursos, mostrar) {
     return el;
   }
   const etiquetaAtenea = elemento('solo-atenea');
+  const etiquetaSeleccion = elemento('solo-seleccion');
   etiquetaAtenea.hidden = !recursos.some(esAtenea);
+  etiquetaSeleccion.hidden = !recursos.some(esSeleccion);
   const atajos = elemento('atajos').querySelectorAll('button[data-seleccion]');
   const verSeleccion = elemento('ver-seleccion');
   const grupos = elemento('tipologias');
@@ -135,7 +153,7 @@ function prepararExplorador(recursos, mostrar) {
   const indice = recursos.map((r, posicion) => {
     const area = areaCurso(r);
     const tipo = formatoCurso(r);
-    const texto = normalizarTexto([r.Título, r.Institución, r.plataforma, r.País, r.Temas_Específicos,
+    const texto = normalizarTexto([r.Título, r.Institución, r.aliado, r.plataforma, r.País, r.Temas_Específicos,
       area.nombre, tipo.nombre, r.descripcion, r.publico, ...r.temas_demanda, ...(r.herramientas || []),
       ...(r.contenidos || []), ...(r.resultados_aprendizaje || [])].join(' '));
     return {r, posicion, texto, area, tipo};
@@ -233,18 +251,20 @@ function prepararExplorador(recursos, mostrar) {
   const tarjeta = ({r, posicion, area, tipo}) => {
     const horas = r.horas ? r.horas.toLocaleString('es-CO',{maximumFractionDigits:2})+' h' : 'Duración sin dato';
     const contenido = r.descripcion || r.Temas_Específicos || r.contenidos?.join(' · ');
-    return `<article>
+    return `<article${esAtenea(r) ? ' class="de-academia"' : ''}>
       <div class="banda-ficha color-${vista === 'area' ? area.id : tipo.id}">${vista === 'area' ? calcomania(area.id,'area') : calcomania(tipo.id,'formato')}
         <div><b>${esc(area.nombre)}</b><small>${esc(tipo.nombre)}</small></div>
       </div>
       <div class="detalle-tarjeta">
+        ${selloAcademia(r)}
         <div class="etiquetas"><small>${r.usa_ia ? 'Enseña IA' : 'Complementario'}</small><small>${esc(r.nivel)}</small><small>${horas}</small></div>
         <button type="button" data-ficha="${posicion}" aria-haspopup="dialog">${esc(r.Título)}</button>
-        <p class="proveedor">${esc(r.Institución)}</p>
+        <p class="proveedor">${esc(proveedorCurso(r))}</p>
         ${contenido ? `<p class="resumen-ficha">${esc(contenido)}</p>` : ''}
         <div class="condiciones"><b>${esc(accesoCurso(r))}</b>
           <small>${r.pago_para_practicar ? 'Práctica con herramienta de pago' : 'Sin herramienta de pago identificada'}</small>
-          ${r.verificacion === 'catalogo' ? '<small>Datos de la ficha del catálogo</small>' : ''}
+          ${esAtenea(r) && r.en_catalogo === 'no' ? '<small>No aparecía en el catálogo público de Academia al consultarlo</small>' : ''}
+          ${r.verificacion === 'catalogo' && !esAtenea(r) ? '<small>Datos de la ficha del catálogo</small>' : ''}
         </div>
       </div>
     </article>`;
@@ -268,15 +288,18 @@ function prepararExplorador(recursos, mostrar) {
     );
     // Cada control muestra cuántos resultados devolvería al cambiar solo su selección.
     const propios = comunes.filter(item => esAtenea(item.r));
-    const base = filtros.has('atenea') ? propios : comunes;
+    const seleccion_ = propios.filter(item => esSeleccion(item.r));
+    const base = filtros.has('seleccion') ? seleccion_ : filtros.has('atenea') ? propios : comunes;
     const porArea = areaActiva ? base.filter(item => item.area.nombre === areaActiva) : base;
     const soloIA = filtros.has('ia');
     const todosLosFormatos = soloIA ? porArea.filter(item => item.r.usa_ia) : porArea;
     /** @param {typeof indice[number]} item */
     const coincideTipo = item => coincide('formato', item.tipo.nombre) && (!soloIA || item.r.usa_ia);
     const visibles = porArea.filter(coincideTipo);
-    const totalAtenea = propios.filter(item => (!areaActiva || item.area.nombre === areaActiva) && coincideTipo(item)).length;
-    etiquetaAtenea.querySelector('span')?.replaceChildren(`Atenea (${totalAtenea})`);
+    /** @param {typeof indice} grupo */
+    const total = grupo => grupo.filter(item => (!areaActiva || item.area.nombre === areaActiva) && coincideTipo(item)).length;
+    etiquetaAtenea.querySelector('span')?.replaceChildren(`Academia Atenea (${total(propios)})`);
+    etiquetaSeleccion.querySelector('span')?.replaceChildren(`Selección TIC de Academia (${total(seleccion_)})`);
     pintarGrupos(vista === 'area' ? base.filter(coincideTipo) : todosLosFormatos);
     const enLinea = porArea.filter(item => item.tipo.id === 0);
     const totales = new Map([

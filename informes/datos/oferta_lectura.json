@@ -1,37 +1,37 @@
 {
- "nota": "Lecturas candidatas después de las dos pasadas de búsqueda, del recorrido de los catálogos que habían faltado y de validar cada dirección. Son propuestas para discutir con el equipo pedagógico, no decisiones.",
+ "nota": "Lecturas candidatas después de integrar los cursos de Academia Atenea, de las dos pasadas de búsqueda y de validar las direcciones. Son propuestas para discutir con el equipo pedagógico, no decisiones.",
  "lecturas": [
   [
-   "El inventario pasó de mil, pero la mitad no enseña IA",
-   "Se reunieron 1.339 cursos y recursos gratuitos en español. De ellos, 653 enseñan a usar o construir IA. Los otros 686 son habilidades de base (hojas de cálculo, programación, seguridad, contabilidad, ventas) sin IA; quedan en un archivo aparte porque sirven de escalón previo, no de formación en IA."
+   "El inventario pasa de 1.500 cursos, y menos de la mitad enseña IA",
+   "Se reunieron 1.552 cursos y recursos gratuitos en español. De ellos, 652 enseñan a usar o construir IA. Los otros 900 son habilidades de base (hojas de cálculo, programación, seguridad, contabilidad, ventas, ciencias) sin IA."
   ],
   [
-   "Lo que se puede usar sin reparos son 371",
-   "De los 653 que enseñan IA, 371 cumplen todo a la vez: la gratuidad está confirmada, no dependen de una convocatoria, se pueden practicar sin pagar una herramienta y su dirección respondió en la validación. En 74 la gratuidad no está confirmada (cursos cuya ficha ya no garantiza la opción de oyente), 41 son por convocatoria y 100 piden una herramienta de pago para practicar."
+   "Lo que se puede usar sin reparos son 392",
+   "De los 652 que enseñan IA, 392 cumplen todo a la vez: la gratuidad está confirmada, no dependen de una convocatoria, se pueden practicar sin pagar una herramienta y su dirección respondió o están en el catálogo público de Academia Atenea. En 74 la gratuidad no está confirmada, 41 son por convocatoria y 100 piden una herramienta de pago para practicar."
   ],
   [
-   "La oferta de IA para el oficio es de fabricantes y es traducida",
-   "Microsoft, Amazon, Google, IBM y Salesforce firman 282 de los 653 cursos de IA. La mitad del total (327) es traducción del inglés y 72 de esas son traducción automática. Enseñan la herramienta del fabricante, no la tarea del oficio en el contexto colombiano."
+   "La oferta de IA es de fabricantes y en buena parte traducida",
+   "Microsoft, Amazon, Google, IBM y Salesforce firman o producen cerca de la mitad de los 652 cursos de IA. La mitad del total (327) es traducción del inglés y 72 de esas son traducción automática. Enseñan la herramienta del fabricante, no la tarea del oficio en el contexto colombiano."
   ],
   [
-   "Para contabilidad y logística hay títulos, no respaldo",
-   "Contabilidad, nómina y personal tiene 35 cursos con IA y logística 12. La mitad de los de contabilidad es de una sola plataforma (Edutin), que publica 56 cursos de «IA para» cada oficio con la misma estructura y unas horas declaradas que no cuadran con el esfuerzo que estima la misma ficha. Ninguno trata la norma colombiana."
+   "Para contabilidad e impuestos hay poca oferta con IA",
+   "Solo 6 cursos con IA tratan la contabilidad como asunto central. Una sola plataforma (Edutin) publica 56 cursos de «IA para» cada oficio con la misma estructura y unas horas declaradas que no cuadran con el esfuerzo que estima la misma ficha. Ninguno trata la norma colombiana."
   ],
   [
-   "Colombia forma por convocatoria, y lo permanente ya está en Academia Atenea",
-   "De los 86 cursos colombianos que enseñan IA, 31 abren solo por temporadas (SENA, Ministerio TIC, Talento Capital) y 16 son de universidades colombianas con la gratuidad sin confirmar. Como recurso permanente quedan sobre todo los que ya aloja Academia Atenea, cuyas fichas piden iniciar sesión y no dejan ver horas ni temario. El SENA no tiene más cursos de IA que los ocho ya registrados: sus otros 70 cursos virtuales afines son de oficio sin IA."
+   "Academia Atenea ya tiene base digital; le falta IA",
+   "De los 125 cursos de la selección TIC, 4 enseñan IA. En todos los cursos de la casa son 27. Lo que más ofrece son habilidades digitales, programación, datos y seguridad, que sirven de escalón previo. Entre los demás cursos colombianos de IA, 31 abren solo por temporadas."
   ],
   [
    "La oferta pública de otros países sirve de referencia, no de oferta",
    "Argentina y Chile piden documento nacional para inscribirse y el mejor catálogo de España para oficios (Cibernàrium) está en catalán. Fundae Digitalízate sí se deja seguir sin sesión, pero es un agregador: sus cursos son de fundaciones y fabricantes, y no se comprobó si el registro exige residencia. Los organismos regionales (BID, CAF, OEA, Agesic) forman sobre todo a servidores públicos."
   ],
   [
-   "Hay con qué armar la alfabetización general y la IA para la oficina",
-   "IA aplicada al trabajo (288 cursos) y alfabetización en IA (128) son las áreas con más oferta y con más cursos de nivel inicial. El primer escalón se puede armar con lo que ya existe, eligiendo entre los 371 sin reparos."
+   "Para ciberseguridad hay cursos; para inglés la búsqueda no miró",
+   "198 cursos tratan la ciberseguridad o la protección de datos, frente a una demanda de 506 vacantes. Inglés lo piden 3.325 vacantes y el inventario no tiene cursos porque la búsqueda no los incluyó: es un vacío de la búsqueda, no de la oferta."
   ],
   [
    "La validación automática confirma direcciones, no cursos",
-   "De las 1.339 direcciones, 1.182 responden, 150 redirigen (casi todas al inicio de sesión del proveedor), una bloquea la consulta automática y seis no respondieron. En 242 la página responde con un título genérico, propio de sitios que se arman en el navegador, y pide revisión manual. Siguen sin recorrerse el portal de oportunidades de Bogotá TIC, los cursos propios del BID, CAF, Acelera pyme y Sofía Plus; MiríadaX y Conecta Empleo de Fundación Telefónica ya no existen en su dirección."
+   "De las 1.552 direcciones, 1.177 responden, 150 redirigen, una bloquea la consulta automática y seis no respondieron. Las otras 218 son del aula de Academia Atenea, que no admite consultas automáticas; para ellas vale su catálogo público. Que una dirección responda no prueba que el curso siga vigente."
   ]
  ],
  "preguntas": [

@@ -47,6 +47,9 @@ def construir():
     for bloque in ("descriptivo", "cualitativo", "contraste", "fuentes", "ia", "prospectiva", "masivo", "futuro", "oferta", "pertinencia"):
         ruta = INFORMES / "datos" / f"{bloque}.json"
         datos[bloque] = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else None
+    aviso = INFORMES / "datos" / "en_curso.json"  # existe solo mientras se recalcula el cruce
+    if aviso.exists():
+        datos["en_curso"], datos["pertinencia"] = json.loads(aviso.read_text(encoding="utf-8"))["texto"], None
     pot = INFORMES / "datos" / "potencial_ia.json"
     datos["potencial"] = json.loads(pot.read_text(encoding="utf-8")) if pot.exists() else None
     if datos["descriptivo"] is None:
@@ -69,6 +72,7 @@ def construir():
         ("plantillas/formatos.webp", "image/webp"),
         ("plantillas/analisis.webp", "image/webp"),
         ("plantillas/atenea.png", "image/png"),
+        ("plantillas/academia.png", "image/png"),
         ("plantillas/favicon.png", "image/png"),
         ("vendor/dm-sans.woff2", "font/woff2"),
         ("vendor/bricolage.woff2", "font/woff2"),

@@ -50,6 +50,10 @@ concepto es nuevo porque el libro no lo recoge, no porque suene moderno.
   están en el resto (una herramienta, una práctica o una exigencia que el
   libro no describe). Explica el rasgo en `nota`.
 
+Que una propiedad del libro mencione el asunto no basta para `encaja`. Si el
+concepto tiene su propio saber, su propia gente y sus propias consecuencias, es
+`nueva` aunque el libro lo nombre de paso o lo pidan pocas vacantes.
+
 No fuerces: ante la duda entre `encaja` y `nueva`, compara con la definición y
 con los códigos representativos del libro, no con el nombre de la categoría.
 

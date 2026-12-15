@@ -1,0 +1,4292 @@
+{
+ "tramo": "revision",
+ "lectura": [
+  {
+   "id": "c1200",
+   "potencial": "bajo",
+   "uso": "Puede explicar qué información es sensible y ayudar a redactar pautas de manejo; la reserva depende de la conducta de la persona.",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1201",
+   "potencial": "medio",
+   "uso": "Explicar conceptos, proponer ejercicios y casos de estudio, y elaborar listas de buenas prácticas.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Ciberseguridad técnica"
+  },
+  {
+   "id": "c1202",
+   "potencial": "medio",
+   "uso": "Explicar políticas en lenguaje sencillo, resolver dudas y preparar listas de verificación.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Protección de datos e información confidencial"
+  },
+  {
+   "id": "c1203",
+   "potencial": "medio",
+   "uso": "Resumir normas, redactar borradores de políticas, autorizaciones y respuestas a titulares, con revisión jurídica.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Protección de datos e información confidencial"
+  },
+  {
+   "id": "c1204",
+   "potencial": "medio",
+   "uso": "Redactar borradores de políticas y procedimientos, comparar controles con la norma y organizar evidencias.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Gestión y auditoría de seguridad de la información"
+  },
+  {
+   "id": "c1205",
+   "potencial": "medio",
+   "uso": "Preparar planes, listas de verificación y borradores de hallazgos; el juicio sobre la evidencia es del auditor.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Gestión y auditoría de seguridad de la información"
+  },
+  {
+   "id": "c1206",
+   "potencial": "medio",
+   "uso": "Elaborar borradores de matrices de riesgo, políticas e informes para la dirección; las decisiones siguen siendo humanas.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Gestión y auditoría de seguridad de la información"
+  },
+  {
+   "id": "c1207",
+   "potencial": "medio",
+   "uso": "Explicar configuraciones, proponer reglas y ayudar a diagnosticar fallas; todo cambio se prueba antes de aplicarlo.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Ciberseguridad técnica"
+  },
+  {
+   "id": "c1208",
+   "potencial": "medio",
+   "uso": "Guiar la instalación y configuración, e interpretar alertas de las consolas.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Ciberseguridad técnica"
+  },
+  {
+   "id": "c1209",
+   "potencial": "medio",
+   "uso": "Resumir registros y alertas, proponer consultas de búsqueda y redactar informes de incidentes; la contención la decide el analista.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Ciberseguridad técnica"
+  },
+  {
+   "id": "c1210",
+   "potencial": "medio",
+   "uso": "Explicar hallazgos, sugerir prioridades y correcciones, y redactar planes de remediación que se validan técnicamente.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Ciberseguridad técnica"
+  },
+  {
+   "id": "c1211",
+   "potencial": "bajo",
+   "uso": "Apoyar el estudio de técnicas y la redacción del informe; la prueba exige experiencia, autorización y verificación manual.",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1212",
+   "potencial": "medio",
+   "uso": "Revisar fragmentos de código, señalar fallas comunes y proponer correcciones que se deben probar.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Ciberseguridad técnica"
+  },
+  {
+   "id": "c1213",
+   "potencial": "medio",
+   "uso": "Explicar y redactar borradores de políticas de acceso y revisar configuraciones sin exponer secretos.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Ciberseguridad técnica"
+  },
+  {
+   "id": "c1214",
+   "potencial": "medio",
+   "uso": "Preparar guiones de automatización, procedimientos y listas de verificación de restauración.",
+   "tema": "Infraestructura de TI y nube",
+   "ya_la_nombra": false,
+   "campo": "Servidores e infraestructura de TI"
+  },
+  {
+   "id": "c1215",
+   "potencial": "medio",
+   "uso": "Comparar alternativas, elaborar borradores de diseño y documentar la implantación.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Ciberseguridad técnica"
+  },
+  {
+   "id": "c1216",
+   "potencial": "bajo",
+   "uso": "Ayudar a estudiar conceptos y documentar controles; intervenir estos sistemas exige conocimiento de la planta.",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1217",
+   "potencial": "alto",
+   "uso": "Preparar propuestas, presentaciones, comparativos y guiones adaptados a cada cliente.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c1218",
+   "potencial": "alto",
+   "uso": "Crear materiales, ejemplos, cuestionarios y campañas de sensibilización.",
+   "tema": "Ciberseguridad y protección de datos",
+   "ya_la_nombra": false,
+   "campo": "Ciberseguridad técnica"
+  },
+  {
+   "id": "c0946",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0378",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que prepare los argumentos de venta por tipo de cliente y que ordene la ruta y el registro de visitas.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0662",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma el estado de cada oportunidad, recuerde los pendientes y redacte los mensajes de seguimiento",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0360",
+   "potencial": "medio",
+   "uso": "preparar con el asistente las preguntas para sondear al cliente y resumir sus respuestas en un perfil con los productos que le convienen",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0282",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique en palabras sencillas un seguro o un crédito y prepare comparaciones y mensajes para el cliente",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c1181",
+   "potencial": "medio",
+   "uso": "preparar con el asistente guiones de abordaje, respuestas a objeciones y listas de prospectos",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0433",
+   "potencial": "medio",
+   "uso": "pedirle al asistente una presentación corta del servicio, la cotización y los mensajes de oferta para cada tipo de cliente",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0033",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que ordene la lista de clientes y ventas en curso, proponga a quién llamar primero y redacte los mensajes de seguimiento",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0988",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que prepare la visita con información del cliente, ordene la ruta de la semana y redacte el resumen de lo acordado.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0086",
+   "potencial": "medio",
+   "uso": "planear con el asistente la ruta de visitas, preparar la ficha de cada cliente y dictarle el resumen de la visita",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0195",
+   "potencial": "medio",
+   "uso": "pedirle al asistente argumentos de venta por producto y un plan de visitas y pedidos sugeridos para cada tienda",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0164",
+   "potencial": "medio",
+   "uso": "preparar con el asistente los argumentos de cierre y las respuestas a objeciones, y redactar los mensajes de seguimiento al cliente",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c1146",
+   "potencial": "medio",
+   "uso": "consultarle al asistente las características de los productos para comparar opciones y explicarle al cliente cuál le sirve",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0552",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente qué productos complementarios ofrecer según lo que compró el cliente y cómo decirlo en una frase.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0630",
+   "potencial": "medio",
+   "uso": "consultarle al asistente las características y diferencias de los productos para explicárselas al cliente en palabras sencillas y redactar la respuesta escrita",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0021",
+   "potencial": "medio",
+   "uso": "ensayar con el asistente la conversación de venta y pedirle respuestas a las objeciones más comunes",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0732",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que resuma el portafolio en argumentos cortos según el tipo de cliente y prepare la presentación.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0758",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que arme la cotización a partir de la lista de precios y la solicitud del cliente, y que redacte el mensaje de envío y de seguimiento",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0701",
+   "potencial": "medio",
+   "uso": "pedirle al asistente fichas comparativas de vehículos y simulaciones de financiación para explicarlas al cliente",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c1184",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma el portafolio en argumentos de venta por tipo de cliente y que prepare la presentación",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0307",
+   "potencial": "medio",
+   "uso": "pedirle al asistente resúmenes y preguntas de repaso de los productos y promociones vigentes para tenerlos a la mano",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c1122",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que busque y resuma información de un sector o de un cliente potencial para preparar la visita o la propuesta.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c1011",
+   "potencial": "medio",
+   "uso": "preparar con el asistente la propuesta comercial, la cotización y los correos de seguimiento hasta el cierre",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0036",
+   "potencial": "medio",
+   "uso": "consultar al asistente las características de los productos y preparar comparaciones y argumentos para orientar al cliente en la compra",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0987",
+   "potencial": "medio",
+   "uso": "consultarle al asistente el catálogo para saber qué producto se ajusta a lo que pide el cliente y cómo explicárselo",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0957",
+   "potencial": "medio",
+   "uso": "pedirle al asistente la lista de prospectos de la zona, la ruta de visitas y un resumen de cada cliente antes de llegar",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0351",
+   "potencial": "medio",
+   "uso": "preparar con el asistente la comparación de productos y las respuestas a las preguntas frecuentes antes de asesorar al cliente",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0286",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma la ficha técnica del producto en beneficios claros para el cliente y arme una comparación con la competencia",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0799",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente una lista de empresas posibles por sector y zona y el mensaje de primer contacto para cada una.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0931",
+   "potencial": "medio",
+   "uso": "planear con el asistente la ruta de visitas y redactar los mensajes de seguimiento después de cada cita",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0859",
+   "potencial": "medio",
+   "uso": "Ensayar con el asistente cómo responder las objeciones más frecuentes y pedirle el mensaje de seguimiento para cerrar la venta.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0118",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que ordene la lista de clientes pendientes, calcule cuánto falta para la meta y redacte los mensajes de seguimiento.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0288",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que resuma el catálogo y las promociones vigentes en una ficha corta para consultar durante la venta.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0504",
+   "potencial": "medio",
+   "uso": "pedirle al asistente argumentos de venta y respuestas a objeciones para cada producto antes de hablar con el cliente",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0263",
+   "potencial": "medio",
+   "uso": "armar con el asistente la lista de clientes potenciales y preparar el guion de la primera visita o llamada",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c1108",
+   "potencial": "alto",
+   "uso": "pedirle al asistente el borrador de la propuesta técnica y económica a partir del pliego o de la necesidad del cliente, y la presentación que la acompaña",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0347",
+   "potencial": "medio",
+   "uso": "pedirle al asistente una ficha con los beneficios del producto, la comparación con la competencia y el mensaje para ofrecerlo",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0042",
+   "potencial": "medio",
+   "uso": "preparar con el asistente el guion de ofrecimiento, las respuestas a objeciones frecuentes y los mensajes de seguimiento; la venta la sigue haciendo la persona",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0885",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que ordene la base de prospectos y prepare guiones y mensajes de primer contacto",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0671",
+   "potencial": "medio",
+   "uso": "buscar con el asistente empresas que encajen con el producto y redactar el primer mensaje de contacto para cada una",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0719",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que compare fichas técnicas de equipos y explique las diferencias en palabras sencillas para el cliente",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c1026",
+   "potencial": "medio",
+   "uso": "preparar la negociación con el asistente: comparar ofertas, calcular escenarios de precio y ensayar respuestas a objeciones",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0439",
+   "potencial": "alto",
+   "uso": "darle al asistente los datos del cliente y los precios para que redacte la propuesta, la cotización y la presentación, y luego ajustarlas",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0750",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que calcule el avance frente al presupuesto de ventas y sugiera a qué clientes contactar primero.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0736",
+   "potencial": "medio",
+   "uso": "investigar con el asistente el negocio del cliente y preparar las preguntas de diagnóstico antes de la reunión",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0678",
+   "potencial": "medio",
+   "uso": "preparar con el asistente el guion de la llamada en frío y las respuestas a los rechazos más comunes",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0619",
+   "potencial": "medio",
+   "uso": "ensayar con el asistente el discurso de venta y las respuestas a objeciones, y pedirle que mejore los mensajes escritos al cliente",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0789",
+   "potencial": "medio",
+   "uso": "preparar con el asistente la propuesta, los escenarios de precio y las respuestas a objeciones antes de reunirse con el cliente",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0025",
+   "potencial": "medio",
+   "uso": "Practicar con el asistente argumentos de venta y respuestas a objeciones antes de hablar con el cliente.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0026",
+   "potencial": "medio",
+   "uso": "Ensayar con el asistente una venta simulada y pedirle preguntas para perfilar al cliente y respuestas a sus objeciones.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0147",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que busque y ordene posibles clientes de una base y redacte el primer mensaje de contacto",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0863",
+   "potencial": "medio",
+   "uso": "preparar con el asistente el guion de la demostración y una ficha de beneficios del producto",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0106",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que investigue empresas prospecto, arme la lista de contactos y redacte los mensajes de primer acercamiento",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0604",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que compare las fichas técnicas de dos equipos y las explique en palabras sencillas para el cliente.",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c1041",
+   "potencial": "medio",
+   "uso": "ensayar con el asistente la negociación: preparar argumentos, respuestas a objeciones y la propuesta por escrito antes de hablar con el cliente",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0179",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que investigue a la empresa prospecto, redacte el correo de primer contacto y ordene el seguimiento de las oportunidades",
+   "tema": "Ventas y negociación",
+   "ya_la_nombra": false,
+   "campo": "Ventas y negociación"
+  },
+  {
+   "id": "c0496",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma las ventas de cada asesor, proponga metas de la semana y prepare la retroalimentación del equipo",
+   "tema": "Dirección comercial",
+   "ya_la_nombra": false,
+   "campo": "Dirección comercial"
+  },
+  {
+   "id": "c0686",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que analice ventas y competencia y proponga alternativas de estrategia para que el responsable decida",
+   "tema": "Dirección comercial",
+   "ya_la_nombra": false,
+   "campo": "Dirección comercial"
+  },
+  {
+   "id": "c1093",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que analice las ventas por zona o producto y proponga un borrador de plan comercial para discutir con el jefe",
+   "tema": "Dirección comercial",
+   "ya_la_nombra": false,
+   "campo": "Dirección comercial"
+  },
+  {
+   "id": "c0603",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma los resultados de venta por persona, prepare la reunión de seguimiento y redacte la retroalimentación al equipo",
+   "tema": "Dirección comercial",
+   "ya_la_nombra": false,
+   "campo": "Dirección comercial"
+  },
+  {
+   "id": "c0168",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que arme el informe de ventas de la semana con tabla dinámica, gráfico y tres conclusiones.",
+   "tema": "Dirección comercial",
+   "ya_la_nombra": false,
+   "campo": "Dirección comercial"
+  },
+  {
+   "id": "c0181",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que calcule y grafique los indicadores de ventas y redacte la lectura de qué subió, qué bajó y por qué",
+   "tema": "Dirección comercial",
+   "ya_la_nombra": false,
+   "campo": "Dirección comercial"
+  },
+  {
+   "id": "c1163",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que arme la lista de apertura y cierre, el cuadro de turnos y el resumen de ventas del día del punto de venta.",
+   "tema": "Administración de tiendas y puntos de venta",
+   "ya_la_nombra": false,
+   "campo": "Administración del punto de venta y POS"
+  },
+  {
+   "id": "c0432",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique paso a paso una función del sistema y que ordene en la hoja de cálculo los reportes que el sistema exporta",
+   "tema": "Administración de tiendas y puntos de venta",
+   "ya_la_nombra": false,
+   "campo": "Administración del punto de venta y POS"
+  },
+  {
+   "id": "c0922",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que consolide las visitas y las ventas por punto, arme la lista de chequeo y redacte el informe de la ronda",
+   "tema": "Administración de tiendas y puntos de venta",
+   "ya_la_nombra": false,
+   "campo": "Administración del punto de venta y POS"
+  },
+  {
+   "id": "c1105",
+   "potencial": "medio",
+   "uso": "preparar con el asistente respuestas a las objeciones de quien quiere cancelar y las alternativas de permanencia que se le pueden ofrecer",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "Fidelización y relación con clientes"
+  },
+  {
+   "id": "c0908",
+   "potencial": "medio",
+   "uso": "Llevar con el asistente el seguimiento de la cartera de clientes: resumir cada cuenta y redactar los correos de gestión.",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "Fidelización y relación con clientes"
+  },
+  {
+   "id": "c0070",
+   "potencial": "medio",
+   "uso": "pedirle al asistente un cuadro de pendientes con proveedores y cotizaciones, y los correos de recordatorio para cada uno",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "Fidelización y relación con clientes"
+  },
+  {
+   "id": "c0138",
+   "potencial": "medio",
+   "uso": "pedirle al asistente los mensajes de seguimiento y posventa para cada cliente y un recordatorio de a quién toca contactar cada día",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "Fidelización y relación con clientes"
+  },
+  {
+   "id": "c0616",
+   "potencial": "medio",
+   "uso": "redactar con el asistente mensajes de seguimiento y ofertas para clientes que llevan tiempo sin comprar",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "Fidelización y relación con clientes"
+  },
+  {
+   "id": "c0236",
+   "potencial": "medio",
+   "uso": "redactar con el asistente la propuesta de alianza y el resumen de acuerdos después de cada reunión con el aliado",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "Fidelización y relación con clientes"
+  },
+  {
+   "id": "c1117",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que resuma lo que se sabe del cliente antes de la reunión y redacte la propuesta de alianza.",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "Fidelización y relación con clientes"
+  },
+  {
+   "id": "c0636",
+   "potencial": "medio",
+   "uso": "Preparar con el asistente los mensajes de seguimiento y un resumen del historial de cada cliente antes de contactarlo.",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "Fidelización y relación con clientes"
+  },
+  {
+   "id": "c0560",
+   "potencial": "medio",
+   "uso": "Programar con el asistente recordatorios y mensajes personalizados de seguimiento y posventa para cada cliente.",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "Fidelización y relación con clientes"
+  },
+  {
+   "id": "c0008",
+   "potencial": "medio",
+   "uso": "pedirle al asistente mensajes de seguimiento y ofertas de permanencia ajustados al historial de cada cliente",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "Fidelización y relación con clientes"
+  },
+  {
+   "id": "c0440",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que ordene la cartera por saldo y antigüedad, sugiera a quién contactar y redacte los mensajes para cada cliente",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "Fidelización y relación con clientes"
+  },
+  {
+   "id": "c0866",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que depure la base de clientes, quite duplicados y la segmente para la gestión comercial.",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "CRM y datos de clientes"
+  },
+  {
+   "id": "c0976",
+   "potencial": "medio",
+   "uso": "dictar o pegar las notas de la llamada y pedirle al asistente que redacte el registro de la interacción y detecte datos de cliente incompletos o duplicados",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "CRM y datos de clientes"
+  },
+  {
+   "id": "c0124",
+   "potencial": "alto",
+   "uso": "dictarle o pegarle al asistente las notas de la llamada para que las deje como registro del CRM y proponga el siguiente paso con cada cliente",
+   "tema": "Fidelización de clientes y CRM",
+   "ya_la_nombra": false,
+   "campo": "CRM y datos de clientes"
+  },
+  {
+   "id": "c0810",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que clasifique la petición o queja, redacte la respuesta al cliente dentro del plazo y lleve el cuadro de seguimiento",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0097",
+   "potencial": "medio",
+   "uso": "consultar con el asistente la ficha del producto y obtener una explicación sencilla para resolverle la duda al cliente durante la llamada o el chat",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c1132",
+   "potencial": "medio",
+   "uso": "pedirle al asistente borradores de respuesta a solicitudes por correo o chat y un resumen del caso antes de atender",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0469",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente un borrador de respuesta a una queja o a un derecho de petición con base en el caso y la norma, y revisarlo antes de enviarlo.",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0634",
+   "potencial": "medio",
+   "uso": "consultarle al asistente el trámite o la norma que aplica al caso y pedirle una respuesta clara para darle al usuario",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0407",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que clasifique las peticiones y quejas y redacte el borrador de respuesta según la política, para revisarlo y enviarlo",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0894",
+   "potencial": "medio",
+   "uso": "Preparar con el asistente respuestas a las preguntas frecuentes y comparar opciones de producto para asesorar al cliente.",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0311",
+   "potencial": "medio",
+   "uso": "preparar con el asistente recomendaciones a la medida según lo que el cliente contó y un mensaje de seguimiento después de la visita",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0402",
+   "potencial": "medio",
+   "uso": "consultar al asistente la solución a un caso con base en los manuales del producto y redactar la respuesta clara para el cliente",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0245",
+   "potencial": "medio",
+   "uso": "preparar con el asistente respuestas claras a las solicitudes más frecuentes y revisar el tono antes de contestar",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0550",
+   "potencial": "medio",
+   "uso": "pedirle al asistente borradores de respuesta a solicitudes y quejas y resúmenes de la conversación para el registro",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0166",
+   "potencial": "medio",
+   "uso": "preparar con el asistente respuestas a las preguntas frecuentes y redactar los mensajes de seguimiento al cliente",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c1154",
+   "potencial": "medio",
+   "uso": "Usar el asistente para estudiar protocolos de atención y practicar respuestas a situaciones difíciles con clientes.",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0015",
+   "potencial": "medio",
+   "uso": "Consultar al asistente la política o el procedimiento que aplica a la inquietud del cliente y pedirle una respuesta clara para decirla o enviarla.",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0325",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente un borrador de respuesta al requerimiento del cliente o de la entidad de control, y revisarlo antes de enviarlo.",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0562",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente borradores de respuesta para el chat y el correo, y resumir el caso antes de atender al cliente.",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0995",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que proponga respuestas y guiones de atención, y que traduzca o pula mensajes en inglés antes de enviarlos",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c0494",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma cada caso, redacte la nota de seguimiento o de escalamiento y liste los casos vencidos",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Servicio al cliente y PQRS"
+  },
+  {
+   "id": "c1103",
+   "potencial": "medio",
+   "uso": "Consultar al asistente el guion o la política que aplica al caso y pedirle el resumen de la llamada para registrarla.",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Contact center y telemercadeo"
+  },
+  {
+   "id": "c1127",
+   "potencial": "medio",
+   "uso": "Preparar con el asistente el guion de la llamada y pedirle el resumen de lo acordado para registrarlo.",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Contact center y telemercadeo"
+  },
+  {
+   "id": "c0096",
+   "potencial": "medio",
+   "uso": "buscar con el asistente la solución en la base de conocimiento y redactar la respuesta del chat o el resumen del caso; la llamada la atiende la persona",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Contact center y telemercadeo"
+  },
+  {
+   "id": "c0487",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que proponga la respuesta escrita al chat del cliente a partir de la política de la empresa, y revisarla antes de enviar",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Contact center y telemercadeo"
+  },
+  {
+   "id": "c0308",
+   "potencial": "medio",
+   "uso": "Durante o después de la llamada, pedirle al asistente que busque la respuesta en el manual del servicio y que redacte la nota de la gestión.",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Contact center y telemercadeo"
+  },
+  {
+   "id": "c1099",
+   "potencial": "medio",
+   "uso": "pedirle al asistente el guion de la llamada, las respuestas a las objeciones frecuentes y el resumen de cada gestión para registrarla",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Contact center y telemercadeo"
+  },
+  {
+   "id": "c0956",
+   "potencial": "alto",
+   "uso": "pedirle al asistente borradores de respuesta para chat, correo y redes a partir de la consulta del cliente, y revisarlos antes de enviar",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Contact center y telemercadeo"
+  },
+  {
+   "id": "c0878",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente un borrador de respuesta para el chat o WhatsApp con base en la consulta del usuario y la política del servicio, y ajustarlo antes de enviar.",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Contact center y telemercadeo"
+  },
+  {
+   "id": "c0064",
+   "potencial": "medio",
+   "uso": "pedirle al asistente guiones de llamada y respuestas a las objeciones más comunes, y practicar la venta con él antes del turno",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Contact center y telemercadeo"
+  },
+  {
+   "id": "c0250",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente el guion de la llamada saliente y que resuma lo hablado para registrarlo en el sistema.",
+   "tema": "Servicio al cliente, contact center y telemercadeo",
+   "ya_la_nombra": false,
+   "campo": "Contact center y telemercadeo"
+  },
+  {
+   "id": "c0077",
+   "potencial": "alto",
+   "uso": "cargar las ventas por periodo en la hoja de cálculo y pedirle al asistente que identifique tendencias, compare con la competencia y resuma oportunidades",
+   "tema": "Mercadeo y marketing digital",
+   "ya_la_nombra": false,
+   "campo": "Mercadeo e investigación de mercados"
+  },
+  {
+   "id": "c0955",
+   "potencial": "medio",
+   "uso": "pedirle al asistente textos e imágenes para una promoción y el listado de tareas del evento comercial",
+   "tema": "Mercadeo y marketing digital",
+   "ya_la_nombra": false,
+   "campo": "Mercadeo e investigación de mercados"
+  },
+  {
+   "id": "c1111",
+   "potencial": "medio",
+   "uso": "pedirle al asistente un resumen de lo que hace la competencia y de las tendencias del sector a partir de fuentes públicas",
+   "tema": "Mercadeo y marketing digital",
+   "ya_la_nombra": false,
+   "campo": "Mercadeo e investigación de mercados"
+  },
+  {
+   "id": "c0573",
+   "potencial": "alto",
+   "uso": "pedirle al asistente el borrador del plan de mercadeo, las ideas de campaña, los textos y las piezas para cada canal",
+   "tema": "Mercadeo y marketing digital",
+   "ya_la_nombra": false,
+   "campo": "Mercadeo e investigación de mercados"
+  },
+  {
+   "id": "c0237",
+   "potencial": "medio",
+   "uso": "pedirle al asistente ideas, textos e imágenes para la campaña y un calendario de publicaciones por canal",
+   "tema": "Mercadeo y marketing digital",
+   "ya_la_nombra": false,
+   "campo": "Mercadeo e investigación de mercados"
+  },
+  {
+   "id": "c0962",
+   "potencial": "alto",
+   "uso": "pedirle a la IA los textos e imágenes de los anuncios, variantes para probar y la lectura de los resultados de la pauta digital",
+   "tema": "Mercadeo y marketing digital",
+   "ya_la_nombra": true,
+   "campo": "Marketing digital y redes sociales"
+  },
+  {
+   "id": "c0410",
+   "potencial": "alto",
+   "uso": "pedirle a la IA ideas, textos, imágenes y videos cortos para la parrilla de redes sociales y adaptarlos a cada red; la persona ajusta el tono y aprueba",
+   "tema": "Mercadeo y marketing digital",
+   "ya_la_nombra": false,
+   "campo": "Marketing digital y redes sociales"
+  },
+  {
+   "id": "c0785",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que redacte variantes de anuncios, analice los resultados exportados de la campaña y proponga ajustes de segmentación y presupuesto",
+   "tema": "Mercadeo y marketing digital",
+   "ya_la_nombra": false,
+   "campo": "Marketing digital y redes sociales"
+  },
+  {
+   "id": "c1170",
+   "potencial": "alto",
+   "uso": "Pedirle al generador de imágenes varias propuestas de la pieza y al asistente los textos, y terminar el arte en el programa de diseño.",
+   "tema": "Diseño gráfico y producción audiovisual",
+   "ya_la_nombra": false,
+   "campo": "Diseño gráfico"
+  },
+  {
+   "id": "c0352",
+   "potencial": "alto",
+   "uso": "usar las funciones de IA del programa de diseño para generar, recortar y retocar imágenes, y el generador de imágenes para bocetos",
+   "tema": "Diseño gráfico y producción audiovisual",
+   "ya_la_nombra": false,
+   "campo": "Diseño gráfico"
+  },
+  {
+   "id": "c0381",
+   "potencial": "alto",
+   "uso": "usar el asistente para escribir el guion y los subtítulos, y los generadores y editores con IA para cortar el video, limpiar el audio y crear piezas",
+   "tema": "Diseño gráfico y producción audiovisual",
+   "ya_la_nombra": false,
+   "campo": "Producción audiovisual"
+  },
+  {
+   "id": "c0953",
+   "potencial": "alto",
+   "uso": "usar herramientas de IA para cortar, subtitular, limpiar audio, generar tomas de apoyo y adaptar el video a cada red",
+   "tema": "Diseño gráfico y producción audiovisual",
+   "ya_la_nombra": false,
+   "campo": "Producción audiovisual"
+  },
+  {
+   "id": "c0685",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma los documentos del solicitante y calcule la capacidad de pago según la política, dejando la decisión al analista",
+   "tema": "Productos financieros y crédito",
+   "ya_la_nombra": false,
+   "campo": "Productos financieros y crédito"
+  },
+  {
+   "id": "c0567",
+   "potencial": "medio",
+   "uso": "preparar con el asistente la explicación sencilla de un crédito o seguro, simular cuotas en la hoja de cálculo y redactar los mensajes de seguimiento al cliente",
+   "tema": "Productos financieros y crédito",
+   "ya_la_nombra": false,
+   "campo": "Productos financieros y crédito"
+  },
+  {
+   "id": "c1129",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique en palabras sencillas las condiciones del crédito o la tarjeta y prepare el mensaje de seguimiento al cliente",
+   "tema": "Productos financieros y crédito",
+   "ya_la_nombra": false,
+   "campo": "Productos financieros y crédito"
+  },
+  {
+   "id": "c0812",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique y compare productos financieros en lenguaje llano para luego explicarlos al cliente",
+   "tema": "Productos financieros y crédito",
+   "ya_la_nombra": false,
+   "campo": "Productos financieros y crédito"
+  },
+  {
+   "id": "c0933",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que compare coberturas de pólizas en lenguaje sencillo y prepare el argumento de venta para un perfil de cliente",
+   "tema": "Seguros",
+   "ya_la_nombra": false,
+   "campo": "Seguros"
+  },
+  {
+   "id": "c0928",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique en lenguaje sencillo las coberturas y exclusiones de una póliza y que compare dos productos para el cliente",
+   "tema": "Seguros",
+   "ya_la_nombra": false,
+   "campo": "Seguros"
+  },
+  {
+   "id": "c1195",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que simule distintos planes de pago en la hoja de cálculo y redacte el acuerdo y los recordatorios al deudor",
+   "tema": "Cobranza y recuperación de cartera",
+   "ya_la_nombra": false,
+   "campo": "Cobranza y recuperación de cartera"
+  },
+  {
+   "id": "c0099",
+   "potencial": "medio",
+   "uso": "pedirle al asistente el guion de cobro según el tipo de mora y el resumen de cada gestión para dejarla registrada",
+   "tema": "Cobranza y recuperación de cartera",
+   "ya_la_nombra": false,
+   "campo": "Cobranza y recuperación de cartera"
+  },
+  {
+   "id": "c0602",
+   "potencial": "medio",
+   "uso": "ordenar la cartera por antigüedad en una hoja con ayuda del asistente y redactar los mensajes de cobro según cada caso",
+   "tema": "Cobranza y recuperación de cartera",
+   "ya_la_nombra": false,
+   "campo": "Cobranza y recuperación de cartera"
+  },
+  {
+   "id": "c0760",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que arme la lista de pagos vencidos por fecha y redacte los mensajes de recordatorio",
+   "tema": "Cobranza y recuperación de cartera",
+   "ya_la_nombra": false,
+   "campo": "Cobranza y recuperación de cartera"
+  },
+  {
+   "id": "c0991",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que clasifique la cartera por edades, calcule los indicadores y redacte el informe.",
+   "tema": "Cobranza y recuperación de cartera",
+   "ya_la_nombra": false,
+   "campo": "Cobranza y recuperación de cartera"
+  },
+  {
+   "id": "c1191",
+   "potencial": "medio",
+   "uso": "preparar con el asistente alternativas de pago según el saldo del cliente y redactar el acuerdo por escrito",
+   "tema": "Cobranza y recuperación de cartera",
+   "ya_la_nombra": false,
+   "campo": "Cobranza y recuperación de cartera"
+  },
+  {
+   "id": "c0277",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que cruce el listado de pagos recibidos con las cuentas por cobrar y redacte los recordatorios de pago",
+   "tema": "Cobranza y recuperación de cartera",
+   "ya_la_nombra": false,
+   "campo": "Cobranza y recuperación de cartera"
+  },
+  {
+   "id": "c0211",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que ordene la cartera por edad de mora y redacte los mensajes de cobro para cada cliente.",
+   "tema": "Cobranza y recuperación de cartera",
+   "ya_la_nombra": false,
+   "campo": "Cobranza y recuperación de cartera"
+  },
+  {
+   "id": "c0935",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que lea las facturas y soportes, compare valores, fechas e impuestos con el registro contable y señale las diferencias",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0879",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que cruce el extracto bancario con el auxiliar contable y liste las partidas sin conciliar",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0376",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que lea las facturas de proveedores, extraiga los datos a una tabla y marque las que no coinciden con la orden de compra",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c1073",
+   "potencial": "medio",
+   "uso": "exportar los movimientos del ERP y pedirle al asistente de la hoja de cálculo que los concilie y analice, y preguntarle cómo hacer un proceso del sistema",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0916",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente que arme el informe contable a partir del balance de prueba y redacte las notas explicativas.",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0851",
+   "potencial": "medio",
+   "uso": "consultarle al asistente cómo tratar una operación según las NIIF y pedirle el borrador de la nota explicativa",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0390",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique cómo se registra una operación, revise una causación o una conciliación en la hoja de cálculo y aclare dudas de impuestos básicos",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0338",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que extraiga los datos de las facturas a una hoja, proponga la cuenta contable y marque las que no cuadran",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0072",
+   "potencial": "medio",
+   "uso": "pedirle al asistente la lista de chequeo del cierre del mes y que revise en la hoja de cálculo los saldos que no cuadran",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0344",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que sugiera la cuenta contable de un documento y revise que los registros cuadren antes de cargarlos al programa contable.",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c1158",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que lea las facturas y soportes escaneados, saque los datos a una tabla y proponga cómo nombrarlos y archivarlos",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0679",
+   "potencial": "medio",
+   "uso": "preguntarle al asistente cómo hacer un registro o un informe en el programa contable y pedirle que revise el reporte exportado a la hoja de cálculo",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0583",
+   "potencial": "medio",
+   "uso": "consultar con el asistente cómo se causa una operación y pedirle que revise un auxiliar contable en busca de registros atípicos antes del cierre",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c1025",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que consolide los saldos, calcule indicadores y redacte las notas del informe financiero para revisión del contador",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0082",
+   "potencial": "medio",
+   "uso": "Consultarle al asistente cómo aplica una norma contable o tributaria a una operación y verificar contra la norma vigente.",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0302",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que lea la factura, extraiga valores e impuestos y sugiera las cuentas, para registrarla luego en el sistema contable.",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0476",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que cruce el auxiliar contable con el extracto y señale las partidas sin conciliar.",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0005",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que cruce el extracto del banco con el libro auxiliar y marque las partidas que no coinciden",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0787",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que cruce el extracto con el libro auxiliar y marque las partidas que no coinciden.",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c1028",
+   "potencial": "medio",
+   "uso": "Preguntarle al asistente cómo hacer un proceso en el programa contable y pedirle que revise en la hoja de cálculo el archivo antes de importarlo.",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Contabilidad"
+  },
+  {
+   "id": "c0294",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que revise que los datos de facturas y comprobantes estén completos y coincidan antes de registrarlos en el sistema contable",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Facturación"
+  },
+  {
+   "id": "c0967",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que revise los datos de la factura antes de emitirla y explique los rechazos o errores que devuelve la DIAN",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Facturación"
+  },
+  {
+   "id": "c0183",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que lea la factura escaneada y extraiga los datos a una hoja para revisarlos antes de registrarlos en el sistema contable",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Facturación"
+  },
+  {
+   "id": "c0753",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que revise un lote de facturas contra los soportes y marque inconsistencias antes de registrarlas en el sistema",
+   "tema": "Contabilidad y facturación",
+   "ya_la_nombra": false,
+   "campo": "Facturación"
+  },
+  {
+   "id": "c0839",
+   "potencial": "medio",
+   "uso": "armar con el asistente el calendario de obligaciones tributarias, consultar la norma aplicable y preparar los cruces de información en la hoja de cálculo",
+   "tema": "Impuestos",
+   "ya_la_nombra": false,
+   "campo": "Impuestos"
+  },
+  {
+   "id": "c0554",
+   "potencial": "medio",
+   "uso": "consultar con el asistente la base y la tarifa que aplican a un pago y revisar en la hoja de cálculo el cálculo de la retención",
+   "tema": "Impuestos",
+   "ya_la_nombra": false,
+   "campo": "Impuestos"
+  },
+  {
+   "id": "c1021",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo que arme y valide los formatos de reporte a partir de los auxiliares, y revisar antes de presentar",
+   "tema": "Impuestos",
+   "ya_la_nombra": false,
+   "campo": "Impuestos"
+  },
+  {
+   "id": "c0191",
+   "potencial": "medio",
+   "uso": "pedirle al asistente el borrador de la respuesta a un requerimiento de la DIAN y la lista de soportes que hay que adjuntar",
+   "tema": "Impuestos",
+   "ya_la_nombra": false,
+   "campo": "Impuestos"
+  },
+  {
+   "id": "c0642",
+   "potencial": "medio",
+   "uso": "consultar con el asistente qué retención aplica a un pago y pedirle que revise los cálculos en la hoja de cálculo antes de contabilizar",
+   "tema": "Impuestos",
+   "ya_la_nombra": false,
+   "campo": "Impuestos"
+  },
+  {
+   "id": "c0683",
+   "potencial": "medio",
+   "uso": "preguntarle al asistente qué norma tributaria aplica a una operación y pedirle un resumen, verificando contra el Estatuto Tributario y la DIAN",
+   "tema": "Impuestos",
+   "ya_la_nombra": false,
+   "campo": "Impuestos"
+  },
+  {
+   "id": "c1075",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que combine la plantilla del certificado con los datos de la hoja de cálculo y revise que las cifras cuadren",
+   "tema": "Impuestos",
+   "ya_la_nombra": false,
+   "campo": "Impuestos"
+  },
+  {
+   "id": "c0357",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique la norma aplicable y revise en la hoja de cálculo las bases y tarifas antes de presentar la declaración",
+   "tema": "Impuestos",
+   "ya_la_nombra": false,
+   "campo": "Impuestos"
+  },
+  {
+   "id": "c0371",
+   "potencial": "medio",
+   "uso": "preparar y cruzar en la hoja de cálculo, con ayuda del asistente, la información base de la declaración y consultar la norma tributaria; la presentación y la firma son de la persona",
+   "tema": "Impuestos",
+   "ya_la_nombra": false,
+   "campo": "Impuestos"
+  },
+  {
+   "id": "c1190",
+   "potencial": "medio",
+   "uso": "Descargar los movimientos del portal bancario y pedirle al asistente de la hoja de cálculo que los concilie con los registros internos.",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Tesorería, pagos y recaudo"
+  },
+  {
+   "id": "c0167",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo que cruce los movimientos del banco con los registros y señale los que no coinciden",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Tesorería, pagos y recaudo"
+  },
+  {
+   "id": "c0966",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo que arme la programación de pagos por vencimiento y la cruce con las facturas",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Tesorería, pagos y recaudo"
+  },
+  {
+   "id": "c0012",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que concilie pagos contra facturas, arme el reporte de cartera por edades y redacte los recordatorios de cobro",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Tesorería, pagos y recaudo"
+  },
+  {
+   "id": "c0299",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que concilie movimientos bancarios en la hoja de cálculo y prepare el resumen de tesorería o de la cuenta; la decisión y la firma son de la persona",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Tesorería, pagos y recaudo"
+  },
+  {
+   "id": "c0939",
+   "potencial": "medio",
+   "uso": "redactar con el asistente los mensajes de cobro y ordenar en una hoja los pagos recibidos frente a los saldos pendientes",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Tesorería, pagos y recaudo"
+  },
+  {
+   "id": "c0413",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo que compare costos reales contra presupuesto y explique las desviaciones",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Finanzas, costos y presupuestos"
+  },
+  {
+   "id": "c0207",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que arme el presupuesto, compare lo ejecutado con lo planeado y explique las desviaciones",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Finanzas, costos y presupuestos"
+  },
+  {
+   "id": "c0384",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que arme el cuadro de costos y el análisis de precios unitarios y explique las variaciones",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Finanzas, costos y presupuestos"
+  },
+  {
+   "id": "c0706",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que compare lo presupuestado con lo ejecutado, calcule las desviaciones y redacte la explicación",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Finanzas, costos y presupuestos"
+  },
+  {
+   "id": "c0271",
+   "potencial": "medio",
+   "uso": "darle al asistente los datos de consumo o de costos para que señale dónde se gasta de más y proponga opciones de ahorro",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Finanzas, costos y presupuestos"
+  },
+  {
+   "id": "c0881",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que arme el presupuesto o la proyección con sus fórmulas y pruebe distintos escenarios.",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Finanzas, costos y presupuestos"
+  },
+  {
+   "id": "c0492",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que arme y proyecte el flujo de caja con ingresos y pagos y que señale los periodos con faltante",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Finanzas, costos y presupuestos"
+  },
+  {
+   "id": "c0505",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que calcule márgenes, rotación y rentabilidad por cliente y explique las diferencias.",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Finanzas, costos y presupuestos"
+  },
+  {
+   "id": "c1029",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que calcule indicadores a partir de los estados financieros, explique las variaciones y redacte el resumen del análisis",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Finanzas, costos y presupuestos"
+  },
+  {
+   "id": "c1171",
+   "potencial": "medio",
+   "uso": "armar con el asistente el presupuesto en una hoja de cálculo y hacer seguimiento a lo gastado frente a lo planeado",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Finanzas, costos y presupuestos"
+  },
+  {
+   "id": "c0233",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que estructure el modelo financiero, escriba las fórmulas y corra escenarios para revisarlos",
+   "tema": "Finanzas, presupuestos y tesorería",
+   "ya_la_nombra": false,
+   "campo": "Finanzas, costos y presupuestos"
+  },
+  {
+   "id": "c0660",
+   "potencial": "medio",
+   "uso": "llevar en la hoja de cálculo, con ayuda del asistente, el registro de vacaciones, permisos e incapacidades y el reporte para nómina",
+   "tema": "Nómina y seguridad social",
+   "ya_la_nombra": false,
+   "campo": "Nómina y seguridad social"
+  },
+  {
+   "id": "c0707",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique el cálculo de una prestación y revise en la hoja de cálculo la liquidación antes de cargarla al sistema",
+   "tema": "Nómina y seguridad social",
+   "ya_la_nombra": false,
+   "campo": "Nómina y seguridad social"
+  },
+  {
+   "id": "c0370",
+   "potencial": "medio",
+   "uso": "preparar con el asistente la lista de documentos y datos de cada afiliación, calcular en la hoja de cálculo las prestaciones y llevar el control de novedades pendientes",
+   "tema": "Nómina y seguridad social",
+   "ya_la_nombra": false,
+   "campo": "Nómina y seguridad social"
+  },
+  {
+   "id": "c0972",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente que revise en la hoja de cálculo las fórmulas de horas extras, recargos y prestaciones y explique la regla que aplica.",
+   "tema": "Nómina y seguridad social",
+   "ya_la_nombra": false,
+   "campo": "Nómina y seguridad social"
+  },
+  {
+   "id": "c0629",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que consolide las novedades del mes, detecte duplicados o datos faltantes y arme el archivo para cargar.",
+   "tema": "Nómina y seguridad social",
+   "ya_la_nombra": false,
+   "campo": "Nómina y seguridad social"
+  },
+  {
+   "id": "c0059",
+   "potencial": "medio",
+   "uso": "Consultarle al asistente qué dice la norma sobre un aporte o una prestación y pedirle un ejemplo de cálculo para verificarlo.",
+   "tema": "Nómina y seguridad social",
+   "ya_la_nombra": false,
+   "campo": "Nómina y seguridad social"
+  },
+  {
+   "id": "c0709",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que lleve en la hoja de cálculo el seguimiento de cada incapacidad y redacte la reclamación a la entidad.",
+   "tema": "Nómina y seguridad social",
+   "ya_la_nombra": false,
+   "campo": "Nómina y seguridad social"
+  },
+  {
+   "id": "c0667",
+   "potencial": "medio",
+   "uso": "revisar con el asistente de la hoja de cálculo las novedades y los cálculos de la liquidación antes de cargarlos al sistema de nómina y consultar cómo se liquida un concepto",
+   "tema": "Nómina y seguridad social",
+   "ya_la_nombra": false,
+   "campo": "Nómina y seguridad social"
+  },
+  {
+   "id": "c0513",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que revise novedades y cálculos de la nómina en la hoja, explique un concepto de liquidación y redacte respuestas a empleados",
+   "tema": "Nómina y seguridad social",
+   "ya_la_nombra": false,
+   "campo": "Nómina y seguridad social"
+  },
+  {
+   "id": "c0317",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que arme búsquedas para los portales, depure la base de candidatos y redacte los mensajes de contacto",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Selección de personal"
+  },
+  {
+   "id": "c0095",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente la guía de preguntas por competencias para el cargo y que ordene las notas de la entrevista en un informe.",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Selección de personal"
+  },
+  {
+   "id": "c1000",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que redacte convocatorias, filtre hojas de vida contra el perfil y organice la programación de entrevistas",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Selección de personal"
+  },
+  {
+   "id": "c1038",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que redacte los mensajes de citación y seguimiento a candidatos y mantenga actualizada la tabla de etapas",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Selección de personal"
+  },
+  {
+   "id": "c0153",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que redacte la oferta, compare hojas de vida con el perfil y prepare la guía de entrevista",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Selección de personal"
+  },
+  {
+   "id": "c0975",
+   "potencial": "medio",
+   "uso": "usar el asistente para filtrar hojas de vida en volumen, redactar mensajes de citación, preparar guías de entrevista y llevar el cuadro de avance del proceso",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Selección de personal"
+  },
+  {
+   "id": "c0173",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que redacte la oferta, proponga dónde buscar candidatos y prepare los mensajes de citación.",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Selección de personal"
+  },
+  {
+   "id": "c1159",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que redacte el aviso de la vacante a partir del perfil, lo adapte a cada portal y haga un primer filtro de hojas de vida con criterios dados",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Selección de personal"
+  },
+  {
+   "id": "c0436",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que redacte el perfil del cargo, proponga dónde y con qué palabras buscar candidatos y escriba los mensajes de contacto",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Selección de personal"
+  },
+  {
+   "id": "c1123",
+   "potencial": "medio",
+   "uso": "redactar con el asistente el aviso de la vacante, resumir hojas de vida frente al perfil y preparar las preguntas de entrevista",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Selección de personal"
+  },
+  {
+   "id": "c0696",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente que compare cada hoja de vida con los requisitos del cargo y arme un cuadro de quién cumple y por qué; la decisión es de la persona.",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Selección de personal"
+  },
+  {
+   "id": "c0285",
+   "potencial": "medio",
+   "uso": "planear con el asistente el cronograma de actividades de bienestar y de seguridad en el trabajo, redactar las piezas de convocatoria y tabular las encuestas",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Gestión humana y bienestar"
+  },
+  {
+   "id": "c0905",
+   "potencial": "medio",
+   "uso": "redactar con el asistente perfiles de cargo, comunicados y políticas internas, y resumir los resultados de clima o desempeño",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Gestión humana y bienestar"
+  },
+  {
+   "id": "c1109",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que proponga el plan de capacitación, los objetivos por sesión, las actividades y la evaluación, y ajustarlo al público",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Capacitación en la empresa"
+  },
+  {
+   "id": "c0764",
+   "potencial": "medio",
+   "uso": "pedirle al asistente la guía de la capacitación, las diapositivas y un cuestionario corto para comprobar lo aprendido",
+   "tema": "Selección, bienestar y capacitación del personal",
+   "ya_la_nombra": false,
+   "campo": "Capacitación en la empresa"
+  },
+  {
+   "id": "c0206",
+   "potencial": "medio",
+   "uso": "pedirle al asistente borradores de citaciones, actas de descargos y decisiones, y el seguimiento de términos de cada proceso",
+   "tema": "Derecho laboral, contratos y asuntos jurídicos",
+   "ya_la_nombra": false,
+   "campo": "Derecho laboral"
+  },
+  {
+   "id": "c1009",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma la norma laboral aplicable y redacte borradores de contratos, descargos y respuestas, para revisión del responsable",
+   "tema": "Derecho laboral, contratos y asuntos jurídicos",
+   "ya_la_nombra": false,
+   "campo": "Derecho laboral"
+  },
+  {
+   "id": "c0259",
+   "potencial": "medio",
+   "uso": "consultarle al asistente qué dice la norma laboral sobre un caso concreto y pedirle un resumen con la referencia, que la persona verifica en la fuente oficial",
+   "tema": "Derecho laboral, contratos y asuntos jurídicos",
+   "ya_la_nombra": false,
+   "campo": "Derecho laboral"
+  },
+  {
+   "id": "c0280",
+   "potencial": "alto",
+   "uso": "pedirle al asistente un primer borrador del escrito o del papel de trabajo a partir de los hechos y las normas, y luego revisarlo y corregirlo",
+   "tema": "Derecho laboral, contratos y asuntos jurídicos",
+   "ya_la_nombra": false,
+   "campo": "Derecho y contratos"
+  },
+  {
+   "id": "c0847",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente un borrador del concepto jurídico y un resumen de las actuaciones del proceso, y verificar normas y citas.",
+   "tema": "Derecho laboral, contratos y asuntos jurídicos",
+   "ya_la_nombra": false,
+   "campo": "Derecho y contratos"
+  },
+  {
+   "id": "c0366",
+   "potencial": "alto",
+   "uso": "pedirle al asistente un borrador de contrato a partir de una minuta y que revise cláusulas, vacíos e inconsistencias antes de la revisión propia",
+   "tema": "Derecho laboral, contratos y asuntos jurídicos",
+   "ya_la_nombra": false,
+   "campo": "Derecho y contratos"
+  },
+  {
+   "id": "c0336",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente que resuma el pliego, liste los requisitos y fechas y arme el borrador de la oferta.",
+   "tema": "Licitaciones y contratación estatal",
+   "ya_la_nombra": false,
+   "campo": "Licitaciones y contratación estatal"
+  },
+  {
+   "id": "c0582",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que ordene las transacciones señaladas, resuma el caso y redacte el reporte de la alerta, sin exponer datos de clientes.",
+   "tema": "Riesgos, fraude y cumplimiento",
+   "ya_la_nombra": false,
+   "campo": "Riesgos, fraude y cumplimiento"
+  },
+  {
+   "id": "c0833",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que arme la matriz de riesgos del proceso con causas y controles, y redacte el plan de contingencia para revisión",
+   "tema": "Riesgos, fraude y cumplimiento",
+   "ya_la_nombra": false,
+   "campo": "Riesgos, fraude y cumplimiento"
+  },
+  {
+   "id": "c0514",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que resuma la norma que aplica y la convierta en una lista de chequeo para revisar el proceso.",
+   "tema": "Riesgos, fraude y cumplimiento",
+   "ya_la_nombra": false,
+   "campo": "Riesgos, fraude y cumplimiento"
+  },
+  {
+   "id": "c0506",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que convierta la norma o el procedimiento en una lista de verificación y redacte el informe de hallazgos.",
+   "tema": "Riesgos, fraude y cumplimiento",
+   "ya_la_nombra": false,
+   "campo": "Riesgos, fraude y cumplimiento"
+  },
+  {
+   "id": "c0197",
+   "potencial": "medio",
+   "uso": "armar con el asistente la matriz de riesgos del proceso y redactar los planes de tratamiento",
+   "tema": "Riesgos, fraude y cumplimiento",
+   "ya_la_nombra": false,
+   "campo": "Riesgos, fraude y cumplimiento"
+  },
+  {
+   "id": "c0783",
+   "potencial": "medio",
+   "uso": "Preguntarle al asistente qué exige la norma en un caso concreto y pedirle un resumen, verificando siempre contra el texto oficial.",
+   "tema": "Riesgos, fraude y cumplimiento",
+   "ya_la_nombra": false,
+   "campo": "Riesgos, fraude y cumplimiento"
+  },
+  {
+   "id": "c0442",
+   "potencial": "alto",
+   "uso": "darle al asistente los hallazgos y las evidencias para que redacte el borrador del informe con conclusiones y recomendaciones",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Auditoría y control interno"
+  },
+  {
+   "id": "c0248",
+   "potencial": "medio",
+   "uso": "preparar con el asistente el plan y la lista de verificación de la auditoría y redactar el informe de hallazgos",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Auditoría y control interno"
+  },
+  {
+   "id": "c0266",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo que compare lo presupuestado con lo ejecutado y marque las diferencias que hay que revisar",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Auditoría y control interno"
+  },
+  {
+   "id": "c1151",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que organice los soportes pedidos por la auditoría y redacte el borrador de respuesta a los hallazgos.",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Auditoría y control interno"
+  },
+  {
+   "id": "c0541",
+   "potencial": "medio",
+   "uso": "pedirle al asistente la lista de verificación de la auditoría según la norma y que ordene los hallazgos en el borrador del informe",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Auditoría y control interno"
+  },
+  {
+   "id": "c0862",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que convierta el procedimiento de calidad en una lista de chequeo para el puesto y que ayude a registrar las no conformidades",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Gestión y control de calidad"
+  },
+  {
+   "id": "c0346",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente el borrador de un procedimiento o un formato del sistema de calidad y que lo compare con el requisito de la norma.",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Gestión y control de calidad"
+  },
+  {
+   "id": "c0143",
+   "potencial": "medio",
+   "uso": "pasar los registros de inspección a una hoja y pedirle al asistente que resuma los defectos más repetidos y redacte el informe de calidad",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Gestión y control de calidad"
+  },
+  {
+   "id": "c0915",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente el plan de auditoría, el borrador de procedimientos y el resumen de hallazgos para la revisión por la dirección.",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Gestión y control de calidad"
+  },
+  {
+   "id": "c0515",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique un requisito de la norma ISO y arme el procedimiento, el flujograma o la lista de auditoría",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Gestión y control de calidad"
+  },
+  {
+   "id": "c0006",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que redacte el reporte de la no conformidad y proponga acciones correctivas a partir de la descripción del defecto.",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Gestión y control de calidad"
+  },
+  {
+   "id": "c0190",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que convierta la ficha técnica o la norma en una lista de chequeo y que redacte el informe de hallazgos de la inspección",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Gestión y control de calidad"
+  },
+  {
+   "id": "c0744",
+   "potencial": "medio",
+   "uso": "llevar el registro de lotes y movimientos en una hoja y pedirle al asistente que detecte faltantes entre lo físico y lo documentado",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Gestión y control de calidad"
+  },
+  {
+   "id": "c0825",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que arme el tablero de indicadores de calidad y señale las desviaciones.",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Gestión y control de calidad"
+  },
+  {
+   "id": "c0225",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que explique un requisito de la norma ISO y lo convierta en lista de verificación para la auditoría interna.",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Sistemas integrados de gestión HSEQ"
+  },
+  {
+   "id": "c1152",
+   "potencial": "medio",
+   "uso": "pedirle al asistente formatos de inspección, la matriz de requisitos legales y el borrador del informe de hallazgos",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Sistemas integrados de gestión HSEQ"
+  },
+  {
+   "id": "c0998",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que compare un procedimiento con los requisitos de la norma ISO y prepare listas de chequeo para la auditoría interna",
+   "tema": "Calidad, auditoría y sistemas HSEQ",
+   "ya_la_nombra": false,
+   "campo": "Sistemas integrados de gestión HSEQ"
+  },
+  {
+   "id": "c0451",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que organice los hallazgos, proponga acciones de mejora y redacte el plan de acción.",
+   "tema": "Mejora de procesos",
+   "ya_la_nombra": false,
+   "campo": "Mejora de procesos"
+  },
+  {
+   "id": "c0154",
+   "potencial": "medio",
+   "uso": "describirle al asistente el proceso paso a paso y los tiempos medidos para que señale cuellos de botella y redacte la propuesta de mejora",
+   "tema": "Mejora de procesos",
+   "ya_la_nombra": false,
+   "campo": "Mejora de procesos"
+  },
+  {
+   "id": "c0091",
+   "potencial": "alto",
+   "uso": "describirle el proceso al asistente para que redacte el procedimiento, el manual y el diagrama de flujo, y luego corregirlo con quienes hacen la tarea",
+   "tema": "Mejora de procesos",
+   "ya_la_nombra": false,
+   "campo": "Mejora de procesos"
+  },
+  {
+   "id": "c0240",
+   "potencial": "medio",
+   "uso": "cargar las mediciones en una hoja y pedirle al asistente que calcule tiempos, productividad y dónde se pierde más",
+   "tema": "Mejora de procesos",
+   "ya_la_nombra": false,
+   "campo": "Mejora de procesos"
+  },
+  {
+   "id": "c0641",
+   "potencial": "medio",
+   "uso": "Trabajar con el asistente los cinco porqués o el diagrama de causa y efecto de una falla y redactar el informe.",
+   "tema": "Mejora de procesos",
+   "ya_la_nombra": false,
+   "campo": "Mejora de procesos"
+  },
+  {
+   "id": "c1072",
+   "potencial": "medio",
+   "uso": "Describirle al asistente el proceso paso a paso y pedirle que señale demoras, reprocesos y posibles mejoras.",
+   "tema": "Mejora de procesos",
+   "ya_la_nombra": false,
+   "campo": "Mejora de procesos"
+  },
+  {
+   "id": "c0756",
+   "potencial": "medio",
+   "uso": "Describirle al asistente el problema y sus datos y pedirle causas posibles y un plan de mejora con responsables y fechas.",
+   "tema": "Mejora de procesos",
+   "ya_la_nombra": false,
+   "campo": "Mejora de procesos"
+  },
+  {
+   "id": "c0199",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que convierta la norma de inocuidad en una lista de chequeo del turno y redacte el registro de limpieza.",
+   "tema": "Buenas prácticas de manufactura e inocuidad",
+   "ya_la_nombra": false,
+   "campo": "Buenas prácticas de manufactura e inocuidad"
+  },
+  {
+   "id": "c0144",
+   "potencial": "medio",
+   "uso": "preguntarle al asistente qué exige la norma de buenas prácticas de manufactura en un caso concreto y pedirle una lista de chequeo para el turno",
+   "tema": "Buenas prácticas de manufactura e inocuidad",
+   "ya_la_nombra": false,
+   "campo": "Buenas prácticas de manufactura e inocuidad"
+  },
+  {
+   "id": "c0261",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique un requisito de BPM y convierta el procedimiento en una lista de chequeo para el turno",
+   "tema": "Buenas prácticas de manufactura e inocuidad",
+   "ya_la_nombra": false,
+   "campo": "Buenas prácticas de manufactura e inocuidad"
+  },
+  {
+   "id": "c0651",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que convierta unidades, explique una especificación técnica y revise el cálculo de incertidumbre en la hoja",
+   "tema": "Metrología",
+   "ya_la_nombra": false,
+   "campo": "Metrología"
+  },
+  {
+   "id": "c0690",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma un requisito legal ambiental y actualice la matriz de requisitos de la empresa",
+   "tema": "Gestión ambiental",
+   "ya_la_nombra": false,
+   "campo": "Gestión ambiental"
+  },
+  {
+   "id": "c0529",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que ayude a armar la matriz de riesgos, a consultar la norma aplicable y a redactar el reporte de novedades",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0800",
+   "potencial": "medio",
+   "uso": "dictarle al asistente lo que se observó para que lo deje como un reporte claro de la novedad, con fecha, lugar y riesgo",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0178",
+   "potencial": "medio",
+   "uso": "preguntarle al asistente qué exige la norma de seguridad y salud en el trabajo para una tarea y pedirle la lista de verificación o la charla de cinco minutos",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0977",
+   "potencial": "medio",
+   "uso": "pedirle al asistente un borrador de la matriz de peligros de una tarea y completarlo con lo que se observa en el sitio",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0290",
+   "potencial": "medio",
+   "uso": "pedirle al asistente borradores de matrices de peligros, procedimientos y actas, y que resuma lo que exige la norma de seguridad y salud en el trabajo",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0385",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que arme la lista de chequeo de la inspección según la norma y que redacte el informe con los hallazgos anotados en campo",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0813",
+   "potencial": "medio",
+   "uso": "pedirle al asistente un borrador del plan de emergencias y del guion del simulacro para ajustarlo al sitio",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0680",
+   "potencial": "medio",
+   "uso": "pedirle al asistente un borrador de la matriz de peligros y riesgos de una actividad y de las medidas de control, que la persona ajusta tras la inspección en sitio",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0714",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que programe las citas de los exámenes y arme el consolidado de resultados y recomendaciones; el examen lo hace el profesional.",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0546",
+   "potencial": "medio",
+   "uso": "Preguntarle al asistente qué exige la norma de seguridad y salud en el trabajo para un caso y pedirle la lista de requisitos, verificando contra la norma vigente.",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0157",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que arme la matriz de peligros, los formatos y el informe del sistema a partir de la norma y de los datos de la empresa",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0260",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que organice los hechos y testimonios en un análisis de causas y redacte el borrador del informe de investigación",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0400",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que prepare la charla de seguridad, los mensajes de la campaña de autocuidado y las piezas para la cartelera",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0397",
+   "potencial": "alto",
+   "uso": "pedirle al asistente el borrador de la matriz de peligros y riesgos a partir de la descripción de las tareas, para revisarlo y ajustarlo en sitio",
+   "tema": "Seguridad y salud en el trabajo",
+   "ya_la_nombra": false,
+   "campo": "Seguridad y salud en el trabajo"
+  },
+  {
+   "id": "c0566",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma los requisitos del Plan Estratégico de Seguridad Vial, arme listas de chequeo e informes de seguimiento y prepare las capacitaciones",
+   "tema": "Seguridad vial",
+   "ya_la_nombra": false,
+   "campo": "Seguridad vial"
+  },
+  {
+   "id": "c0265",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que programe qué referencias contar cada semana y arme el reporte de diferencias.",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c0614",
+   "potencial": "medio",
+   "uso": "usar el asistente de la hoja de cálculo para llevar el registro de entradas y salidas y detectar faltantes o diferencias",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c0896",
+   "potencial": "medio",
+   "uso": "Cargar el conteo en la hoja de cálculo y pedirle al asistente que lo compare con el sistema y arme el informe de diferencias.",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c1042",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo que compare el conteo con las existencias del sistema y liste las diferencias por referencia",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c0075",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo que liste los productos por debajo del mínimo y redacte la solicitud de reposición",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c1176",
+   "potencial": "medio",
+   "uso": "registrar el conteo en la hoja de cálculo y pedirle al asistente que lo compare con el sistema y liste las diferencias",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c0822",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo que cruce el conteo físico con el registro y señale las diferencias",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c1128",
+   "potencial": "medio",
+   "uso": "llevar en la hoja de cálculo, con ayuda del asistente, el control de existencias y los avisos de punto de reposición",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c1186",
+   "potencial": "medio",
+   "uso": "cargar el conteo en la hoja de cálculo y pedirle al asistente que lo compare con el sistema y señale faltantes y sobrantes; el conteo físico lo hace la persona",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c0606",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que compare el conteo de bodega con el sistema y liste los faltantes y sobrantes.",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c0861",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo que calcule rotación, existencias mínimas y punto de pedido a partir de los movimientos del sistema",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c0320",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo que ordene las entradas y salidas del día y señale registros incompletos o duplicados",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c1076",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo que cruce el conteo físico con el sistema, agrupe las diferencias por causa y redacte el reporte; el reconteo es de la persona",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c0658",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que compare el conteo físico con el sistema y calcule los puntos de reposición.",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c0458",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo que cruce el conteo físico con el sistema y señale las diferencias y los productos por agotarse",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c0038",
+   "potencial": "medio",
+   "uso": "usar el asistente de la hoja de cálculo para cruzar lo recibido y lo despachado contra los documentos y marcar diferencias",
+   "tema": "Inventarios y almacén",
+   "ya_la_nombra": false,
+   "campo": "Inventarios y almacén"
+  },
+  {
+   "id": "c1074",
+   "potencial": "medio",
+   "uso": "darle al asistente las direcciones y las ventanas de entrega para que proponga el orden de la ruta y estime tiempos",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Logística, transporte y distribución"
+  },
+  {
+   "id": "c0087",
+   "potencial": "medio",
+   "uso": "registrar las devoluciones en una hoja y pedirle al asistente que agrupe las causas y redacte la respuesta al cliente o al proveedor",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Logística, transporte y distribución"
+  },
+  {
+   "id": "c0213",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que consolide los pedidos recibidos por correo o chat en una tabla, arme la cotización y avise los pendientes",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Logística, transporte y distribución"
+  },
+  {
+   "id": "c0575",
+   "potencial": "medio",
+   "uso": "llevar los pedidos en una hoja y pedirle al asistente que marque los atrasados y redacte el aviso al cliente o al proveedor",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Logística, transporte y distribución"
+  },
+  {
+   "id": "c0729",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que revise que los datos del manifiesto y de los soportes coincidan antes de cargarlos en la plataforma",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Logística, transporte y distribución"
+  },
+  {
+   "id": "c0486",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que ordene las direcciones del día por zona y proponga la secuencia de entregas.",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Logística, transporte y distribución"
+  },
+  {
+   "id": "c0443",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que ordene los despachos del día, redacte los mensajes al operador logístico y lleve el seguimiento de entregas en una tabla.",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Logística, transporte y distribución"
+  },
+  {
+   "id": "c1048",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique un proceso logístico y proponga cómo organizar rutas, almacenamiento o tiempos de entrega con los datos disponibles",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Logística, transporte y distribución"
+  },
+  {
+   "id": "c0516",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que agrupe los envíos por zona y proponga la asignación de vehículos y el orden de las rutas.",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Logística, transporte y distribución"
+  },
+  {
+   "id": "c0724",
+   "potencial": "medio",
+   "uso": "pedirle al asistente un tablero de seguimiento de embarques y despachos y el resumen diario de novedades para las áreas",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Logística, transporte y distribución"
+  },
+  {
+   "id": "c1044",
+   "potencial": "medio",
+   "uso": "armar con el asistente la programación de despachos en una hoja y redactar los avisos de seguimiento a transportadoras y clientes",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Logística, transporte y distribución"
+  },
+  {
+   "id": "c0031",
+   "potencial": "medio",
+   "uso": "usar el asistente para comparar cotizaciones de fletes, armar la programación de despachos y redactar el seguimiento a las transportadoras",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Logística, transporte y distribución"
+  },
+  {
+   "id": "c0869",
+   "potencial": "medio",
+   "uso": "llevar el control de kilometraje y mantenimientos de la flota en una hoja y pedirle al asistente alertas de lo que vence",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Administración de flotas"
+  },
+  {
+   "id": "c0763",
+   "potencial": "medio",
+   "uso": "llevar la flota en una hoja y pedirle al asistente que avise vencimientos de documentos y mantenimientos y resuma la disponibilidad",
+   "tema": "Logística, transporte y flotas",
+   "ya_la_nombra": false,
+   "campo": "Administración de flotas"
+  },
+  {
+   "id": "c0838",
+   "potencial": "alto",
+   "uso": "pasarle las cotizaciones al asistente para que arme el cuadro comparativo en la hoja de cálculo y resalte las diferencias",
+   "tema": "Compras y proveedores",
+   "ya_la_nombra": false,
+   "campo": "Compras y proveedores"
+  },
+  {
+   "id": "c0111",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que compare las cotizaciones de los proveedores en una tabla y redacte la solicitud o la orden de compra",
+   "tema": "Compras y proveedores",
+   "ya_la_nombra": false,
+   "campo": "Compras y proveedores"
+  },
+  {
+   "id": "c0393",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente que pase las cotizaciones a un cuadro comparativo de precio, plazo y condiciones y redacte la solicitud a proveedores.",
+   "tema": "Compras y proveedores",
+   "ya_la_nombra": false,
+   "campo": "Compras y proveedores"
+  },
+  {
+   "id": "c1070",
+   "potencial": "medio",
+   "uso": "pedirle al asistente el cronograma de entregas, los correos a proveedores y el acta de los acuerdos de cada reunión",
+   "tema": "Compras y proveedores",
+   "ya_la_nombra": false,
+   "campo": "Compras y proveedores"
+  },
+  {
+   "id": "c0229",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que compare cotizaciones, arme el borrador de la orden de compra y liste las órdenes pendientes de entrega",
+   "tema": "Compras y proveedores",
+   "ya_la_nombra": false,
+   "campo": "Compras y proveedores"
+  },
+  {
+   "id": "c0010",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo el cuadro comparativo de cotizaciones y el borrador de la solicitud u orden de compra",
+   "tema": "Compras y proveedores",
+   "ya_la_nombra": false,
+   "campo": "Compras y proveedores"
+  },
+  {
+   "id": "c0073",
+   "potencial": "medio",
+   "uso": "comparar cotizaciones de proveedores en una tabla, preparar los argumentos de la negociación y redactar los correos; la negociación es de la persona",
+   "tema": "Compras y proveedores",
+   "ya_la_nombra": false,
+   "campo": "Compras y proveedores"
+  },
+  {
+   "id": "c0146",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que calcule qué productos están por agotarse y arme el pedido a proveedores.",
+   "tema": "Compras y proveedores",
+   "ya_la_nombra": false,
+   "campo": "Compras y proveedores"
+  },
+  {
+   "id": "c0770",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que extraiga los datos de facturas y documentos de embarque, los compare entre sí y prepare el borrador de la declaración",
+   "tema": "Comercio exterior y aduanas",
+   "ya_la_nombra": false,
+   "campo": "Comercio exterior y aduanas"
+  },
+  {
+   "id": "c0330",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que traduzca y redacte correos a proveedores del exterior, resuma documentos de embarque y arme el cuadro de seguimiento de importaciones",
+   "tema": "Comercio exterior y aduanas",
+   "ya_la_nombra": false,
+   "campo": "Comercio exterior y aduanas"
+  },
+  {
+   "id": "c1137",
+   "potencial": "medio",
+   "uso": "Consultarle al asistente qué exige la norma aduanera para una operación y pedirle la lista de documentos por revisar.",
+   "tema": "Comercio exterior y aduanas",
+   "ya_la_nombra": false,
+   "campo": "Comercio exterior y aduanas"
+  },
+  {
+   "id": "c0740",
+   "potencial": "medio",
+   "uso": "pedirle al asistente la lista de documentos y pasos de cada importación o exportación y los correos a agencias y transportadores",
+   "tema": "Comercio exterior y aduanas",
+   "ya_la_nombra": false,
+   "campo": "Comercio exterior y aduanas"
+  },
+  {
+   "id": "c0664",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que convierta los acuerdos de la reunión en tareas priorizadas del tablero y que proponga el plan de la siguiente iteración",
+   "tema": "Proyectos, metodologías ágiles y transformación digital",
+   "ya_la_nombra": false,
+   "campo": "Gestión de proyectos y transformación digital"
+  },
+  {
+   "id": "c0318",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que actualice el cronograma, marque los atrasos y redacte el informe de avance",
+   "tema": "Proyectos, metodologías ágiles y transformación digital",
+   "ya_la_nombra": false,
+   "campo": "Gestión de proyectos y transformación digital"
+  },
+  {
+   "id": "c0348",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que arme el cronograma del proyecto, la lista de riesgos y los informes de avance.",
+   "tema": "Proyectos, metodologías ágiles y transformación digital",
+   "ya_la_nombra": false,
+   "campo": "Gestión de proyectos y transformación digital"
+  },
+  {
+   "id": "c0695",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que convierta el alcance del proyecto en cronograma, lista de riesgos y actas, y que resuma el avance para el informe",
+   "tema": "Proyectos, metodologías ágiles y transformación digital",
+   "ya_la_nombra": false,
+   "campo": "Gestión de proyectos y transformación digital"
+  },
+  {
+   "id": "c1083",
+   "potencial": "medio",
+   "uso": "pedirle al asistente un mapa de los procesos que se pueden automatizar y un plan de implementación para discutir con el equipo",
+   "tema": "Proyectos, metodologías ágiles y transformación digital",
+   "ya_la_nombra": false,
+   "campo": "Gestión de proyectos y transformación digital"
+  },
+  {
+   "id": "c1153",
+   "potencial": "medio",
+   "uso": "llevar la lista de compromisos y fechas en una hoja y pedirle al asistente que resuma pendientes y redacte los recordatorios",
+   "tema": "Planeación e indicadores de gestión",
+   "ya_la_nombra": false,
+   "campo": "Planeación, seguimiento e indicadores"
+  },
+  {
+   "id": "c0856",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que calcule los indicadores de la operación, los grafique y explique las variaciones.",
+   "tema": "Planeación e indicadores de gestión",
+   "ya_la_nombra": false,
+   "campo": "Planeación, seguimiento e indicadores"
+  },
+  {
+   "id": "c0262",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente la estructura del plan anual o del presupuesto en la hoja de cálculo, con cronograma y seguimiento mensual.",
+   "tema": "Planeación e indicadores de gestión",
+   "ya_la_nombra": false,
+   "campo": "Planeación, seguimiento e indicadores"
+  },
+  {
+   "id": "c0646",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que calcule los indicadores del mes, arme el tablero y señale cuáles se desviaron de la meta.",
+   "tema": "Planeación e indicadores de gestión",
+   "ya_la_nombra": false,
+   "campo": "Planeación, seguimiento e indicadores"
+  },
+  {
+   "id": "c0467",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que ordene la información del negocio en opciones con ventajas y riesgos y las convierta en un plan de acción",
+   "tema": "Planeación e indicadores de gestión",
+   "ya_la_nombra": false,
+   "campo": "Planeación, seguimiento e indicadores"
+  },
+  {
+   "id": "c0109",
+   "potencial": "medio",
+   "uso": "pedirle al asistente un cronograma de actividades con responsables y fechas a partir de la lista de tareas y recursos",
+   "tema": "Planeación e indicadores de gestión",
+   "ya_la_nombra": false,
+   "campo": "Planeación, seguimiento e indicadores"
+  },
+  {
+   "id": "c1089",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que convierta los hallazgos en un plan de acción con responsables y fechas, y que arme el cuadro de seguimiento y los recordatorios",
+   "tema": "Planeación e indicadores de gestión",
+   "ya_la_nombra": false,
+   "campo": "Planeación, seguimiento e indicadores"
+  },
+  {
+   "id": "c0911",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma la información del negocio y del mercado y arme el borrador del plan estratégico y su presentación",
+   "tema": "Planeación e indicadores de gestión",
+   "ya_la_nombra": false,
+   "campo": "Planeación, seguimiento e indicadores"
+  },
+  {
+   "id": "c1082",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que calcule los indicadores del mes, los grafique y redacte el comentario de las variaciones",
+   "tema": "Planeación e indicadores de gestión",
+   "ya_la_nombra": false,
+   "campo": "Planeación, seguimiento e indicadores"
+  },
+  {
+   "id": "c1116",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que arme el cuadro de turnos con las restricciones de horas, descansos y cobertura, y ajustarlo",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c0849",
+   "potencial": "medio",
+   "uso": "Armar con el asistente el plan de turnos y tareas del equipo y redactar la retroalimentación o el acta de la reunión.",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c0256",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente el cuadro de turnos, el seguimiento de tareas del equipo y el guion de una conversación de retroalimentación.",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c0239",
+   "potencial": "medio",
+   "uso": "preparar con el asistente la reunión del equipo, el plan de turnos y metas, y la retroalimentación por escrito a cada persona",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c1141",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que arme la malla de horarios en la hoja de cálculo respetando descansos y cobertura",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c0950",
+   "potencial": "medio",
+   "uso": "usar el asistente para programar al personal, redactar llamados de atención o reconocimientos y llevar el registro de novedades",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c1039",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que arme el plan de turnos y tareas del equipo, la agenda de la reunión y el resumen de compromisos",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c0860",
+   "potencial": "medio",
+   "uso": "usar el asistente para armar turnos y tareas del personal y preparar la retroalimentación de cada persona",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c0493",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que organice turnos y tareas del equipo y redacte la retroalimentación y los informes de desempeño",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c0405",
+   "potencial": "medio",
+   "uso": "usar el asistente para resumir reuniones entre áreas, repartir compromisos y redactar los mensajes de coordinación",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c0020",
+   "potencial": "medio",
+   "uso": "usar el asistente para armar la programación de tareas del equipo, resumir las novedades del turno y preparar la retroalimentación",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c0275",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que reparta tareas en un cronograma, resuma la reunión del equipo y redacte los recordatorios de pendientes.",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c0300",
+   "potencial": "medio",
+   "uso": "armar con el asistente la programación de turnos, las listas de verificación y el reporte de novedades del personal a cargo",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c0652",
+   "potencial": "medio",
+   "uso": "usar el asistente para armar planes de trabajo del equipo, redactar retroalimentaciones y llevar el seguimiento de tareas y novedades",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c1130",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que organice la programación diaria del personal y redacte las instrucciones y el reporte del turno",
+   "tema": "Liderazgo y supervisión de equipos",
+   "ya_la_nombra": false,
+   "campo": "Liderazgo y supervisión de equipos"
+  },
+  {
+   "id": "c0136",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que arme el programa de producción de la semana según pedidos y capacidad.",
+   "tema": "Planeación y control de la producción",
+   "ya_la_nombra": false,
+   "campo": "Planeación y control de la producción"
+  },
+  {
+   "id": "c1068",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que arme la lista de chequeo del proceso y resuma los registros de control del turno.",
+   "tema": "Planeación y control de la producción",
+   "ya_la_nombra": false,
+   "campo": "Planeación y control de la producción"
+  },
+  {
+   "id": "c0912",
+   "potencial": "medio",
+   "uso": "Dictar los datos de la actividad y pedirle al asistente que llene el registro y revise si falta algún campo.",
+   "tema": "Planeación y control de la producción",
+   "ya_la_nombra": false,
+   "campo": "Planeación y control de la producción"
+  },
+  {
+   "id": "c0084",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que arme el plan de producción de la semana con tiempos y recursos y redacte el reporte de avance",
+   "tema": "Planeación y control de la producción",
+   "ya_la_nombra": false,
+   "campo": "Planeación y control de la producción"
+  },
+  {
+   "id": "c1080",
+   "potencial": "medio",
+   "uso": "Dictar la intervención hecha y pedirle al asistente que redacte el registro de mantenimiento y resuma el historial del equipo.",
+   "tema": "Mantenimiento industrial",
+   "ya_la_nombra": false,
+   "campo": "Mantenimiento industrial"
+  },
+  {
+   "id": "c0404",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que arme el cronograma de mantenimiento preventivo a partir del manual del equipo y que redacte el reporte de cada intervención",
+   "tema": "Mantenimiento industrial",
+   "ya_la_nombra": false,
+   "campo": "Mantenimiento industrial"
+  },
+  {
+   "id": "c0974",
+   "potencial": "medio",
+   "uso": "describirle al asistente los síntomas de la falla y pedirle las causas probables y el orden en que conviene revisarlas, con el manual del equipo a la mano",
+   "tema": "Mantenimiento industrial",
+   "ya_la_nombra": false,
+   "campo": "Mantenimiento industrial"
+  },
+  {
+   "id": "c1013",
+   "potencial": "medio",
+   "uso": "consultarle al asistente el funcionamiento de un sistema hidráulico o neumático y las causas probables de una falla antes de intervenir",
+   "tema": "Mantenimiento industrial",
+   "ya_la_nombra": false,
+   "campo": "Mantenimiento industrial"
+  },
+  {
+   "id": "c0543",
+   "potencial": "medio",
+   "uso": "armar con el asistente el cronograma de mantenimiento preventivo a partir de la lista de equipos y sus frecuencias",
+   "tema": "Mantenimiento industrial",
+   "ya_la_nombra": false,
+   "campo": "Mantenimiento industrial"
+  },
+  {
+   "id": "c0327",
+   "potencial": "medio",
+   "uso": "consultarle al asistente manuales y causas probables de una falla, y pedirle el plan de mantenimiento preventivo y el reporte de la intervención",
+   "tema": "Mantenimiento industrial",
+   "ya_la_nombra": false,
+   "campo": "Mantenimiento industrial"
+  },
+  {
+   "id": "c1071",
+   "potencial": "medio",
+   "uso": "describirle al asistente la falla y las mediciones tomadas para repasar el diagnóstico, y pedirle que explique el diagrama eléctrico del equipo",
+   "tema": "Electricidad y electrónica",
+   "ya_la_nombra": false,
+   "campo": "Electricidad y electrónica"
+  },
+  {
+   "id": "c0389",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que arme el plan de mantenimiento preventivo a partir del manual del equipo y que redacte el informe de la intervención",
+   "tema": "Electricidad y electrónica",
+   "ya_la_nombra": false,
+   "campo": "Electricidad y electrónica"
+  },
+  {
+   "id": "c0537",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique un diagrama de control o el funcionamiento de un motor antes de intervenirlo",
+   "tema": "Electricidad y electrónica",
+   "ya_la_nombra": false,
+   "campo": "Electricidad y electrónica"
+  },
+  {
+   "id": "c0123",
+   "potencial": "medio",
+   "uso": "describirle al asistente los síntomas y las lecturas del equipo para que proponga causas probables y un orden de revisión, y consultar el manual del fabricante resumido",
+   "tema": "Electricidad y electrónica",
+   "ya_la_nombra": false,
+   "campo": "Electricidad y electrónica"
+  },
+  {
+   "id": "c0501",
+   "potencial": "medio",
+   "uso": "consultarle al asistente el funcionamiento de un circuito o equipo, pedirle que explique un manual o un plano y que proponga pasos de revisión",
+   "tema": "Electricidad y electrónica",
+   "ya_la_nombra": false,
+   "campo": "Electricidad y electrónica"
+  },
+  {
+   "id": "c1133",
+   "potencial": "medio",
+   "uso": "describirle al asistente los síntomas del equipo para repasar causas probables, y consultar el manual del fabricante resumido antes de intervenir",
+   "tema": "Refrigeración y aire acondicionado",
+   "ya_la_nombra": false,
+   "campo": "Refrigeración y aire acondicionado"
+  },
+  {
+   "id": "c0661",
+   "potencial": "medio",
+   "uso": "describirle al asistente el código de falla y los síntomas para obtener posibles causas y el orden de las pruebas",
+   "tema": "Mecánica automotriz",
+   "ya_la_nombra": false,
+   "campo": "Mecánica automotriz"
+  },
+  {
+   "id": "c0326",
+   "potencial": "medio",
+   "uso": "consultarle al asistente el funcionamiento de un motor o sistema eléctrico, interpretar un diagrama y repasar el procedimiento de prueba antes de intervenir",
+   "tema": "Mecánica automotriz",
+   "ya_la_nombra": false,
+   "campo": "Mecánica automotriz"
+  },
+  {
+   "id": "c0342",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que busque la referencia equivalente de un repuesto y arme en la hoja de cálculo el listado de mínimos para pedir.",
+   "tema": "Mecánica automotriz",
+   "ya_la_nombra": false,
+   "campo": "Mecánica automotriz"
+  },
+  {
+   "id": "c0004",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de programación que escriba, explique o corrija el código (un programa, una rutina de PLC o de CNC) y probarlo antes de usarlo.",
+   "tema": "Automatización industrial, PLC y CNC",
+   "ya_la_nombra": false,
+   "campo": "Automatización industrial, PLC y CNC"
+  },
+  {
+   "id": "c0281",
+   "potencial": "medio",
+   "uso": "consultar con el asistente el manual del equipo de alarma o cámara para configurarlo y redactar el informe del servicio",
+   "tema": "Seguridad electrónica",
+   "ya_la_nombra": false,
+   "campo": "Seguridad electrónica"
+  },
+  {
+   "id": "c0117",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que actualice el cronograma con el avance real y redacte el informe semanal de obra.",
+   "tema": "Construcción y obra civil",
+   "ya_la_nombra": false,
+   "campo": "Construcción y obra civil"
+  },
+  {
+   "id": "c1138",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que arme el cronograma de obra, resuma el contrato y redacte las actas e informes de avance.",
+   "tema": "Construcción y obra civil",
+   "ya_la_nombra": false,
+   "campo": "Construcción y obra civil"
+  },
+  {
+   "id": "c0345",
+   "potencial": "medio",
+   "uso": "darle al asistente las medidas y los planos para que calcule cantidades de material y revisar el resultado contra la obra",
+   "tema": "Construcción y obra civil",
+   "ya_la_nombra": false,
+   "campo": "Construcción y obra civil"
+  },
+  {
+   "id": "c0644",
+   "potencial": "medio",
+   "uso": "preguntarle al asistente cómo hacer una operación en el programa de diseño y pedirle que revise medidas, listas de materiales o macros",
+   "tema": "Dibujo técnico, planos y CAD",
+   "ya_la_nombra": false,
+   "campo": "Dibujo técnico, planos y CAD"
+  },
+  {
+   "id": "c0058",
+   "potencial": "medio",
+   "uso": "Subir la foto del plano y pedirle al asistente que explique un símbolo, una tolerancia o una norma de dibujo; la lectura y la fabricación siguen siendo de la persona.",
+   "tema": "Dibujo técnico, planos y CAD",
+   "ya_la_nombra": false,
+   "campo": "Dibujo técnico, planos y CAD"
+  },
+  {
+   "id": "c0611",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique comandos, arme rutinas para tareas repetidas del dibujo y calcule cantidades a partir del plano",
+   "tema": "Dibujo técnico, planos y CAD",
+   "ya_la_nombra": false,
+   "campo": "Dibujo técnico, planos y CAD"
+  },
+  {
+   "id": "c0973",
+   "potencial": "medio",
+   "uso": "describirle la falla al asistente para que proponga pasos de solución y redacte la respuesta al usuario",
+   "tema": "Soporte técnico de TI",
+   "ya_la_nombra": false,
+   "campo": "Soporte técnico de TI"
+  },
+  {
+   "id": "c0735",
+   "potencial": "medio",
+   "uso": "describirle el incidente al asistente para que sugiera causas y pasos de solución, y dejar que redacte el registro del caso",
+   "tema": "Soporte técnico de TI",
+   "ya_la_nombra": false,
+   "campo": "Soporte técnico de TI"
+  },
+  {
+   "id": "c0871",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que proponga los pasos de solución de un incidente y redacte la respuesta al usuario y la nota del caso",
+   "tema": "Soporte técnico de TI",
+   "ya_la_nombra": false,
+   "campo": "Soporte técnico de TI"
+  },
+  {
+   "id": "c0720",
+   "potencial": "medio",
+   "uso": "consultar al asistente los pasos de configuración o de solución de un equipo y redactar el informe del servicio",
+   "tema": "Soporte técnico de TI",
+   "ya_la_nombra": false,
+   "campo": "Soporte técnico de TI"
+  },
+  {
+   "id": "c1100",
+   "potencial": "medio",
+   "uso": "consultar al asistente el manual o el código de error del equipo para acotar la causa y documentar la solución aplicada",
+   "tema": "Soporte técnico de TI",
+   "ya_la_nombra": false,
+   "campo": "Soporte técnico de TI"
+  },
+  {
+   "id": "c0029",
+   "potencial": "medio",
+   "uso": "describirle los síntomas al asistente para obtener causas probables y pasos de verificación, y luego redactar el reporte de la falla",
+   "tema": "Soporte técnico de TI",
+   "ya_la_nombra": false,
+   "campo": "Soporte técnico de TI"
+  },
+  {
+   "id": "c0461",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que clasifique los tickets, proponga la solución con base en casos anteriores y redacte la respuesta y el cierre",
+   "tema": "Soporte técnico de TI",
+   "ya_la_nombra": false,
+   "campo": "Soporte técnico de TI"
+  },
+  {
+   "id": "c0145",
+   "potencial": "medio",
+   "uso": "pedirle al asistente los comandos de configuración de un equipo de red y ayuda para interpretar un error",
+   "tema": "Redes y telecomunicaciones",
+   "ya_la_nombra": false,
+   "campo": "Redes y telecomunicaciones"
+  },
+  {
+   "id": "c0949",
+   "potencial": "medio",
+   "uso": "consultarle al asistente normas y especificaciones de cableado o fibra y pedirle los pasos para revisar una falla de conexión",
+   "tema": "Redes y telecomunicaciones",
+   "ya_la_nombra": false,
+   "campo": "Redes y telecomunicaciones"
+  },
+  {
+   "id": "c0252",
+   "potencial": "alto",
+   "uso": "pedirle al asistente los comandos y scripts para instalar, configurar o revisar un servidor Windows o Linux y que explique los mensajes de error",
+   "tema": "Infraestructura de TI y nube",
+   "ya_la_nombra": false,
+   "campo": "Servidores e infraestructura de TI"
+  },
+  {
+   "id": "c0864",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente el texto y el código de una actualización de la página web, o el comando para crear y cambiar usuarios.",
+   "tema": "Infraestructura de TI y nube",
+   "ya_la_nombra": false,
+   "campo": "Servidores e infraestructura de TI"
+  },
+  {
+   "id": "c1126",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique una alerta de la plataforma de monitoreo y redacte el reporte de la novedad",
+   "tema": "Infraestructura de TI y nube",
+   "ya_la_nombra": false,
+   "campo": "Servidores e infraestructura de TI"
+  },
+  {
+   "id": "c1067",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que explique un error del servidor o la red, proponga los pasos de solución y redacte el instructivo.",
+   "tema": "Infraestructura de TI y nube",
+   "ya_la_nombra": false,
+   "campo": "Servidores e infraestructura de TI"
+  },
+  {
+   "id": "c0968",
+   "potencial": "alto",
+   "uso": "usar el asistente de programación para escribir los scripts y plantillas de infraestructura, explicar errores de configuración y documentar la arquitectura",
+   "tema": "Infraestructura de TI y nube",
+   "ya_la_nombra": false,
+   "campo": "Computación en la nube"
+  },
+  {
+   "id": "c0920",
+   "potencial": "alto",
+   "uso": "usar un asistente de programación para escribir, explicar, probar y corregir código",
+   "tema": "Desarrollo de software",
+   "ya_la_nombra": false,
+   "campo": "Desarrollo de software"
+  },
+  {
+   "id": "c0457",
+   "potencial": "alto",
+   "uso": "usar un asistente de programación para proponer la arquitectura, escribir el código de la solución y documentarla",
+   "tema": "Desarrollo de software",
+   "ya_la_nombra": false,
+   "campo": "Desarrollo de software"
+  },
+  {
+   "id": "c0702",
+   "potencial": "alto",
+   "uso": "usar un asistente de programación para diseñar, escribir, documentar y probar servicios e integraciones",
+   "tema": "Desarrollo de software",
+   "ya_la_nombra": false,
+   "campo": "Desarrollo de software"
+  },
+  {
+   "id": "c1097",
+   "potencial": "alto",
+   "uso": "usar un asistente de programación para escribir, probar y documentar las APIs y sus integraciones",
+   "tema": "Desarrollo de software",
+   "ya_la_nombra": false,
+   "campo": "Desarrollo de software"
+  },
+  {
+   "id": "c0388",
+   "potencial": "alto",
+   "uso": "Preguntarle al asistente de programación qué comando de Git usar, cómo resolver un conflicto y cómo redactar el mensaje del cambio.",
+   "tema": "Desarrollo de software",
+   "ya_la_nombra": false,
+   "campo": "Desarrollo de software"
+  },
+  {
+   "id": "c0531",
+   "potencial": "alto",
+   "uso": "usar el asistente de programación para escribir y explicar código, generar pruebas y revisar errores, y validar el resultado antes de integrarlo",
+   "tema": "Desarrollo de software",
+   "ya_la_nombra": false,
+   "campo": "Desarrollo de software"
+  },
+  {
+   "id": "c0808",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de programación que escriba y explique consultas SQL y revise guiones de administración de la base de datos",
+   "tema": "Bases de datos e ingeniería de datos",
+   "ya_la_nombra": false,
+   "campo": "Bases de datos e ingeniería de datos"
+  },
+  {
+   "id": "c0997",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente que escriba la consulta o el código para unir, limpiar y transformar datos de varias fuentes.",
+   "tema": "Bases de datos e ingeniería de datos",
+   "ya_la_nombra": false,
+   "campo": "Bases de datos e ingeniería de datos"
+  },
+  {
+   "id": "c0835",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de programación que escriba la consulta SQL a partir de la pregunta en palabras, la explique y la corrija si falla",
+   "tema": "Bases de datos e ingeniería de datos",
+   "ya_la_nombra": false,
+   "campo": "Bases de datos e ingeniería de datos"
+  },
+  {
+   "id": "c0558",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que limpie, cruce y resuma una base de datos de contactos o ventas, y que explique la consulta o la fórmula que usó",
+   "tema": "Bases de datos e ingeniería de datos",
+   "ya_la_nombra": false,
+   "campo": "Bases de datos e ingeniería de datos"
+  },
+  {
+   "id": "c0547",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que limpie los datos, arme tablas dinámicas y gráficos, y explique qué muestran las cifras",
+   "tema": "Análisis de datos y tableros",
+   "ya_la_nombra": false,
+   "campo": "Análisis de datos y tableros"
+  },
+  {
+   "id": "c1124",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente que escriba la medida o la consulta de Power BI, explique por qué da error y proponga el gráfico adecuado.",
+   "tema": "Análisis de datos y tableros",
+   "ya_la_nombra": false,
+   "campo": "Análisis de datos y tableros"
+  },
+  {
+   "id": "c0737",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que proponga los indicadores, arme las tablas y gráficos del tablero y escriba las fórmulas o consultas en la hoja de cálculo o Power BI",
+   "tema": "Análisis de datos y tableros",
+   "ya_la_nombra": false,
+   "campo": "Análisis de datos y tableros"
+  },
+  {
+   "id": "c0049",
+   "potencial": "alto",
+   "uso": "cargar los datos en la hoja de cálculo o en el asistente, pedirle el análisis, los gráficos y las conclusiones, y revisar que los números sostengan la recomendación",
+   "tema": "Análisis de datos y tableros",
+   "ya_la_nombra": false,
+   "campo": "Análisis de datos y tableros"
+  },
+  {
+   "id": "c0875",
+   "potencial": "alto",
+   "uso": "pasarle al asistente los informes o la hoja de cálculo y pedirle un resumen de lo principal, con las cifras que sustentan cada conclusión",
+   "tema": "Análisis de datos y tableros",
+   "ya_la_nombra": false,
+   "campo": "Análisis de datos y tableros"
+  },
+  {
+   "id": "c0279",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que limpie los datos, arme las tablas y gráficos del tablero y explique qué muestran las cifras",
+   "tema": "Análisis de datos y tableros",
+   "ya_la_nombra": false,
+   "campo": "Análisis de datos y tableros"
+  },
+  {
+   "id": "c0542",
+   "potencial": "alto",
+   "uso": "es la habilidad base y transversal: usar asistentes de IA con buenas instrucciones, revisar lo que entregan e integrarlos al trabajo diario; pediría un curso introductorio propio, no uno de los doce temas",
+   "tema": "Inteligencia artificial",
+   "ya_la_nombra": true,
+   "campo": "Inteligencia artificial"
+  },
+  {
+   "id": "c0339",
+   "potencial": "alto",
+   "uso": "describirle al asistente la tarea repetitiva para que arme el flujo en un automatizador sin código o escriba el script, y probarlo antes de usarlo",
+   "tema": "Automatización digital de procesos",
+   "ya_la_nombra": true,
+   "campo": "Automatización digital de procesos"
+  },
+  {
+   "id": "c0574",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que arme la tabla dinámica, escriba la fórmula o la macro y explique cómo funciona.",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Excel"
+  },
+  {
+   "id": "c1142",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que arme tablas dinámicas, cruces, macros y fórmulas avanzadas, y que explique y depure las que ya existen",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Excel"
+  },
+  {
+   "id": "c0101",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de Excel que arme tablas dinámicas, escriba y explique fórmulas de búsqueda y limpie una base antes de reportar",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Excel"
+  },
+  {
+   "id": "c0820",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que escriba fórmulas complejas, arme el modelo y explique cada paso.",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Excel"
+  },
+  {
+   "id": "c0511",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que escriba la fórmula, arme la tabla dinámica y explique el resultado.",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Excel"
+  },
+  {
+   "id": "c0369",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que arme la tabla dinámica, cruce las dos bases y explique las fórmulas que usó",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Excel"
+  },
+  {
+   "id": "c1145",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que arme la fórmula, la tabla o el reporte básico y explique cada paso",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Excel"
+  },
+  {
+   "id": "c0637",
+   "potencial": "alto",
+   "uso": "usar el asistente del procesador de texto, la hoja de cálculo y el correo para redactar, dar formato y resumir documentos de oficina",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Ofimática y herramientas digitales"
+  },
+  {
+   "id": "c0723",
+   "potencial": "alto",
+   "uso": "Usar el asistente de Word, Excel y PowerPoint para redactar el documento, armar la tabla y montar la presentación.",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Ofimática y herramientas digitales"
+  },
+  {
+   "id": "c0675",
+   "potencial": "alto",
+   "uso": "pedirle al asistente integrado que arme plantillas, combine correspondencia, construya presentaciones y explique funciones avanzadas",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Ofimática y herramientas digitales"
+  },
+  {
+   "id": "c0350",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que explique paso a paso cómo hacer una tarea en un programa o plataforma que la persona no conoce.",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Ofimática y herramientas digitales"
+  },
+  {
+   "id": "c0650",
+   "potencial": "alto",
+   "uso": "usar el asistente del procesador de texto, la hoja de cálculo y el correo para redactar, dar formato y resumir documentos de oficina",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Ofimática y herramientas digitales"
+  },
+  {
+   "id": "c0244",
+   "potencial": "alto",
+   "uso": "pedirle al asistente del procesador de texto, la hoja de cálculo y el correo que arme el documento, la tabla o el mensaje y explique cómo lo hizo",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Ofimática y herramientas digitales"
+  },
+  {
+   "id": "c0561",
+   "potencial": "alto",
+   "uso": "Usar el asistente del procesador de texto, la hoja de cálculo y las presentaciones para redactar, dar formato y resumir documentos.",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Ofimática y herramientas digitales"
+  },
+  {
+   "id": "c0170",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique paso a paso cómo usar una plataforma nueva y que redacte los mensajes que se envían por chat o WhatsApp",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Ofimática y herramientas digitales"
+  },
+  {
+   "id": "c0773",
+   "potencial": "alto",
+   "uso": "usar el asistente del procesador de texto, la hoja de cálculo y el correo para redactar, dar formato y resumir documentos de oficina",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Ofimática y herramientas digitales"
+  },
+  {
+   "id": "c1167",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que arme fórmulas, tablas dinámicas o macros, y al del procesador y las diapositivas que monte el documento.",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Ofimática y herramientas digitales"
+  },
+  {
+   "id": "c0416",
+   "potencial": "alto",
+   "uso": "usar el asistente del procesador de texto, la hoja de cálculo y el correo para redactar, dar formato y resumir documentos de oficina",
+   "tema": "Excel y herramientas de oficina",
+   "ya_la_nombra": false,
+   "campo": "Ofimática y herramientas digitales"
+  },
+  {
+   "id": "c0267",
+   "potencial": "medio",
+   "uso": "Exportar los datos del sistema ERP y pedirle al asistente de la hoja de cálculo que los cruce y arme el reporte.",
+   "tema": "SAP y otros sistemas ERP",
+   "ya_la_nombra": false,
+   "campo": "SAP y otros sistemas ERP"
+  },
+  {
+   "id": "c0194",
+   "potencial": "medio",
+   "uso": "preguntarle al asistente cómo hacer una transacción en el sistema y pedirle que revise el archivo exportado en busca de registros con error",
+   "tema": "SAP y otros sistemas ERP",
+   "ya_la_nombra": false,
+   "campo": "SAP y otros sistemas ERP"
+  },
+  {
+   "id": "c0466",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique una transacción o un reporte del sistema y ayude a cruzar en la hoja de cálculo los datos que se exportan",
+   "tema": "SAP y otros sistemas ERP",
+   "ya_la_nombra": false,
+   "campo": "SAP y otros sistemas ERP"
+  },
+  {
+   "id": "c0682",
+   "potencial": "medio",
+   "uso": "usar el asistente para redactar confirmaciones y recordatorios de cita y ordenar la agenda del día",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Asistencia administrativa"
+  },
+  {
+   "id": "c0089",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que redacte correos y oficios, organice la agenda y resuma documentos para el jefe o el área.",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Asistencia administrativa"
+  },
+  {
+   "id": "c0980",
+   "potencial": "medio",
+   "uso": "Llevar con el asistente una tabla de solicitudes pendientes y pedirle recordatorios y mensajes de seguimiento.",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Asistencia administrativa"
+  },
+  {
+   "id": "c0803",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que organice las tareas de la semana, redacte los correos y ordene la información en una hoja",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Asistencia administrativa"
+  },
+  {
+   "id": "c0387",
+   "potencial": "medio",
+   "uso": "pedirle al asistente borradores de cartas, correos y formatos, y que organice la información de los trámites en una tabla",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Asistencia administrativa"
+  },
+  {
+   "id": "c0046",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente del correo y el calendario que proponga horarios, organice la agenda de la semana y redacte las citaciones.",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Asistencia administrativa"
+  },
+  {
+   "id": "c0596",
+   "potencial": "medio",
+   "uso": "organizar con el asistente las tareas y pendientes de un trámite administrativo, redactar los oficios y llevar el seguimiento",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Asistencia administrativa"
+  },
+  {
+   "id": "c0969",
+   "potencial": "medio",
+   "uso": "usar el asistente para redactar correos y actas, diligenciar formatos y ordenar la información de los procesos en tablas",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Asistencia administrativa"
+  },
+  {
+   "id": "c0711",
+   "potencial": "medio",
+   "uso": "Dictar o fotografiar los datos del turno y pedirle al asistente que los pase al formato de registro.",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Digitación y registro de información"
+  },
+  {
+   "id": "c1178",
+   "potencial": "medio",
+   "uso": "Tomarle foto al documento y pedirle al asistente que extraiga el texto y los datos, y revisar que no haya errores.",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Digitación y registro de información"
+  },
+  {
+   "id": "c0283",
+   "potencial": "medio",
+   "uso": "dictar o pegar las notas de la conversación y pedirle al asistente un resumen ordenado para copiarlo al sistema de la empresa",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Digitación y registro de información"
+  },
+  {
+   "id": "c1160",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que encuentre duplicados, corrija formatos y cruce la base con los datos nuevos",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Digitación y registro de información"
+  },
+  {
+   "id": "c0425",
+   "potencial": "medio",
+   "uso": "pedirle al asistente de la hoja de cálculo que busque duplicados, vacíos y valores fuera de rango antes de entregar la información",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Digitación y registro de información"
+  },
+  {
+   "id": "c0129",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que compare dos listados, marque los registros desactualizados y limpie los datos antes de cargarlos al sistema.",
+   "tema": "Asistencia administrativa y digitación",
+   "ya_la_nombra": false,
+   "campo": "Digitación y registro de información"
+  },
+  {
+   "id": "c0965",
+   "potencial": "medio",
+   "uso": "pedirle al asistente del correo que resuma los mensajes recibidos, redacte las respuestas y lleve la planilla de radicados",
+   "tema": "Gestión documental y archivo",
+   "ya_la_nombra": false,
+   "campo": "Gestión documental y archivo"
+  },
+  {
+   "id": "c0122",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente una estructura de carpetas y nombres de archivo, y que resuma o clasifique los documentos digitalizados.",
+   "tema": "Gestión documental y archivo",
+   "ya_la_nombra": false,
+   "campo": "Gestión documental y archivo"
+  },
+  {
+   "id": "c0521",
+   "potencial": "alto",
+   "uso": "darle al asistente los documentos recibidos y la lista de requisitos para que señale qué falta, qué no coincide y qué datos extraer",
+   "tema": "Gestión documental y archivo",
+   "ya_la_nombra": false,
+   "campo": "Gestión documental y archivo"
+  },
+  {
+   "id": "c0128",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que proponga nombres y una clasificación para los archivos digitales y que resuma documentos largos para ubicarlos rápido",
+   "tema": "Gestión documental y archivo",
+   "ya_la_nombra": false,
+   "campo": "Gestión documental y archivo"
+  },
+  {
+   "id": "c0159",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que clasifique y resuma documentos, proponga nombres y carpetas y arme el listado de control de lo recibido y lo pendiente",
+   "tema": "Gestión documental y archivo",
+   "ya_la_nombra": false,
+   "campo": "Gestión documental y archivo"
+  },
+  {
+   "id": "c0334",
+   "potencial": "alto",
+   "uso": "pedirle al asistente que clasifique y renombre los documentos, consolide la información en una tabla y resuma lo que falta",
+   "tema": "Gestión documental y archivo",
+   "ya_la_nombra": false,
+   "campo": "Gestión documental y archivo"
+  },
+  {
+   "id": "c0656",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que clasifique y nombre documentos digitales según la tabla de retención, extraiga datos de escaneos y arme el inventario documental; el archivo físico sigue siendo manual",
+   "tema": "Gestión documental y archivo",
+   "ya_la_nombra": false,
+   "campo": "Gestión documental y archivo"
+  },
+  {
+   "id": "c0478",
+   "potencial": "alto",
+   "uso": "Dictarle al asistente los datos y hallazgos de la visita y pedirle el borrador del informe o de la ficha técnica con la estructura de la empresa.",
+   "tema": "Redacción, informes y comunicación interna",
+   "ya_la_nombra": false,
+   "campo": "Redacción, informes y comunicación interna"
+  },
+  {
+   "id": "c0883",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que calcule los indicadores, arme tablas y gráficas y redacte el resumen del informe",
+   "tema": "Redacción, informes y comunicación interna",
+   "ya_la_nombra": false,
+   "campo": "Redacción, informes y comunicación interna"
+  },
+  {
+   "id": "c0751",
+   "potencial": "alto",
+   "uso": "pasarle al asistente los datos y las notas del periodo para que redacte el informe de seguimiento con sus cuadros y conclusiones",
+   "tema": "Redacción, informes y comunicación interna",
+   "ya_la_nombra": false,
+   "campo": "Redacción, informes y comunicación interna"
+  },
+  {
+   "id": "c0934",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente de la hoja de cálculo que resuma los resultados del periodo en tablas y gráficos y redacte el texto del informe.",
+   "tema": "Redacción, informes y comunicación interna",
+   "ya_la_nombra": false,
+   "campo": "Redacción, informes y comunicación interna"
+  },
+  {
+   "id": "c0703",
+   "potencial": "alto",
+   "uso": "entregarle al asistente los datos del periodo para que arme las tablas e indicadores y redacte el borrador del informe de gestión, que la persona revisa",
+   "tema": "Redacción, informes y comunicación interna",
+   "ya_la_nombra": false,
+   "campo": "Redacción, informes y comunicación interna"
+  },
+  {
+   "id": "c0104",
+   "potencial": "alto",
+   "uso": "Pedirle al asistente del procesador de texto que corrija ortografía y redacción de un correo o un informe, y revisar los cambios antes de enviarlo.",
+   "tema": "Redacción, informes y comunicación interna",
+   "ya_la_nombra": false,
+   "campo": "Redacción, informes y comunicación interna"
+  },
+  {
+   "id": "c0489",
+   "potencial": "alto",
+   "uso": "pedirle al asistente de la hoja de cálculo que resuma los datos del periodo y redacte el borrador del informe, para luego revisarlo y corregirlo",
+   "tema": "Redacción, informes y comunicación interna",
+   "ya_la_nombra": false,
+   "campo": "Redacción, informes y comunicación interna"
+  },
+  {
+   "id": "c1078",
+   "potencial": "alto",
+   "uso": "Grabar la reunión, pasarla por el transcriptor y pedirle al asistente el acta con decisiones, responsables y fechas.",
+   "tema": "Redacción, informes y comunicación interna",
+   "ya_la_nombra": false,
+   "campo": "Redacción, informes y comunicación interna"
+  },
+  {
+   "id": "c1037",
+   "potencial": "alto",
+   "uso": "pedirle al asistente del procesador de texto y del correo que redacte comunicados, cartas y piezas internas, y ajustarlos antes de enviar",
+   "tema": "Redacción, informes y comunicación interna",
+   "ya_la_nombra": false,
+   "campo": "Redacción, informes y comunicación interna"
+  },
+  {
+   "id": "c0431",
+   "potencial": "medio",
+   "uso": "Idiomas: practicar conversación en inglés con el asistente y pedirle que corrija o traduzca un texto; hablarlo con fluidez sigue siendo de la persona.",
+   "tema": "Inglés",
+   "ya_la_nombra": false,
+   "campo": "Inglés"
+  },
+  {
+   "id": "c0251",
+   "potencial": "medio",
+   "uso": "otro: idiomas; practicar conversación en inglés con el asistente y pedirle que revise o traduzca correos y documentos antes de enviarlos",
+   "tema": "Inglés",
+   "ya_la_nombra": false,
+   "campo": "Inglés"
+  },
+  {
+   "id": "c0728",
+   "potencial": "medio",
+   "uso": "practicar inglés con un asistente conversacional y pedirle que explique textos técnicos; no cabe en la lista porque es aprendizaje de un idioma",
+   "tema": "Inglés",
+   "ya_la_nombra": false,
+   "campo": "Inglés"
+  },
+  {
+   "id": "c0098",
+   "potencial": "medio",
+   "uso": "practicar conversación y escritura en inglés con un asistente conversacional y revisar con un traductor los mensajes antes de enviarlos; no cabe en la lista porque es aprendizaje de un idioma, no una tarea de oficina",
+   "tema": "Inglés",
+   "ya_la_nombra": false,
+   "campo": "Inglés"
+  },
+  {
+   "id": "c0074",
+   "potencial": "medio",
+   "uso": "idiomas: practicar conversación en inglés con el asistente, y usar traductores para revisar correos y guiones de atención antes de usarlos",
+   "tema": "Inglés",
+   "ya_la_nombra": false,
+   "campo": "Inglés"
+  },
+  {
+   "id": "c0076",
+   "potencial": "alto",
+   "uso": "pedirle al asistente planes de clase, actividades y material didáctico ajustados a la edad y al tema, y adaptarlos al grupo",
+   "tema": "Pedagogía y docencia",
+   "ya_la_nombra": false,
+   "campo": "Pedagogía y docencia"
+  },
+  {
+   "id": "c0985",
+   "potencial": "medio",
+   "uso": "pedirle al asistente ejercicios, guías, evaluaciones y explicaciones alternativas de un tema para preparar la clase",
+   "tema": "Pedagogía y docencia",
+   "ya_la_nombra": false,
+   "campo": "Pedagogía y docencia"
+  },
+  {
+   "id": "c0699",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente actividades de refuerzo para un estudiante y el borrador del mensaje de seguimiento a la familia.",
+   "tema": "Pedagogía y docencia",
+   "ya_la_nombra": false,
+   "campo": "Pedagogía y docencia"
+  },
+  {
+   "id": "c0743",
+   "potencial": "medio",
+   "uso": "pedirle al asistente planes de clase con actividades de aprendizaje activo, rúbricas y ejercicios adaptados al grupo",
+   "tema": "Pedagogía y docencia",
+   "ya_la_nombra": false,
+   "campo": "Pedagogía y docencia"
+  },
+  {
+   "id": "c0615",
+   "potencial": "medio",
+   "uso": "pedirle al asistente guías de clase, ejercicios con solución y explicaciones alternativas de un tema para los estudiantes",
+   "tema": "Pedagogía y docencia",
+   "ya_la_nombra": false,
+   "campo": "Pedagogía y docencia"
+  },
+  {
+   "id": "c0802",
+   "potencial": "medio",
+   "uso": "pedirle al asistente ideas de actividades por edad, el planeador de la semana y el borrador del informe de seguimiento de cada niño",
+   "tema": "Desarrollo y cuidado infantil",
+   "ya_la_nombra": false,
+   "campo": "Desarrollo y cuidado infantil"
+  },
+  {
+   "id": "c0203",
+   "potencial": "medio",
+   "uso": "usar el asistente para repasar guías de práctica clínica y ordenar los hallazgos de la consulta; el diagnóstico lo decide el profesional",
+   "tema": "Atención clínica y enfermería",
+   "ya_la_nombra": false,
+   "campo": "Atención clínica"
+  },
+  {
+   "id": "c0777",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que ordene las notas de seguimiento del paciente en un resumen para el equipo médico y programe los recordatorios de control, sin datos que identifiquen al paciente",
+   "tema": "Atención clínica y enfermería",
+   "ya_la_nombra": false,
+   "campo": "Atención clínica"
+  },
+  {
+   "id": "c0471",
+   "potencial": "medio",
+   "uso": "usar el asistente para resumir guías clínicas, redactar indicaciones claras para el paciente y apoyar el registro de la consulta",
+   "tema": "Atención clínica y enfermería",
+   "ya_la_nombra": false,
+   "campo": "Atención clínica"
+  },
+  {
+   "id": "c0815",
+   "potencial": "medio",
+   "uso": "usar el transcriptor y el asistente para dejar el borrador del registro de la consulta y de las indicaciones al paciente, que el profesional revisa",
+   "tema": "Atención clínica y enfermería",
+   "ya_la_nombra": false,
+   "campo": "Atención clínica"
+  },
+  {
+   "id": "c0782",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente un borrador ordenado del plan de intervención a partir de la valoración que hizo el profesional, sin datos que identifiquen al paciente.",
+   "tema": "Atención clínica y enfermería",
+   "ya_la_nombra": false,
+   "campo": "Atención clínica"
+  },
+  {
+   "id": "c0412",
+   "potencial": "medio",
+   "uso": "dictar la nota y usar un transcriptor para pasarla a texto ordenado, revisándola antes de registrarla en la historia clínica",
+   "tema": "Atención clínica y enfermería",
+   "ya_la_nombra": false,
+   "campo": "Atención clínica"
+  },
+  {
+   "id": "c0335",
+   "potencial": "medio",
+   "uso": "Armar con el asistente la programación de turnos, exámenes y traslados y redactar los mensajes de coordinación.",
+   "tema": "Atención clínica y enfermería",
+   "ya_la_nombra": false,
+   "campo": "Enfermería y coordinación asistencial"
+  },
+  {
+   "id": "c0570",
+   "potencial": "medio",
+   "uso": "usar el asistente para organizar la asignación de tareas del turno y preparar guías cortas de repaso para los auxiliares",
+   "tema": "Atención clínica y enfermería",
+   "ya_la_nombra": false,
+   "campo": "Enfermería y coordinación asistencial"
+  },
+  {
+   "id": "c0854",
+   "potencial": "medio",
+   "uso": "pedirle al asistente el material educativo de la charla o campaña en lenguaje sencillo y el registro de las actividades realizadas",
+   "tema": "Promoción y prevención en salud",
+   "ya_la_nombra": false,
+   "campo": "Promoción y prevención en salud"
+  },
+  {
+   "id": "c0264",
+   "potencial": "medio",
+   "uso": "consultar con el asistente información de un medicamento y contrastarla con la ficha oficial antes de orientar al usuario",
+   "tema": "Servicios farmacéuticos",
+   "ya_la_nombra": false,
+   "campo": "Servicios farmacéuticos"
+  },
+  {
+   "id": "c0446",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de la hoja de cálculo que cruce existencias y fechas de vencimiento y avise qué medicamentos reponer.",
+   "tema": "Servicios farmacéuticos",
+   "ya_la_nombra": false,
+   "campo": "Servicios farmacéuticos"
+  },
+  {
+   "id": "c0130",
+   "potencial": "medio",
+   "uso": "usar el asistente de la hoja de cálculo para cruzar conteos con el sistema, marcar vencimientos y faltantes",
+   "tema": "Servicios farmacéuticos",
+   "ya_la_nombra": false,
+   "campo": "Servicios farmacéuticos"
+  },
+  {
+   "id": "c0811",
+   "potencial": "medio",
+   "uso": "Preguntarle al asistente qué exige la norma farmacéutica para almacenar o dispensar un medicamento y verificar contra la norma vigente.",
+   "tema": "Servicios farmacéuticos",
+   "ya_la_nombra": false,
+   "campo": "Servicios farmacéuticos"
+  },
+  {
+   "id": "c0532",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma la historia y los soportes del caso para diligenciar la remisión y hacer seguimiento a las respuestas de las instituciones",
+   "tema": "Administración de salud y cuentas médicas",
+   "ya_la_nombra": false,
+   "campo": "Administración de servicios de salud"
+  },
+  {
+   "id": "c0485",
+   "potencial": "medio",
+   "uso": "consultar con el asistente los pasos y requisitos del trámite antes de diligenciarlo en la plataforma oficial",
+   "tema": "Administración de salud y cuentas médicas",
+   "ya_la_nombra": false,
+   "campo": "Administración de servicios de salud"
+  },
+  {
+   "id": "c0589",
+   "potencial": "medio",
+   "uso": "consultarle al asistente qué dice la norma de salud sobre un trámite o un requisito y pedirle un resumen para aplicarlo",
+   "tema": "Administración de salud y cuentas médicas",
+   "ya_la_nombra": false,
+   "campo": "Administración de servicios de salud"
+  },
+  {
+   "id": "c0904",
+   "potencial": "medio",
+   "uso": "preguntarle al asistente qué dice la norma de salud sobre un caso concreto y pedirle un resumen, verificando contra el texto oficial",
+   "tema": "Administración de salud y cuentas médicas",
+   "ya_la_nombra": false,
+   "campo": "Administración de servicios de salud"
+  },
+  {
+   "id": "c0512",
+   "potencial": "medio",
+   "uso": "Consultar al asistente el paso a paso del trámite de autorización y redactar el mensaje de confirmación de la cita al usuario.",
+   "tema": "Administración de salud y cuentas médicas",
+   "ya_la_nombra": false,
+   "campo": "Administración de servicios de salud"
+  },
+  {
+   "id": "c0713",
+   "potencial": "medio",
+   "uso": "buscar con el asistente el procedimiento en el manual tarifario y verificar el valor antes de facturar",
+   "tema": "Administración de salud y cuentas médicas",
+   "ya_la_nombra": false,
+   "campo": "Facturación y auditoría de cuentas médicas"
+  },
+  {
+   "id": "c0958",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que cruce la factura con los soportes y el manual tarifario en una hoja y marque posibles glosas para revisión",
+   "tema": "Administración de salud y cuentas médicas",
+   "ya_la_nombra": false,
+   "campo": "Facturación y auditoría de cuentas médicas"
+  },
+  {
+   "id": "c0716",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente la lista de tareas del evento, el cronograma, las cotizaciones comparadas y las invitaciones.",
+   "tema": "Organización de eventos",
+   "ya_la_nombra": false,
+   "campo": "Organización de eventos"
+  },
+  {
+   "id": "c0200",
+   "potencial": "medio",
+   "uso": "armar con el asistente el cronograma, la lista de tareas y proveedores y las invitaciones de un evento",
+   "tema": "Organización de eventos",
+   "ya_la_nombra": false,
+   "campo": "Organización de eventos"
+  },
+  {
+   "id": "c0855",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que compare opciones de itinerario y redacte la confirmación o el cambio de reserva para el cliente.",
+   "tema": "Reservas, viajes y hospedaje",
+   "ya_la_nombra": false,
+   "campo": "Reservas, viajes y hospedaje"
+  },
+  {
+   "id": "c0981",
+   "potencial": "medio",
+   "uso": "redactar con el asistente la descripción del inmueble y los mensajes a interesados y propietarios, y organizar la agenda de visitas",
+   "tema": "Gestión inmobiliaria y propiedad horizontal",
+   "ya_la_nombra": false,
+   "campo": "Gestión inmobiliaria y propiedad horizontal"
+  },
+  {
+   "id": "c0868",
+   "potencial": "medio",
+   "uso": "Preparar con el asistente la agenda, las presentaciones y las actas de las reuniones con comunidades y otros actores.",
+   "tema": "Trabajo con comunidades y grupos de interés",
+   "ya_la_nombra": false,
+   "campo": "Trabajo con comunidades y grupos de interés"
+  },
+  {
+   "id": "c0906",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que explique en lenguaje sencillo un decreto o una resolución y señale qué artículos aplican al caso",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Decretos y resoluciones de aduanas, seguridad en el trabajo, salud y alimentos mezclados."
+  },
+  {
+   "id": "c0135",
+   "potencial": "medio",
+   "uso": "consultarle al asistente qué exige la norma vigente del sector para un caso y pedirle un resumen con la referencia, que la persona verifica en la fuente oficial",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Normatividad vigente sin campo: farmacia, salud, laboral y archivos a la vez."
+  },
+  {
+   "id": "c1112",
+   "potencial": "medio",
+   "uso": "pedirle al asistente un borrador de plan (de reclutamiento, cobranza o fidelización) con pasos, mensajes e indicadores para ajustarlo",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Estrategias de cobranza, selección, retención y comunicación; no hay un saber común."
+  },
+  {
+   "id": "c0226",
+   "potencial": "medio",
+   "uso": "pedirle al asistente los pasos para instalar o configurar un programa y la solución de un error que aparece en pantalla",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Programas de oficios distintos: farmacia, contabilidad, diagnóstico y mantenimiento."
+  },
+  {
+   "id": "c0421",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma la política o el procedimiento interno y responda si un caso concreto lo cumple, citando el apartado",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Cumplir políticas internas es una conducta de cualquier cargo."
+  },
+  {
+   "id": "c0255",
+   "potencial": "medio",
+   "uso": "registrar las novedades del turno con ayuda del asistente, que las ordena por prioridad y redacta el reporte para el jefe",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Resolver novedades sin decir de qué operación."
+  },
+  {
+   "id": "c0061",
+   "potencial": "medio",
+   "uso": "dictarle al asistente lo ocurrido en el turno para que redacte el reporte de novedades claro y ordenado antes de enviarlo al jefe",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Reportar novedades es una conducta de cualquier cargo."
+  },
+  {
+   "id": "c1131",
+   "potencial": "medio",
+   "uso": "llevar las novedades en una hoja y pedirle al asistente que las clasifique, resuma las pendientes y redacte el aviso a los responsables",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Novedades operativas de turnos, aperturas y contingencias, sin campo definido."
+  },
+  {
+   "id": "c0674",
+   "potencial": "medio",
+   "uso": "preguntarle al asistente qué dice la norma (NIIF, ITIL, Incoterms, Invima) sobre un caso concreto y verificar la respuesta en el texto oficial",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Mezcla NIIF, ITIL, Incoterms e Invima. Lo de NIIF ya tiene su propia habilidad en Contabilidad."
+  },
+  {
+   "id": "c0216",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que convierta el procedimiento en una lista de verificación y que resuma los incumplimientos encontrados para el informe",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "No dice qué procesos: mezcla asistenciales, financieros y debido proceso."
+  },
+  {
+   "id": "c0065",
+   "potencial": "medio",
+   "uso": "llevar los procesos en una hoja o tablero y pedirle al asistente el estado, los atrasos y los recordatorios a los responsables",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Seguimiento a procesos sin decir cuáles ni con qué método."
+  },
+  {
+   "id": "c1107",
+   "potencial": "medio",
+   "uso": "llevar sus indicadores en una hoja y pedirle al asistente que muestre cómo va frente a la meta y qué ajustar en la semana",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Cumplir metas es una exigencia del cargo, no un saber que se enseñe."
+  },
+  {
+   "id": "c0176",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que resuma los compromisos de cada área y prepare los mensajes y actas de seguimiento",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Coordinar con otras áreas es una conducta común a casi cualquier cargo."
+  },
+  {
+   "id": "c0495",
+   "potencial": "medio",
+   "uso": "Redactar con el asistente los correos entre áreas, el orden del día y el acta de compromisos de cada reunión.",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Coordinar con otras áreas es una conducta común a casi cualquier cargo."
+  },
+  {
+   "id": "c0852",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que arme la programación de personal, equipos y materiales y resuma el uso de recursos para el informe",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Fórmula general que junta personas, materiales, tecnología y dinero."
+  },
+  {
+   "id": "c0776",
+   "potencial": "medio",
+   "uso": "pedirle al asistente la lista de requisitos y pasos de un trámite y redactar la nota de la gestión realizada",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Junta aplicación móvil, pensiones y escrituración, sin práctica común."
+  },
+  {
+   "id": "c0460",
+   "potencial": "medio",
+   "uso": "Dictarle al asistente lo ocurrido y pedirle que redacte el reporte del incidente en el formato establecido.",
+   "tema": "ninguno",
+   "ya_la_nombra": false,
+   "motivo": "Junta alertas clínicas, de seguridad física y de sistemas. Las informáticas ya tienen su propia habilidad en ciberseguridad."
+  },
+  {
+   "id": "c0687",
+   "potencial": "medio",
+   "uso": "pasar los registros del día a una plantilla y pedirle al asistente que arme el reporte diario y señale descuadres; el recaudo y el cuadre físico siguen siendo manuales",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0992",
+   "potencial": "medio",
+   "uso": "grabar o anotar la reunión con el usuario y pedirle al asistente que redacte los requerimientos funcionales, los casos de uso y las preguntas que faltan",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0556",
+   "potencial": "medio",
+   "uso": "pedirle al asistente borradores de programaciones, comunicados y fichas de la oferta académica para estudiantes y familias",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0654",
+   "potencial": "medio",
+   "uso": "redactar con el asistente las respuestas y publicaciones para los canales digitales y ordenar el seguimiento de los contactos que llegan",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0068",
+   "potencial": "medio",
+   "uso": "consultar con el asistente los requisitos de una autorización o de un plan de salud y redactar la explicación para el usuario",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0383",
+   "potencial": "medio",
+   "uso": "pedirle al asistente una lista de controles para un proceso y registrar en una hoja los resultados de cada revisión",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0823",
+   "potencial": "medio",
+   "uso": "pedirle al asistente la lista de documentos de cada afiliación y llevar en una hoja el estado de los trámites",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1031",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que reparta tareas y clientes entre el equipo comercial y resuma el avance semanal frente a la meta.",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1004",
+   "potencial": "medio",
+   "uso": "Preparar con el asistente las preguntas de sondeo y convertir las notas de la reunión en una propuesta a la medida del cliente.",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0640",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que resuma el pliego de condiciones, liste los requisitos y redacte las observaciones.",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0610",
+   "potencial": "medio",
+   "uso": "Preguntarle al asistente qué exige un estándar como HACCP o BASC y pedirle la lista de verificación para la auditoría.",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0503",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que revise soportes de gastos contra la política de anticipos y arme el cuadro de legalización",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1104",
+   "potencial": "medio",
+   "uso": "usar el asistente para resumir reuniones del proyecto, repartir tareas y documentar las decisiones de diseño",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0624",
+   "potencial": "medio",
+   "uso": "consolidar la productividad de los asesores en una hoja y pedirle al asistente el resumen por persona y los puntos de retroalimentación",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1150",
+   "potencial": "medio",
+   "uso": "usar asistentes para generar vistas e imágenes de un diseño, escribir pequeñas rutinas del programa de modelado o esbozar un modelo de datos",
+   "tema": "ninguno",
+   "ya_la_nombra": true
+  },
+  {
+   "id": "c0526",
+   "potencial": "medio",
+   "uso": "pedirle al asistente que dibuje el paso a paso de un proceso, señale cuellos de botella y proponga mejoras",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0094",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que extraiga los datos de una factura escaneada y los compare con la orden de compra para señalar diferencias.",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1069",
+   "potencial": "medio",
+   "uso": "Pedirle al generador de imágenes bocetos o vistas de una propuesta de diseño y al asistente que revise la norma de diseño que aplica.",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c0647",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que redacte la retroalimentación a partir de las notas de la evaluación y proponga el plan de desarrollo.",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1175",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente que resuma las llamadas o chats del día, saque los motivos de contacto y proponga guiones para el equipo.",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1120",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente de programación que escriba o corrija el archivo de configuración del despliegue automático y explique el error.",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
+   "id": "c1023",
+   "potencial": "medio",
+   "uso": "Pedirle al asistente un borrador de minuta o de material de educación nutricional para que el profesional lo ajuste al paciente.",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  }
+ ],
+ "memo": "Partí de los campos en que coinciden los dos lectores y releí las frases de los avisos donde difieren. Un campo se separa cuando tiene su propio saber, su gente y sus cursos; se agrupa en un tema solo si el nombre del tema lo deja ver. Un grupo de frases mezcladas queda sin tema, salvo que sea el único que nombra un saber que desaparecería: así entraron MIPRES y lavado de activos. Las 19 habilidades de seguridad de la información recodificadas no traían propuesta de los lectores: 17 entran en los tres campos de ciberseguridad, las copias de seguridad van a infraestructura y la venta de soluciones va a ventas. Límites dudosos: manejar bases de datos (c0558) mezcla administración técnica con listas de contactos y puede inflar su campo; sistemas de información y POS (c0432) es en parte genérica; monitorear por plataformas (c1126) toca seguridad electrónica; programar PLC y CNC (c0004) trae también lenguajes de software; alertas e incidentes (c0460) incluye signos de alarma clínicos; prevenir y gestionar riesgos (c0529) mezcla salud y trabajo; diseñar estrategias de ventas y mercadeo (c0573) cabría en dirección comercial."
+}

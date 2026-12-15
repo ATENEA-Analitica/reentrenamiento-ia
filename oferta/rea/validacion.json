@@ -1,13 +1,678 @@
 {
  "nota": "Comprobación automática: se pide cada dirección una vez, sin iniciar sesión. Que responda no prueba que el curso siga vigente ni que sea gratuito; que bloquee robots no quiere decir que esté caído.",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "resumen": {
-  "responde": 1181,
   "redirige": 150,
+  "responde": 1176,
   "no responde": 6,
   "bloquea robots": 1
  },
  "urls": {
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=913": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=922": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/398": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-15"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/100827": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1001": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=958": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=930": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=917": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=978": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=926": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=997": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=920": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/412": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/28": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/302": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-15"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=962": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/45": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1011": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/69": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/190": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/81": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/246": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=987": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/349": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-15"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1013": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/46": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-15"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/100335": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-15"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=995": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/100075": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-15"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/122": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=918": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/392": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-15"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=928": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=934": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/222": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-15"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/100216": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-15"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/229": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-15"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=952": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/225": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-15"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/370": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-15"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=963": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/268": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://capacitateparaelempleo.org/cursos/view/230": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Capacítate para el empleo",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1007": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1019": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=512": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=513": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=514": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=515": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=567": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=528": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=539": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=540": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=541": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=542": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=553": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=563": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=564": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=690": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=569": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=570": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=571": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=572": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=573": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=574": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=584": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=693": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=593": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=594": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=595": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=596": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=597": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=700": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=621": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=622": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1327": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1328": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=681": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=684": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=498": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=697": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=695": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=698": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://www.agenciaatenea.gov.co/convocatorias/talento-capital-formacion-101": {
+   "estado": "responde",
+   "codigo": 200,
+   "titulo_pagina": "Talento Capital Formación 10.1 | Agencia ATENEA",
+   "detalle": "",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=620": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=499": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=497": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1030": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=694": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=676": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1097": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=828": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=897": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=899": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
+  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=702": {
+   "estado": "redirige",
+   "codigo": 200,
+   "titulo_pagina": "Entrar al sitio | Academia Atenea",
+   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
+   "fecha": "2026-12-14"
+  },
   "https://escueladedatos.online/curso/curso-de-analisis-de-datos-con-hojas-de-calculo/": {
    "estado": "responde",
    "codigo": 200,
@@ -460,7 +1125,7 @@
    "estado": "no responde",
    "codigo": null,
    "detalle": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
-   "fecha": "2026-12-14"
+   "fecha": "2026-12-15"
   },
   "https://edutin.com/curso-de-ia-para-atencion-al-cliente": {
    "estado": "responde",
@@ -490,42 +1155,7 @@
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://capacitateparaelempleo.org/cursos/view/100827": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/100213": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/100212": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/268": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
   "https://capacitateparaelempleo.org/cursos/view/100862": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/81": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "Capacítate para el empleo",
@@ -539,161 +1169,7 @@
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://capacitateparaelempleo.org/cursos/view/412": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/28": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/196": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/45": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/190": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/195": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/230": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/69": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
   "https://capacitateparaelempleo.org/cursos/view/100146": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/293": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/258": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/194": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/246": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/147": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/71": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/122": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/121": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/253": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/49": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/375": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/254": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/374": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/397": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "Capacítate para el empleo",
@@ -708,13 +1184,6 @@
    "fecha": "2026-12-14"
   },
   "https://capacitateparaelempleo.org/cursos/view/167": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Capacítate para el empleo",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://capacitateparaelempleo.org/cursos/view/143": {
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "Capacítate para el empleo",
@@ -956,7 +1425,7 @@
    "estado": "bloquea robots",
    "codigo": 403,
    "detalle": "Forbidden",
-   "fecha": "2026-12-14"
+   "fecha": "2026-12-15"
   },
   "https://www.caf.com/es/capacitaciones/mooc-ciberseguridad-en-la-infraestructura/": {
    "estado": "responde",
@@ -1354,125 +1823,6 @@
    "estado": "responde",
    "codigo": 200,
    "titulo_pagina": "Ruta 1: Ciberseguridad (4 Cursos) - Avanza TEC",
-   "detalle": "",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1327": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1328": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=681": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=958": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=690": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=573": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=571": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=684": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=498": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=697": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=962": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=567": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=695": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=917": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=700": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=698": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://www.agenciaatenea.gov.co/convocatorias/talento-capital-formacion-101": {
-   "estado": "responde",
-   "codigo": 200,
-   "titulo_pagina": "Talento Capital Formación 10.1 | Agencia ATENEA",
    "detalle": "",
    "fecha": "2026-12-14"
   },
@@ -2134,391 +2484,6 @@
    "detalle": "",
    "fecha": "2026-12-14"
   },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1001": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=622": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=621": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=620": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=574": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=572": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=570": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=569": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=564": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=542": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=515": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=499": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=497": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1007": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1030": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1011": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=693": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=597": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=596": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=595": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=594": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=593": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=563": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=553": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=540": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=528": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=514": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=513": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=512": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=952": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1019": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=934": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=694": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=987": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1013": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=541": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=584": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=978": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=930": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=926": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=913": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=928": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=539": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=676": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=997": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=1097": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=963": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=828": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=897": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=899": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=918": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=995": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=702": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=922": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
-  "https://academialms.agenciaatenea.gov.co/enrol/index.php?id=920": {
-   "estado": "redirige",
-   "codigo": 200,
-   "titulo_pagina": "Entrar al sitio | Academia Atenea",
-   "detalle": "a la portada o al inicio de sesión: https://academialms.agenciaatenea.gov.co/login/index.php",
-   "fecha": "2026-12-14"
-  },
   "https://catalogocampus.ccb.org.co/courses/9b21b256-943b-4466-9b88-bf6135f46b10": {
    "estado": "responde",
    "codigo": 200,
@@ -2614,31 +2579,31 @@
    "estado": "no responde",
    "codigo": 302,
    "detalle": "The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\n",
-   "fecha": "2026-12-14"
+   "fecha": "2026-12-15"
   },
   "https://campus.colombiaaprende.edu.co/course/view.php?id=475": {
    "estado": "no responde",
    "codigo": 302,
    "detalle": "The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\n",
-   "fecha": "2026-12-14"
+   "fecha": "2026-12-15"
   },
   "https://campus.colombiaaprende.edu.co/course/view.php?id=474": {
    "estado": "no responde",
    "codigo": 302,
    "detalle": "The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\n",
-   "fecha": "2026-12-14"
+   "fecha": "2026-12-15"
   },
   "https://campus.colombiaaprende.edu.co/course/view.php?id=473": {
    "estado": "no responde",
    "codigo": 302,
    "detalle": "The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\n",
-   "fecha": "2026-12-14"
+   "fecha": "2026-12-15"
   },
   "https://campus.colombiaaprende.edu.co/course/view.php?id=472": {
    "estado": "no responde",
    "codigo": 302,
    "detalle": "The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\n",
-   "fecha": "2026-12-14"
+   "fecha": "2026-12-15"
   },
   "https://www.sen.gov.co/servicios/aula-digital": {
    "estado": "responde",

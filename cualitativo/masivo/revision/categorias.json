@@ -1,0 +1,972 @@
+{
+ "separar": [
+  {
+   "categoria_nueva": "Desarrollar software",
+   "sale_de": [
+    "Usar y construir programas informáticos"
+   ],
+   "definicion": "Construir programas: escribir código, diseñar arquitectura, integrar APIs y microservicios, controlar versiones y automatizar procesos.",
+   "conceptos": [
+    "c0531",
+    "c1097",
+    "c0388",
+    "c0920",
+    "c0702",
+    "c0457",
+    "c0339"
+   ],
+   "por_que": "Lo piden para desarrolladores e ingenieros, con nivel universitario; aquí el programa es lo que se produce y no la herramienta con la que se hace otro trabajo, como en Excel u Office. Tiene lenguajes y métodos propios. c0339 (automatizar) y c0457 (soluciones tecnológicas) son los menos puros.",
+   "cita_ejemplar": "Desarrollo de plugins nativos con Kotlin, Swift y Platform Channels.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Administrar infraestructura, redes y nube",
+   "sale_de": [
+    "Usar y construir programas informáticos"
+   ],
+   "definicion": "Mantener en marcha los sistemas de los que dependen otros: servidores, sistemas operativos, redes, nube, directorio activo y motores de bases de datos.",
+   "conceptos": [
+    "c0252",
+    "c0968",
+    "c0145",
+    "c1067",
+    "c0864",
+    "c0808"
+   ],
+   "por_que": "No se escribe código ni se usa el programa como usuario: se configura, migra y administra. Lo piden para administradores de infraestructura y especialistas en redes.",
+   "cita_ejemplar": "Realizar procesos de instalación, actualización y configuración de sistemas operativos y aplicaciones.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Proteger la seguridad de la información",
+   "sale_de": [
+    "Usar y construir programas informáticos"
+   ],
+   "definicion": "Conocer y aplicar ciberseguridad, protección de datos personales y gestión de vulnerabilidades.",
+   "conceptos": [
+    "c0946"
+   ],
+   "por_que": "Un solo concepto, pero con cargo propio (analista o jefe de ciberseguridad), especialización propia y un objeto distinto: el riesgo sobre la información.",
+   "cita_ejemplar": "Especialización o maestría clasificación SNIES en seguridad de la información, seguridad informática, seguridad ociberseguridad de la información.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Consultar, modelar y visualizar datos",
+   "sale_de": [
+    "Usar y construir programas informáticos",
+    "Analizar información y hacer seguimiento"
+   ],
+   "definicion": "Sacar los datos de donde están, integrarlos, modelarlos y mostrarlos en tableros para que otros decidan.",
+   "conceptos": [
+    "c0835",
+    "c0997",
+    "c0279",
+    "c1124",
+    "c0737",
+    "c0547",
+    "c0049"
+   ],
+   "por_que": "Aparece partida entre «usar programas» y «hacer seguimiento», pero la pide el mismo cargo, analista de datos, con SQL, Power BI y modelado juntos. Se distingue de seguir indicadores del propio puesto, que pide cualquier área.",
+   "cita_ejemplar": "mediante la transformación de datos en información de alto valor",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Usar e integrar inteligencia artificial",
+   "sale_de": [
+    "Usar y construir programas informáticos"
+   ],
+   "definicion": "Usar herramientas de inteligencia artificial, también generativa, e integrarlas o implementarlas en el trabajo.",
+   "conceptos": [
+    "c0542"
+   ],
+   "por_que": "Sus códigos van de usar a integrar e implementar, así que no cabe entera ni en la ofimática ni en el desarrollo de software. La piden a ingenieros, docentes y practicantes. Duda: varios códigos solo nombran una herramienta más, y los ejemplos no dicen qué pasa si falta.",
+   "cita_ejemplar": "conocimientos en IA que aporten al crecimiento y desarrollo del área correspondiente",
+   "seguridad": "baja"
+  },
+  {
+   "categoria_nueva": "Dibujar y modelar en programas de diseño técnico",
+   "sale_de": [
+    "Usar y construir programas informáticos"
+   ],
+   "definicion": "Representar obras y piezas en programas de diseño asistido: AutoCAD, Civil 3D, Inventor, SolidWorks.",
+   "conceptos": [
+    "c0644",
+    "c0611"
+   ],
+   "por_que": "Lo piden para delineantes, arquitectura e ingeniería. El saber es de dibujo técnico, no de oficina; tampoco es leer un plano, que se pide al soldador o al carpintero.",
+   "cita_ejemplar": "con conocimientos en Autocad, Project,  Office, Excel, Power Point",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Diseñar piezas y producir contenido",
+   "sale_de": [
+    "Leer el mercado y cuidar la marca",
+    "Usar y construir programas informáticos"
+   ],
+   "definicion": "Hacer las piezas que se ven: diseño gráfico, fotografía, video y contenido para redes, con los programas del oficio.",
+   "conceptos": [
+    "c1170",
+    "c0410",
+    "c0381",
+    "c0953",
+    "c0352"
+   ],
+   "por_que": "Lo piden para diseñadores, realizadores y community managers, y el resultado es una pieza terminada. Analizar mercado y planear campañas es otro trabajo.",
+   "cita_ejemplar": "Excelente manejo de cámara profesional, iluminación y composición para fotografía y video.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "sale_de": [
+    "Leer el mercado y cuidar la marca",
+    "Vender y negociar",
+    "Abastecer, mover y contar mercancía"
+   ],
+   "definicion": "Trabajo de mercaderista e impulsador: surtir y rotar en góndola, montar exhibición y material POP, marcar precios, hacer degustaciones y mover el producto en la tienda.",
+   "conceptos": [
+    "c0315",
+    "c0398",
+    "c0759",
+    "c0392",
+    "c0448",
+    "c1065",
+    "c1118",
+    "c0253",
+    "c0863",
+    "c0909",
+    "c1196",
+    "c0657",
+    "c0844",
+    "c0694",
+    "c0994",
+    "c0769",
+    "c1062",
+    "c0576"
+   ],
+   "por_que": "Estaba repartido entre mercadeo, ventas y bodega, con el mismo cargo en los tres lugares. Se pide con bachillerato, en la tienda de otro y por marca; si falla, el producto no está a la vista o se agota. No es planear mercadeo ni cerrar una venta propia.",
+   "cita_ejemplar": "Impulsa productos, asesora clientes y mantén puntos de venta top.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Servir a la mesa",
+   "sale_de": [
+    "Atender y orientar al cliente"
+   ],
+   "definicion": "Montar mesas, tomar la orden y servir alimentos y bebidas según el protocolo del servicio.",
+   "conceptos": [
+    "c0134",
+    "c0462",
+    "c0340"
+   ],
+   "por_que": "Oficio de mesero, con montaje, protocolo y secuencia propios. Atender en mostrador o por teléfono no los requiere.",
+   "cita_ejemplar": "Conocimiento de protocolo y servicio a la mesa.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Gestionar reservas, huéspedes y viajes",
+   "sale_de": [
+    "Atender y orientar al cliente"
+   ],
+   "definicion": "Reservar, programar viajes y hacer la entrada y salida de huéspedes.",
+   "conceptos": [
+    "c0855"
+   ],
+   "por_que": "Un solo concepto, con cargos propios de hotel y turismo y operaciones que no tiene la atención general. Duda: también reúne gastos de viaje y reservas con navieras.",
+   "cita_ejemplar": "Gestionar y coordinar las operaciones de atención al cliente relacionadas con campanas de viajes",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Comprar y negociar con proveedores",
+   "sale_de": [
+    "Abastecer, mover y contar mercancía"
+   ],
+   "definicion": "Conseguir lo que la empresa necesita: cotizar, comparar y evaluar proveedores, negociar, emitir órdenes de compra y asegurar el abastecimiento.",
+   "conceptos": [
+    "c0073",
+    "c0010",
+    "c0111",
+    "c0229",
+    "c0838",
+    "c0393",
+    "c0146"
+   ],
+   "por_que": "Lo piden para analistas de compras, con nivel universitario. Se decide y se negocia, no se mueve ni se cuenta mercancía; la falla es comprar mal o quedarse sin suministro.",
+   "cita_ejemplar": "Solicitar y analizar cotizaciones, negociar precios",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Tramitar comercio exterior y aduanas",
+   "sale_de": [
+    "nueva: Tramitar comercio exterior y aduanas",
+    "Abastecer, mover y contar mercancía",
+    "Dominar la norma y administrar sistemas de gestión"
+   ],
+   "definicion": "Llevar importaciones y exportaciones: documentos, declaraciones, embarques y norma aduanera.",
+   "conceptos": [
+    "c0770",
+    "c0740",
+    "c0330",
+    "c1137"
+   ],
+   "por_que": "Ya la habían propuesto como nueva. Recibe las compras y logística internacionales que estaban en bodega y la norma aduanera que estaba en la categoría de normas: mismo cargo y mismo saber.",
+   "cita_ejemplar": "Servicio al cliente, realizando y coordinando todo el proceso de Importaciones",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Coordinar transporte y flota",
+   "sale_de": [
+    "nueva: Coordinar transporte y flota",
+    "Abastecer, mover y contar mercancía",
+    "Mandar, planear y coordinar",
+    "Analizar información y hacer seguimiento"
+   ],
+   "definicion": "Organizar la operación de transporte desde fuera del volante: programar rutas, contratar fletes, zonificar y controlar la flota.",
+   "conceptos": [
+    "c0031",
+    "c0763",
+    "c0516",
+    "c1074",
+    "c0869"
+   ],
+   "por_que": "Ya la habían propuesto como nueva. Recibe la planeación de rutas, la zonificación y el control de flota, que pide el mismo analista de transporte.",
+   "cita_ejemplar": "experiencia en la recepción y despacho de flota",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Conducir vehículos y cumplir rutas de entrega",
+   "sale_de": [
+    "Operar máquinas y conducir vehículos",
+    "Abastecer, mover y contar mercancía",
+    "Cumplir normas, protocolos y procedimientos"
+   ],
+   "definicion": "Manejar moto, camión, bus o ambulancia, cuidar el vehículo, respetar el tránsito y llegar a tiempo con la carga o las personas.",
+   "conceptos": [
+    "c0882",
+    "c0396",
+    "c0901",
+    "c0014",
+    "c0486",
+    "c0374",
+    "c0303",
+    "c0845",
+    "c1090",
+    "c0270",
+    "c0223",
+    "c0069",
+    "c0725",
+    "c0726",
+    "c1024",
+    "c0105",
+    "c0895"
+   ],
+   "por_que": "Conducir tiene condiciones propias (licencia por categoría, sin comparendos), se hace en la vía y su falla es un accidente, una multa o una entrega tarde. Operar una máquina en planta no comparte nada de eso.",
+   "cita_ejemplar": "Experiencia mínimo 6 meses conduciendo vehículos de carga pesada 2.5 toneladas",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Conocer la ciudad y sus rutas",
+   "sale_de": [
+    "nueva: Conocer la ciudad y sus rutas",
+    "Operar máquinas y conducir vehículos"
+   ],
+   "definicion": "Saber direcciones, zonas y recorridos de la ciudad.",
+   "conceptos": [
+    "c1179",
+    "c0420"
+   ],
+   "por_que": "Ya la habían propuesto como nueva; en conducción había un concepto idéntico. Lo piden a conductores y mensajeros.",
+   "cita_ejemplar": "con concimiento en las diferentes zonas de Bogotá",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Operar montacargas",
+   "sale_de": [
+    "Operar máquinas y conducir vehículos"
+   ],
+   "definicion": "Mover y ubicar carga con montacargas, según el tipo de equipo y el pasillo.",
+   "conceptos": [
+    "c0050",
+    "c0887",
+    "c0888",
+    "c0208",
+    "c0693"
+   ],
+   "por_que": "Cargo propio, certificado vigente y prueba técnica, y grados claros por equipo: contrabalanceado, eléctrico, doble profundidad, pasillo angosto. No es conducir en vía ni operar una máquina de producción.",
+   "cita_ejemplar": "manejo de montacargas de pasillo angosto y doble profundidad",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Confeccionar con máquina de coser",
+   "sale_de": [
+    "Operar máquinas y conducir vehículos"
+   ],
+   "definicion": "Coser prendas en máquina plana, fileteadora y collarín.",
+   "conceptos": [
+    "c0786",
+    "c0127"
+   ],
+   "por_que": "Lo pide el taller de confección, por tipo de máquina. Duda: c0127 arrastra un código de molino de carne, y las dos citas no corresponden a confección; la propuesta se apoya en los códigos y los cargos y la cita queda vacía.",
+   "cita_ejemplar": "",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Imprimir y preparar tintas",
+   "sale_de": [
+    "Operar máquinas y conducir vehículos",
+    "Oficios de manos y materiales"
+   ],
+   "definicion": "Alistar y operar la máquina de impresión, sobre todo flexográfica, y preparar la tinta y el color.",
+   "conceptos": [
+    "c0892",
+    "c1194"
+   ],
+   "por_que": "Mismo cargo, impresor flexográfico, en dos categorías distintas. Une máquina, color y viscosidad, un saber que no tiene el operario general.",
+   "cita_ejemplar": "preparar las tintas de colores especiales para los trabajos que los requería",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Cocinar y preparar alimentos y bebidas",
+   "sale_de": [
+    "Oficios de manos y materiales"
+   ],
+   "definicion": "Preparar, cocinar, hornear y porcionar alimentos y bebidas, controlando tiempos, temperaturas e higiene.",
+   "conceptos": [
+    "c0527",
+    "c0555",
+    "c0876",
+    "c0784",
+    "c0548",
+    "c0898",
+    "c0268",
+    "c0745",
+    "c0508",
+    "c0438",
+    "c0979",
+    "c0715"
+   ],
+   "por_que": "Cargos propios (cocina, panadería, bar), materia perecedera y falla sanitaria. No comparte materiales, herramientas ni planos con soldar, pintar o levantar obra.",
+   "cita_ejemplar": "Operar hornos y controlar los tiempos y temperaturas de horneado según el tipo de producto.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Construir y terminar obra",
+   "sale_de": [
+    "Oficios de manos y materiales"
+   ],
+   "definicion": "Levantar muros, vaciar concreto, enchapar, estucar, instalar drywall, impermeabilizar y calcular cantidades de obra.",
+   "conceptos": [
+    "c0386",
+    "c0343",
+    "c1054",
+    "c0305",
+    "c0837",
+    "c0708",
+    "c0836",
+    "c0345"
+   ],
+   "por_que": "Oficiales y ayudantes de obra, con materiales y secuencia propios. Duda: es vecina de la pintura y el arreglo locativo, y algunos conceptos traen códigos ajenos, como tender camas o armar anchetas.",
+   "cita_ejemplar": "Obra civil menor",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Trabajar el metal: soldar, armar y mecanizar",
+   "sale_de": [
+    "Oficios de manos y materiales",
+    "Operar máquinas y conducir vehículos",
+    "Usar y construir programas informáticos"
+   ],
+   "definicion": "Cortar, soldar y armar estructuras metálicas, y fabricar piezas en torno, fresadora o máquina CNC.",
+   "conceptos": [
+    "c0734",
+    "c0718",
+    "c0358",
+    "c0609",
+    "c0150",
+    "c1134",
+    "c1101",
+    "c1007",
+    "c0004"
+   ],
+   "por_que": "Soldadores y torneros, con procesos con nombre (MIG, TIG, electrodo, CNC). Duda: soldar y mecanizar podrían ser dos; se dejan juntos porque comparten material, taller y piezas. c0004 mezcla CNC con PLC y lenguajes de software.",
+   "cita_ejemplar": "Conocimiento obligatorio en oxicorte y soldadura.",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Instalar y mantener sistemas eléctricos",
+   "sale_de": [
+    "Oficios de manos y materiales",
+    "Mantener y reparar equipos e instalaciones"
+   ],
+   "definicion": "Tender redes, montar tableros, hacer conexiones y reparar instalaciones eléctricas en baja y media tensión.",
+   "conceptos": [
+    "c0141",
+    "c0498",
+    "c0482",
+    "c0231",
+    "c0537",
+    "c0389",
+    "c1071"
+   ],
+   "por_que": "Estaba partida entre oficios y mantenimiento. Tiene título, habilitación propia (tarjeta CONTE), planos propios y un riesgo propio.",
+   "cita_ejemplar": "Experiencia en instalación de redes eléctricas, cableado y tuberías de media tensión (MT).",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Instalar redes de telecomunicaciones",
+   "sale_de": [
+    "Oficios de manos y materiales",
+    "Usar y construir programas informáticos"
+   ],
+   "definicion": "Instalar y configurar internet, televisión, telefonía, cableado estructurado y fibra óptica.",
+   "conceptos": [
+    "c0500",
+    "c0949"
+   ],
+   "por_que": "Cuadrillas, empalmadores y técnicos de campo. No es administrar la red desde sistemas ni tender energía eléctrica.",
+   "cita_ejemplar": "Apoyar la instalación y mantenimiento de servicios de telecomunicaciones (internet, televisión y telefonía).",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Cultivar y cuidar plantas",
+   "sale_de": [
+    "Oficios de manos y materiales",
+    "Conocer el sector y el producto"
+   ],
+   "definicion": "Labores de cultivo, flores y jardinería: preparar suelo, cortar, armar ramos, controlar plagas.",
+   "conceptos": [
+    "c1085",
+    "c0804",
+    "c0772"
+   ],
+   "por_que": "La piden fincas y jardinería, en buena parte hasta secundaria. Trabaja con seres vivos y ciclos, no con materiales.",
+   "cita_ejemplar": "Experiencia en labores de flora, cultivos, granjas, actividades agropecuarias o trabajos de campo.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Vigilar y controlar accesos",
+   "sale_de": [
+    "Manejar dinero y custodiar bienes",
+    "Usar y construir programas informáticos",
+    "Conocer el sector y el producto"
+   ],
+   "definicion": "Hacer rondas, controlar quién entra y sale, monitorear cámaras y proteger personas e instalaciones.",
+   "conceptos": [
+    "c0160",
+    "c0380",
+    "c0403",
+    "c0356",
+    "c1126",
+    "c0840"
+   ],
+   "por_que": "Cargo propio (vigilante, operador de medios), curso obligatorio y sector regulado. Cuadrar una caja no comparte ni la acción ni el riesgo. c1126 mezcla monitoreo de seguridad con monitoreo informático.",
+   "cita_ejemplar": "Manejo de sistemas CCTV y monitoreo de cámaras.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "sale_de": [
+    "nueva: Dispensar medicamentos y manejar insumos de salud",
+    "nueva: Dispensar medicamentos y llevar el servicio farmacéutico",
+    "Atender y cuidar pacientes",
+    "Abastecer, mover y contar mercancía",
+    "Conocer el sector y el producto",
+    "Dominar la norma y administrar sistemas de gestión"
+   ],
+   "definicion": "Recibir, almacenar, controlar y entregar medicamentos e insumos de salud, según fórmula, cadena de frío y norma farmacéutica.",
+   "conceptos": [
+    "c0324",
+    "c0919",
+    "c0806",
+    "c0691",
+    "c0446",
+    "c1049",
+    "c0130",
+    "c0848",
+    "c0264",
+    "c0811"
+   ],
+   "por_que": "Ya la habían propuesto dos lectores. El mismo cargo, auxiliar o regente de farmacia, estaba además en pacientes, bodega, sector y norma. Si falla, el daño es al paciente. Duda: c0691 incluye administrar medicamentos, que es de enfermería, aunque sus cargos son de farmacia.",
+   "cita_ejemplar": "Dispensación, manejo y control de medicamentos de alto costo y controlados.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Tramitar autorizaciones, cuentas y remisiones en salud",
+   "sale_de": [
+    "Atender y cuidar pacientes",
+    "Procesos contables, de nómina y de personal",
+    "Usar y construir programas informáticos"
+   ],
+   "definicion": "Mover al paciente y su cuenta por el sistema de salud: autorizar, agendar, remitir, facturar y auditar con manuales tarifarios.",
+   "conceptos": [
+    "c0512",
+    "c0532",
+    "c0958",
+    "c0713",
+    "c0485"
+   ],
+   "por_que": "No es cuidar al paciente ni contabilidad general: es un saber de reglas del sistema (referencia y contrarreferencia, tarifas SOAT e ISS, MIPRES). Si falla, el servicio no se autoriza o no se paga.",
+   "cita_ejemplar": "Debes tener claro que es referencia y contrarreferencia.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Analizar en laboratorio con equipos e instrumentos",
+   "sale_de": [
+    "nueva: Analizar en laboratorio con equipos e instrumentos",
+    "nueva: Inspeccionar, medir y analizar la calidad",
+    "Atender y cuidar pacientes"
+   ],
+   "definicion": "Tomar y procesar muestras y hacer análisis fisicoquímicos o microbiológicos con equipos de laboratorio.",
+   "conceptos": [
+    "c0717",
+    "c0365",
+    "c1174",
+    "c0247",
+    "c0584"
+   ],
+   "por_que": "Ya la habían propuesto con un concepto. Recibe los análisis que estaban en calidad y las muestras que estaban en pacientes. Inspeccionar producto en planta no pide este saber. Duda: la toma de muestras a pacientes también es de enfermería.",
+   "cita_ejemplar": "Manejar equipos de laboratorio: UV, IR, Karl Fischer y cromatografía.",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Inspeccionar y controlar la calidad",
+   "sale_de": [
+    "nueva: Inspeccionar, medir y analizar la calidad",
+    "nueva: Inspeccionar y controlar la calidad",
+    "Trabajo bien hecho y sin errores"
+   ],
+   "definicion": "Comparar producto, pieza o proceso con su especificación, medir, aceptar o separar lo no conforme.",
+   "conceptos": [
+    "c0190",
+    "c0961",
+    "c0188",
+    "c0143",
+    "c0826",
+    "c1068",
+    "c0006",
+    "c0047",
+    "c0697"
+   ],
+   "por_que": "Ya la habían propuesto dos lectores. Recibe dos conceptos que estaban en «trabajo bien hecho»: allí se pide no fallar en lo propio; aquí se verifica, con criterio de aceptación.",
+   "cita_ejemplar": "Inspeccionar los productos para garantizar que cumplan con los estándares de calidad",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Buscar, seleccionar y contratar personal",
+   "sale_de": [
+    "Procesos contables, de nómina y de personal",
+    "Usar y construir programas informáticos"
+   ],
+   "definicion": "Publicar vacantes, buscar candidatos, filtrar hojas de vida, entrevistar y contratar, a veces de forma masiva.",
+   "conceptos": [
+    "c1159",
+    "c0975",
+    "c0436",
+    "c1038",
+    "c1123",
+    "c0153",
+    "c1000",
+    "c0095",
+    "c0173",
+    "c0696",
+    "c0317"
+   ],
+   "por_que": "Reclutadores y analistas de selección, con formación frecuente en psicología. Se juzgan personas, no cifras; la falla es un cargo sin cubrir o mal cubierto.",
+   "cita_ejemplar": "filtro y preselección de hojas de vida procesos 100 masivos",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Liquidar nómina y administrar personal",
+   "sale_de": [
+    "Procesos contables, de nómina y de personal",
+    "Dominar la norma y administrar sistemas de gestión"
+   ],
+   "definicion": "Liquidar pagos, prestaciones y seguridad social, registrar novedades e incapacidades y llevar la relación administrativa con los empleados.",
+   "conceptos": [
+    "c0667",
+    "c0370",
+    "c0707",
+    "c0513",
+    "c0629",
+    "c0972",
+    "c0709",
+    "c0660",
+    "c0905",
+    "c0285",
+    "c0059",
+    "c0259"
+   ],
+   "por_que": "Cargo propio (analista de nómina) y norma propia, la laboral y de seguridad social. c0905 y c0285 son de gestión humana en general y podrían discutirse.",
+   "cita_ejemplar": "Consolidar y enviar novedades de nómina a las diferentes pagadurías.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Cobrar y recuperar cartera",
+   "sale_de": [
+    "Procesos contables, de nómina y de personal",
+    "Vender y negociar"
+   ],
+   "definicion": "Contactar a quien debe, negociar acuerdos de pago, hacerles seguimiento y recuperar el dinero.",
+   "conceptos": [
+    "c0277",
+    "c0099",
+    "c0939",
+    "c0602",
+    "c1191",
+    "c0991",
+    "c0760",
+    "c0211",
+    "c1195"
+   ],
+   "por_que": "Asesores de cobranza, muchos con bachillerato y en call center. La acción es persuadir a un deudor, no registrar cuentas ni vender. Estaba entre contabilidad y ventas.",
+   "cita_ejemplar": "Habilidad para negociar con deudores y mantener una comunicación efectiva",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Evaluar y tramitar créditos",
+   "sale_de": [
+    "Procesos contables, de nómina y de personal"
+   ],
+   "definicion": "Estudiar solicitudes de crédito y llevarlas hasta su decisión.",
+   "conceptos": [
+    "c0685"
+   ],
+   "por_que": "Un solo concepto con cargo propio, analista de crédito. Se decide si alguien puede pagar, antes de que exista deuda. Duda: incluye un código de notas crédito, que es contable.",
+   "cita_ejemplar": "Mínimo 1 ano de experiencia en gestión de cartera, cobranzas y labores operativas de crédito.",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Analizar finanzas, costos y presupuestos",
+   "sale_de": [
+    "Procesos contables, de nómina y de personal",
+    "Analizar información y hacer seguimiento",
+    "Mandar, planear y coordinar"
+   ],
+   "definicion": "Medir rentabilidad, proyectar, modelar y controlar costos y presupuestos.",
+   "conceptos": [
+    "c0505",
+    "c0384",
+    "c0233",
+    "c0413",
+    "c0881",
+    "c0706"
+   ],
+   "por_que": "Pide nivel universitario y mira hacia adelante para decidir; la contabilidad registra y declara lo ocurrido. Duda: el límite con los estados financieros es borroso y parte viene de presupuestos de obra.",
+   "cita_ejemplar": "Estructurar modelos financieros y alternativas de deuda.",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Cuidar la seguridad y salud en el trabajo",
+   "sale_de": [
+    "Dominar la norma y administrar sistemas de gestión"
+   ],
+   "definicion": "Identificar peligros, inspeccionar, investigar accidentes y administrar el sistema de seguridad y salud en el trabajo.",
+   "conceptos": [
+    "c0680",
+    "c0397",
+    "c0385",
+    "c0157",
+    "c0400",
+    "c0977",
+    "c0546",
+    "c0290",
+    "c0260",
+    "c0178",
+    "c0529",
+    "c1152"
+   ],
+   "por_que": "Tiene título, licencia, curso y cargo propios. Si falta, alguien se accidenta. Conocer norma contable o ISO no comparte acciones con esto. c0546 y c0529 traen algunos códigos ajenos.",
+   "cita_ejemplar": "Ejecutar actividades del programa de Seguridad y Salud en el Trabajo.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Mejorar procesos",
+   "sale_de": [
+    "Dominar la norma y administrar sistemas de gestión",
+    "Analizar información y hacer seguimiento",
+    "Registrar, archivar y tramitar documentos"
+   ],
+   "definicion": "Levantar cómo se trabaja, buscar la causa de las fallas y proponer o aplicar cambios con métodos como 5S, Lean o ágiles.",
+   "conceptos": [
+    "c0664",
+    "c0451",
+    "c1072",
+    "c0641",
+    "c0154",
+    "c0756",
+    "c0091"
+   ],
+   "por_que": "Es lo contrario de cumplir la norma: se cambia el modo de trabajar. Estaba entre normas, seguimiento y documentos. Duda: las metodologías ágiles también son de equipos de software.",
+   "cita_ejemplar": "para identificar oportunidades de mejora",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Gestionar proyectos y obras",
+   "sale_de": [
+    "Mandar, planear y coordinar",
+    "Analizar información y hacer seguimiento"
+   ],
+   "definicion": "Llevar un proyecto de principio a fin: alcance, cronograma, avance, interventoría y cierre.",
+   "conceptos": [
+    "c0348",
+    "c0695",
+    "c1138",
+    "c0117",
+    "c0318",
+    "c1083"
+   ],
+   "por_que": "Tiene inicio y cierre, certificación (PMP) y posgrado propios; mandar personal o administrar una tienda es operación continua. Duda: junta obra civil con proyectos de tecnología.",
+   "cita_ejemplar": "Acompañar proyectos desde su inicio hasta el cierre.",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Llevar asuntos jurídicos de la empresa",
+   "sale_de": [
+    "nueva: Llevar asuntos jurídicos de la empresa",
+    "Dominar la norma y administrar sistemas de gestión",
+    "Registrar, archivar y tramitar documentos"
+   ],
+   "definicion": "Hacer contratos, conceptos y documentos jurídicos, seguir procesos y asesorar en derecho laboral.",
+   "conceptos": [
+    "c0366",
+    "c0206",
+    "c0847",
+    "c1009",
+    "c0280"
+   ],
+   "por_que": "Ya la habían propuesto como nueva. Recibe lo que el mismo cargo, abogado o analista jurídico, tenía en normas y en documentos. c0280 incluye papeles de trabajo de auditoría.",
+   "cita_ejemplar": "Abogado de gestión jurídica",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Organizar agendas, reuniones y eventos",
+   "sale_de": [
+    "nueva: Organizar agendas, reuniones y eventos",
+    "Mandar, planear y coordinar"
+   ],
+   "definicion": "Coordinar agendas y montar la logística de reuniones y eventos.",
+   "conceptos": [
+    "c0046",
+    "c0716",
+    "c0200"
+   ],
+   "por_que": "Ya la habían propuesto como nueva. Recibe el concepto de eventos que estaba en mando: ahí se organiza un encuentro, no se dirige gente.",
+   "cita_ejemplar": "Asistir en la coordinación de eventos y actividades.",
+   "seguridad": "media"
+  },
+  {
+   "categoria_nueva": "Dar soporte técnico a usuarios",
+   "sale_de": [
+    "nueva: Dar soporte técnico a usuarios",
+    "Usar y construir programas informáticos"
+   ],
+   "definicion": "Recibir la falla que reporta un usuario, diagnosticarla, resolverla o escalarla y cerrar el caso.",
+   "conceptos": [
+    "c0973",
+    "c0720",
+    "c0461",
+    "c0871",
+    "c0735"
+   ],
+   "por_que": "Ya la habían propuesto como nueva. Recibe la mesa de ayuda y los incidentes de tecnología, con el mismo ciclo de tickets.",
+   "cita_ejemplar": "Gestionar y resolver tickets de soporte, garantizando el seguimiento y cierre de los casos.",
+   "seguridad": "alta"
+  },
+  {
+   "categoria_nueva": "Estar habilitado para práctica o etapa productiva",
+   "sale_de": [
+    "Títulos y estudios",
+    "Licencias, cursos y papeles al día"
+   ],
+   "definicion": "Condición de estudiante que puede iniciar práctica: aval de la institución, etapa productiva y contrato de aprendizaje disponible.",
+   "conceptos": [
+    "c0559",
+    "c0586",
+    "c0002",
+    "c0189"
+   ],
+   "por_que": "No es un título ni una licencia: es un vínculo formativo, lo certifica la institución educativa y sin él no se puede firmar el contrato.",
+   "cita_ejemplar": "Estar habilitado en la plataforma de su Corporación o universidad como apto para realizar prácticas.",
+   "seguridad": "alta"
+  }
+ ],
+ "juntar_nuevas": [
+  {
+   "categoria": "Hablar y trabajar en otro idioma",
+   "nombres": [
+    "nueva: Hablar y trabajar en otro idioma",
+    "nueva: Comunicarse en otro idioma",
+    "nueva: Hablar y trabajar en inglés",
+    "nueva: Hablar y trabajar en un segundo idioma"
+   ]
+  },
+  {
+   "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "nombres": [
+    "nueva: Dispensar medicamentos y manejar insumos de salud",
+    "nueva: Dispensar medicamentos y llevar el servicio farmacéutico"
+   ]
+  },
+  {
+   "categoria": "Inspeccionar y controlar la calidad",
+   "nombres": [
+    "nueva: Inspeccionar, medir y analizar la calidad",
+    "nueva: Inspeccionar y controlar la calidad"
+   ]
+  }
+ ],
+ "se_quedan": [
+  {
+   "categoria": "Cualidades personales dichas en fórmula",
+   "por_que": "Se pide igual en todos los cargos, sin graduar ni atar a tarea. Comunicación, proactividad y orientación al logro son matices. Duda: resolver conflictos, tolerar la presión y destreza manual dicen algo más concreto."
+  },
+  {
+   "categoria": "Títulos y estudios",
+   "por_que": "Título, nivel y carrera son grados de una misma prueba. Salen solo la práctica y la etapa productiva."
+  },
+  {
+   "categoria": "Disponibilidad de tiempo, cuerpo y medios propios",
+   "por_que": "Tiempo, cuerpo, lugar y medios son propiedades de lo mismo: lo que la persona pone. Duda: tener moto propia casi siempre acompaña a conducir."
+  },
+  {
+   "categoria": "Trabajo bien hecho y sin errores",
+   "por_que": "Queda el trabajo propio sin falla. Sale la inspección del trabajo contra una especificación."
+  },
+  {
+   "categoria": "Vender y negociar",
+   "por_que": "Prospectar, persuadir, cerrar y fidelizar son fases de una venta; teléfono, calle o tienda son contextos. Salen el impulso en punto de venta y la negociación con deudores. Duda: suministrar combustible."
+  },
+  {
+   "categoria": "Usar y construir programas informáticos",
+   "por_que": "Queda usar programas ya hechos para hacer el trabajo: Office, Excel, ERP, CRM, SAP, contables. El nombre debe perder «y construir»."
+  },
+  {
+   "categoria": "Experiencia previa como prueba del oficio",
+   "por_que": "Siempre es tiempo trabajado como prueba; el oficio nombrado solo dice dónde."
+  },
+  {
+   "categoria": "Asear, desinfectar y mantener el orden",
+   "por_que": "Mismas acciones y cargos. Duda: residuos peligrosos y hospitalarios tienen regla propia, pero los pide el mismo puesto de aseo."
+  },
+  {
+   "categoria": "Ganas de aprender y formación en el cargo",
+   "por_que": "Las dos caras, ganas y formación ofrecida, hablan de lo que aún no se sabe."
+  },
+  {
+   "categoria": "Atender y orientar al cliente",
+   "por_que": "Canal, tono y quejas son variaciones de resolver la necesidad de quien llega. Salen mesa y reservas."
+  },
+  {
+   "categoria": "Abastecer, mover y contar mercancía",
+   "por_que": "Queda el ciclo físico de la mercancía y su cuenta, con los mismos cargos de bodega. Salen compras, medicamentos, mensajería, comercio exterior y góndola."
+  },
+  {
+   "categoria": "Cumplir normas, protocolos y procedimientos",
+   "por_que": "En todos se cumple lo mandado. Duda: manipulación de alimentos y BPM forman un grupo con curso y riesgo propios; se deja porque la acción sigue siendo cumplir el protocolo."
+  },
+  {
+   "categoria": "Leer el mercado y cuidar la marca",
+   "por_que": "Queda analizar mercado, planear mercadeo y llevar campañas. Salen el diseño de piezas y el trabajo de mercaderista."
+  },
+  {
+   "categoria": "Mantener y reparar equipos e instalaciones",
+   "por_que": "Diagnosticar, reparar y prevenir es el mismo ciclo en máquinas, vehículos y edificios. Sale la electricidad. Duda: mecánica automotriz, refrigeración y arreglo locativo tienen cargos propios."
+  },
+  {
+   "categoria": "Mandar, planear y coordinar",
+   "por_que": "Queda el mando y la planeación de una operación continua. Salen proyectos, eventos, rutas, costos y proyecciones."
+  },
+  {
+   "categoria": "Analizar información y hacer seguimiento",
+   "por_que": "Queda seguir indicadores, casos y compromisos e informar. Salen datos, mejora, flota, proyectos y modelos financieros."
+  },
+  {
+   "categoria": "Oficios de manos y materiales",
+   "por_que": "Quedan pintura, carpintería, ensamble, herramientas, medición y lectura de planos, comunes a varios oficios. Salen los oficios con cargo y saber propios."
+  },
+  {
+   "categoria": "Procesos contables, de nómina y de personal",
+   "por_que": "Queda la contabilidad con impuestos, facturación y tesorería: registrar, conciliar, declarar y pagar. Conviene renombrarla, porque ya no reúne nómina ni selección."
+  },
+  {
+   "categoria": "Conocer el sector y el producto",
+   "por_que": "Haber estado en un ramo o conocer su producto; cada sector es un valor de la misma propiedad."
+  },
+  {
+   "categoria": "Registrar, archivar y tramitar documentos",
+   "por_que": "Registrar, archivar, digitar y redactar dejan constancia. Duda: la historia clínica tiene reglas propias."
+  },
+  {
+   "categoria": "Licencias, cursos y papeles al día",
+   "por_que": "Todo es papel vigente que deja ejercer o entrar. Sale el aval de práctica."
+  },
+  {
+   "categoria": "Dominar la norma y administrar sistemas de gestión",
+   "por_que": "Queda conocer la norma, auditar y administrar sistemas de calidad y riesgo. Salen seguridad en el trabajo, mejora, aduanas, farmacia, lo jurídico y lo laboral."
+  },
+  {
+   "categoria": "Atender y cuidar pacientes",
+   "por_que": "Queda el cuidado clínico. Salen trámite, laboratorio y farmacia. Duda: odontología y cirugía tienen título propio, pero comparten valorar, tratar y asistir al paciente."
+  },
+  {
+   "categoria": "Operar máquinas y conducir vehículos",
+   "por_que": "Queda operar y ajustar máquinas de producción. Salen conducción, montacargas, confección e impresión; el nombre debe perder «conducir vehículos»."
+  },
+  {
+   "categoria": "Vocación de servicio y trato humano",
+   "por_que": "Orientación, actitud, vocación y empatía son grados de la misma disposición."
+  },
+  {
+   "categoria": "Rendir contra metas",
+   "por_que": "Ventas, recaudo o producción cambian la meta, no la condición de ser medido."
+  },
+  {
+   "categoria": "Manejar dinero y custodiar bienes",
+   "por_que": "Queda responder por dinero y por información confidencial. Sale la vigilancia. Duda: la confidencialidad está sola en el grupo."
+  },
+  {
+   "categoria": "Enseñar y formar a otros",
+   "por_que": "Aula y empresa cambian el lugar; la acción es que otro aprenda. Duda: el formador de empresa podría separarse si crece."
+  },
+  {
+   "categoria": "nueva: Cuidar y acompañar a niños y familias",
+   "por_que": "Cuidado y desarrollo infantil, no solo clase. Seguridad media: comparte cargo con la docencia."
+  },
+  {
+   "categoria": "nueva: Trabajar en la línea de producción",
+   "por_que": "Trabajo en línea sin máquina ni oficio nombrado. Seguridad media: es vecina de operar máquinas."
+  },
+  {
+   "categoria": "Criterio propio y decisión",
+   "por_que": "Decidir y organizarse sin que otro indique el paso."
+  },
+  {
+   "categoria": "Polivalencia y hacer lo que haga falta",
+   "por_que": "Lo propio es no tener una tarea fija."
+  },
+  {
+   "categoria": "nueva: Cuidar y manejar animales",
+   "por_que": "Trato con seres vivos, con veterinarios y manejadores caninos; saber propio en un concepto."
+  },
+  {
+   "categoria": "nueva: Monitorear alertas y responder a incidentes",
+   "por_que": "Detectar una señal anómala, investigar y responder es común al incidente y al fraude. Seguridad baja: c0460 mezcla seguridad física, clínica e informática, y el fraude podría separarse."
+  },
+  {
+   "categoria": "nueva: Trabajar con comunidades y gestión social y ambiental",
+   "por_que": "Trabajo con comunidades y programas sociales. Seguridad baja: códigos muy dispersos."
+  },
+  {
+   "categoria": "nueva: Habilidad numérica básica",
+   "por_que": "Es operar con números, no una cualidad ni contabilidad."
+  },
+  {
+   "categoria": "nueva: Leer, escribir y redactar con buena ortografía",
+   "por_que": "Leer, escribir y redactar es un saber medible, distinto de «comunicarse bien»."
+  },
+  {
+   "categoria": "nueva: Licitar y contratar con el Estado",
+   "por_que": "Pliegos y contratación estatal tienen reglas propias; no es propuesta comercial ni contrato privado."
+  }
+ ],
+ "memo": "Orden de lectura: primero se juntan las nuevas que nombran lo mismo y después se aplican las separaciones. Cuando «categoria_nueva» repite el nombre de una nueva ya propuesta, la lista trae todos sus conceptos, los que ya tenía y los que recibe. Cada concepto aparece una sola vez; los que no figuran en «separar» siguen en su categoría. En el idioma no hay separación: se juntan cuatro nombres y el nivel (básico, B2, C1) es un grado. Patrón que se repite: las categorías amplias se armaron por el verbo o por el objeto, y varios campos quedaron repartidos en dos o más de ellas con el mismo cargo en todas (mercaderista, auxiliar de farmacia, electricista, analista de nómina). El cargo compartido fue la mejor señal para reunirlos, siempre contrastada con los códigos. Límites: solo se ven hasta seis códigos, una cita y tres cargos por concepto. Hay conceptos mezclados que no se pueden partir desde aquí (c0004, c0103, c0460, c0546, c0501, c0235, c0783) y citas que no corresponden a su concepto; por eso las definiciones se apoyan más en los códigos que en la cita. Las consecuencias de que algo falte casi nunca están dichas en el aviso: son lectura mía. El número de vacantes no se usó para decidir."
+}

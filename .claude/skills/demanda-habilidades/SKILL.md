@@ -17,6 +17,14 @@ escucha el aviso; la IA y los informes solo entran al final.
 5. `reia conceptos` (necesita Ollama con los vectores de
    `jina/jina-embeddings-v2-base-es`). Un agente `lector-de-conceptos` por tramo
    de `cualitativo/masivo/tramos/`.
-6. Un agente `lector-ia` por tramo. Después `reia integrar`.
+6. Comparación de vuelta, obligatoria: un agente `revisor-de-categorias` mira cada
+   categoría con todo lo que absorbió y separa lo que creció adentro. Si un campo
+   quedó regado en varios grupos, un agente `recodificador` lo reúne.
+7. Temas de formación: dos agentes `axial-de-temas`, a ciegas y sin lista previa.
+   Se comparan, y lo acordado va en `cualitativo/masivo/temas.json`. Nunca escribir
+   esa lista a mano: así se perdieron la seguridad digital y los idiomas en la
+   corrida de diciembre de 2026. `reia revisar` aplica los pasos 6 y 7.
+8. Un agente `lector-ia` por tramo. Resolver todo `nuevo:` que propongan. Después
+   `reia integrar`.
 
-Comprobar: toda ficha con decisión, toda cita aparece en su aviso.
+Comprobar: ningún concepto con potencial queda sin tema, toda ficha con decisión, toda cita aparece en su aviso.

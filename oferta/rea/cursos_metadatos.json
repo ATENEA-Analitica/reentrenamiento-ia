@@ -3,12 +3,12 @@
  "descripcion": "Inventario de cursos y recursos educativos gratuitos en español, reunido para orientar la oferta de Academia Atenea frente a lo que piden las vacantes de Bogotá y Cundinamarca.",
  "productor": "SAIGC, Agencia Distrital para la Educación Superior, la Ciencia y la Tecnología (Atenea)",
  "unidad_de_observacion": "Un curso o recurso, identificado por la dirección de su página propia.",
- "registros": 1339,
- "ensenan_ia": 653,
- "habilidades_de_base_sin_ia": 686,
- "fecha_de_corte": "2026-12-14",
+ "registros": 1552,
+ "ensenan_ia": 652,
+ "habilidades_de_base_sin_ia": 900,
+ "fecha_de_corte": "2026-12-15",
  "cobertura": "Oferta en español de Colombia, América Latina, España y proveedores internacionales.",
- "metodo": "Dos pasadas hechas por agentes de IA con la guía de búsqueda de Academia Atenea. La primera abre cada recurso. La segunda recorre catálogos completos, curso por curso. Después se vuelve a pedir cada dirección para comprobar que responde (campos validacion).",
+ "metodo": "Cursos de la matriz de Academia Atenea y dos pasadas hechas por agentes de IA con la guía de búsqueda de Academia Atenea. La primera abre cada recurso. La segunda recorre catálogos completos, curso por curso. Después se vuelve a pedir cada dirección para comprobar que responde (campos validacion).",
  "archivos": {
   "cursos.csv": "Todos los registros, con todos los campos. UTF-8 con marca de orden, separado por comas; las listas van separadas por punto y coma.",
   "cursos.json": "Lo mismo, con las listas como listas.",
@@ -18,6 +18,7 @@
   "DICCIONARIO.md": "El diccionario, para leer."
  },
  "fuentes_de_los_campos": {
+  "Academia": "Matriz de cursos y catálogo público de Academia Atenea.",
   "guía": "Columna que pide la guía de búsqueda de Academia Atenea.",
   "fuente": "Dato que publica el proveedor del curso.",
   "catálogo": "Dato del listado del proveedor.",
@@ -32,7 +33,7 @@
   "Gratuito no es lo mismo que abierto: pocos cursos declaran una licencia que permita reutilizarlos.",
   "Los cursos por convocatoria pueden estar cerrados el día en que se consulte.",
   "Que una dirección responda no prueba que el curso siga vigente ni que sea gratuito.",
-  "Que un curso exista no significa que Academia Atenea ya lo ofrezca."
+  "Que un curso de otra entidad exista no significa que Academia Atenea lo ofrezca: los de la casa están marcados en academia_atenea."
  ],
  "campos": [
   {
@@ -40,7 +41,7 @@
    "tipo": "texto",
    "fuente": "calculado",
    "descripcion": "Identificador estable del curso: huella de su dirección y su título. No cambia entre corridas.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0
   },
   {
@@ -48,7 +49,7 @@
    "tipo": "texto",
    "fuente": "guía",
    "descripcion": "Dirección de la página propia del curso, no de la portada del proveedor. Unos pocos cursos comparten dirección porque el proveedor los publica en una sola página.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0
   },
   {
@@ -56,7 +57,7 @@
    "tipo": "texto",
    "fuente": "guía",
    "descripcion": "Título del curso tal como lo publica la fuente.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0
   },
   {
@@ -64,32 +65,106 @@
    "tipo": "texto",
    "fuente": "guía",
    "descripcion": "Entidad que ofrece o firma el curso.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0
+  },
+  {
+   "campo": "academia_atenea",
+   "tipo": "categoría",
+   "fuente": "Academia",
+   "descripcion": "Si el curso es de la casa. selección TIC: hoja TIC de la matriz, la que curó Academia Atenea. otros de la matriz: las demás hojas. otros de su catálogo: están en el catálogo público y no en la matriz.",
+   "con_dato": 1552,
+   "pct_con_dato": 100.0,
+   "valores": [
+    {
+     "valor": "selección TIC",
+     "registros": 125
+    },
+    {
+     "valor": "otros de la matriz",
+     "registros": 168
+    },
+    {
+     "valor": "otros de su catálogo",
+     "registros": 21
+    },
+    {
+     "valor": "no",
+     "registros": 1238
+    }
+   ],
+   "fuera_de_lista": []
+  },
+  {
+   "campo": "en_catalogo_academia",
+   "tipo": "categoría",
+   "fuente": "Academia",
+   "descripcion": "Si el curso de la casa aparecía en el catálogo público de Academia el día de la consulta.",
+   "con_dato": 1552,
+   "pct_con_dato": 100.0,
+   "valores": [
+    {
+     "valor": "sí",
+     "registros": 289
+    },
+    {
+     "valor": "no",
+     "registros": 25
+    },
+    {
+     "valor": "no aplica",
+     "registros": 1238
+    }
+   ],
+   "fuera_de_lista": []
+  },
+  {
+   "campo": "aliado",
+   "tipo": "texto",
+   "fuente": "Academia",
+   "descripcion": "Entidad que produce el curso que ofrece Academia.",
+   "con_dato": 293,
+   "pct_con_dato": 18.9
+  },
+  {
+   "campo": "url_aliado",
+   "tipo": "texto",
+   "fuente": "Academia",
+   "descripcion": "Página del curso en el sitio del aliado.",
+   "con_dato": 200,
+   "pct_con_dato": 12.9
+  },
+  {
+   "campo": "eje_academia",
+   "tipo": "texto",
+   "fuente": "Academia",
+   "descripcion": "Eje temático que le asigna la matriz.",
+   "con_dato": 293,
+   "pct_con_dato": 18.9
   },
   {
    "campo": "pais",
    "tipo": "texto",
    "fuente": "guía",
    "descripcion": "País de la institución.",
-   "con_dato": 1273,
-   "pct_con_dato": 95.1
+   "con_dato": 1486,
+   "pct_con_dato": 95.7
   },
   {
    "campo": "region",
    "tipo": "categoría",
    "fuente": "calculado",
    "descripcion": "Agrupación del país.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0,
    "valores": [
     {
      "valor": "Colombia",
-     "registros": 293
+     "registros": 534
     },
     {
      "valor": "Resto de América Latina",
-     "registros": 198
+     "registros": 170
     },
     {
      "valor": "España",
@@ -107,15 +182,15 @@
    "tipo": "texto",
    "fuente": "catálogo",
    "descripcion": "Sitio donde se toma el curso, cuando es distinto de la institución.",
-   "con_dato": 1270,
-   "pct_con_dato": 94.8
+   "con_dato": 1483,
+   "pct_con_dato": 95.6
   },
   {
    "campo": "tipo_recurso",
    "tipo": "categoría",
    "fuente": "calculado",
    "descripcion": "Tipo de recurso, normalizado a partir del texto de la guía.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0,
    "valores": [
     {
@@ -132,7 +207,7 @@
     },
     {
      "valor": "Curso en línea",
-     "registros": 923
+     "registros": 1140
     },
     {
      "valor": "Tutorial o ejercicios con código",
@@ -148,7 +223,7 @@
     },
     {
      "valor": "Otro",
-     "registros": 163
+     "registros": 159
     }
    ],
    "fuera_de_lista": []
@@ -158,12 +233,12 @@
    "tipo": "categoría",
    "fuente": "calculado",
    "descripcion": "Cómo está en español. El texto original de la fuente va en idioma_detalle.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0,
    "valores": [
     {
      "valor": "original en español",
-     "registros": 866
+     "registros": 1079
     },
     {
      "valor": "traducción",
@@ -185,7 +260,7 @@
    "tipo": "texto",
    "fuente": "guía",
    "descripcion": "Idioma tal como lo anotó quien revisó el curso.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0
   },
   {
@@ -193,24 +268,24 @@
    "tipo": "texto",
    "fuente": "guía",
    "descripcion": "Fecha de publicación o de última actualización que declara la fuente. N/D si no la publica.",
-   "con_dato": 741,
-   "pct_con_dato": 55.3
+   "con_dato": 955,
+   "pct_con_dato": 61.5
   },
   {
    "campo": "ensena_ia",
    "tipo": "sí o no",
    "fuente": "clasificación",
    "descripcion": "Sí cuando el curso enseña a usar o a construir IA. No cuando es una habilidad de base (hojas de cálculo, contabilidad, ventas, programación) sin IA.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0,
    "valores": [
     {
      "valor": "sí",
-     "registros": 653
+     "registros": 652
     },
     {
      "valor": "no",
-     "registros": 686
+     "registros": 900
     }
    ],
    "fuera_de_lista": []
@@ -220,12 +295,12 @@
    "tipo": "categoría",
    "fuente": "calculado",
    "descripcion": "Área del curso, normalizada. El texto original va en area_detalle.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0,
    "valores": [
     {
      "valor": "Habilidades de base sin IA",
-     "registros": 131
+     "registros": 293
     },
     {
      "valor": "Alfabetización en IA",
@@ -233,23 +308,23 @@
     },
     {
      "valor": "IA aplicada al trabajo",
-     "registros": 306
+     "registros": 303
     },
     {
      "valor": "Ciberseguridad, privacidad y ética",
-     "registros": 204
+     "registros": 210
     },
     {
      "valor": "Aprendizaje automático",
-     "registros": 116
+     "registros": 115
     },
     {
      "valor": "Programación y automatización",
-     "registros": 185
+     "registros": 229
     },
     {
      "valor": "Datos",
-     "registros": 265
+     "registros": 270
     },
     {
      "valor": "sin clasificar",
@@ -263,7 +338,7 @@
    "tipo": "texto",
    "fuente": "clasificación",
    "descripcion": "Área tal como la anotó quien revisó el curso.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0
   },
   {
@@ -271,32 +346,32 @@
    "tipo": "lista",
    "fuente": "clasificación",
    "descripcion": "Temas de la demanda (vacantes) a los que responde. Separados por punto y coma.",
-   "con_dato": 1339,
-   "pct_con_dato": 100.0
+   "con_dato": 1385,
+   "pct_con_dato": 89.2
   },
   {
    "campo": "competencia_unesco",
    "tipo": "categoría",
    "fuente": "clasificación",
    "descripcion": "Competencia del marco de Unesco que más trabaja.",
-   "con_dato": 1339,
-   "pct_con_dato": 100.0,
+   "con_dato": 1440,
+   "pct_con_dato": 92.8,
    "valores": [
     {
      "valor": "Planificación y diseño digital",
-     "registros": 225
+     "registros": 266
     },
     {
      "valor": "Gobernanza y uso de los datos",
-     "registros": 432
+     "registros": 438
     },
     {
      "valor": "Gestión y ejecución digital",
-     "registros": 682
+     "registros": 736
     },
     {
      "valor": "sin dato",
-     "registros": 0
+     "registros": 112
     }
    ],
    "fuera_de_lista": []
@@ -306,20 +381,20 @@
    "tipo": "categoría",
    "fuente": "clasificación",
    "descripcion": "Nivel de entrada.",
-   "con_dato": 1320,
-   "pct_con_dato": 98.6,
+   "con_dato": 1533,
+   "pct_con_dato": 98.8,
    "valores": [
     {
      "valor": "inicial",
-     "registros": 1037
+     "registros": 1161
     },
     {
      "valor": "intermedio",
-     "registros": 247
+     "registros": 331
     },
     {
      "valor": "avanzado",
-     "registros": 36
+     "registros": 41
     },
     {
      "valor": "sin dato",
@@ -333,20 +408,20 @@
    "tipo": "número",
    "fuente": "fuente",
    "descripcion": "Horas que declara la fuente. Vacío si no las publica.",
-   "con_dato": 941,
-   "pct_con_dato": 70.3
+   "con_dato": 1205,
+   "pct_con_dato": 77.6
   },
   {
    "campo": "modalidad",
    "tipo": "categoría",
    "fuente": "fuente",
    "descripcion": "Cómo se cursa.",
-   "con_dato": 1271,
-   "pct_con_dato": 94.9,
+   "con_dato": 1255,
+   "pct_con_dato": 80.9,
    "valores": [
     {
      "valor": "a ritmo propio",
-     "registros": 1148
+     "registros": 1132
     },
     {
      "valor": "con tutor",
@@ -358,7 +433,7 @@
     },
     {
      "valor": "sin dato",
-     "registros": 68
+     "registros": 297
     }
    ],
    "fuera_de_lista": []
@@ -368,8 +443,8 @@
    "tipo": "categoría",
    "fuente": "fuente",
    "descripcion": "Qué hay que hacer para entrar. Convocatoria quiere decir que solo abre por temporadas.",
-   "con_dato": 1271,
-   "pct_con_dato": 94.9,
+   "con_dato": 1484,
+   "pct_con_dato": 95.6,
    "valores": [
     {
      "valor": "libre",
@@ -377,7 +452,7 @@
     },
     {
      "valor": "registro gratuito",
-     "registros": 619
+     "registros": 832
     },
     {
      "valor": "oyente",
@@ -399,12 +474,12 @@
    "tipo": "categoría",
    "fuente": "calculado",
    "descripcion": "confirmada cuando la fuente deja entrar sin pagar (libre, registro gratuito o convocatoria pública). sin confirmar cuando depende de una opción de oyente que la ficha no garantiza, o cuando no hay dato de acceso.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0,
    "valores": [
     {
      "valor": "confirmada",
-     "registros": 1150
+     "registros": 1363
     },
     {
      "valor": "sin confirmar",
@@ -419,7 +494,7 @@
    "fuente": "fuente",
    "descripcion": "Si entrega certificado y si cuesta.",
    "con_dato": 986,
-   "pct_con_dato": 73.6,
+   "pct_con_dato": 63.5,
    "valores": [
     {
      "valor": "gratuito",
@@ -435,7 +510,7 @@
     },
     {
      "valor": "sin dato",
-     "registros": 353
+     "registros": 566
     }
    ],
    "fuera_de_lista": []
@@ -445,7 +520,7 @@
    "tipo": "sí o no",
    "fuente": "clasificación",
    "descripcion": "Sí cuando leer es gratis pero practicar exige una herramienta o licencia de pago.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0,
    "valores": [
     {
@@ -454,7 +529,7 @@
     },
     {
      "valor": "no",
-     "registros": 1204
+     "registros": 1417
     }
    ],
    "fuera_de_lista": []
@@ -465,15 +540,15 @@
    "fuente": "fuente",
    "descripcion": "Licencia de uso que declara la fuente. La mayoría son gratuitos pero no abiertos.",
    "con_dato": 72,
-   "pct_con_dato": 5.4
+   "pct_con_dato": 4.6
   },
   {
    "campo": "publico",
    "tipo": "texto",
    "fuente": "fuente",
    "descripcion": "A quién se dirige.",
-   "con_dato": 1033,
-   "pct_con_dato": 77.1
+   "con_dato": 1019,
+   "pct_con_dato": 65.7
   },
   {
    "campo": "requisitos",
@@ -481,7 +556,7 @@
    "fuente": "fuente",
    "descripcion": "Conocimientos o condiciones previas, incluido el país de residencia si lo exige.",
    "con_dato": 837,
-   "pct_con_dato": 62.5
+   "pct_con_dato": 53.9
   },
   {
    "campo": "herramientas",
@@ -489,38 +564,38 @@
    "fuente": "fuente",
    "descripcion": "Herramientas que se usan en el curso.",
    "con_dato": 650,
-   "pct_con_dato": 48.5
+   "pct_con_dato": 41.9
   },
   {
    "campo": "descripcion",
    "tipo": "texto",
    "fuente": "redactado",
    "descripcion": "De qué trata, con palabras propias de quien revisó.",
-   "con_dato": 1271,
-   "pct_con_dato": 94.9
+   "con_dato": 1484,
+   "pct_con_dato": 95.6
   },
   {
    "campo": "contenidos",
    "tipo": "lista",
    "fuente": "fuente",
    "descripcion": "Temario: módulos o unidades.",
-   "con_dato": 899,
-   "pct_con_dato": 67.1
+   "con_dato": 1003,
+   "pct_con_dato": 64.6
   },
   {
    "campo": "resultados_aprendizaje",
    "tipo": "lista",
    "fuente": "fuente",
    "descripcion": "Lo que la persona sabrá hacer al terminar.",
-   "con_dato": 767,
-   "pct_con_dato": 57.3
+   "con_dato": 915,
+   "pct_con_dato": 59.0
   },
   {
    "campo": "calidad",
    "tipo": "categoría",
    "fuente": "guía",
-   "descripcion": "Calificación de la guía de Academia Atenea.",
-   "con_dato": 1339,
+   "descripcion": "Calificación de la guía de Academia Atenea. sin calificar: llegó por la matriz y no pasó por la guía.",
+   "con_dato": 1552,
    "pct_con_dato": 100.0,
    "valores": [
     {
@@ -529,11 +604,15 @@
     },
     {
      "valor": "B",
-     "registros": 777
+     "registros": 761
     },
     {
      "valor": "C",
      "registros": 231
+    },
+    {
+     "valor": "sin calificar",
+     "registros": 229
     }
    ],
    "fuera_de_lista": []
@@ -543,15 +622,15 @@
    "tipo": "texto",
    "fuente": "guía",
    "descripcion": "Justificación de la calidad y advertencias.",
-   "con_dato": 1339,
-   "pct_con_dato": 100.0
+   "con_dato": 1323,
+   "pct_con_dato": 85.2
   },
   {
    "campo": "pasada",
    "tipo": "categoría",
    "fuente": "proceso",
-   "descripcion": "1: búsqueda con la guía, recurso por recurso. 2: recorrido de catálogos.",
-   "con_dato": 1339,
+   "descripcion": "1: búsqueda con la guía, recurso por recurso. 2: recorrido de catálogos. 3: matriz de Academia Atenea.",
+   "con_dato": 1552,
    "pct_con_dato": 100.0,
    "valores": [
     {
@@ -560,7 +639,11 @@
     },
     {
      "valor": "2",
-     "registros": 1271
+     "registros": 1255
+    },
+    {
+     "valor": "3",
+     "registros": 229
     }
    ],
    "fuera_de_lista": []
@@ -570,7 +653,7 @@
    "tipo": "texto",
    "fuente": "proceso",
    "descripcion": "Área de la búsqueda o catálogo del que salió el registro.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0
   },
   {
@@ -578,7 +661,7 @@
    "tipo": "texto",
    "fuente": "proceso",
    "descripcion": "Archivo del repositorio donde está el registro original.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0
   },
   {
@@ -586,7 +669,7 @@
    "tipo": "categoría",
    "fuente": "proceso",
    "descripcion": "abierto: quien lo registró abrió la página propia del curso. catalogo: los datos salen del listado del proveedor.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0,
    "valores": [
     {
@@ -595,7 +678,7 @@
     },
     {
      "valor": "catalogo",
-     "registros": 283
+     "registros": 496
     }
    ],
    "fuera_de_lista": []
@@ -605,7 +688,7 @@
    "tipo": "texto",
    "fuente": "guía",
    "descripcion": "Día en que se registró.",
-   "con_dato": 1339,
+   "con_dato": 1552,
    "pct_con_dato": 100.0
   },
   {
@@ -613,12 +696,12 @@
    "tipo": "categoría",
    "fuente": "validación",
    "descripcion": "Resultado de volver a pedir la dirección después de reunir los catálogos.",
-   "con_dato": 1339,
-   "pct_con_dato": 100.0,
+   "con_dato": 1334,
+   "pct_con_dato": 86.0,
    "valores": [
     {
      "valor": "responde",
-     "registros": 1182
+     "registros": 1177
     },
     {
      "valor": "redirige",
@@ -634,7 +717,7 @@
     },
     {
      "valor": "sin validar",
-     "registros": 0
+     "registros": 218
     }
    ],
    "fuera_de_lista": []
@@ -644,20 +727,20 @@
    "tipo": "categoría",
    "fuente": "validación",
    "descripcion": "Si el título de la página que respondió comparte palabras con el título del curso. genérico o distinto es frecuente en sitios que se arman con JavaScript y no prueba que el curso falte; pide revisión con navegador.",
-   "con_dato": 1161,
-   "pct_con_dato": 86.7,
+   "con_dato": 1156,
+   "pct_con_dato": 74.5,
    "valores": [
     {
      "valor": "coincide",
-     "registros": 919
+     "registros": 918
     },
     {
      "valor": "genérico o distinto",
-     "registros": 242
+     "registros": 238
     },
     {
      "valor": "sin comparar",
-     "registros": 178
+     "registros": 396
     }
    ],
    "fuera_de_lista": []
@@ -667,24 +750,24 @@
    "tipo": "texto",
    "fuente": "validación",
    "descripcion": "Título de la página que respondió.",
-   "con_dato": 1311,
-   "pct_con_dato": 97.9
+   "con_dato": 1306,
+   "pct_con_dato": 84.1
   },
   {
    "campo": "validacion_codigo",
    "tipo": "número",
    "fuente": "validación",
    "descripcion": "Código de respuesta del servidor.",
-   "con_dato": 1338,
-   "pct_con_dato": 99.9
+   "con_dato": 1333,
+   "pct_con_dato": 85.9
   },
   {
    "campo": "validacion_fecha",
    "tipo": "texto",
    "fuente": "validación",
    "descripcion": "Día de la validación.",
-   "con_dato": 1339,
-   "pct_con_dato": 100.0
+   "con_dato": 1334,
+   "pct_con_dato": 86.0
   },
   {
    "campo": "validacion_detalle",
@@ -692,7 +775,7 @@
    "fuente": "validación",
    "descripcion": "Dirección final si redirige, o el error.",
    "con_dato": 157,
-   "pct_con_dato": 11.7
+   "pct_con_dato": 10.1
   }
  ]
 }

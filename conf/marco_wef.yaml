@@ -73,10 +73,10 @@ equivalencias:
   Servicio al cliente: {categoria: Atender y orientar al cliente}
   Motivación y autoconocimiento: {categoria: Cualidades personales dichas en fórmula, nota: se pide como adjetivo sin objeto}
   Escucha activa y empatía: {categoria: Vocación de servicio y trato humano}
-  Gestión del talento: {categoria: "Procesos contables, de nómina y de personal", nota: en los avisos es el trámite de personal más que la gestión del talento}
+  Gestión del talento: {categoria: "Buscar, seleccionar y contratar personal", nota: equivalencia parcial}
   Ética y gobierno empresarial: {categoria: "Cumplir normas, protocolos y procedimientos"}
   Comunicación oral y escrita: {categoria: "Leer, escribir y redactar con buena ortografía", nota: la comunicación oral se pide dentro de las cualidades en fórmula}
-  Ciberseguridad y redes: {categoria: Monitorear alertas y responder a incidentes, nota: equivalencia parcial}
+  Ciberseguridad y redes: {categoria: Proteger la seguridad de la información, nota: "equivalencia parcial: las redes van en otra categoría"}
   Atención al detalle y confiabilidad: {categoria: Trabajo bien hecho y sin errores}
   Gestión de calidad y riesgo: {categoria: Dominar la norma y administrar sistemas de gestión}
   Gestión financiera y de operaciones: {categoria: "Procesos contables, de nómina y de personal"}
@@ -86,7 +86,7 @@ equivalencias:
   Pensamiento matemático y estadístico: {categoria: Habilidad numérica básica}
   Multilingüismo: {categoria: Hablar y trabajar en otro idioma}
   Diseño y experiencia de usuario: {categoria: null, nota: no emergió como categoría en los avisos}
-  Programación: {categoria: null, nota: "queda dentro de «Usar y construir programas informáticos», que es sobre todo Excel"}
+  Programación: {categoria: Desarrollar software}
   Mercadeo y medios (*): {categoria: Leer el mercado y cuidar la marca}
   Operar equipos y maquinaria: {categoria: Operar máquinas y conducir vehículos}
   Sistemas autónomos: {categoria: null, nota: no emergió como categoría en los avisos}
@@ -94,4 +94,4 @@ equivalencias:
   Asistir y cuidar (*): {categoria: Atender y cuidar pacientes}
   Gestión de energía y servicios públicos: {categoria: null, nota: no emergió como categoría en los avisos}
   Manejar y procesar materiales: {categoria: "Abastecer, mover y contar mercancía"}
-  Construir e instalar: {categoria: Oficios de manos y materiales}
+  Construir e instalar: {categoria: Construir y terminar obra, nota: equivalencia parcial}

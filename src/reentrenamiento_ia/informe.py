@@ -26,6 +26,9 @@ def _datos() -> dict:
     for b in ("futuro", "oferta", "pertinencia"):  # bloques que pueden no existir todavia
         ruta = INFORMES / "datos" / f"{b}.json"
         d[b] = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else None
+    aviso = INFORMES / "datos" / "en_curso.json"  # existe solo mientras se recalcula el cruce
+    if aviso.exists():
+        d["en_curso"], d["pertinencia"] = json.loads(aviso.read_text(encoding="utf-8"))["texto"], None
     preparar_textos(d)
     return d
 
@@ -261,6 +264,37 @@ def _pertinencia(w, R: dict) -> None:
     w(r"Los porcentajes reflejan la correspondencia entre las habilidades publicadas y la demanda laboral. El nivel de detalle de cada ficha influye en la comparación. El análisis no mide la calidad pedagógica ni el aprendizaje alcanzado. Las tablas completas se pueden consultar en el tablero, en Informes y datos.")
 
 
+def _academia(w, O: dict, R: dict | None) -> None:
+    """Los cursos de la casa, con la selección TIC por delante."""
+    A = O["academia"]
+    g = dict(A["por_grupo"])
+    cat = dict(A["en_catalogo"])
+    tic = g.get("selección TIC", 0)
+    w(r"\subsection{Los cursos de la casa}")
+    w(r"\noindent\includegraphics[width=4.6cm]{../plantillas/academia.png}\par\smallskip")
+    w("Academia Atenea es la curadora de esta parte del inventario. Su matriz de formación aporta %s cursos: %s de la selección TIC, que es la lista que escogió, y %s de sus otras hojas (habilidades digitales, matemáticas, lectura crítica y ciencias). Otros %s cursos están en su catálogo público y no en la matriz. En total son %s cursos de la casa, que en el tablero van marcados y de primeros." % (
+        n(tic + g.get("otros de la matriz", 0)), n(tic), n(g.get("otros de la matriz", 0)), n(g.get("otros de su catálogo", 0)), n(A["total"])))
+    w("La selección TIC cubre estos ejes: %s. Sus cursos los produce la Fundación Carlos Slim y Academia lleva hasta ellos. El %s, %s de los %s aparecían en el catálogo público de Academia; los otros %s no." % (
+        "; ".join("%s (%s)" % (tex(a.lower()), n(b)) for a, b in A["seleccion_por_eje"]), fecha(A["consulta"]), n(cat.get("selección TIC|sí", 0)), n(tic), n(cat.get("selección TIC|no", 0))))
+    if not R:
+        return
+    G, S = R["academia"]["total"], R["academia"]["seleccion"]
+    w("Se les aplicó la misma lectura que al resto. Hay evidencia suficiente para evaluar %s de los %s cursos de la casa, y %s de los %s de la selección TIC. De ellos, %s y %s responden al menos a un tema de la demanda. Enseñan IA %s cursos de la casa, %s de la selección." % (
+        n(G["evaluados"]), n(G["cursos"]), n(S["evaluados"]), n(S["cursos"]), n(G["pertinentes"]), n(S["pertinentes"]), n(G["con_ia"]), n(S["con_ia"])))
+    w(r"\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.25\textwidth} R{0.09\textwidth} R{0.10\textwidth} X R{0.12\textwidth} R{0.13\textwidth}@{}}\toprule")
+    w(r"\textbf{Tema} & \textbf{Cursos de la casa} & \textbf{De la selección TIC} & \textbf{El más pertinente} & \textbf{Pertinencia} & \textbf{Pedido que enseñan dos o más} \\ \midrule")
+    for t in R["temas"]:
+        a = t["academia"]
+        c = next(iter(a["primeros"]), None)
+        w(r"%s & %s & %s & %s & %s & %s\,\%% \\[2pt]" % (tex(corto(t["tema"])), n(a["cursos"]), n(a["seleccion"]), tex(c["titulo"]) if c else "ninguno llega al mínimo",
+                                                       p(c["pertinencia"], 0) + r"\,\%" if c else "", p(a["pct_peso_igual"], 0)))
+    w(r"\bottomrule\end{tabularx}\end{center}")
+    otros = [(t["tema"], t["academia"]["solo_en_otros"]) for t in R["temas"] if t["academia"]["solo_en_otros"]]
+    if otros:
+        w(r"\textbf{Lo que se pide, enseñan otras instituciones y no se encontró en la casa.} Son candidatos para conversar con el equipo de Academia, no una recomendación cerrada. Se listan las tres habilidades más pedidas de cada tema.")
+        w(r"\begin{itemize}" + "".join(r"\item \textbf{%s.} %s." % (tex(corto(t)), tex("; ".join(x["concepto"] for x in v[:3]))) for t, v in otros) + r"\end{itemize}")
+
+
 def construir(compilar: bool = True):
     D = _datos()
     d, k = D["descriptivo"], D["descriptivo"]["kpi"]
@@ -309,11 +343,16 @@ def construir(compilar: bool = True):
             p(fr_["cae"]["pct_vacantes"]), p(fr_["cae"]["pct_puestos"]), p(fr_["cae"]["pct_alto"]), p(fr_["crece"]["pct_alto"])))
     if D["oferta"]:
         w(r"\item \textbf{La oferta abierta.} Con la guía de Academia Atenea se reunieron %s cursos y recursos gratuitos en español. De ellos %s enseñan IA, y %s cumplen todo a la vez: gratuidad confirmada, sin convocatoria, sin herramienta de pago y con dirección que responde. La oferta es sobre todo de fabricantes y traducida; para contabilidad y logística hay títulos pero poco respaldo, y nada trata la norma colombiana." % (n(D["oferta"]["total"]), n(D["oferta"]["usa_ia"]), n(D["oferta"]["ia"]["firmes"])))
+    if D.get("en_curso"):
+        w(r"\item \textbf{Versión en curso.} %s" % tex(D["en_curso"]))
     if D.get("pertinencia"):
         R = D["pertinencia"]
         w(r"\item \textbf{Match entre oferta y demanda.} Las fichas de %s recursos permitieron comparar %s habilidades con los requisitos de las vacantes. Otros %s recursos carecen de información suficiente para calcular un puntaje." % (n(R["evaluados"]), n(R["habilidades"]), n(R["sin_evidencia"])))
+        if R.get("academia"):
+            G, S = R["academia"]["total"], R["academia"]["seleccion"]
+            w(r"\item \textbf{Los cursos de la casa.} La matriz y el catálogo de Academia Atenea aportan %s cursos, %s de ellos de la selección TIC. Responden al menos a un tema de la demanda %s, y %s enseñan IA." % (n(G["cursos"]), n(S["cursos"]), n(G["pertinentes"]), n(G["con_ia"])))
     w(r"\end{itemize}")
-    w(r"\textit{Alcance. El potencial de apoyo es una estimación por tarea. Las cifras a 2032 recogen expectativas de empleadores. El inventario reúne recursos de distintas instituciones y no representa la totalidad de la oferta propia de Academia Atenea.}")
+    w(r"\textit{Alcance. El potencial de apoyo es una estimación por tarea. Las cifras a 2032 recogen expectativas de empleadores. El inventario incluye la matriz de cursos de Academia Atenea y recursos de otras instituciones.}")
     w(r"\newpage{\small\setlength{\parskip}{0pt}\let\numtoc\numberline\renewcommand{\numberline}[1]{\numtoc{#1}\hspace{.45em}}\tableofcontents}\newpage")
 
     # ---------- 1 ----------
@@ -412,10 +451,10 @@ Se analizaron las vacantes del Servicio Público de Empleo, las expectativas del
     w(r"\recuadro{\textbf{La demanda de formación en IA está en las habilidades que ya se piden, no en la palabra.} Por cada vacante que nombra la IA hay %s que piden una tarea que la IA ya hace bien.}" % n(r["razon"]))
     w(cifras([(p(r["alto"]["pct_vacantes"]) + r"\,\%", "piden una habilidad con apoyo alto de IA"), (n(r["alto"]["vacantes"]), "vacantes"), (n(r["alto"]["puestos"]), "puestos"), (p(r["nombra_ia"]["pct_vacantes"]) + r"\,\%", "nombran la IA en el aviso")]))
     w(r"\subsection{Los temas de formación}")
-    w("Decir que hay demanda no basta para diseñar un curso; hay que saber de qué. Las habilidades con apoyo de IA se agruparon en doce temas de formación. La figura muestra, para cada tema, el porcentaje de vacantes que piden al menos una de sus habilidades.")
-    w(fig(barras([corto(t["tema"]) for t in temas], [("Con apoyo alto", AZUL, [t["pct_alto"] for t in temas]), ("Con apoyo alto o medio", NARANJA, [t["pct_vacantes"] for t in temas])]),
+    w("Decir que hay demanda no basta para diseñar un curso; hay que saber de qué. Las habilidades con apoyo de IA se agruparon en %s temas de formación, que salieron de compararlas entre sí, sin lista previa. La figura muestra los veinticinco con más demanda de apoyo alto; el anexo trae todos." % len(temas))
+    w(fig(barras([corto(t["tema"]) for t in temas[:25]], [("Con apoyo alto", AZUL, [t["pct_alto"] for t in temas[:25]]), ("Con apoyo alto o medio", NARANJA, [t["pct_vacantes"] for t in temas[:25]])]),
           "Temas de formación según el porcentaje de vacantes que piden al menos una habilidad del tema."))
-    w("Los doce temas no pesan igual. Seis concentran la demanda con apoyo alto, y la tabla resume quién los necesita.")
+    w("Los temas no pesan igual. %s concentran la demanda con apoyo alto, y la tabla resume quién los necesita." % ("Nueve" if len(fuertes) == 9 else len(fuertes)))
     w(r"\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.30\textwidth} R{0.10\textwidth} R{0.10\textwidth} X@{}}\toprule")
     w(r"\textbf{Tema de formación} & \textbf{Vacantes} & \textbf{\% del total} & \textbf{Quién lo pide} \\ \midrule")
     for t in fuertes:
@@ -424,7 +463,13 @@ Se analizaron las vacantes del Servicio Público de Empleo, las expectativas del
         w(r"%s & %s & %s & Nivel %s. Cargos: %s. \\[2pt]" % (tex(corto(t["tema"])), n(t["vacantes_alto"]), p(t["pct_alto"]), tex(nv), tex(cargos)))
     w(r"\bottomrule\end{tabularx}\end{center}")
     resto = [t for t in temas if t["pct_alto"] < 2]
-    w("Los otros seis (%s) muestran el caso contrario: muchas vacantes con apoyo medio y muy pocas con apoyo alto. Allí la IA ayuda a preparar o consultar, pero el núcleo del trabajo es presencial o de responsabilidad propia. No son un mercado para cursos aparte; son, a lo sumo, módulos dentro de otra formación." % tex(", ".join(corto(t["tema"]).lower() for t in resto)))
+    medio = sorted(resto, key=lambda t: -t["vacantes"])[:8]
+    w("En los demás la IA ayuda sobre todo a preparar o consultar, y el núcleo del trabajo es presencial o de responsabilidad propia. Los más pedidos son %s." % tex("; ".join("%s (%s)" % (corto(t["tema"])[0].lower() + corto(t["tema"])[1:], n(t["vacantes"])) for t in medio)))
+    propios = {t["tema"]: t["vacantes"] for t in temas}
+    w(r"\subsection{Corrección: los temas que no se veían}")
+    w("Una versión anterior de este informe repartía las habilidades en doce temas fijados de antemano. Eso contradecía el método, que parte de los avisos y no de una lista, y dejó campos sin ver. Además, la categoría de uso de programas informáticos, que salió de los primeros 200 avisos, había absorbido la seguridad de la información al leerlos todos.")
+    w("Se repitieron esos dos pasos. Dos lectores automáticos agruparon por separado las habilidades, sin conocer la lista, y coincidieron casi por completo (0,92 sobre 1 en información mutua normalizada). Otro revisó cada categoría con todo lo que había reunido y separó lo que tenía saber, público y consecuencias propias. Las tres lecturas sacaron la seguridad de la información como campo aparte. Hoy aparecen con nombre propio inglés (%s vacantes), ciberseguridad y protección de datos (%s) e inteligencia artificial (%s). La cifra central no cambió: el %s\\,\\%% de las vacantes incluye una tarea con alto potencial de apoyo." % (
+        n(propios.get("Inglés", 0)), n(propios.get("Ciberseguridad y protección de datos", 0)), n(propios.get("Inteligencia artificial", 0)), p(r["alto"]["pct_vacantes"])))
     w(r"\subsection{En qué nivel de estudios está esa demanda}")
     w("La demanda no se reparte por igual. Crece con el nivel de estudios, y en todos los niveles es mucho mayor que la demanda que nombra la IA.")
     w(r"\begin{figure}[H]\centering")
@@ -539,9 +584,9 @@ Se analizaron las vacantes del Servicio Público de Empleo, las expectativas del
     top = sorted(cats, key=lambda c: -c["pct_vacantes"])[:30]
     w(fig(barras([c["categoria"] for c in top], [("", AZUL, [c["pct_vacantes"] for c in top])], ancho="0.56\\textwidth"),
           "Las treinta categorías de habilidades más extendidas, por porcentaje de vacantes."))
-    nuevas = [c for c in sorted(cats, key=lambda c: -c["pct_vacantes"]) if c["origen"] == "nueva"]
+    nuevas = [c for c in sorted(cats, key=lambda c: -c["pct_vacantes"]) if c["origen"] == "nueva"][:30]
     w(fig(barras([c["categoria"] for c in nuevas], [("", NARANJA, [c["pct_vacantes"] for c in nuevas])], ancho="0.52\\textwidth", texto="8.2cm"),
-          "Categorías que no estaban en la lectura inicial y aparecieron al leer todos los avisos."))
+          "Las treinta más extendidas entre las categorías que no estaban en la lectura inicial y aparecieron al leer todos los avisos."))
     ex = [("Requisito", AZUL, "requisito"), ("Deseable", "atambar", "deseable"), ("Implícita en las tareas", VERDE, "implicita_en_tareas"), ("Se forma en el cargo", "atrosa", "se_forma_en_el_cargo")]
     t20 = top[:20]
     w(fig(apiladas([c["categoria"] for c in t20], [(nom, col, [100 * c["exigencia"].get(key, 0) for c in t20]) for nom, col, key in ex]),
@@ -549,7 +594,7 @@ Se analizaron las vacantes del Servicio Público de Empleo, las expectativas del
     w(r"\begin{table}[H]\centering")
     w(calor([c["categoria"] for c in t20], [x[0].upper() + x[1:] for x in orden_niv], [[c["por_nivel"].get(g, 0) for g in orden_niv] for c in t20]))
     w(r"\caption{Porcentaje de las vacantes de cada nivel de estudios en que aparece cada categoría.}\end{table}")
-    w("Lo primero que piden los avisos no son habilidades, sino condiciones: experiencia previa, títulos y disponibilidad. Después vienen atender al cliente, vender y mover mercancía. El uso de programas informáticos aparece en una de cada cinco vacantes, y es la puerta por la que entra buena parte de la demanda con apoyo de IA. El anexo B trae la lista completa.")
+    w("Lo primero que piden los avisos no son habilidades, sino condiciones: experiencia previa, títulos y disponibilidad. Después vienen atender al cliente, vender y mover mercancía. El uso de programas informáticos aparece en una de cada siete vacantes, y es la puerta por la que entra buena parte de la demanda con apoyo de IA. El anexo B trae la lista completa.")
 
     # ---------- 6 ----------
     w(r"\section{Qué dicen los informes y otras mediciones}")
@@ -589,19 +634,21 @@ Se analizaron las vacantes del Servicio Público de Empleo, las expectativas del
                   (n(O["usa_ia"]), "enseñan a usar o construir IA"),
                   (n(O["sin_ia"]), "son habilidades de base sin IA"),
                   (n(I["firmes"]), "con IA, gratuitos, permanentes y sin herramienta de pago")]))
+        _academia(w, O, D.get("pertinencia"))
         w(r"\subsection{Cómo se buscó}")
-        w("Se siguió la guía: contenido en español, fuente institucional verificable, acceso libre, publicación reciente y contenido didáctico; sin redes sociales, blogs personales, artículos de investigación ni recursos de pago. Se hizo en dos pasadas. En la primera se buscó en las cuatro áreas temáticas de la guía y en una quinta, IA de uso general aplicada al trabajo de oficina y a los oficios, que la guía no tiene y que se añadió porque ahí está la demanda. Cada recurso incluido se abrió para comprobar la dirección, el idioma, la gratuidad, la institución y la fecha: quedaron %s de %s revisados." % (n(O["primera_pasada"]), n(O["revisados"])))
+        w("Se siguió la guía: contenido en español, fuente institucional verificable, acceso libre, publicación reciente y contenido didáctico; sin redes sociales, blogs personales, artículos de investigación ni recursos de pago. Se hizo en dos pasadas. En la primera se buscó en las cuatro áreas temáticas de la guía y en una quinta, IA de uso general aplicada al trabajo de oficina y a los oficios, que la guía no tiene y que se añadió porque ahí está la demanda. Cada recurso incluido se abrió para comprobar la dirección, el idioma, la gratuidad, la institución y la fecha: quedaron %s de %s revisados. Los cursos de la matriz de Academia Atenea llegaron por otra vía y no se calificaron con la guía." % (n(O["primera_pasada"]), n(O["revisados"])))
         w("Como esa cifra era corta, en la segunda pasada se recorrieron catálogos completos, curso por curso, y de cada curso se guardó lo que la fuente publica: descripción, temario, resultados de aprendizaje, horas, forma de acceso y certificado. Después se volvió, con un navegador sin ventana, sobre los catálogos que no se habían dejado recorrer. Entre las dos cosas se añadieron %s cursos. En %s de los %s el registro salió de la página propia del curso; en el resto, del listado del proveedor." % (n(O["segunda_pasada"]), n(dict(O["por_verificacion"]).get("abierto", 0)), n(O["total"])))
         w(r"\begin{center}\small\begin{tabularx}{0.92\textwidth}{@{}X R{0.16\textwidth} R{0.13\textwidth} R{0.16\textwidth}@{}}\toprule")
         w(r"\textbf{Catálogo recorrido} & \textbf{Cursos en el catálogo} & \textbf{Incluidos} & \textbf{Con página propia leída} \\ \midrule")
         w(r"Primera pasada, cinco áreas & %s revisados & %s & %s \\" % (n(O["revisados"]), n(O["primera_pasada"]), n(O["primera_pasada"])))
         for c in O["catalogos"]:
             w(r"%s & %s & %s & %s \\" % (tex({"google_y_aws.json": "Google y AWS"}.get(c["archivo"], re.split(r"[:(]| sin | distintas ", c["catalogo"])[0].strip())), n(c["cursos_en_el_catalogo"]) if c["cursos_en_el_catalogo"] else "varios", n(c["incluidos"]), n(c["abiertos"])))
+        w(r"Matriz de Academia Atenea, cursos que no estaban antes & varios & %s & 0 \\" % n(O["matriz_academia"]))
         w(r"\midrule \textbf{Total} & & %s & %s \\ \bottomrule\end{tabularx}\end{center}" % (n(O["total"]), n(dict(O["por_verificacion"]).get("abierto", 0))))
         w("El tamaño de cada catálogo es el de los listados recorridos y puede incluir ediciones repetidas. Los cursos que no enseñan IA no se descartaron: quedan en un archivo aparte, porque pueden servir de escalón previo.")
         w(r"\subsection{Cuánto de eso se puede usar}")
         w("No todo lo encontrado vale igual. De los %s cursos que enseñan IA, en %s la gratuidad no está confirmada: dependen de una opción de oyente que la ficha ya no garantiza, sobre todo en Coursera. Otros %s abren solo por convocatoria y %s piden una herramienta de pago para practicar. Los que cumplen todo a la vez (gratuidad confirmada, acceso permanente, práctica sin pago y dirección que responde) son %s." % (n(I["total"]), n(I["gratuidad_sin_confirmar"]), n(I["por_convocatoria"]), n(I["pago_para_practicar"]), n(I["firmes"])))
-        w("Después de reunir los catálogos se volvió a pedir la dirección de cada curso. De las %s direcciones, %s respondieron, %s redirigen (casi siempre al inicio de sesión del proveedor), %s con bloqueo a la consulta automática y %s sin respuesta. En %s casos la página respondió con un título genérico, que es lo habitual en sitios que se arman en el navegador; esos piden revisión manual. La respuesta de una dirección acredita la disponibilidad del enlace en la fecha de consulta. La vigencia del curso y sus condiciones de acceso dependen del proveedor." % (n(O["total"]), n(V["validacion_estado"].get("responde", 0)), n(V["validacion_estado"].get("redirige", 0)), n(V["validacion_estado"].get("bloquea robots", 0)), n(V["validacion_estado"].get("no responde", 0)), n(V["validacion_titulo"].get("genérico o distinto", 0))))
+        w("Después de reunir los catálogos se volvió a pedir la dirección de cada curso. De las %s direcciones, %s respondieron, %s redirigen (casi siempre al inicio de sesión del proveedor), %s con bloqueo a la consulta automática y %s sin respuesta. Las del aula de Academia Atenea no se pidieron, porque ese sitio no admite consultas automáticas. En %s casos la página respondió con un título genérico, que es lo habitual en sitios que se arman en el navegador; esos piden revisión manual. La respuesta de una dirección acredita la disponibilidad del enlace en la fecha de consulta. La vigencia del curso y sus condiciones de acceso dependen del proveedor." % (n(O["total"]), n(V["validacion_estado"].get("responde", 0)), n(V["validacion_estado"].get("redirige", 0)), n(V["validacion_estado"].get("bloquea robots", 0)), n(V["validacion_estado"].get("no responde", 0)), n(V["validacion_titulo"].get("genérico o distinto", 0))))
         w(fig(barras([x[0] for x in I["por_area"]], [("", AZUL, [x[1] for x in I["por_area"]])], fmt=n, sufijo="", texto="5.6cm", ancho="0.55\\textwidth"),
               "Cursos que enseñan IA, por área temática."))
         w(fig(barras([x[0] for x in O["ia_por_region"]], [("", NARANJA, [x[1] for x in O["ia_por_region"]])], fmt=n, sufijo="", texto="5.6cm", ancho="0.55\\textwidth"),
@@ -653,6 +700,12 @@ Se analizaron las vacantes del Servicio Público de Empleo, las expectativas del
             uso = h["uso"].strip().rstrip(".")
             w(r"%s & %s & %s & %s \\[2pt]" % (tex(h["concepto"]), n(h["vacantes"]), tex(h["potencial"]), tex(uso[0].upper() + uso[1:] if uso else "")))
         w(r"\bottomrule\end{longtable}}")
+    w(r"\section{Todos los temas de formación}")
+    w(r"{\small\begin{longtable}{@{}L{0.52\textwidth} R{0.14\textwidth} R{0.12\textwidth} R{0.14\textwidth}@{}}\toprule")
+    w(r"\textbf{Tema} & \textbf{Vacantes} & \textbf{\% del total} & \textbf{Con apoyo alto} \\ \midrule\endhead")
+    for t in sorted(temas, key=lambda t: -t["vacantes"]):
+        w(r"%s & %s & %s & %s \\" % (tex(corto(t["tema"])), n(t["vacantes"]), p(t["pct_vacantes"]), n(t["vacantes_alto"])))
+    w(r"\bottomrule\end{longtable}}")
     w(r"\section{Todas las categorías de habilidades}")
     w(r"{\small\begin{longtable}{@{}L{0.56\textwidth} R{0.12\textwidth} R{0.12\textwidth} L{0.12\textwidth}@{}}\toprule")
     w(r"\textbf{Categoría} & \textbf{Vacantes} & \textbf{\% del total} & \textbf{Origen} \\ \midrule\endhead")

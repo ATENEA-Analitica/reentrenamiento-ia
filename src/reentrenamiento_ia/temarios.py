@@ -99,13 +99,19 @@ def _una(url: str, cache: dict) -> dict:
     return {"estado": "leída" if len(t) >= MINIMO else "sin contenido útil", "via": via, "texto": t[:20_000]}
 
 
+def direccion(c: dict) -> str:
+    """Dónde leer el temario: en la página del aliado cuando Academia solo redirige a ella."""
+    return c["url_aliado"] or c["url"]
+
+
 def completar() -> dict:
     cursos = json.loads((rea.REA / "cursos.json").read_text(encoding="utf-8"))
     hechas = json.loads(PAGINAS.read_text(encoding="utf-8")) if PAGINAS.exists() else {}
     por_sitio = defaultdict(list)
     for c in cursos:
-        if not (c["contenidos"] and c["resultados_aprendizaje"]) and c["url"] not in hechas:
-            por_sitio[urlparse(c["url"]).netloc].append(c["url"])
+        u = direccion(c)
+        if not (c["contenidos"] and c["resultados_aprendizaje"]) and u not in hechas:
+            por_sitio[urlparse(u).netloc].append(u)
     robots: dict = {}
 
     def sitio(urls):

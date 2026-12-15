@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse
 import sys
 
-from . import informe, clasificar, config, consolidar, correos, cualitativo, ia, cursos, descriptivo, extraer, lotes_api, pertinencia, potencial, prospectiva, rea, resumen, tablero, temarios, vacantes
+from . import academia, informe, clasificar, config, consolidar, correos, cualitativo, ia, cursos, descriptivo, extraer, lotes_api, pertinencia, potencial, prospectiva, rea, resumen, tablero, temarios, vacantes
 
 
 def _insumos(_):
@@ -94,6 +94,15 @@ def _integrar(_):
     print(consolidar.integrar())
 
 
+def _revisar(_):
+    print("comparación de vuelta:", consolidar.revisar())
+
+
+def _etiquetar(_):
+    print("temas por curso:", pertinencia.etiquetar())
+    _oferta(_)
+
+
 def _tablero(_):
     print(tablero.construir())
 
@@ -106,6 +115,11 @@ def _prospectiva(_):
 def _oferta(_):
     s = rea.construir()
     print(f"oferta: {s['total']} cursos; {s['usa_ia']} enseñan IA y {s['sin_ia']} son habilidades de base sin IA")
+
+
+def _academia(_):
+    print("matriz de Academia Atenea:", academia.preparar())
+    _oferta(_)
 
 
 def _validar(_):
@@ -123,7 +137,7 @@ def _pertinencia(_):
 
 
 def _muestras(a):
-    print("muestras ciegas:", pertinencia.muestras(ronda=a.ronda))
+    print("muestras ciegas:", pertinencia.muestras(ronda=a.ronda, casa=a.casa))
 
 
 def _medir(a):
@@ -166,9 +180,12 @@ PASOS = {
     "conceptos": (_conceptos, "agrupa los codigos de la extraccion masiva en conceptos y arma los tramos de lectura"),
     "informe": (_informe, "escribe el informe en LaTeX y lo compila a PDF en informes/compartir"),
     "integrar": (_integrar, "une conceptos y decisiones de los agentes; escribe data/salida/habilidades.json"),
+    "revisar": (_revisar, "aplica la comparacion de vuelta de categorias y los temas que hicieron los agentes; falla si algo queda sin tema"),
     "prospectiva": (_prospectiva, "cruza las vacantes con el Future of Jobs Report 2027: que crece y que cae a 2032"),
     "oferta": (_oferta, "une las busquedas de recursos educativos abiertos y las cruza con la demanda"),
+    "academia": (_academia, "lee la matriz de cursos de Academia Atenea y su catalogo publico; despues rehace la oferta"),
     "validar": (_validar, "vuelve a pedir la direccion de cada curso y anota si responde; despues rehace la oferta"),
+    "etiquetar": (_etiquetar, "asigna a cada curso los temas que surgieron de los avisos; usa la API de Claude"),
     "temarios": (_temarios, "lee la pagina publica de los cursos sin temario completo; el texto queda solo en data/"),
     "pertinencia": (_pertinencia, "extrae lo que ensena cada curso y lo cruza con la demanda; usa la API de Claude"),
     "muestras": (_muestras, "saca las parejas que juzgan a ciegas los agentes validadores"),
@@ -191,6 +208,7 @@ def main(argv=None) -> int:
             sp.add_argument("--por-lote", type=int, default=25, dest="por_lote")
             sp.add_argument("--filtro", default=None, help="expresion de pandas.query para muestreo teorico")
         if nombre in ("muestras", "medir"):
+            sp.add_argument("--casa", action="store_true", help="solo cursos de la matriz de Academia Atenea")
             sp.add_argument("--ronda", type=int, default=2, help="numero de la ronda de validacion; usar uno nuevo cada vez que cambie la instruccion")
         if nombre == "extraer":
             sp.add_argument("--modelo", default=extraer.MODELO)

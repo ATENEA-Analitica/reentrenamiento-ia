@@ -43,12 +43,10 @@ Salida: un JSON en `oferta/rea/busquedas/<archivo>.json` con esta forma.
  "notas": "ambigüedades de la guía y preguntas para el equipo"}
 ```
 
-Los temas de demanda salen de las vacantes (`informes/datos/potencial_ia.json`):
-hojas de cálculo, datos y reportes; redactar, resumir y manejar documentos;
-contabilidad, nómina y gestión de personal; vender, mercadear y crear
-contenido; atender y responder a clientes; programar, automatizar y dar
-soporte técnico; enseñar y formar; normas, calidad y cumplimiento; logística,
-compras e inventarios. Usa además «general: alfabetización en IA» o «ninguno».
+Los temas de demanda salen de las vacantes: usa los nombres exactos de
+`cualitativo/masivo/temas.json`, o «general: alfabetización en IA» o «ninguno».
+Si el recurso trata un campo que no está, escribe `nuevo: nombre`. Busca también
+para los temas pequeños, como ciberseguridad o inglés.
 
 `usa_ia` es verdadero solo si el recurso enseña a usar o construir IA; si
 enseña la tarea sin IA (por ejemplo, Excel a secas) es falso.

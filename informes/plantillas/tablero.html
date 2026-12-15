@@ -169,6 +169,7 @@ a{color:var(--acento)}
     </div>
     <div id="atajos" role="group" aria-label="Filtrar por formato y enseñanza de IA"></div>
   </div>
+  <div id="academia-catalogo"></div>
   <form id="filtros">
     <div class="cab-grupos">
       <div class="conm" id="agrupar" aria-label="Agrupar el catálogo" role="group">
@@ -202,6 +203,7 @@ a{color:var(--acento)}
       </details>
       <div class="opciones">
         <label id="solo-atenea" hidden><input type="checkbox" name="atenea"> <span></span></label>
+        <label id="solo-seleccion" hidden><input type="checkbox" name="seleccion"> <span></span></label>
         <label><input type="checkbox" name="ia"> Enseña IA</label>
         <label><input type="checkbox" name="gratis"> Práctica sin herramienta de pago</label>
         <button type="reset">Limpiar filtros</button>
@@ -270,6 +272,7 @@ a{color:var(--acento)}
     <h2 id="cursos-h">¿Dónde puedes <em>practicar estas tareas?</em></h2>
     <p>Elige una tarea para consultar los recursos relacionados, las condiciones de acceso y las habilidades que enseñan.</p>
   </div>
+  <div id="academia-c"></div>
   <div id="cursos-c"></div>
 </div></section>
 
@@ -782,8 +785,8 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
   const corto = t => t.replace(/^IA (para|en) /,'').replace(/^./,m=>m.toUpperCase());
   function arteTarea(tema) {
     const graficas = [
-      [/hojas de cálculo/,2,'area'], [/redactar/,7,'analisis'], [/contabilidad/,1,'area'],
-      [/vender/,5,'analisis'], [/clientes/,6,'area'], [/programar/,3,'area']
+      [/excel|análisis de datos|bases de datos/i,2,'area'], [/redacción/i,7,'analisis'], [/contabilidad|finanzas/i,1,'area'],
+      [/ventas|mercadeo/i,5,'analisis'], [/cliente/i,6,'area'], [/software/i,3,'area']
     ];
     const [,icono,serie] = graficas.find(([patron]) => patron.test(tema)) || [null,4,'analisis'];
     return calcomania(icono,serie);
@@ -795,6 +798,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
   ];
   if (!r) cifras.splice(1);
   $('inicio-c').innerHTML = `
+    ${D.en_curso ? `<div class="aviso" style="margin-top:20px">${esc(D.en_curso)}</div>` : ''}
     <div class="cab-datos"><h2>Lo que dicen las vacantes</h2><span>Corte del ${fecha(d.corte)}</span></div>
     <div class="cifras">${cifras.map(([id, valor, titulo, detalle],i) => `
       <a href="#${id}" data-s="${id}" class="color-${[3,1,2][i]}">
@@ -805,7 +809,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     <p class="nota-inicio">Un aviso puede pedir una tarea que admita apoyo de IA sin mencionarla. El potencial de apoyo se estimó a partir de las habilidades descritas en cada aviso. <a href="#metodo" data-s="metodo">Cómo se estimó</a></p>
     ${enlacesDatos('fechas','perfil','donde','fuentes')}
     ${T.length ? `<div class="cab-datos"><h2>Del aviso a la formación</h2><a href="#cursos" data-s="cursos">Comparar la oferta →</a></div>
-    <p>Preparar reportes, redactar documentos y liquidar nómina son tareas distintas. Elige una para ver qué se pide y con qué recursos se podría practicar. Un aviso puede incluir varias tareas.</p>
+    <p>Armar hojas de cálculo, redactar documentos y responder a clientes son tareas distintas. Elige una para ver qué se pide y con qué recursos se podría practicar. Un aviso puede incluir varias tareas.</p>
     <div class="rutas">${T.map(t => `<div>
       <b>${arteTarea(t.tema)}${esc(corto(t.tema))}</b>
       <span>${n(t.vacantes_alto)} avisos con apoyo alto</span>
@@ -864,6 +868,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     `<button type="button" data-seleccion="${tipo}" aria-controls="tipologias resultados"><strong>${n(total)}</strong>${titulo}</button>`
   ).join('') + '<button type="button" id="ver-seleccion" aria-controls="resultados"></button>';
   if (!IMP) prepararExplorador(O.recursos, abrirDetalle);
+  mostrarAcademia(O);
   const lista = filas => `<ul>${filas.map(([titulo, texto]) =>
     `<li><b>${esc(titulo)}.</b> ${esc(texto)}</li>`).join('')}</ul>`;
   $('cursos-c').innerHTML = `
@@ -950,6 +955,42 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
   if (IMP) respaldo.open = true;
 })();
 
+/* los cursos de la casa: la selección TIC que curó Academia Atenea va primero */
+function irAcademia(filtro, texto, tema = '') {
+  return `<a href="#recursos" data-s="recursos" data-seleccion="todos" data-academia="${filtro}"${tema ? ` data-tema="${esc(tema)}"` : ''}>${texto} →</a>`;
+}
+
+function mostrarAcademia(O) {
+  const A = O.academia;
+  if (!A?.total) return;
+  const casa = O.recursos.filter(esAtenea), tic = casa.filter(esSeleccion);
+  const publicados = casa.filter(r => r.en_catalogo === 'sí').length;
+  const logo = '<i class="logo-academia" role="img" aria-label="Academia Atenea"></i>';
+  $('academia-catalogo').innerHTML = `<div class="franja-academia">${logo}
+    <p><b>Los cursos de la casa van primero.</b> Academia Atenea seleccionó ${n(tic.length)} cursos TIC. Con el resto de su oferta suman ${n(casa.length)}.</p>
+    <div>${irAcademia('seleccion',`Selección TIC (${n(tic.length)})`)}${irAcademia('atenea',`Toda Academia (${n(casa.length)})`)}</div></div>`;
+  const G = D.pertinencia?.academia;
+  const temas = (D.pertinencia?.temas || []).filter(t => t.academia?.cursos).sort((a,b) => b.academia.cursos - a.academia.cursos);
+  $('academia-c').innerHTML = `<div class="academia">
+    <header>${logo}<div><h3>La selección de Academia Atenea</h3>
+      <p>Academia Atenea es la curadora de esta parte: escogió ${n(tic.length)} cursos TIC para su matriz de formación, que están aquí junto con los demás cursos de su oferta.</p></div></header>
+    <div class="cifras-academia">
+      <div><strong>${n(tic.length)}</strong><b>Selección TIC</b>${irAcademia('seleccion','Ver los cursos')}</div>
+      <div><strong>${n(casa.length)}</strong><b>Cursos de la casa en total</b>${irAcademia('atenea','Ver los cursos')}</div>
+      <div><strong>${n(publicados)}</strong><b>En su catálogo público</b><small>Consulta del ${fecha(O.academia.consulta)}</small></div>
+      ${G ? `<div><strong>${n(G.total.pertinentes)}</strong><b>Responden a lo que piden los avisos</b><small>${n(G.seleccion.pertinentes)} son de la selección TIC</small></div>` : ''}
+    </div>
+    <h4>De qué tratan los ${n(tic.length)} cursos de la selección</h4>
+    <ul class="ejes">${A.seleccion_por_eje.map(([eje,total]) => `<li><b>${n(total)}</b> ${esc(eje)}</li>`).join('')}</ul>
+    ${temas.length ? `<h4>El curso de la casa que mejor responde a cada tarea</h4>
+    <div class="desl"><table><thead><tr><th>Tarea que piden los avisos</th><th>Curso de Academia Atenea</th><th class="n">Pertinencia</th><th class="n">Cursos de la casa</th></tr></thead>
+    <tbody>${temas.map(t => { const c = t.academia.primeros[0], i = O.recursos.findIndex(r => r.URL === c.url && r.Título === c.titulo);
+      return `<tr><td><a href="#match" data-s="match" data-match="${esc(t.tema)}">${esc(t.tema.replace(/^IA (para|en) /,'').replace(/^./,m=>m.toUpperCase()))}</a></td>
+      <td><button type="button" data-ficha="${i}" aria-haspopup="dialog">${esc(c.titulo)}</button>${c.grupo === 'selección TIC' ? ' <span class="marca-tic">Selección TIC</span>' : ''}</td>
+      <td class="n">${p1(c.pertinencia)}%</td><td class="n">${n(t.academia.cursos)}</td></tr>`; }).join('')}</tbody></table></div>` : ''}
+  </div>`;
+}
+
 /* lo que enseña cada curso frente a lo que piden los avisos */
 function barrasMatch(p) {
   return `<div class="metricas">${[['match','Match'],['cobertura','Cobertura'],['pertinencia','Pertinencia']].map(([k,t]) =>
@@ -970,7 +1011,7 @@ function matchFicha(recurso) {
 function mostrarPertinencia() {
   const R = D.pertinencia, destino = $('pertinencia-c');
   if (!R?.temas.length) {
-    destino.innerHTML='<p>No hay resultados de pertinencia para este corte.</p>';
+    destino.innerHTML=`<div class="aviso" style="margin-top:16px">${esc(D.en_curso || 'No hay resultados de pertinencia para este corte.')}</div>`;
     return;
   }
   const corto = t => t.replace(/^IA (para|en) /,'').replace(/^./,m=>m.toUpperCase());
@@ -980,7 +1021,8 @@ function mostrarPertinencia() {
   $('alcance-match').textContent = `Comparamos ${n(R.habilidades)} habilidades de ${n(R.evaluados)} recursos con las tareas de las vacantes. Otros ${n(R.sin_evidencia)} recursos no publican suficiente información para asignarles puntaje.`;
   destino.innerHTML = `
     <div class="panel-match">
-      <label>Tarea laboral<select id="tema-pert">${temas.map(t=>`<option value="${esc(t.tema)}">${esc(corto(t.tema))}</option>`).join('')}</select></label>
+      <label>Tarea laboral<select id="tema-pert">${[['Con más tareas que la IA apoya',temas.slice(0,10)],['Los demás temas, de la A a la Z',temas.slice(10).sort((a,b)=>corto(a.tema).localeCompare(corto(b.tema),'es'))]].map(([g,v])=>`<optgroup label="${g}">${v.map(t=>`<option value="${esc(t.tema)}">${esc(corto(t.tema))}</option>`).join('')}</optgroup>`).join('')}</select></label>
+      <label>Oferta<select id="casa-pert"><option value="todos">Todas las instituciones</option><option value="casa">Academia Atenea</option><option value="tic">Selección TIC de Academia</option></select></label>
       <label>Formación<select id="tipo-pert"><option value="todos">Toda la oferta</option><option value="ia">Enseña IA</option><option value="base">Habilidades de base</option></select></label>
       <label>Ordenar por<select id="orden-pert"><option value="pertinencia">Pertinencia</option><option value="match">Match</option><option value="cobertura">Cobertura</option></select></label>
       <label>Buscar<input id="buscar-match" type="search" placeholder="Curso o institución"></label>
@@ -993,6 +1035,7 @@ function mostrarPertinencia() {
         <div class="color-3"><b>Pertinencia</b>Combina Match y cobertura mediante la media armónica. Un valor alto requiere que ambos sean altos.</div>
       </div>
     </details>
+    <div id="casa-match"></div>
     <div class="resultados-match"><h3 id="cuenta-match" role="status"></h3></div>
     <div id="lista-match"></div>
     <button class="ampliar" id="mas-match" type="button">Ver más resultados ↓</button>
@@ -1006,10 +1049,11 @@ function mostrarPertinencia() {
   let resultados = [], limite = 6;
   function tarjeta({r,p,pos}) {
     const grupo = areaCurso(r);
-    return `<article class="tarjeta-match">
+    return `<article class="tarjeta-match${esAtenea(r)?' de-academia':''}">
+      ${selloAcademia(r)}
       <header>${calcomania(grupo.id,'area')}<div><small>${r.usa_ia?'Enseña IA':'Habilidades de base'} · ${esc(r.nivel)}</small>
       <h4><button type="button" data-ficha="${pos}" aria-haspopup="dialog">${esc(r.Título)} ↗</button></h4>
-      <p>${esc(r.Institución)} · ${n(r.habilidades_leidas)} habilidades${r.gratuidad==='confirmada'?'':' · Gratuidad por confirmar'}</p></div></header>
+      <p>${esc(proveedorCurso(r))} · ${n(r.habilidades_leidas)} habilidades${r.gratuidad==='confirmada'?'':' · Gratuidad por confirmar'}</p></div></header>
       ${barrasMatch(p)}
       <details><summary>Ver habilidades y coincidencias</summary>
       ${p.parejas.map(([a,b,g])=>`<p><b>${esc(a)}</b> → ${esc(b)} <small>${g===1?'Completa':'Parcial'}</small></p>`).join('')}</details>
@@ -1017,9 +1061,9 @@ function mostrarPertinencia() {
   }
   function listar(mas=false) {
     const busqueda = normalizarTexto($('buscar-match').value).split(/\s+/);
-    const tipo = $('tipo-pert').value, orden = $('orden-pert').value;
-    const filas = resultados.filter(({r}) => (tipo==='todos'||r.usa_ia===(tipo==='ia')) &&
-      busqueda.every(p=>normalizarTexto(r.Título+' '+r.Institución).includes(p)))
+    const tipo = $('tipo-pert').value, orden = $('orden-pert').value, oferta = $('casa-pert').value;
+    const filas = resultados.filter(({r}) => (oferta==='todos'||(oferta==='tic'?esSeleccion(r):esAtenea(r))) && (tipo==='todos'||r.usa_ia===(tipo==='ia')) &&
+      busqueda.every(p=>normalizarTexto(r.Título+' '+proveedorCurso(r)).includes(p)))
       .sort((a,b)=>b.p[orden]-a.p[orden] || b.p.pertinencia-a.p.pertinencia);
     const lista = $('lista-match');
     if (!mas) {limite = 6; lista.replaceChildren()}
@@ -1037,6 +1081,13 @@ function mostrarPertinencia() {
     const t = temas.find(x=>x.tema===$('tema-pert').value);
     resultados = catalogo.map((r,pos)=>({r,pos,p:r.puntajes?.[t.i]})).filter(({p})=>p?.parejas);
     $('tipo-pert').value = 'todos';
+    const casa = resultados.filter(({r})=>esAtenea(r)).sort((a,b)=>b.p.pertinencia-a.p.pertinencia);
+    const tic = casa.filter(({r})=>esSeleccion(r)).length;
+    $('casa-match').innerHTML = `<div class="franja-academia"><i class="logo-academia" role="img" aria-label="Academia Atenea"></i>
+      <div class="casa-tema">${casa.length ? `<p><b>${n(casa.length)} ${casa.length===1?'curso de la casa responde':'cursos de la casa responden'} a esta tarea</b>${tic?`, ${n(tic)} de la selección TIC`:''}. ${casa.length===1?'Es':'Los más pertinentes:'}</p>
+        <ul>${casa.slice(0,3).map(({r,p,pos})=>`<li><button type="button" data-ficha="${pos}" aria-haspopup="dialog">${esc(r.Título)}</button> ${p1(p.pertinencia)}%</li>`).join('')}</ul>`
+        : '<p><b>Ningún curso de la casa alcanza los criterios de la lista para esta tarea.</b></p>'}
+      ${t.academia?.solo_en_otros.length ? `<details><summary>Lo que enseñan otras instituciones y no encontramos en la casa</summary><p>Son candidatos para conversar, no una recomendación cerrada: ${t.academia.solo_en_otros.map(x=>esc(x.concepto)).join('; ')}.</p></details>` : ''}</div></div>`;
     $('buscar-match').value = '';
     $('pert-tema').innerHTML = `<div class="resumen-match">
       <div><b>${p1(t.pct_peso_igual)}%</b> de la demanda ponderada corresponde a habilidades que al menos dos recursos enseñan por completo. La proporción es del <b>${p1(t.pct_peso_igual_ia)}%</b> al considerar solo habilidades que se enseñan con IA.</div>
@@ -1045,7 +1096,7 @@ function mostrarPertinencia() {
     listar();
   }
   $('tema-pert').addEventListener('change',cambiarTema);
-  for (const id of ['tipo-pert','orden-pert','buscar-match']) $(id).addEventListener('input',()=>listar());
+  for (const id of ['casa-pert','tipo-pert','orden-pert','buscar-match']) $(id).addEventListener('input',()=>listar());
   $('mas-match').addEventListener('click',()=>listar(true));
   cambiarTema();
 }
@@ -1123,6 +1174,10 @@ function comparativa(id, etiquetas, filas, valor, contenido, signo = false) {
      <div class="barras"></div><button type="button" class="ampliar"></button>
      <div class="origen">Servicio Público de Empleo · ${fecha(d.corte)} <a href="#metodo" data-s="metodo" aria-haspopup="dialog">Cómo se estimó ↗</a></div>
    </div>
+   <div class="tar c12"><h3>Los ${n(x.temas.length)} temas de formación que surgieron de los avisos</h3>
+     <div class="sub">Ordenados por el número de avisos que los piden, con apoyo alto o medio de la IA. Toca uno para ver la oferta.</div>
+     <ul class="ejes temas-avisos">${[...x.temas].sort((a,b)=>b.vacantes-a.vacantes).map(t=>`<li><a href="#cursos" data-s="cursos" data-ruta="${esc(t.tema)}">${esc(corto(t.tema))} <b>${n(t.vacantes)}</b></a></li>`).join('')}</ul>
+     <p class="nota-inicio">Los temas salieron de comparar entre sí las habilidades que piden los avisos, sin lista previa. Dos lecturas independientes coincidieron en separar campos pequeños con saber propio, como ciberseguridad, inglés e inteligencia artificial. Antes había 12 temas fijados de antemano y esos campos no se veían.</p></div>
    <div class="tar c7"><h3>¿Qué cambia según el nivel de estudios?</h3><div class="sub">Dentro de cada nivel, compara las vacantes con tareas de alto potencial de apoyo y las que mencionan la IA.</div><div class="graf" id="g-potniv"></div></div>
    <div class="tar c5 ejemplo">${calcomania(2,'area')}<h3>Un reporte de ventas</h3>
     <p>Un auxiliar recibe las ventas del mes. La IA puede proponer una fórmula para agruparlas por sede y redactar un resumen. El auxiliar comprueba los totales y explica las diferencias.</p>
@@ -1319,6 +1374,7 @@ function mostrarFicha(recurso) {
   const area = areaCurso(recurso);
   const formato = formatoCurso(recurso);
   const campos = [
+    ['Eje en la matriz de Academia', recurso.eje], ['En el catálogo público de Academia', esAtenea(recurso) ? recurso.en_catalogo === 'sí' ? 'Sí' : 'No aparecía al consultarlo' : ''],
     ['Plataforma', recurso.plataforma], ['Idioma', recurso.Idioma],
     ['Formato', formato.nombre], ['Nivel', recurso.nivel],
     ['Duración', recurso.horas ? `${p1(recurso.horas)} h` : 'Sin dato'],
@@ -1338,7 +1394,8 @@ function mostrarFicha(recurso) {
       ${calcomania(area.id, 'area')}
       <div><b>${esc(area.nombre)}</b><h2>${esc(recurso.Título)}</h2></div>
     </div>
-    <p>${esc(recurso.Institución)} · ${esc(recurso.País)}</p>
+    ${esAtenea(recurso) ? `<p>${selloAcademia(recurso)}</p>` : ''}
+    <p>${esc(proveedorCurso(recurso))} · ${esc(recurso.País)}</p>
     ${recurso.descripcion ? `<p>${esc(recurso.descripcion)}</p>` : ''}
     ${matchFicha(recurso)}
     <h3>Qué se estudia</h3>
@@ -1347,7 +1404,7 @@ function mostrarFicha(recurso) {
     <dl>${campos.filter(([,valor]) => valor).map(([nombre,valor]) =>
       `<div><dt>${nombre}</dt><dd>${esc(valor)}</dd></div>`).join('')}</dl>
     <h3>Fuente y condiciones</h3>
-    <p>${recurso.verificacion === 'catalogo' ? 'Información tomada del listado del proveedor.' : 'Se consultó la página del recurso.'} ${esc(recurso.Observaciones)}</p>
+    <p>${recurso.pasada === 3 ? 'Información tomada de la matriz de cursos de Academia Atenea.' : recurso.verificacion === 'catalogo' ? 'Información tomada del listado del proveedor.' : 'Se consultó la página del recurso.'} ${esc(recurso.Observaciones)}</p>
     ${/^https?:\/\//i.test(recurso.URL) ? `<a class="avanzar" href="${esc(recurso.URL)}" target="_blank" rel="noopener">Abrir en el sitio del proveedor ↗</a>` : ''}`;
   abrirDetalle('Ficha de formación', articulo);
 }
@@ -1443,6 +1500,10 @@ document.addEventListener('click', evento => {
     $('tema-pert').dispatchEvent(new Event('change'));
   }
   if (seleccion) seleccionarRecursos(seleccion, tema);
+  if (enlace.dataset.academia) {
+    $('filtros').elements[enlace.dataset.academia].checked = true;
+    $('filtros').dispatchEvent(new Event('input'));
+  }
   ir(s || destino);
   if (ruta && $('tarea')) {
     $('tarea').focus({preventScroll:true});

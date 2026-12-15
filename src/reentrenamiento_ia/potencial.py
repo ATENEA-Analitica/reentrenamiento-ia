@@ -29,7 +29,7 @@ def lectura() -> pd.DataFrame:
     for ruta in sorted(LECTURA.glob("tramo_*.json")):
         for f in json.loads(ruta.read_text(encoding="utf-8"))["lectura"]:
             filas.append(f)
-    d = pd.DataFrame(filas).drop_duplicates("id")
+    d = pd.DataFrame(filas).drop_duplicates("id", keep="last")  # la revisión va en el último tramo
     d["concepto"] = d["id"].str.lstrip("c").astype(int)
     d["potencial"] = d["potencial"].where(d["potencial"].isin(ORDEN), "no_aplica")
     for c, v in AJUSTES.items():

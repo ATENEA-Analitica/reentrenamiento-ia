@@ -1,0 +1,2174 @@
+{
+ "tramo": "revision",
+ "decisiones": [
+  {
+   "id": "c1200",
+   "nombre": "Custodiar información confidencial",
+   "decision": "encaja",
+   "categoria": "Cumplir normas, protocolos y procedimientos",
+   "nota": "Tratar con reserva y cuidado la información confidencial de clientes, personas o la empresa a la que se accede en el trabajo.",
+   "incipiente": false
+  },
+  {
+   "id": "c1201",
+   "nombre": "Aplicar fundamentos de seguridad informática",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Conocer y aplicar los principios y buenas prácticas de seguridad en sistemas, redes y datos; incluye experiencia y formación general en el área.",
+   "incipiente": false
+  },
+  {
+   "id": "c1202",
+   "nombre": "Cumplir políticas de seguridad de la información",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Seguir en el trabajo diario las políticas, normas y buenas prácticas de seguridad de la información que fija la organización.",
+   "incipiente": false
+  },
+  {
+   "id": "c1203",
+   "nombre": "Proteger datos personales",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Aplicar la ley de protección de datos (habeas data): autorizaciones, solicitudes de titulares, políticas y programa de cumplimiento.",
+   "incipiente": false
+  },
+  {
+   "id": "c1204",
+   "nombre": "Implementar sistemas de gestión de seguridad de la información",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Montar, documentar, mantener y mejorar un sistema de gestión de seguridad de la información según ISO 27001 y marcos afines.",
+   "incipiente": false
+  },
+  {
+   "id": "c1205",
+   "nombre": "Auditar la seguridad de la información",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Planear y ejecutar auditorías internas o externas de seguridad de la información, sobre todo bajo ISO 27001.",
+   "incipiente": false
+  },
+  {
+   "id": "c1206",
+   "nombre": "Dirigir la estrategia y los riesgos de seguridad digital",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Definir estrategia y políticas de ciberseguridad, evaluar y tratar riesgos, y conducir equipos, proyectos y proveedores.",
+   "incipiente": false
+  },
+  {
+   "id": "c1207",
+   "nombre": "Administrar firewalls y seguridad perimetral",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Configurar, operar y dar soporte a firewalls, VPN, IPS/IDS, proxys y segmentación para proteger la red.",
+   "incipiente": false
+  },
+  {
+   "id": "c1208",
+   "nombre": "Proteger equipos con antivirus y EDR",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Instalar, configurar y administrar antivirus, EDR y políticas de seguridad en estaciones de trabajo y servidores.",
+   "incipiente": false
+  },
+  {
+   "id": "c1209",
+   "nombre": "Monitorear eventos y responder a incidentes de seguridad",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Vigilar eventos con SIEM y herramientas de un SOC, investigar amenazas, contener incidentes y recuperarse de ellos.",
+   "incipiente": false
+  },
+  {
+   "id": "c1210",
+   "nombre": "Gestionar vulnerabilidades",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Escanear, analizar, priorizar y hacer seguimiento a la corrección de vulnerabilidades en sistemas, redes y aplicaciones.",
+   "incipiente": false
+  },
+  {
+   "id": "c1211",
+   "nombre": "Realizar pruebas de penetración",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Atacar de forma autorizada aplicaciones, redes e infraestructura para demostrar fallas (hacking ético).",
+   "incipiente": false
+  },
+  {
+   "id": "c1212",
+   "nombre": "Desarrollar aplicaciones seguras",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Prevenir fallas de seguridad en el código, las API y los sistemas de IA, con guías como OWASP.",
+   "incipiente": false
+  },
+  {
+   "id": "c1213",
+   "nombre": "Asegurar la nube, los accesos y las llaves",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Proteger entornos de nube y controlar identidades, permisos, secretos, certificados y llaves criptográficas.",
+   "incipiente": false
+  },
+  {
+   "id": "c1214",
+   "nombre": "Administrar copias de seguridad",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Programar, ejecutar, verificar y restaurar copias de seguridad de equipos, servidores y bases de datos.",
+   "incipiente": false
+  },
+  {
+   "id": "c1215",
+   "nombre": "Implementar soluciones y controles de ciberseguridad",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Diseñar arquitecturas de seguridad e implantar, integrar y operar plataformas y controles de varios tipos (WAF, DLP, SIEM, EDR, entre otros).",
+   "incipiente": false
+  },
+  {
+   "id": "c1216",
+   "nombre": "Proteger sistemas industriales",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Aplicar ciberseguridad a tecnologías de operación (OT) y redes industriales.",
+   "incipiente": false
+  },
+  {
+   "id": "c1217",
+   "nombre": "Vender soluciones de ciberseguridad",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Identificar oportunidades, hacer preventa y presentar a clientes productos y servicios de ciberseguridad.",
+   "incipiente": false
+  },
+  {
+   "id": "c1218",
+   "nombre": "Capacitar en ciberseguridad",
+   "decision": "nueva",
+   "categoria": "Proteger la seguridad de la información",
+   "nota": "Enseñar seguridad digital y promover una cultura de protección de la información.",
+   "incipiente": false
+  },
+  {
+   "id": "c0946",
+   "nombre": "Seguridad de la información",
+   "decision": "mezcla",
+   "categoria": "",
+   "nota": "Su núcleo pasó a seguridad digital.",
+   "incipiente": false
+  },
+  {
+   "id": "c0531",
+   "nombre": "Desarrollar software",
+   "decision": "nueva",
+   "categoria": "Desarrollar software",
+   "nota": "Polo de construir el programa, con lenguajes y marcos nombrados (Angular, Java, Spring Boot).",
+   "incipiente": false
+  },
+  {
+   "id": "c1097",
+   "nombre": "Construir e integrar APIs",
+   "decision": "nueva",
+   "categoria": "Desarrollar software",
+   "nota": "Construir programas; código del libro «Conectar aplicaciones entre sí».",
+   "incipiente": false
+  },
+  {
+   "id": "c0388",
+   "nombre": "Controlar versiones con Git",
+   "decision": "nueva",
+   "categoria": "Desarrollar software",
+   "nota": "Herramienta de quien construye programas («control de versiones con Git»); pesa menos en la mitad reciente. Ruido menor: Revit.",
+   "incipiente": false
+  },
+  {
+   "id": "c0920",
+   "nombre": "Programar en Python, Java y otros lenguajes",
+   "decision": "nueva",
+   "categoria": "Desarrollar software",
+   "nota": "«Escribir scripts en Python y SQL»; el lenguaje como programa nombrado.",
+   "incipiente": false
+  },
+  {
+   "id": "c0702",
+   "nombre": "Diseñar e integrar APIs y microservicios",
+   "decision": "nueva",
+   "categoria": "Desarrollar software",
+   "nota": "«Conectar aplicaciones entre sí», del lado de construir.",
+   "incipiente": false
+  },
+  {
+   "id": "c0457",
+   "nombre": "Diseñar e implementar soluciones tecnológicas",
+   "decision": "nueva",
+   "categoria": "Desarrollar software",
+   "nota": "Polo de implementar y construir de la categoría, dicho con la fórmula «soluciones tecnológicas».",
+   "incipiente": false
+  },
+  {
+   "id": "c0339",
+   "nombre": "Automatizar procesos",
+   "decision": "nueva",
+   "categoria": "Desarrollar software",
+   "nota": "Propiedad de automatización ya prevista en el libro; aquí con herramientas nombradas (Power Automate, RPA) y con pruebas de software.",
+   "incipiente": false
+  },
+  {
+   "id": "c0252",
+   "nombre": "Administrar sistemas operativos",
+   "decision": "nueva",
+   "categoria": "Administrar infraestructura, redes y nube",
+   "nota": "Infraestructura: administrar e instalar Windows y Linux, relación de administrar el programa.",
+   "incipiente": false
+  },
+  {
+   "id": "c0968",
+   "nombre": "Administrar infraestructura en la nube",
+   "decision": "nueva",
+   "categoria": "Administrar infraestructura, redes y nube",
+   "nota": "Cabe en infraestructura y seguridad, pero la infraestructura ya no es el servidor propio: se alquila a un proveedor nombrado (AWS, Azure, GCP) y se acredita con certificaciones de ese proveedor.",
+   "incipiente": false
+  },
+  {
+   "id": "c0145",
+   "nombre": "Configurar y operar redes",
+   "decision": "nueva",
+   "categoria": "Administrar infraestructura, redes y nube",
+   "nota": "Cabe en infraestructura, pero agrega la red física de telecomunicaciones: «operación y mantenimiento de redes fijas y móviles», cableado, routers. El libro piensa en servidores y programas. Cohesión media.",
+   "incipiente": false
+  },
+  {
+   "id": "c1067",
+   "nombre": "Administrar infraestructura tecnológica",
+   "decision": "nueva",
+   "categoria": "Administrar infraestructura, redes y nube",
+   "nota": "Infraestructura y seguridad, propiedad de la categoría: redes, servidores, riesgos y proveedores tecnológicos.",
+   "incipiente": false
+  },
+  {
+   "id": "c0864",
+   "nombre": "Administrar directorio activo y sitios web",
+   "decision": "nueva",
+   "categoria": "Administrar infraestructura, redes y nube",
+   "nota": "Administrar programas y plataformas (Active Directory, Google Workspace, SharePoint, WordPress). Cohesión muy baja (0,60): mezcla administración de usuarios con actualización de contenidos web, pero todo queda dentro de la categoría.",
+   "incipiente": false
+  },
+  {
+   "id": "c0808",
+   "nombre": "Administrar bases de datos Oracle",
+   "decision": "nueva",
+   "categoria": "Administrar infraestructura, redes y nube",
+   "nota": "Programa nombrado en relación de administrarlo, en el núcleo pequeño de cargos de tecnología.",
+   "incipiente": false
+  },
+  {
+   "id": "c0835",
+   "nombre": "Consultar bases de datos con SQL",
+   "decision": "nueva",
+   "categoria": "Consultar, modelar y visualizar datos",
+   "nota": "Programa nombrado con nivel declarado; código representativo del libro.",
+   "incipiente": false
+  },
+  {
+   "id": "c0997",
+   "nombre": "Integrar, modelar y migrar datos",
+   "decision": "nueva",
+   "categoria": "Consultar, modelar y visualizar datos",
+   "nota": "Coincide con la propiedad de datos del libro (integrar, limpiar, modelar) en cargos de analista de datos y BI. Cohesión baja: se cuelan el manejo de volumen de registros contables y la recolección de datos en campo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0279",
+   "nombre": "Manejar herramientas de análisis de datos",
+   "decision": "nueva",
+   "categoria": "Consultar, modelar y visualizar datos",
+   "nota": "Programas de análisis, visualización e inteligencia de negocios, casi siempre sin nombrar cuál; el libro ya tenía los tableros.",
+   "incipiente": false
+  },
+  {
+   "id": "c1124",
+   "nombre": "Manejar Power BI",
+   "decision": "nueva",
+   "categoria": "Consultar, modelar y visualizar datos",
+   "nota": "Programa nombrado en la propiedad de la categoría; aparece junto a SQL, Python y Excel avanzado.",
+   "incipiente": false
+  },
+  {
+   "id": "c0737",
+   "nombre": "Construir tableros de control",
+   "decision": "nueva",
+   "categoria": "Consultar, modelar y visualizar datos",
+   "nota": "La herramienta del análisis ya está en el libro (tableros y modelos); aquí con Power BI. Se cuelan tableros eléctricos y listas de chequeo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0547",
+   "nombre": "Analizar datos",
+   "decision": "nueva",
+   "categoria": "Consultar, modelar y visualizar datos",
+   "nota": "Análisis de datos y tendencias para decidir, a veces con Excel.",
+   "incipiente": false
+  },
+  {
+   "id": "c0049",
+   "nombre": "Analizar datos para decidir",
+   "decision": "nueva",
+   "categoria": "Consultar, modelar y visualizar datos",
+   "nota": "Coincide con «Informar a la gerencia para decidir» y el análisis de datos y tendencias.",
+   "incipiente": false
+  },
+  {
+   "id": "c0542",
+   "nombre": "Usar herramientas de inteligencia artificial",
+   "decision": "nueva",
+   "categoria": "Usar e integrar inteligencia artificial",
+   "nota": "Cabe en usar y construir programas, pero agrega una herramienta que el libro no nombra, en todo el rango de relación: usarla, integrarla, diseñar soluciones. Es requisito en menos de la mitad y deseable en 16 % («se valorarán conocimientos adicionales»).",
+   "incipiente": true
+  },
+  {
+   "id": "c0644",
+   "nombre": "Manejar programas de diseño asistido",
+   "decision": "nueva",
+   "categoria": "Dibujar y modelar en programas de diseño técnico",
+   "nota": "Programa propio de un oficio (Inventor, SolidWorks, Civil 3D, CorelDRAW, ArcGIS). Cohesión baja y con ruido, pero el núcleo es claro.",
+   "incipiente": false
+  },
+  {
+   "id": "c0611",
+   "nombre": "Manejar AutoCAD",
+   "decision": "nueva",
+   "categoria": "Dibujar y modelar en programas de diseño técnico",
+   "nota": "Programa propio de un oficio, nombrado y a veces graduado («AutoCAD básico», «2D y 3D»).",
+   "incipiente": false
+  },
+  {
+   "id": "c1170",
+   "nombre": "Diseñar piezas gráficas",
+   "decision": "nueva",
+   "categoria": "Diseñar piezas y producir contenido",
+   "nota": "Piezas gráficas y contenidos, propiedad de la categoría, ahora sobre todo para redes y medios digitales.",
+   "incipiente": false
+  },
+  {
+   "id": "c0410",
+   "nombre": "Crear contenido para redes sociales",
+   "decision": "nueva",
+   "categoria": "Diseñar piezas y producir contenido",
+   "nota": "El libro tiene piezas gráficas y contenidos, pero no las redes sociales como soporte ni el volumen de producción («parrillas de contenido», «producir alto volumen de contenido»). Se cuelan historias de usuario de software.",
+   "incipiente": false
+  },
+  {
+   "id": "c0381",
+   "nombre": "Producir contenido audiovisual",
+   "decision": "nueva",
+   "categoria": "Diseñar piezas y producir contenido",
+   "nota": "Cabe en piezas y contenidos, pero añade un soporte y una técnica que el libro no describe: video, cámara, iluminación, guion y transmisiones en vivo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0953",
+   "nombre": "Editar video y contenido audiovisual",
+   "decision": "nueva",
+   "categoria": "Diseñar piezas y producir contenido",
+   "nota": "El libro tenía piezas gráficas; grabar, editar y postproducir video para redes es un soporte que no describía. Pocos casos (170 vacantes).",
+   "incipiente": true
+  },
+  {
+   "id": "c0352",
+   "nombre": "Manejar Illustrator y Photoshop",
+   "decision": "nueva",
+   "categoria": "Diseñar piezas y producir contenido",
+   "nota": "Igual a «Manejar programas de diseño de Adobe» del libro.",
+   "incipiente": false
+  },
+  {
+   "id": "c0315",
+   "nombre": "Organizar y exhibir productos",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Ejecución de la exhibición en el punto de venta, como «Montar la exhibición en el punto de venta»; propia del mercaderista.",
+   "incipiente": false
+  },
+  {
+   "id": "c0398",
+   "nombre": "Garantizar la exhibición y rotación del producto",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Exhibición según lineamiento en el punto de venta, dicha como resultado a garantizar.",
+   "incipiente": false
+  },
+  {
+   "id": "c0759",
+   "nombre": "Instalar material POP",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Exhibición en punto de venta según lineamiento, nombrada por sigla.",
+   "incipiente": false
+  },
+  {
+   "id": "c0392",
+   "nombre": "Ejecutar la estrategia comercial en el punto de venta",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Polo de ejecutar el lineamiento: exhibición, planometría, visibilidad e impulso a cargo de mercaderistas.",
+   "incipiente": false
+  },
+  {
+   "id": "c0448",
+   "nombre": "Representar y promocionar la marca en el punto de venta",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Ejecución del lineamiento de marca en tienda: impulso, visibilidad, activaciones; el extremo de ejecutar de la dimensión de nivel.",
+   "incipiente": false
+  },
+  {
+   "id": "c1065",
+   "nombre": "Ejecutar actividades promocionales",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Campañas, eventos y activaciones en su nivel de ejecución (impulso, trade).",
+   "incipiente": false
+  },
+  {
+   "id": "c1118",
+   "nombre": "Vender y exhibir en punto de venta",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Impulso y promoción en el punto de venta; toca la exhibición, que el libro pone en la categoría de marca, pero el centro es vender.",
+   "incipiente": false
+  },
+  {
+   "id": "c0253",
+   "nombre": "Impulsar productos en punto de venta",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Una parte del ciclo de venta, el impulso y la degustación en tienda («Impulsa productos, asesora clientes y mantén puntos de venta top»); el libro ya nombra impulsar como extremo corto del ciclo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0863",
+   "nombre": "Hacer demostraciones de producto",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Parte del ciclo de venta: mostrar el producto y explicar sus beneficios.",
+   "incipiente": false
+  },
+  {
+   "id": "c0909",
+   "nombre": "Hacer degustaciones y demostraciones",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Impulsar el producto en el punto de venta, una parte del ciclo de venta; propio de mercaimpulsadoras de temporada.",
+   "incipiente": false
+  },
+  {
+   "id": "c1196",
+   "nombre": "Incentivar la compra",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "El impulso en punto de venta, parte mínima del ciclo; pesa en la mitad reciente por la temporada.",
+   "incipiente": false
+  },
+  {
+   "id": "c0657",
+   "nombre": "Surtir productos en puntos de venta",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Surtido y rotación en tienda, por mercaderistas.",
+   "incipiente": false
+  },
+  {
+   "id": "c0844",
+   "nombre": "Surtir y organizar producto en tienda",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Surtido en tienda («Repondrás productos para mantener todo en orden»), con la exhibición como borde hacia la marca.",
+   "incipiente": false
+  },
+  {
+   "id": "c0694",
+   "nombre": "Surtir y organizar productos",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Propiedad «Surtido y rotación».",
+   "incipiente": false
+  },
+  {
+   "id": "c0994",
+   "nombre": "Surtir y organizar estanterías",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Ubicar y reponer mercancía en estantería, en bodega, tienda y hotel.",
+   "incipiente": false
+  },
+  {
+   "id": "c0769",
+   "nombre": "Marcar y verificar precios",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Tarea del mercaderista que el libro no tenía junto al surtido y la rotación: marcar, cambiar y verificar el precio del producto en el punto de venta.",
+   "incipiente": false
+  },
+  {
+   "id": "c1062",
+   "nombre": "Surtir góndolas y mover carga de alimentos",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Dos tareas de la misma categoría reunidas: surtir y rotar en góndola (mercaderistas) y cargar y descargar alimentos (conductores) («Cargue y descargue de alimento para aves»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0576",
+   "nombre": "Surtir, rotar y rotular productos",
+   "decision": "nueva",
+   "categoria": "Exhibir, surtir e impulsar producto en el punto de venta",
+   "nota": "Surtido y rotación por fechas («lo primero en entrar es lo primero en salir»); el rotulado va con el empaque.",
+   "incipiente": false
+  },
+  {
+   "id": "c0134",
+   "nombre": "Tomar la orden y servir alimentos y bebidas",
+   "decision": "nueva",
+   "categoria": "Servir a la mesa",
+   "nota": "Atención al cliente de restaurante, que el libro contempla, pero agrega una propiedad propia del servicio a la mesa: tomar la orden, manejar la carta, recomendar platos y servir.",
+   "incipiente": false
+  },
+  {
+   "id": "c0462",
+   "nombre": "Servicio a la mesa",
+   "decision": "nueva",
+   "categoria": "Servir a la mesa",
+   "nota": "Atención presencial en restaurante, con el estilo de protocolo y etiqueta; se exige con experiencia en el mismo servicio.",
+   "incipiente": false
+  },
+  {
+   "id": "c0340",
+   "nombre": "Atender mesas",
+   "decision": "nueva",
+   "categoria": "Servir a la mesa",
+   "nota": "El servicio de mesa como oficio con pasos propios (montar mesas, tomar pedido, servir, línea de buffet), que el libro solo insinuaba al nombrar restaurantes.",
+   "incipiente": false
+  },
+  {
+   "id": "c0855",
+   "nombre": "Gestionar reservas y viajes",
+   "decision": "nueva",
+   "categoria": "Gestionar reservas, huéspedes y viajes",
+   "nota": "Atención de viajeros y huéspedes: reservas, cambios, check in, asesoría de destinos; el libro ya tiene recomendar el viaje. Cohesión baja (0,70): arrastra gastos de viaje y reservas con navieras.",
+   "incipiente": false
+  },
+  {
+   "id": "c0073",
+   "nombre": "Negociar con proveedores",
+   "decision": "nueva",
+   "categoria": "Comprar y negociar con proveedores",
+   "nota": "Es el peldaño alto de la escalera del libro (comprar y negociar precios), en analistas y jefes de compras.",
+   "incipiente": false
+  },
+  {
+   "id": "c0010",
+   "nombre": "Gestionar compras y abastecimiento",
+   "decision": "nueva",
+   "categoria": "Comprar y negociar con proveedores",
+   "nota": "El peldaño alto de la escalera del libro: compra y trato con proveedores. Arrastra algunos códigos de «proceso comercial» de ventas.",
+   "incipiente": false
+  },
+  {
+   "id": "c0111",
+   "nombre": "Gestionar compras",
+   "decision": "nueva",
+   "categoria": "Comprar y negociar con proveedores",
+   "nota": "Peldaño alto de la escalera: compra y trato con proveedores, con requisiciones y solicitudes de las áreas.",
+   "incipiente": false
+  },
+  {
+   "id": "c0229",
+   "nombre": "Elaborar y seguir órdenes de compra",
+   "decision": "nueva",
+   "categoria": "Comprar y negociar con proveedores",
+   "nota": "Propiedad «Compra y trato con proveedores».",
+   "incipiente": false
+  },
+  {
+   "id": "c0838",
+   "nombre": "Elaborar cuadros comparativos de cotizaciones",
+   "decision": "nueva",
+   "categoria": "Comprar y negociar con proveedores",
+   "nota": "Un instrumento de la compra que el libro no describía: comparar cotizaciones y ofertas de proveedores en un cuadro como insumo para decidir. Pocos casos, en analistas y auxiliares de compras; linda con Analizar información y hacer seguimiento.",
+   "incipiente": true
+  },
+  {
+   "id": "c0393",
+   "nombre": "Cotizar y evaluar proveedores",
+   "decision": "nueva",
+   "categoria": "Comprar y negociar con proveedores",
+   "nota": "Compra y trato con proveedores, el peldaño alto de la escalera de la categoría.",
+   "incipiente": false
+  },
+  {
+   "id": "c0146",
+   "nombre": "Asegurar el abastecimiento",
+   "decision": "nueva",
+   "categoria": "Comprar y negociar con proveedores",
+   "nota": "Peldaño alto de la escalera: garantizar disponibilidad de insumos y producto y tratar con proveedores («Identificar necesidades de abastecimiento y reportar novedades de inventario»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0770",
+   "nombre": "Gestionar documentación de comercio exterior",
+   "decision": "nueva",
+   "categoria": "Tramitar comercio exterior y aduanas",
+   "nota": "Declaraciones de importación, clasificación arancelaria, zona franca: un trámite con vocabulario y sistemas propios que el libro no recoge ni en documentos ni en abastecimiento.",
+   "incipiente": false
+  },
+  {
+   "id": "c0740",
+   "nombre": "Gestionar importaciones y exportaciones",
+   "decision": "nueva",
+   "categoria": "Tramitar comercio exterior y aduanas",
+   "nota": "Coordinar el proceso completo de importación y exportación y la nacionalización de mercancías; mismos cargos de analista de comercio exterior.",
+   "incipiente": false
+  },
+  {
+   "id": "c0330",
+   "nombre": "Gestionar compras y logística internacional",
+   "decision": "nueva",
+   "categoria": "Tramitar comercio exterior y aduanas",
+   "nota": "Peldaño alto de comprar y tratar con proveedores, con una dimensión que el libro no tiene: lo internacional (embarques, comercio exterior, proveedores de fuera).",
+   "incipiente": false
+  },
+  {
+   "id": "c1137",
+   "nombre": "Conocer la normativa aduanera",
+   "decision": "nueva",
+   "categoria": "Tramitar comercio exterior y aduanas",
+   "nota": "Norma legal como objeto de saber, en un campo que el libro no listaba: el aduanero, con documentación propia y trato con agencias de aduana y autoridades.",
+   "incipiente": false
+  },
+  {
+   "id": "c0031",
+   "nombre": "Gestionar la operación de transporte de carga",
+   "decision": "nueva",
+   "categoria": "Coordinar transporte y flota",
+   "nota": "Trabajo de oficina sobre el transporte: coordinar operaciones, negociar fletes, gestionar remesas y seguir servicios (despachador, analista de transporte). El libro tiene conducir y almacenar, no esto. El grupo arrastra ruido por la raíz de la palabra (portabilidad de líneas, bandas transportadoras).",
+   "incipiente": false
+  },
+  {
+   "id": "c0763",
+   "nombre": "Administrar la flota de vehículos",
+   "decision": "nueva",
+   "categoria": "Coordinar transporte y flota",
+   "nota": "Llevar inventario de la flota, recibirla y despacharla, gestionar flota propia y tercerizada. Va con la gestión de transporte que el libro no recoge.",
+   "incipiente": true
+  },
+  {
+   "id": "c0516",
+   "nombre": "Zonificar y enrutar vehículos",
+   "decision": "nueva",
+   "categoria": "Coordinar transporte y flota",
+   "nota": "Planear el movimiento de la mercancía con técnica de nombre propio («Conocimientos en ruteo, zonificación y tipologías vehiculares», arrume). El libro llega hasta inventarios y compras; esto agrega la planeación del transporte. Pocos casos y vocabulario propio.",
+   "incipiente": true
+  },
+  {
+   "id": "c1074",
+   "nombre": "Planificar y optimizar rutas",
+   "decision": "nueva",
+   "categoria": "Coordinar transporte y flota",
+   "nota": "En el libro la ruta se cumple; aquí se diseña («zonificación, enrutamiento masivo», control de tráfico) y se pide incluso al conductor.",
+   "incipiente": false
+  },
+  {
+   "id": "c0869",
+   "nombre": "Controlar la flota vehicular",
+   "decision": "nueva",
+   "categoria": "Coordinar transporte y flota",
+   "nota": "Cabe como seguimiento, con un objeto nuevo: la flota (llantas, kilometraje, mantenimientos, disponibilidad).",
+   "incipiente": false
+  },
+  {
+   "id": "c0882",
+   "nombre": "Cuidar el vehículo asignado",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Propiedad de cuidado del vehículo y de lo transportado.",
+   "incipiente": false
+  },
+  {
+   "id": "c0396",
+   "nombre": "Conducir moto para entregas",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Cabe como conducir un vehículo liviano, pero agrega que el vehículo lo pone el trabajador y con especificación: «Motocicleta modelo 2015 o más reciente, con cilindraje entre 125 cc y 200 cc». Cruza con la disponibilidad de medios propios.",
+   "incipiente": false
+  },
+  {
+   "id": "c0901",
+   "nombre": "Alistar y mover vehículos en patio",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Cabe como conducir, pero sin ruta: mover vehículos dentro de un patio o concesionario, tanquearlos y alistarlos.",
+   "incipiente": false
+  },
+  {
+   "id": "c0014",
+   "nombre": "Conducir vehículos de carga",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Conducción nombrada por tipo de vehículo y de caja («experiencia certificada como conductor de vehículos con caja Fuller», doble troque, tractomula, rutas nacionales), amarrada a licencia y años.",
+   "incipiente": false
+  },
+  {
+   "id": "c0486",
+   "nombre": "Hacer rutas de entrega",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Cumplimiento de ruta de distribución y recolección por conductores, auxiliares y mensajeros («operaciones de cargue y distribución tanto urbanas como entre ciudades»). Unos pocos códigos hablan de planear la ruta, no solo de cumplirla.",
+   "incipiente": false
+  },
+  {
+   "id": "c0374",
+   "nombre": "Conducir el vehículo de reparto",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Conducción de vehículos de distribución nombrados por referencia («distribución manejo de vehiculos NPR NHR»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0303",
+   "nombre": "Conducir vehículos de carga",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Vehículo nombrado por tipo y tonelaje, atado a la licencia C2 o C3 y a meses contados conduciendo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0845",
+   "nombre": "Transportar la mercancía segura y a tiempo",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Traslado seguro de carga y cuidado de lo transportado, propiedades del libro; asoman las mercancías peligrosas como caso aparte.",
+   "incipiente": false
+  },
+  {
+   "id": "c1090",
+   "nombre": "Conducir camiones por referencia (NHR, NPR)",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Vehículo nombrado por referencia, con años contados sobre él.",
+   "incipiente": false
+  },
+  {
+   "id": "c0270",
+   "nombre": "Inspeccionar y monitorear vehículos",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "La inspección diaria del vehículo y sus documentos encaja en el cuidado del vehículo; agrega el monitoreo de flota en tiempo real y por seguimiento satelital (controlador de tráfico), un trabajo de vigilar vehículos sin conducirlos.",
+   "incipiente": false
+  },
+  {
+   "id": "c0223",
+   "nombre": "Seguir y conocer rutas",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Cumplimiento de ruta, propiedad de la categoría. El grupo es algo disperso (rutas de visita de mercaderistas, escolta, GPS) pero el hilo es moverse por una ruta asignada.",
+   "incipiente": false
+  },
+  {
+   "id": "c0069",
+   "nombre": "Cumplir rutas y tiempos de entrega",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Cumplimiento de ruta, propiedad de la categoría, con el tiempo de entrega como medida.",
+   "incipiente": false
+  },
+  {
+   "id": "c0725",
+   "nombre": "Conducir buses de pasajeros y ambulancias",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Es conducir, pero el libro solo tenía carga y recolección: aquí lo transportado son personas (SITP, transporte masivo, ambulancias), con capacitación paga ofrecida por el empleador.",
+   "incipiente": false
+  },
+  {
+   "id": "c0726",
+   "nombre": "Conducir con seguridad vial",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Manejo defensivo, código representativo de la categoría.",
+   "incipiente": false
+  },
+  {
+   "id": "c1024",
+   "nombre": "Hacer entregas y mensajería",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Extiende la cadena del libro, que termina en el despacho, hasta la entrega al destinatario: domicilios, puerta a puerta, recolección de paquetes, diligencias.",
+   "incipiente": false
+  },
+  {
+   "id": "c0105",
+   "nombre": "Cumplir normas de tránsito",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Norma de la autoridad de tránsito acatada por conductores; código representativo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0895",
+   "nombre": "Conocer normas de tránsito",
+   "decision": "nueva",
+   "categoria": "Conducir vehículos y cumplir rutas de entrega",
+   "nota": "Norma de la autoridad de tránsito que el conductor debe acatar; se pide como conocimiento, pero para cumplirla, no para administrarla.",
+   "incipiente": false
+  },
+  {
+   "id": "c1179",
+   "nombre": "Conocer las rutas y direcciones de Bogotá",
+   "decision": "nueva",
+   "categoria": "Conocer la ciudad y sus rutas",
+   "nota": "Un saber del territorio (zonas, nomenclatura, malla vial) exigido como requisito a conductores, mensajeros y auxiliares de ruta. El libro tenía cumplir la ruta asignada, no conocer la ciudad; tampoco es conocimiento de un sector ni de un producto.",
+   "incipiente": false
+  },
+  {
+   "id": "c0420",
+   "nombre": "Conocer la ciudad y sus direcciones",
+   "decision": "nueva",
+   "categoria": "Conocer la ciudad y sus rutas",
+   "nota": "El libro tenía cumplir la ruta; aquí se pide como saber previo el conocimiento del territorio: direcciones, nomenclatura y zonas, a conductores, mensajeros y domiciliarios.",
+   "incipiente": false
+  },
+  {
+   "id": "c0050",
+   "nombre": "Operar montacargas con seguridad",
+   "decision": "nueva",
+   "categoria": "Operar montacargas",
+   "nota": "Coincide con «Operar montacargas eléctricos y de combustión» y el traslado seguro de carga.",
+   "incipiente": false
+  },
+  {
+   "id": "c0887",
+   "nombre": "Operar montacargas",
+   "decision": "nueva",
+   "categoria": "Operar montacargas",
+   "nota": "Máquina nombrada por tipo (contrabalanceado, pantógrafo, combustión), con preoperacional.",
+   "incipiente": false
+  },
+  {
+   "id": "c0888",
+   "nombre": "Operar montacargas de doble profundidad y pasillo angosto",
+   "decision": "nueva",
+   "categoria": "Operar montacargas",
+   "nota": "Máquina nombrada por referencia exacta; confirma que el saber vale para el equipo nombrado.",
+   "incipiente": false
+  },
+  {
+   "id": "c0208",
+   "nombre": "Operar montacargas eléctricos y de combustión",
+   "decision": "nueva",
+   "categoria": "Operar montacargas",
+   "nota": "Coincide con el código representativo; la máquina se nombra por tipo exacto («montacargas de pantógrafo y de combustión», «doble profundidad y contrabalanceado») y con meses contados.",
+   "incipiente": false
+  },
+  {
+   "id": "c0693",
+   "nombre": "Operar montacargas",
+   "decision": "nueva",
+   "categoria": "Operar montacargas",
+   "nota": "Código representativo de la categoría.",
+   "incipiente": false
+  },
+  {
+   "id": "c0786",
+   "nombre": "Operar máquina plana de confección",
+   "decision": "nueva",
+   "categoria": "Confeccionar con máquina de coser",
+   "nota": "Máquina nombrada por referencia (plana, dos agujas, plegadora) y exigida con experiencia sobre esa máquina concreta.",
+   "incipiente": false
+  },
+  {
+   "id": "c0127",
+   "nombre": "Operar fileteadora y collarín",
+   "decision": "nueva",
+   "categoria": "Confeccionar con máquina de coser",
+   "nota": "Máquinas de confección nombradas por referencia y exigidas con meses de manejo; el molino de carne entró por el verbo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0892",
+   "nombre": "Operar máquinas de impresión",
+   "decision": "nueva",
+   "categoria": "Imprimir y preparar tintas",
+   "nota": "Máquina fija de proceso nombrada por referencia (flexografía, gran formato), con alistamiento y ajuste según orden de producción.",
+   "incipiente": false
+  },
+  {
+   "id": "c1194",
+   "nombre": "Preparar tintas y controlar el color",
+   "decision": "nueva",
+   "categoria": "Imprimir y preparar tintas",
+   "nota": "Oficio de impresión flexográfica descrito por material y pasos (preparar tintas, medir viscosidad, hacer pruebas de color). La teoría del color del diseñador y del asesor de estilo entró por la palabra.",
+   "incipiente": false
+  },
+  {
+   "id": "c0527",
+   "nombre": "Manipular alimentos",
+   "decision": "nueva",
+   "categoria": "Cocinar y preparar alimentos y bebidas",
+   "nota": "Alistar, porcionar y controlar temperaturas en cocina. Varios códigos lo atan al curso o carné vigente, que es papel y no oficio.",
+   "incipiente": false
+  },
+  {
+   "id": "c0555",
+   "nombre": "Apoyar la preparación de alimentos",
+   "decision": "nueva",
+   "categoria": "Cocinar y preparar alimentos y bebidas",
+   "nota": "Cocina en posición de ayudante: alistamiento y apoyo a cocineros.",
+   "incipiente": false
+  },
+  {
+   "id": "c0876",
+   "nombre": "Elaborar pastelería, repostería y afines",
+   "decision": "nueva",
+   "categoria": "Cocinar y preparar alimentos y bebidas",
+   "nota": "Oficio de alimentos con técnica nombrada (masas, decoración, manga pastelera); el boncheo de rosas se coló por cercanía de palabras.",
+   "incipiente": false
+  },
+  {
+   "id": "c0784",
+   "nombre": "Elaborar productos de panadería",
+   "decision": "nueva",
+   "categoria": "Cocinar y preparar alimentos y bebidas",
+   "nota": "Oficio de alimentos con pasos nombrados: mezclado, amasado, reposo, horneado.",
+   "incipiente": false
+  },
+  {
+   "id": "c0548",
+   "nombre": "Preparar cocina fría y caliente",
+   "decision": "nueva",
+   "categoria": "Cocinar y preparar alimentos y bebidas",
+   "nota": "Preparación de alimentos con las estaciones de cocina nombradas; exigida con experiencia.",
+   "incipiente": false
+  },
+  {
+   "id": "c0898",
+   "nombre": "Preparar alimentos",
+   "decision": "nueva",
+   "categoria": "Cocinar y preparar alimentos y bebidas",
+   "nota": "Preparación y alistamiento de cocina («mise en place», según recetas), como el libro describe el oficio de alimentos.",
+   "incipiente": false
+  },
+  {
+   "id": "c0268",
+   "nombre": "Preparar y servir cafetería",
+   "decision": "nueva",
+   "categoria": "Cocinar y preparar alimentos y bebidas",
+   "nota": "Preparación de alimentos con dos polos que el libro no distingue: el servicio de tintos añadido a servicios generales y el oficio de barista con técnica nombrada («preparación de expreso»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0745",
+   "nombre": "Cocinar en parrilla, plancha y freidora",
+   "decision": "nueva",
+   "categoria": "Cocinar y preparar alimentos y bebidas",
+   "nota": "Técnica de cocción nombrada y equipo del oficio («picar, cortar, asar»); «alimentar aves en granja» entró por la palabra.",
+   "incipiente": false
+  },
+  {
+   "id": "c0508",
+   "nombre": "Preparar y manipular alimentos",
+   "decision": "nueva",
+   "categoria": "Cocinar y preparar alimentos y bebidas",
+   "nota": "Alistamiento de cocina con verbos del oficio («limpiar, cortar, freir», «pesaje y gramaje»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0438",
+   "nombre": "Cortar y porcionar carnes",
+   "decision": "nueva",
+   "categoria": "Cocinar y preparar alimentos y bebidas",
+   "nota": "Oficio con técnica, herramienta y vocabulario propios («sierra, molino, cortes, filete»), llamado «gremio de la Carnicería»; algún aviso ofrece enseñarlo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0979",
+   "nombre": "Preparar bebidas",
+   "decision": "nueva",
+   "categoria": "Cocinar y preparar alimentos y bebidas",
+   "nota": "Oficio de barra con receta («lectura de recetas, preparación de cocteles»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0715",
+   "nombre": "Manejar hornos y controlar la cocción",
+   "decision": "nueva",
+   "categoria": "Cocinar y preparar alimentos y bebidas",
+   "nota": "Oficio de panadería y cocina descrito por equipo y proceso (tiempos y temperaturas de horneo).",
+   "incipiente": false
+  },
+  {
+   "id": "c0386",
+   "nombre": "Drywall y mampostería",
+   "decision": "nueva",
+   "categoria": "Construir y terminar obra",
+   "nota": "Técnicas de obra con nombre (drywall, muros de ladrillo, pisos). Cohesión media, con ruido de aseo y vigilancia.",
+   "incipiente": false
+  },
+  {
+   "id": "c0343",
+   "nombre": "Enchapar y estucar",
+   "decision": "nueva",
+   "categoria": "Construir y terminar obra",
+   "nota": "Acabados de obra (enchape, estuco, pañete). Cohesión media: arrastra el armado de anchetas.",
+   "incipiente": false
+  },
+  {
+   "id": "c1054",
+   "nombre": "Preparar y vaciar concreto",
+   "decision": "nueva",
+   "categoria": "Construir y terminar obra",
+   "nota": "Material y proceso de obra con nombre (mortero, concreto, vaciado).",
+   "incipiente": false
+  },
+  {
+   "id": "c0305",
+   "nombre": "Ejecutar mampostería y obra",
+   "decision": "nueva",
+   "categoria": "Construir y terminar obra",
+   "nota": "Oficio de obra con técnica nombrada y criterio de ejecución («garantizando la correcta verticalidad, nivelación y espesor de las juntas»), obra blanca y gris.",
+   "incipiente": false
+  },
+  {
+   "id": "c0837",
+   "nombre": "Hacer resanes, estuco y remates",
+   "decision": "nueva",
+   "categoria": "Construir y terminar obra",
+   "nota": "Acabados de obra con técnica nombrada («resanar, estucar»), a menudo dentro del todero («plomería, pintura, electricidad, acabados, resanes»). Ruido menor: rebabar piezas plásticas.",
+   "incipiente": false
+  },
+  {
+   "id": "c0708",
+   "nombre": "Obra civil",
+   "decision": "nueva",
+   "categoria": "Construir y terminar obra",
+   "nota": "Material «obra»; va del ayudante que apoya al ingeniero que diseña y supervisa.",
+   "incipiente": false
+  },
+  {
+   "id": "c0836",
+   "nombre": "Aplicar recubrimientos e impermeabilizar",
+   "decision": "nueva",
+   "categoria": "Construir y terminar obra",
+   "nota": "Oficio de pintura y acabados por material (anticorrosivos, resinas, impermeabilizantes). Cohesión 0,60, con algo de ruido.",
+   "incipiente": false
+  },
+  {
+   "id": "c0345",
+   "nombre": "Calcular cantidades de obra y materiales",
+   "decision": "nueva",
+   "categoria": "Construir y terminar obra",
+   "nota": "El cálculo previo a la ejecución (cantidades de obra, necesidades de material, cargas), que va del «conteo básico» al cálculo de ingeniería, es una propiedad que el libro no nombraba.",
+   "incipiente": false
+  },
+  {
+   "id": "c0734",
+   "nombre": "Cortar, pulir y ensamblar piezas metálicas",
+   "decision": "nueva",
+   "categoria": "Trabajar el metal: soldar, armar y mecanizar",
+   "nota": "Oficio de metal descrito por verbos y materiales, como en el libro.",
+   "incipiente": false
+  },
+  {
+   "id": "c0718",
+   "nombre": "Instalar y soldar tuberías",
+   "decision": "nueva",
+   "categoria": "Trabajar el metal: soldar, armar y mecanizar",
+   "nota": "Oficio manual por material (tubería eléctrica, de cobre, de acero). Cohesión 0,68.",
+   "incipiente": false
+  },
+  {
+   "id": "c0358",
+   "nombre": "Soldar con proceso MIG y TIG",
+   "decision": "nueva",
+   "categoria": "Trabajar el metal: soldar, armar y mecanizar",
+   "nota": "Técnica nombrada del oficio; coincide con la cita ejemplar del libro.",
+   "incipiente": false
+  },
+  {
+   "id": "c0609",
+   "nombre": "Soldar",
+   "decision": "nueva",
+   "categoria": "Trabajar el metal: soldar, armar y mecanizar",
+   "nota": "Técnica nombrada del oficio (electrodo revestido, Flux Core, láser, autógena, oxicorte).",
+   "incipiente": false
+  },
+  {
+   "id": "c0150",
+   "nombre": "Armar estructuras metálicas",
+   "decision": "nueva",
+   "categoria": "Trabajar el metal: soldar, armar y mecanizar",
+   "nota": "Oficio de metal: corte, armado, ensamble y soldadura de estructuras.",
+   "incipiente": false
+  },
+  {
+   "id": "c1134",
+   "nombre": "Ensamblar y fabricar piezas mecánicas",
+   "decision": "nueva",
+   "categoria": "Trabajar el metal: soldar, armar y mecanizar",
+   "nota": "Metalmecánica: fabricar en torno, rectificar, montar rodamientos, ensamblar a mano.",
+   "incipiente": false
+  },
+  {
+   "id": "c1101",
+   "nombre": "Operar y programar torno y máquinas CNC",
+   "decision": "nueva",
+   "categoria": "Trabajar el metal: soldar, armar y mecanizar",
+   "nota": "El torno y la fresa convencionales del libro aparecen junto al control numérico, donde el oficio incluye programar la máquina («Programación y operación de máquinas CNC», «centros de mecanizado de 4 ejes»).",
+   "incipiente": false
+  },
+  {
+   "id": "c1007",
+   "nombre": "Operar máquinas de taller y de obra",
+   "decision": "nueva",
+   "categoria": "Trabajar el metal: soldar, armar y mecanizar",
+   "nota": "Máquinas nombradas por referencia (fresadora, troqueladora, minicargador, retroexcavadora, sierra); el torno y la fresa lindan con el oficio metalmecánico.",
+   "incipiente": false
+  },
+  {
+   "id": "c0004",
+   "nombre": "Programar PLC, CNC y lenguajes de software",
+   "decision": "nueva",
+   "categoria": "Trabajar el metal: soldar, armar y mecanizar",
+   "nota": "El libro tenía programar como construir software. Aquí la programación entra al taller: PLC, tornos CNC con Mastercam, Mazatrol y programación conversacional, pedida a torneros e instrumentistas. Cohesión al límite (0,60): junta eso con C#, Kotlin o Flutter.",
+   "incipiente": true
+  },
+  {
+   "id": "c0141",
+   "nombre": "Hacer instalaciones eléctricas",
+   "decision": "nueva",
+   "categoria": "Instalar y mantener sistemas eléctricos",
+   "nota": "Oficio descrito por verbos y materiales (instalar, cablear, conectar, montar), afín a «montar redes de baja tensión»; algunas citas lo llevan al mantenimiento eléctrico.",
+   "incipiente": false
+  },
+  {
+   "id": "c0498",
+   "nombre": "Instalar sistemas y tableros eléctricos",
+   "decision": "nueva",
+   "categoria": "Instalar y mantener sistemas eléctricos",
+   "nota": "Oficio eléctrico con técnica y material nombrados: tableros, acometidas, luminarias, arneses.",
+   "incipiente": false
+  },
+  {
+   "id": "c0482",
+   "nombre": "Montar redes eléctricas de baja y media tensión",
+   "decision": "nueva",
+   "categoria": "Instalar y mantener sistemas eléctricos",
+   "nota": "«Montar redes de baja tensión» es código del libro; suma media tensión y subestaciones.",
+   "incipiente": false
+  },
+  {
+   "id": "c0231",
+   "nombre": "Conocer electricidad básica",
+   "decision": "nueva",
+   "categoria": "Instalar y mantener sistemas eléctricos",
+   "nota": "Base técnica de electricidad y mecánica del todero y del auxiliar de mantenimiento.",
+   "incipiente": false
+  },
+  {
+   "id": "c0537",
+   "nombre": "Conocer electricidad industrial",
+   "decision": "nueva",
+   "categoria": "Instalar y mantener sistemas eléctricos",
+   "nota": "La «base técnica de electricidad y mecánica» del libro, pedida como conocimiento al técnico de mantenimiento (control, neumática, instrumentación).",
+   "incipiente": false
+  },
+  {
+   "id": "c0389",
+   "nombre": "Hacer mantenimiento eléctrico y electromecánico",
+   "decision": "nueva",
+   "categoria": "Instalar y mantener sistemas eléctricos",
+   "nota": "Par preventivo y correctivo sobre sistema eléctrico, lado del técnico especializado.",
+   "incipiente": false
+  },
+  {
+   "id": "c1071",
+   "nombre": "Reparar equipos y sistemas eléctricos",
+   "decision": "nueva",
+   "categoria": "Instalar y mantener sistemas eléctricos",
+   "nota": "Diagnóstico y reparación en sistema eléctrico, de vehículos y de instalaciones.",
+   "incipiente": false
+  },
+  {
+   "id": "c0500",
+   "nombre": "Instalar redes y servicios de telecomunicaciones",
+   "decision": "nueva",
+   "categoria": "Instalar redes de telecomunicaciones",
+   "nota": "Oficio manual con técnica y material propios, cercano a «montar redes de baja tensión», pero agrega un material que el libro no lista: fibra óptica, cableado estructurado e instalación de internet y televisión en casa del cliente.",
+   "incipiente": false
+  },
+  {
+   "id": "c0949",
+   "nombre": "Conocer redes de telecomunicaciones y fibra óptica",
+   "decision": "nueva",
+   "categoria": "Instalar redes de telecomunicaciones",
+   "nota": "Agrega a la infraestructura la capa física de las redes: fibra óptica, cableado estructurado, microondas, con cargos de empalmador y de centro de operaciones. Se pide como conocimiento, no como programa.",
+   "incipiente": false
+  },
+  {
+   "id": "c1085",
+   "nombre": "Jardinería y labores de cultivo",
+   "decision": "nueva",
+   "categoria": "Cultivar y cuidar plantas",
+   "nota": "Oficio de manos con un material que el libro no tenía, la planta viva y el suelo: podar, guadañar, fertilizar, desbotonar, armar ramos. El libro solo recogía las flores como sector («Conocer el manejo de flores»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0804",
+   "nombre": "Controlar plagas y fumigar cultivos",
+   "decision": "nueva",
+   "categoria": "Cultivar y cuidar plantas",
+   "nota": "Agrega un oficio agrícola que el libro no tenía entre sus materiales: monitorear el cultivo, manejo integrado de plagas, fumigación. Pocos casos, en floricultura y jardinería.",
+   "incipiente": true
+  },
+  {
+   "id": "c0772",
+   "nombre": "Experiencia en labores agrícolas y de campo",
+   "decision": "nueva",
+   "categoria": "Cultivar y cuidar plantas",
+   "nota": "Se pide sobre todo como haber trabajado en el ramo (flores, cultivos, granjas). Rasgo incipiente: asoman saberes del oficio agrícola (horticultura, buenas prácticas agropecuarias) que el libro no describe entre los oficios de manos.",
+   "incipiente": true
+  },
+  {
+   "id": "c0160",
+   "nombre": "Monitorear cámaras y sistemas CCTV",
+   "decision": "nueva",
+   "categoria": "Vigilar y controlar accesos",
+   "nota": "Agrega la vigilancia mediada por equipos: monitoreo de cámaras, alarmas y «medios tecnológicos», con un cargo propio de operador. El libro describe rondas y control de acceso en persona.",
+   "incipiente": false
+  },
+  {
+   "id": "c0380",
+   "nombre": "Controlar ingreso, salida y flujo de vehículos",
+   "decision": "nueva",
+   "categoria": "Vigilar y controlar accesos",
+   "nota": "Pesa el control de entrada y salida de vehículos del libro; arrastra asignación de vehículos, paleteros de obra y trámite de ambulancias.",
+   "incipiente": false
+  },
+  {
+   "id": "c0403",
+   "nombre": "Hacer rondas y vigilar instalaciones",
+   "decision": "nueva",
+   "categoria": "Vigilar y controlar accesos",
+   "nota": "Custodia de instalaciones y bienes ajenos por guardas («Vigilar y proteger las instalaciones asignadas, controlando el acceso de personas y vehículos»), con el código del libro «Hacer rondas de vigilancia».",
+   "incipiente": false
+  },
+  {
+   "id": "c0356",
+   "nombre": "Controlar el acceso de personas y vehículos",
+   "decision": "nueva",
+   "categoria": "Vigilar y controlar accesos",
+   "nota": "Control de entrada y salida en portería, recepción y vigilancia («Controlar el ingreso y salida de personal y clientes»); aparece el software de control de accesos como herramienta.",
+   "incipiente": false
+  },
+  {
+   "id": "c1126",
+   "nombre": "Monitorear por plataformas",
+   "decision": "nueva",
+   "categoria": "Vigilar y controlar accesos",
+   "nota": "Cabe como uso de un programa propio del oficio, pero agrega una relación que el libro no nombra: vigilar en tiempo real a través de la plataforma (enlaces de red, eventos de seguridad, cámaras). Sale del cargo «Operador de medios tecnológicos» y de monitoreo de redes; cohesión media, mezcla vigilancia e infraestructura.",
+   "incipiente": true
+  },
+  {
+   "id": "c0840",
+   "nombre": "Conocer el sector de seguridad privada",
+   "decision": "nueva",
+   "categoria": "Vigilar y controlar accesos",
+   "nota": "Coincide con «Conocer el gremio de la vigilancia privada»; reúne normatividad, experiencia en el sector y coordinación.",
+   "incipiente": false
+  },
+  {
+   "id": "c0324",
+   "nombre": "Dispensar medicamentos",
+   "decision": "nueva",
+   "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "nota": "Entregar medicamentos e insumos bajo norma, incluidos los de alto costo y controlados. No es valorar ni tratar pacientes ni mover mercancía corriente; el libro no tiene farmacia.",
+   "incipiente": false
+  },
+  {
+   "id": "c0919",
+   "nombre": "Recibir y manejar dispositivos médicos e instrumental",
+   "decision": "nueva",
+   "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "nota": "Recepción técnica, almacenamiento y control de medicamentos, dispositivos e instrumental. Se mezcla algo de mantenimiento de equipos biomédicos.",
+   "incipiente": false
+  },
+  {
+   "id": "c0806",
+   "nombre": "Dispensar medicamentos y operar la droguería",
+   "decision": "nueva",
+   "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "nota": "Oficio con nombre propio que el libro no recoge: no es cuidar pacientes ni vender a secas, sino dispensar, aplicar los «procesos técnicos y administrativos definidos para la operación de droguerías» y dirigir técnicamente la farmacia.",
+   "incipiente": false
+  },
+  {
+   "id": "c0691",
+   "nombre": "Administrar y dispensar medicamentos",
+   "decision": "nueva",
+   "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "nota": "Administrar medicamentos según prescripción es tratamiento, pero el grupo suma la farmacia: recepción técnica, dispensación, orientación al usuario y custodia de medicamentos de control especial («garantizando la trazabilidad entre físico, sistema y documentación»). Agrega el servicio farmacéutico como lugar de la atención.",
+   "incipiente": false
+  },
+  {
+   "id": "c0446",
+   "nombre": "Controlar inventarios de medicamentos",
+   "decision": "nueva",
+   "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "nota": "Inventario y control de existencias con la farmacia como lugar («Conocimientos en recepción, almacenamiento, despacho, distribución y control de inventarios de medicamentos»).",
+   "incipiente": false
+  },
+  {
+   "id": "c1049",
+   "nombre": "Recibir y almacenar medicamentos",
+   "decision": "nueva",
+   "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "nota": "El mismo recibir, almacenar y alistar, pero sobre una mercancía regulada: medicamentos controlados y de alto costo, almacenados «según normas de conservación». El libro no tenía la condición de conservación ni la mercancía sujeta a norma sanitaria.",
+   "incipiente": false
+  },
+  {
+   "id": "c0130",
+   "nombre": "Controlar inventarios de farmacia",
+   "decision": "nueva",
+   "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "nota": "Control de existencias en farmacia, con conteo diario y condiciones de temperatura y humedad.",
+   "incipiente": false
+  },
+  {
+   "id": "c0848",
+   "nombre": "Manejar la cadena de frío",
+   "decision": "nueva",
+   "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "nota": "Condición de conservación con nombre propio que el libro no tenía, ligada a medicamentos y alimentos («control de cadena de frío y medicamentos de control especial»). Es la misma propiedad que agrega c1049.",
+   "incipiente": false
+  },
+  {
+   "id": "c0264",
+   "nombre": "Conocer medicamentos y productos farmacéuticos",
+   "decision": "nueva",
+   "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "nota": "Conocimiento del producto y del ramo (farmacología, farmacovigilancia, operación de droguerías).",
+   "incipiente": false
+  },
+  {
+   "id": "c0811",
+   "nombre": "Conocer la normatividad farmacéutica",
+   "decision": "nueva",
+   "categoria": "Dispensar medicamentos y llevar el servicio farmacéutico",
+   "nota": "Norma del campo de salud exigida a regentes y auxiliares de farmacia («Conocimientos en normatividad, dispensación y almacenamiento de medicamentos de alto costo y controlados»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0512",
+   "nombre": "Gestionar y autorizar citas y servicios médicos",
+   "decision": "nueva",
+   "categoria": "Tramitar autorizaciones, cuentas y remisiones en salud",
+   "nota": "Cabe en la lógica administrativa del sistema de salud, pero agrega una dimensión: auxiliares de enfermería que no cuidan sino que agendan y autorizan servicios desde un centro de contacto («realizando autorizaciones de servicios de salud (hospitalarios, ambulatorios y de alto costo)»). El saber clínico se usa para tramitar a distancia.",
+   "incipiente": false
+  },
+  {
+   "id": "c0532",
+   "nombre": "Conocer referencia y contrarreferencia",
+   "decision": "nueva",
+   "categoria": "Tramitar autorizaciones, cuentas y remisiones en salud",
+   "nota": "Un proceso administrativo del sistema de salud con nombre propio, la remisión de pacientes entre instituciones, exigido como saber («Debes tener claro qué es referencia y contrarreferencia»). El libro incluía la lógica administrativa de la atención, pero no este proceso; casi todo viene de un mismo empleador.",
+   "incipiente": false
+  },
+  {
+   "id": "c0958",
+   "nombre": "Facturar y auditar cuentas médicas",
+   "decision": "nueva",
+   "categoria": "Tramitar autorizaciones, cuentas y remisiones en salud",
+   "nota": "Facturación, pero dentro de la lógica del sistema de salud: cuentas médicas, radicación, autorizaciones y auditoría concurrente. Es un ciclo administrativo propio que pide saber clínico y no está en las propiedades del libro.",
+   "incipiente": false
+  },
+  {
+   "id": "c0713",
+   "nombre": "Aplicar manuales tarifarios",
+   "decision": "nueva",
+   "categoria": "Tramitar autorizaciones, cuentas y remisiones en salud",
+   "nota": "Cabe en facturación, pero agrega un instrumento propio de las cuentas médicas: «Aplicar correctamente los manuales tarifarios ISS y SOAT». Arrastra manuales técnicos de otro tipo.",
+   "incipiente": true
+  },
+  {
+   "id": "c0485",
+   "nombre": "Manejar plataformas del Estado (MIPRES, MUISCA)",
+   "decision": "nueva",
+   "categoria": "Tramitar autorizaciones, cuentas y remisiones en salud",
+   "nota": "Cabe como programa propio de un oficio, pero agrega la plataforma oficial de trámite obligatorio en un sector regulado (salud, impuestos). Pocos casos y ruido (Incoterms, mercaimpulso).",
+   "incipiente": true
+  },
+  {
+   "id": "c0717",
+   "nombre": "Manejar equipos de laboratorio",
+   "decision": "nueva",
+   "categoria": "Analizar en laboratorio con equipos e instrumentos",
+   "nota": "El libro nombra el laboratorio solo como lugar. Aquí hay un saber propio: operar y verificar instrumentos analíticos («UV, IR, Karl Fischer y cromatografía») para obtener un resultado, no para producir ni para atender pacientes. El grupo arrastra equipos estéticos y de diagnóstico automotor.",
+   "incipiente": true
+  },
+  {
+   "id": "c0365",
+   "nombre": "Hacer análisis fisicoquímicos",
+   "decision": "nueva",
+   "categoria": "Analizar en laboratorio con equipos e instrumentos",
+   "nota": "Trabajo de laboratorio de calidad sobre materias primas y producto terminado: medir, ensayar e interpretar resultados. El libro no tiene laboratorio industrial.",
+   "incipiente": false
+  },
+  {
+   "id": "c1174",
+   "nombre": "Hacer análisis microbiológicos",
+   "decision": "nueva",
+   "categoria": "Analizar en laboratorio con equipos e instrumentos",
+   "nota": "Análisis de laboratorio sobre alimentos y muestras; una parte es título de bacteriología y laboratorio clínico.",
+   "incipiente": false
+  },
+  {
+   "id": "c0247",
+   "nombre": "Tomar y procesar muestras de laboratorio",
+   "decision": "nueva",
+   "categoria": "Analizar en laboratorio con equipos e instrumentos",
+   "nota": "La toma de muestras clínicas está en el libro, pero el grupo agrega el laboratorio que no atiende pacientes: muestras de agua, análisis de calidad y un equipo nombrado («manejo de HPLC (cromatografía líquida de alta eficiencia)»). Amplía con el laboratorio de control de calidad.",
+   "incipiente": false
+  },
+  {
+   "id": "c0584",
+   "nombre": "Tomar muestras",
+   "decision": "nueva",
+   "categoria": "Analizar en laboratorio con equipos e instrumentos",
+   "nota": "«Tomar muestras» es código del libro en cuidado de pacientes y predominan laboratorio clínico y enfermería. Una parte menor son muestras de proceso industrial (bobinas, caldera), que irían a control de calidad.",
+   "incipiente": false
+  },
+  {
+   "id": "c0190",
+   "nombre": "Verificar que el producto o el trabajo cumple la especificación",
+   "decision": "nueva",
+   "categoria": "Inspeccionar y controlar la calidad",
+   "nota": "Revisar lo hecho por otros contra ficha técnica, plano, estándar de calidad o buenas prácticas de manufactura. No es cumplir la norma propia ni administrar un sistema de gestión, y el libro solo tiene verificar la pieza propia.",
+   "incipiente": false
+  },
+  {
+   "id": "c0961",
+   "nombre": "Verificar medidas y tolerancias",
+   "decision": "nueva",
+   "categoria": "Inspeccionar y controlar la calidad",
+   "nota": "Medir con instrumento y comparar con la tolerancia o el estándar del producto. Cohesión 0,61: se cuelan verificar cifras contables y calibrar llantas.",
+   "incipiente": false
+  },
+  {
+   "id": "c0188",
+   "nombre": "Verificar la calidad del producto",
+   "decision": "nueva",
+   "categoria": "Inspeccionar y controlar la calidad",
+   "nota": "No es cuidar la pieza propia sino revisar producto en proceso, terminado o recibido contra un estándar: «Inspeccionar los productos para garantizar que cumplan con los estándares de calidad». El libro solo tiene la verificación del trabajo propio.",
+   "incipiente": false
+  },
+  {
+   "id": "c0143",
+   "nombre": "Hacer control de calidad",
+   "decision": "nueva",
+   "categoria": "Inspeccionar y controlar la calidad",
+   "nota": "El control de calidad aparece como función y como cargo (analista, inspector), con conocimiento propio («Conocer control de calidad»); ninguna categoría del libro lo recoge como tarea sobre el producto de otros.",
+   "incipiente": false
+  },
+  {
+   "id": "c0826",
+   "nombre": "Pesar e inspeccionar materias primas",
+   "decision": "nueva",
+   "categoria": "Inspeccionar y controlar la calidad",
+   "nota": "Inspección de lo que entra al proceso: pesar, verificar y analizar materias primas, en cargos de calidad y de cocina. Toca el recibo de mercancía, pero el centro es juzgar si cumple.",
+   "incipiente": false
+  },
+  {
+   "id": "c1068",
+   "nombre": "Inspeccionar y verificar procesos productivos",
+   "decision": "nueva",
+   "categoria": "Inspeccionar y controlar la calidad",
+   "nota": "Juzgar el trabajo o el producto de otros contra un patrón, en inspectores y analistas de calidad y supervisores («validando los procesos y realizando patrones de calidad», «Auditar los procesos de devoluciones»). El libro solo tiene la verificación de la pieza propia. Entra algo de ruido (check-in y check-out).",
+   "incipiente": false
+  },
+  {
+   "id": "c0006",
+   "nombre": "Gestionar productos no conformes",
+   "decision": "nueva",
+   "categoria": "Inspeccionar y controlar la calidad",
+   "nota": "Identificar, separar y reportar lo defectuoso y abrir acciones correctivas («Identificar y separar las canastillas defectuosas, reportando oportunamente las novedades») en inspectores y analistas de calidad. Es juicio sobre el producto ajeno, que el libro no recoge. Ruido por parecido de palabra: manejo de objeciones de venta.",
+   "incipiente": false
+  },
+  {
+   "id": "c0047",
+   "nombre": "Inspeccionar la calidad de piezas y producto",
+   "decision": "nueva",
+   "categoria": "Inspeccionar y controlar la calidad",
+   "nota": "El libro tenía verificar la pieza propia; aquí la verificación se vuelve tarea u oficio (inspector de calidad) y recae sobre materia prima, producto en proceso y trabajo de otros.",
+   "incipiente": false
+  },
+  {
+   "id": "c0697",
+   "nombre": "Verificar cantidades, medidas y estado del material",
+   "decision": "nueva",
+   "categoria": "Inspeccionar y controlar la calidad",
+   "nota": "Es la verificación que evita el error, pero puesta antes de producir y sobre el material, no sobre la pieza terminada («verificar los materiales antes de iniciar el proceso», «Verificar medidas, alineación y acabado de las piezas soldadas»). Agrega el momento de la verificación: previa, en proceso y final.",
+   "incipiente": false
+  },
+  {
+   "id": "c1159",
+   "nombre": "Publicar vacantes",
+   "decision": "nueva",
+   "categoria": "Buscar, seleccionar y contratar personal",
+   "nota": "Parte del proceso de selección de personal: publicar en portales y filtrar hojas de vida.",
+   "incipiente": false
+  },
+  {
+   "id": "c0975",
+   "nombre": "Hacer selección masiva",
+   "decision": "nueva",
+   "categoria": "Buscar, seleccionar y contratar personal",
+   "nota": "Selección de personal con el volumen como rasgo, dimensión que el libro ya tiene para estos procesos.",
+   "incipiente": false
+  },
+  {
+   "id": "c0436",
+   "nombre": "Manejar fuentes de reclutamiento",
+   "decision": "nueva",
+   "categoria": "Buscar, seleccionar y contratar personal",
+   "nota": "Parte del proceso de selección: buscar candidatos en portales y LinkedIn.",
+   "incipiente": false
+  },
+  {
+   "id": "c1038",
+   "nombre": "Hacer seguimiento a candidatos",
+   "decision": "nueva",
+   "categoria": "Buscar, seleccionar y contratar personal",
+   "nota": "Parte de selección de personal en cargos de reclutador; tiene también del verbo seguir de la categoría de seguimiento.",
+   "incipiente": false
+  },
+  {
+   "id": "c1123",
+   "nombre": "Apoyar selección y contratación",
+   "decision": "nueva",
+   "categoria": "Buscar, seleccionar y contratar personal",
+   "nota": "Selección y contratación de personal, en posición de apoyo (practicantes y auxiliares).",
+   "incipiente": false
+  },
+  {
+   "id": "c0153",
+   "nombre": "Procesos de reclutamiento y selección",
+   "decision": "nueva",
+   "categoria": "Buscar, seleccionar y contratar personal",
+   "nota": "Propiedad «Selección y contratación de personal», de principio a fin.",
+   "incipiente": false
+  },
+  {
+   "id": "c1000",
+   "nombre": "Reclutar y contratar personal, a veces masivo",
+   "decision": "nueva",
+   "categoria": "Buscar, seleccionar y contratar personal",
+   "nota": "A la selección del libro le suma el volumen («reclutamiento masivo») y la programación del personal según el cliente, propios de temporales y temporadas.",
+   "incipiente": false
+  },
+  {
+   "id": "c0095",
+   "nombre": "Hacer entrevistas por competencias",
+   "decision": "nueva",
+   "categoria": "Buscar, seleccionar y contratar personal",
+   "nota": "Selección de personal, con una técnica nombrada (entrevista por competencias); arrastra aplicar encuestas, que es otra cosa.",
+   "incipiente": false
+  },
+  {
+   "id": "c0173",
+   "nombre": "Buscar y citar candidatos",
+   "decision": "nueva",
+   "categoria": "Buscar, seleccionar y contratar personal",
+   "nota": "Selección de personal: reclutar, perfilar, verificar referencias.",
+   "incipiente": false
+  },
+  {
+   "id": "c0696",
+   "nombre": "Filtrar hojas de vida",
+   "decision": "nueva",
+   "categoria": "Buscar, seleccionar y contratar personal",
+   "nota": "Selección de personal: preselección en procesos masivos.",
+   "incipiente": false
+  },
+  {
+   "id": "c0317",
+   "nombre": "Manejar portales y plataformas de reclutamiento",
+   "decision": "nueva",
+   "categoria": "Buscar, seleccionar y contratar personal",
+   "nota": "Programa propio de un oficio (portales de empleo, bases de candidatos, ATS).",
+   "incipiente": false
+  },
+  {
+   "id": "c0667",
+   "nombre": "Liquidar y gestionar nómina",
+   "decision": "nueva",
+   "categoria": "Liquidar nómina y administrar personal",
+   "nota": "Proceso de nómina con su programa; la cita marca el volumen («nóminas de más de 500 colaboradores»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0370",
+   "nombre": "Gestionar afiliaciones a seguridad social",
+   "decision": "nueva",
+   "categoria": "Liquidar nómina y administrar personal",
+   "nota": "Parte del proceso de nómina y personal: afiliaciones, novedades y prestaciones sociales.",
+   "incipiente": false
+  },
+  {
+   "id": "c0707",
+   "nombre": "Liquidar nómina y prestaciones sociales",
+   "decision": "nueva",
+   "categoria": "Liquidar nómina y administrar personal",
+   "nota": "Coincide con «liquidar nómina», con seguridad social y parafiscales.",
+   "incipiente": false
+  },
+  {
+   "id": "c0513",
+   "nombre": "Procesos de nómina",
+   "decision": "nueva",
+   "categoria": "Liquidar nómina y administrar personal",
+   "nota": "Propiedad «Liquidación de nómina».",
+   "incipiente": false
+  },
+  {
+   "id": "c0629",
+   "nombre": "Gestionar novedades de nómina",
+   "decision": "nueva",
+   "categoria": "Liquidar nómina y administrar personal",
+   "nota": "Parte del ciclo de nómina: consolidar, validar y reportar novedades.",
+   "incipiente": false
+  },
+  {
+   "id": "c0972",
+   "nombre": "Liquidar nómina",
+   "decision": "nueva",
+   "categoria": "Liquidar nómina y administrar personal",
+   "nota": "Liquidación de nómina, código representativo de la categoría.",
+   "incipiente": false
+  },
+  {
+   "id": "c0709",
+   "nombre": "Gestionar y recobrar incapacidades",
+   "decision": "nueva",
+   "categoria": "Liquidar nómina y administrar personal",
+   "nota": "Liquidación de nómina e incapacidades, propiedad de la categoría; el énfasis está en el recobro ante entidades.",
+   "incipiente": false
+  },
+  {
+   "id": "c0660",
+   "nombre": "Gestionar novedades de personal",
+   "decision": "nueva",
+   "categoria": "Liquidar nómina y administrar personal",
+   "nota": "Vacaciones, permisos e incapacidades como insumo de la nómina. «Presentar hoja de vida actualizada» es una frase del aviso que se coló.",
+   "incipiente": false
+  },
+  {
+   "id": "c0905",
+   "nombre": "Gestionar procesos de talento humano",
+   "decision": "nueva",
+   "categoria": "Liquidar nómina y administrar personal",
+   "nota": "La parte de personal de la categoría, de practicante a generalista.",
+   "incipiente": false
+  },
+  {
+   "id": "c0285",
+   "nombre": "Apoyar actividades de bienestar y ambiente de trabajo seguro",
+   "decision": "nueva",
+   "categoria": "Liquidar nómina y administrar personal",
+   "nota": "Cabe en los procesos de personal, pero agrega algo que el libro no describe: bienestar y clima laboral (planear actividades, bienestar emocional), junto al apoyo en seguridad y salud en el trabajo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0059",
+   "nombre": "Conocer seguridad social",
+   "decision": "nueva",
+   "categoria": "Liquidar nómina y administrar personal",
+   "nota": "Norma legal del campo laboral; es código representativo del libro.",
+   "incipiente": false
+  },
+  {
+   "id": "c0259",
+   "nombre": "Conocer la legislación laboral",
+   "decision": "nueva",
+   "categoria": "Liquidar nómina y administrar personal",
+   "nota": "La norma como objeto de saber; coincide con «Conocer la norma laboral y de seguridad social».",
+   "incipiente": false
+  },
+  {
+   "id": "c0277",
+   "nombre": "Gestionar cobros y pagos",
+   "decision": "nueva",
+   "categoria": "Cobrar y recuperar cartera",
+   "nota": "Cobranza, recaudo, consignaciones y pagos: la propiedad de tesorería, pagos y cartera. En tienda se toca con el manejo de caja.",
+   "incipiente": false
+  },
+  {
+   "id": "c0099",
+   "nombre": "Cobrar cartera",
+   "decision": "nueva",
+   "categoria": "Cobrar y recuperar cartera",
+   "nota": "Recaudo de cartera vencida o castigada, mucho por centro de contacto; propiedad de tesorería, pagos y cartera.",
+   "incipiente": false
+  },
+  {
+   "id": "c0939",
+   "nombre": "Recaudar y cobrar a clientes",
+   "decision": "nueva",
+   "categoria": "Cobrar y recuperar cartera",
+   "nota": "Recaudo, aplicación de pagos y cobro en cargos de cartera; propiedad de tesorería, pagos y cartera.",
+   "incipiente": false
+  },
+  {
+   "id": "c0602",
+   "nombre": "Recuperar cartera",
+   "decision": "nueva",
+   "categoria": "Cobrar y recuperar cartera",
+   "nota": "Cobro y recuperación de cartera; código del libro «Recaudar cartera y registrar la gestión».",
+   "incipiente": false
+  },
+  {
+   "id": "c1191",
+   "nombre": "Negociar acuerdos de pago",
+   "decision": "nueva",
+   "categoria": "Cobrar y recuperar cartera",
+   "nota": "Cabe en cartera, pero el cobro es aquí una negociación con el deudor: «proponer alternativas de normalización de cartera». El libro describe la cartera como registro y recaudo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0991",
+   "nombre": "Elaborar informes de cartera",
+   "decision": "nueva",
+   "categoria": "Cobrar y recuperar cartera",
+   "nota": "Parte del proceso de cartera («Elaborar y actualizar informes de cartera en Excel»). Ruido menor por el verbo elaborar (memorias de cálculo, calendarios editoriales).",
+   "incipiente": false
+  },
+  {
+   "id": "c0760",
+   "nombre": "Hacer seguimiento a pagos y compromisos de pago",
+   "decision": "nueva",
+   "categoria": "Cobrar y recuperar cartera",
+   "nota": "Recaudo de cartera y control de pagos, afín a «Recaudar cartera y registrar la gestión»; el verbo seguir lo acerca a Analizar información y hacer seguimiento.",
+   "incipiente": false
+  },
+  {
+   "id": "c0211",
+   "nombre": "Gestionar cartera y recaudo",
+   "decision": "nueva",
+   "categoria": "Cobrar y recuperar cartera",
+   "nota": "Tesorería, pagos y cartera: recaudo y seguimiento, incluida la cartera en mora.",
+   "incipiente": false
+  },
+  {
+   "id": "c1195",
+   "nombre": "Negociar acuerdos de pago con deudores",
+   "decision": "nueva",
+   "categoria": "Cobrar y recuperar cartera",
+   "nota": "Agrega la negociación para cobrar: persuadir al deudor y cerrar un acuerdo de pago. El libro negocia para vender; aquí el cierre es un compromiso de pago.",
+   "incipiente": false
+  },
+  {
+   "id": "c0685",
+   "nombre": "Analizar y tramitar solicitudes de crédito",
+   "decision": "nueva",
+   "categoria": "Evaluar y tramitar créditos",
+   "nota": "El libro tenía cartera y recaudo, pero no el otorgamiento: evaluar solicitudes, aplicar políticas de crédito, radicar. Es un proceso que se cuenta en plata y está antes de la cartera. Se cuelan las notas crédito, que son contables.",
+   "incipiente": false
+  },
+  {
+   "id": "c0505",
+   "nombre": "Analizar rentabilidad y cifras financieras",
+   "decision": "nueva",
+   "categoria": "Analizar finanzas, costos y presupuestos",
+   "nota": "Trabajo sobre la plata de la empresa, pero no es registrar ni liquidar: es evaluar rentabilidad, tasas, márgenes y nuevos negocios («análisis de rentabilidad y pricing», «renta fija, análisis de tasas»). Agrega el análisis financiero para decidir como peldaño alto del proceso. Cohesión moderada.",
+   "incipiente": false
+  },
+  {
+   "id": "c0384",
+   "nombre": "Analizar costos y presupuestos",
+   "decision": "nueva",
+   "categoria": "Analizar finanzas, costos y presupuestos",
+   "nota": "Cabe entre los procesos que se cuentan en plata, pero agrega uno que el libro no lista: costos y presupuestos (centros de costos, análisis de precios unitarios, costos de obra).",
+   "incipiente": false
+  },
+  {
+   "id": "c0233",
+   "nombre": "Construir modelos financieros",
+   "decision": "nueva",
+   "categoria": "Analizar finanzas, costos y presupuestos",
+   "nota": "El libro mencionaba «modelos» solo como herramienta; aquí construir, validar y defender el modelo (deuda, riesgo de crédito, rentabilidad) es el trabajo, en cargos de posgrado. Pocos casos (97 vacantes).",
+   "incipiente": true
+  },
+  {
+   "id": "c0413",
+   "nombre": "Controlar costos y presupuestos",
+   "decision": "nueva",
+   "categoria": "Analizar finanzas, costos y presupuestos",
+   "nota": "«Planear y controlar un presupuesto»; roza lo contable (centros de costos).",
+   "incipiente": false
+  },
+  {
+   "id": "c0881",
+   "nombre": "Elaborar presupuestos y proyecciones",
+   "decision": "nueva",
+   "categoria": "Analizar finanzas, costos y presupuestos",
+   "nota": "Presupuesto y recursos de un proyecto, una obra o la empresa («Experiencia en planeación financiera, presupuestos, flujo de caja»); incluye pronósticos de demanda. Toca lo contable en los cargos financieros.",
+   "incipiente": false
+  },
+  {
+   "id": "c0706",
+   "nombre": "Hacer seguimiento a presupuestos",
+   "decision": "nueva",
+   "categoria": "Analizar finanzas, costos y presupuestos",
+   "nota": "Seguimiento de la ejecución presupuestal y de cronogramas.",
+   "incipiente": false
+  },
+  {
+   "id": "c0680",
+   "nombre": "Identificar y prevenir riesgos laborales",
+   "decision": "nueva",
+   "categoria": "Cuidar la seguridad y salud en el trabajo",
+   "nota": "Gestión de riesgos dentro del sistema de seguridad y salud en el trabajo, en analistas y profesionales SST.",
+   "incipiente": false
+  },
+  {
+   "id": "c0397",
+   "nombre": "Elaborar matrices de peligros y riesgos",
+   "decision": "nueva",
+   "categoria": "Cuidar la seguridad y salud en el trabajo",
+   "nota": "Gestión de riesgos con el instrumento propio del sistema de seguridad y salud en el trabajo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0385",
+   "nombre": "Realizar inspecciones de seguridad",
+   "decision": "nueva",
+   "categoria": "Cuidar la seguridad y salud en el trabajo",
+   "nota": "Tarea de quien administra el sistema de seguridad y salud en el trabajo (analistas y profesionales SST); se cuelan algunas inspecciones de calidad y de vías.",
+   "incipiente": false
+  },
+  {
+   "id": "c0157",
+   "nombre": "Gestionar el sistema de seguridad y salud en el trabajo",
+   "decision": "nueva",
+   "categoria": "Cuidar la seguridad y salud en el trabajo",
+   "nota": "Coincide con «Administrar el sistema de seguridad y salud en el trabajo».",
+   "incipiente": false
+  },
+  {
+   "id": "c0400",
+   "nombre": "Promover cultura de seguridad y autocuidado",
+   "decision": "nueva",
+   "categoria": "Cuidar la seguridad y salud en el trabajo",
+   "nota": "Además de implementar y auditar el sistema, se pide mover la conducta de la gente: «Promover la cultura de seguridad y autocuidado en el personal operativo». El libro no tiene esa cara persuasiva de la norma.",
+   "incipiente": false
+  },
+  {
+   "id": "c0977",
+   "nombre": "Identificar peligros y evaluar riesgos",
+   "decision": "nueva",
+   "categoria": "Cuidar la seguridad y salud en el trabajo",
+   "nota": "Gestión de riesgos en seguridad en el trabajo, auditoría y vigilancia. Trae algo de ruido («Consultar centrales de riesgo»), unido solo por la palabra riesgo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0546",
+   "nombre": "Conocer la normatividad de seguridad y salud en el trabajo",
+   "decision": "nueva",
+   "categoria": "Cuidar la seguridad y salud en el trabajo",
+   "nota": "Norma legal del campo y sistema nombrado por sigla («Conocimiento en normatividad e indicadores SST», SAGRILAFT). Cohesión moderada: se agrupan otras siglas (SECOP, precintos de seguridad).",
+   "incipiente": false
+  },
+  {
+   "id": "c0290",
+   "nombre": "Implementar el SG-SST",
+   "decision": "nueva",
+   "categoria": "Cuidar la seguridad y salud en el trabajo",
+   "nota": "Sistema de gestión nombrado por sigla, con el vocabulario de implementar, mantener y hacer seguimiento que el libro describe.",
+   "incipiente": false
+  },
+  {
+   "id": "c0260",
+   "nombre": "Investigar accidentes de trabajo",
+   "decision": "nueva",
+   "categoria": "Cuidar la seguridad y salud en el trabajo",
+   "nota": "Tarea propia de quien administra el sistema de seguridad y salud en el trabajo; cargos de analista y profesional SST.",
+   "incipiente": false
+  },
+  {
+   "id": "c0178",
+   "nombre": "Normas y licencia de seguridad y salud en el trabajo",
+   "decision": "nueva",
+   "categoria": "Cuidar la seguridad y salud en el trabajo",
+   "nota": "El campo SST del libro; junta las dos posiciones (operario que cumple, profesional que conoce la norma) y la licencia SST, que en rigor es un papel.",
+   "incipiente": false
+  },
+  {
+   "id": "c0529",
+   "nombre": "Prevenir y gestionar riesgos",
+   "decision": "nueva",
+   "categoria": "Cuidar la seguridad y salud en el trabajo",
+   "nota": "Propiedad «Gestión de riesgos»; objetos dispares (riesgo en salud, tareas de alto riesgo, riesgo psicosocial, lavado de activos).",
+   "incipiente": false
+  },
+  {
+   "id": "c1152",
+   "nombre": "Sistemas de gestión HSEQ",
+   "decision": "nueva",
+   "categoria": "Cuidar la seguridad y salud en el trabajo",
+   "nota": "Sistema de gestión por sigla, de la inspección a liderar el sistema integrado.",
+   "incipiente": false
+  },
+  {
+   "id": "c0664",
+   "nombre": "Aplicar metodologías con nombre (ágiles, 5S, Lean, BIM)",
+   "decision": "nueva",
+   "categoria": "Mejorar procesos",
+   "nota": "Cabe en la propiedad de métodos con nombre propio, pero la saca del terreno normativo: son métodos de trabajo de proyectos, software, planta y diseño (Scrum, Lean, 5S, BIM) que no vienen de una norma ni de un regulador.",
+   "incipiente": false
+  },
+  {
+   "id": "c0451",
+   "nombre": "Participar en la mejora continua",
+   "decision": "nueva",
+   "categoria": "Mejorar procesos",
+   "nota": "La mejora continua es propiedad de esta categoría, pero aquí aparece suelta del sistema de gestión y bajada de rango: se pide a practicantes y administradores de punto de venta como participación («Participar en capacitaciones y mejoras continuas del equipo»). Agrega la dimensión de posición: de liderar la mejora a solo participar en ella.",
+   "incipiente": false
+  },
+  {
+   "id": "c1072",
+   "nombre": "Optimizar procesos",
+   "decision": "nueva",
+   "categoria": "Mejorar procesos",
+   "nota": "Cercano a la mejora continua del libro, pero sin norma ni sigla detrás: se trata de hacer más eficiente la operación logística, productiva o administrativa («capacidad para identificar oportunidades de mejora y optimizar procesos operativos»). Agrega la eficiencia del proceso como objeto, distinta del cumplimiento.",
+   "incipiente": false
+  },
+  {
+   "id": "c0641",
+   "nombre": "Hacer análisis de causa raíz",
+   "decision": "nueva",
+   "categoria": "Mejorar procesos",
+   "nota": "Método con nombre propio de la mejora continua («Herramientas de análisis: Matriz de Ishikawa, análisis causa raíz y VSM»), en calidad, HSE y soporte técnico.",
+   "incipiente": false
+  },
+  {
+   "id": "c0154",
+   "nombre": "Identificar oportunidades de mejora en procesos",
+   "decision": "nueva",
+   "categoria": "Mejorar procesos",
+   "nota": "Calza con la cita ejemplar del libro (identificar tendencias y oportunidades de mejora); implícita en cargos de analista.",
+   "incipiente": false
+  },
+  {
+   "id": "c0756",
+   "nombre": "Proponer acciones de mejora",
+   "decision": "nueva",
+   "categoria": "Mejorar procesos",
+   "nota": "El libro llegaba hasta ver oportunidades de mejora; aquí se pide proponer, formular e implementar planes de mejora y acciones correctivas, desde el segundo de cocina hasta el gerente técnico.",
+   "incipiente": false
+  },
+  {
+   "id": "c0091",
+   "nombre": "Levantar y documentar procesos",
+   "decision": "nueva",
+   "categoria": "Mejorar procesos",
+   "nota": "Escribir, pero no la constancia del trabajo propio sino la descripción del proceso: flujogramas, manuales, procedimientos, base de conocimiento. Agrega un grado de elaboración por encima del informe.",
+   "incipiente": false
+  },
+  {
+   "id": "c0348",
+   "nombre": "Gestionar proyectos tecnológicos",
+   "decision": "nueva",
+   "categoria": "Gestionar proyectos y obras",
+   "nota": "Planear y dirigir proyectos, con la tecnología y la innovación como objeto («liderar proyectos de modernización y garantizar soluciones escalables»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0695",
+   "nombre": "Gestionar proyectos",
+   "decision": "nueva",
+   "categoria": "Gestionar proyectos y obras",
+   "nota": "«Planear y programar proyectos»; suma la herramienta (Project).",
+   "incipiente": false
+  },
+  {
+   "id": "c1138",
+   "nombre": "Dirigir proyectos y obras",
+   "decision": "nueva",
+   "categoria": "Gestionar proyectos y obras",
+   "nota": "Planear y dirigir proyectos y supervisar a terceros (interventoría), con años de experiencia certificada.",
+   "incipiente": false
+  },
+  {
+   "id": "c0117",
+   "nombre": "Supervisar y seguir el avance de obra",
+   "decision": "nueva",
+   "categoria": "Gestionar proyectos y obras",
+   "nota": "Planeación, control y supervisión de obra por maestros y residentes («Seguimiento a actividades, elaboración de informes y cortes de obra»), con contratistas y cantidades de obra como objeto.",
+   "incipiente": false
+  },
+  {
+   "id": "c0318",
+   "nombre": "Hacer seguimiento a proyectos",
+   "decision": "nueva",
+   "categoria": "Gestionar proyectos y obras",
+   "nota": "El verbo seguir aplicado a proyectos, cronogramas y rentabilidad; control de plazos y entregables.",
+   "incipiente": false
+  },
+  {
+   "id": "c1083",
+   "nombre": "Liderar la transformación digital y gestionar el cambio",
+   "decision": "nueva",
+   "categoria": "Gestionar proyectos y obras",
+   "nota": "El objeto del mando es el cambio mismo de la organización: liderar iniciativas de transformación digital y gestionar el cambio organizacional. El libro tenía mandar sobre personas, procesos y proyectos, no conducir un cambio. Pocos casos, en cargos de consultoría y gerencia de proyectos.",
+   "incipiente": true
+  },
+  {
+   "id": "c0366",
+   "nombre": "Elaborar y revisar contratos",
+   "decision": "nueva",
+   "categoria": "Llevar asuntos jurídicos de la empresa",
+   "nota": "Abogados y analistas jurídicos que elaboran, revisan y gestionan contratos; ninguna categoría del libro recoge el trabajo jurídico como hacer. El grupo arrastra contratos laborales de talento humano y ruido del tipo de contrato ofrecido («obra labor»).",
+   "incipiente": false
+  },
+  {
+   "id": "c0206",
+   "nombre": "Llevar procesos disciplinarios laborales",
+   "decision": "nueva",
+   "categoria": "Llevar asuntos jurídicos de la empresa",
+   "nota": "Analistas jurídicos y de relaciones laborales que adelantan procesos disciplinarios; es llevar un proceso con consecuencias legales, no trámite de personal ni conocimiento de la norma.",
+   "incipiente": false
+  },
+  {
+   "id": "c0847",
+   "nombre": "Analizar asuntos jurídicos y seguir procesos",
+   "decision": "nueva",
+   "categoria": "Llevar asuntos jurídicos de la empresa",
+   "nota": "Conocer ramas del derecho cabe en la norma como objeto de saber, pero el grupo agrega el ejercicio del abogado: elaborar conceptos, argumentar y seguir procesos judiciales, que no es administrar un sistema de gestión. Cohesión moderada y citas dispersas.",
+   "incipiente": false
+  },
+  {
+   "id": "c1009",
+   "nombre": "Gestionar relaciones laborales y asesorar en derecho laboral",
+   "decision": "nueva",
+   "categoria": "Llevar asuntos jurídicos de la empresa",
+   "nota": "La norma laboral usada para asesorar y para tramitar el conflicto: procesos disciplinarios, conflictos individuales y colectivos. El libro tenía conocer la norma laboral, no la gestión del conflicto con los trabajadores.",
+   "incipiente": false
+  },
+  {
+   "id": "c0280",
+   "nombre": "Redactar documentos jurídicos y papeles de trabajo",
+   "decision": "nueva",
+   "categoria": "Llevar asuntos jurídicos de la empresa",
+   "nota": "El libro llega hasta «redactar informes»; aquí se redactan documentos de oficio con forma propia: escritos jurídicos, papeles de trabajo de auditoría, documentación funcional. Su núcleo jurídico apunta a la categoría nueva que propongo.",
+   "incipiente": false
+  },
+  {
+   "id": "c0046",
+   "nombre": "Gestionar agendas y el tiempo",
+   "decision": "nueva",
+   "categoria": "Organizar agendas, reuniones y eventos",
+   "nota": "Llevar la agenda de otro, de la gerencia o de una sala («Manejar la agenda de la sala de juntas y sala auxiliar», «gestionar la agenda de la gerencia») es trabajo de asistentes y recepcionistas que el libro no recoge en registrar ni en mandar. El grupo incluye además la gestión del tiempo propio dicha como cualidad.",
+   "incipiente": false
+  },
+  {
+   "id": "c0716",
+   "nombre": "Organizar la logística de eventos y reuniones",
+   "decision": "nueva",
+   "categoria": "Organizar agendas, reuniones y eventos",
+   "nota": "Preparar y apoyar reuniones, eventos y ferias («Coordinar reuniones y apoyar su logística», «logística de reservas y el desarrollo de eventos»). El libro solo menciona eventos como pieza de mercadeo; aquí es apoyo operativo añadido a asesores y cargos administrativos.",
+   "incipiente": false
+  },
+  {
+   "id": "c0200",
+   "nombre": "Organizar y atender eventos",
+   "decision": "nueva",
+   "categoria": "Organizar agendas, reuniones y eventos",
+   "nota": "Coordinar la logística de eventos y reuniones como tarea de asistentes y de servicios generales: un objeto de coordinación que el libro no tenía. Grupo algo disperso (incluye «preparar looks» y exhibiciones).",
+   "incipiente": false
+  },
+  {
+   "id": "c0973",
+   "nombre": "Brindar soporte técnico a usuarios",
+   "decision": "nueva",
+   "categoria": "Dar soporte técnico a usuarios",
+   "nota": "Resolver el problema técnico de otra persona, por niveles («de primer nivel», «básico») y por canal (teléfono, chat, en sitio). No es solo atender ni solo reparar: el libro apenas nombraba la mesa de ayuda como un programa.",
+   "incipiente": false
+  },
+  {
+   "id": "c0720",
+   "nombre": "Dar soporte técnico en campo y remoto",
+   "decision": "nueva",
+   "categoria": "Dar soporte técnico a usuarios",
+   "nota": "El mismo soporte técnico, distinguido por modalidad (en sitio, en campo, remoto) y por nivel («primer y segundo nivel», «N2»), sobre equipos de cómputo y conectividad.",
+   "incipiente": false
+  },
+  {
+   "id": "c0461",
+   "nombre": "Gestionar tickets de soporte",
+   "decision": "nueva",
+   "categoria": "Dar soporte técnico a usuarios",
+   "nota": "La práctica que organiza el soporte: registrar, seguir y cerrar cada caso como ticket en una herramienta, con la meta de reducir su volumen. Es una herramienta y un modo de trabajo que el libro no describe.",
+   "incipiente": true
+  },
+  {
+   "id": "c0871",
+   "nombre": "Atender la mesa de ayuda",
+   "decision": "nueva",
+   "categoria": "Dar soporte técnico a usuarios",
+   "nota": "El libro nombra la mesa de ayuda solo como programa de un oficio; aquí es una forma de trabajo: dar soporte técnico a usuarios y gestionar incidentes, a medio camino entre administrar programas y atender al cliente interno.",
+   "incipiente": false
+  },
+  {
+   "id": "c0735",
+   "nombre": "Gestionar y resolver incidentes",
+   "decision": "nueva",
+   "categoria": "Dar soporte técnico a usuarios",
+   "nota": "Agrega la práctica de soporte: recibir incidentes y requerimientos, diagnosticarlos, resolverlos o escalarlos y documentar la solución. El libro nombra la mesa de ayuda como programa, no esta rutina.",
+   "incipiente": false
+  },
+  {
+   "id": "c0559",
+   "nombre": "Estar habilitado para la práctica",
+   "decision": "nueva",
+   "categoria": "Estar habilitado para práctica o etapa productiva",
+   "nota": "Cabe en el estado de los estudios, pero agrega el aval de la institución: «Estar habilitado en la plataforma de su Corporación o universidad como apto para realizar prácticas».",
+   "incipiente": false
+  },
+  {
+   "id": "c0586",
+   "nombre": "Estar en etapa productiva (aprendiz)",
+   "decision": "nueva",
+   "categoria": "Estar habilitado para práctica o etapa productiva",
+   "nota": "No es el título sino el estado dentro del programa: «contar con aval para iniciar etapa productiva y contrato de aprendizaje»; una condición de entrada administrativa que el libro no tenía.",
+   "incipiente": false
+  },
+  {
+   "id": "c0002",
+   "nombre": "Estar habilitado para contrato de aprendizaje",
+   "decision": "nueva",
+   "categoria": "Estar habilitado para práctica o etapa productiva",
+   "nota": "Papel que habilita a entrar, pero de otra clase: no acredita un saber sino que la persona puede firmar esa modalidad de contrato («No haber firmado contrato de aprendizaje anteriormente», aval de la institución).",
+   "incipiente": false
+  },
+  {
+   "id": "c0189",
+   "nombre": "Aval de la institución educativa para prácticas",
+   "decision": "nueva",
+   "categoria": "Estar habilitado para práctica o etapa productiva",
+   "nota": "Es un papel que habilita a entrar, pero con un emisor que el libro no tenía: la universidad o el centro de formación que avala la práctica («Estar avalado por tu centro de formación para realizar prácticas»). Agrega el emisor educativo y la figura del practicante.",
+   "incipiente": false
+  }
+ ],
+ "memo": "Orden de lectura: primero se juntan las nuevas que nombran lo mismo y después se aplican las separaciones. Cuando «categoria_nueva» repite el nombre de una nueva ya propuesta, la lista trae todos sus conceptos, los que ya tenía y los que recibe. Cada concepto aparece una sola vez; los que no figuran en «separar» siguen en su categoría. En el idioma no hay separación: se juntan cuatro nombres y el nivel (básico, B2, C1) es un grado. Patrón que se repite: las categorías amplias se armaron por el verbo o por el objeto, y varios campos quedaron repartidos en dos o más de ellas con el mismo cargo en todas (mercaderista, auxiliar de farmacia, electricista, analista de nómina). El cargo compartido fue la mejor señal para reunirlos, siempre contrastada con los códigos. Límites: solo se ven hasta seis códigos, una cita y tres cargos por concepto. Hay conceptos mezclados que no se pueden partir desde aquí (c0004, c0103, c0460, c0546, c0501, c0235, c0783) y citas que no corresponden a su concepto; por eso las definiciones se apoyan más en los códigos que en la cita. Las consecuencias de que algo falte casi nunca están dichas en el aviso: son lectura mía. El número de vacantes no se usó para decidir."
+}
