@@ -1049,7 +1049,7 @@ function mostrarPertinencia() {
         <div class="color-3"><b>Pertinencia</b>Combina Match y cobertura mediante la media armónica. Un valor alto requiere que ambos sean altos.</div>
       </div>
     </details>
-      ${R.confianza?.corto ? `<p>${esc(R.confianza.corto.replace('Los porcentajes son provisionales y salen altos, entre 7 y 10 puntos. Sirven para ordenar cursos, no como medida exacta.', 'Usa los puntajes para comparar cursos. La revisión estima que pueden estar entre 7 y 10 puntos por encima del valor real.'))} <a href="#criterios-match" id="ver-criterios">Ver método</a></p>` : ''}
+      ${R.confianza?.corto ? `<p>${esc(R.confianza.corto)} <a href="#criterios-match" id="ver-criterios">Ver método</a></p>` : ''}
     </div>
     <div class="ofertas-match" id="casa-pert" role="group" aria-label="Filtrar por oferta">
       ${[['todos','Toda la oferta'],['casa','Academia Atenea'],['tic','Selección TIC']].map(([k,t])=>
@@ -1224,7 +1224,7 @@ function comparativa(id, etiquetas, filas, valor, contenido, signo = false) {
    <div class="tar c12"><h3>Los ${n(x.temas.length)} temas de formación que surgieron de los avisos</h3>
      <div class="sub">Ordenados por el número de avisos que los piden, con apoyo alto o medio de la IA. Toca uno para ver la oferta.</div>
      <ul class="ejes temas-avisos">${[...x.temas].sort((a,b)=>b.vacantes-a.vacantes).map(t=>`<li><a href="#cursos" data-s="cursos" data-ruta="${esc(t.tema)}">${esc(corto(t.tema))} <b>${n(t.vacantes)}</b></a></li>`).join('')}</ul>
-     <p class="nota-inicio">Los temas salieron de comparar entre sí las habilidades que piden los avisos, sin lista previa. Dos lecturas independientes coincidieron en separar campos pequeños con saber propio, como ciberseguridad, inglés e inteligencia artificial. Antes había 12 temas fijados de antemano y esos campos no se veían.</p></div>
+     <p class="nota-inicio">Los temas salieron de comparar entre sí las habilidades que piden los avisos, sin lista previa. Dos lecturas independientes coincidieron en separar campos pequeños con saber propio, como ciberseguridad, inglés e inteligencia artificial.</p></div>
    <div class="tar c7"><h3>¿Qué cambia según el nivel de estudios?</h3><div class="sub">Dentro de cada nivel, compara las vacantes con tareas de alto potencial de apoyo y las que mencionan la IA.</div><div class="graf" id="g-potniv"></div></div>
    <div class="tar c5 ejemplo">${calcomania(2,'area')}<h3>Un reporte de ventas</h3>
     <p>Un auxiliar recibe las ventas del mes. La IA puede proponer una fórmula para agruparlas por sede y redactar un resumen. El auxiliar comprueba los totales y explica las diferencias.</p>

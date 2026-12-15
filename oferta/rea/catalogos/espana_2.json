@@ -50,9 +50,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -84,9 +81,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "redactar, resumir y manejar documentos"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -118,9 +112,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "redactar, resumir y manejar documentos"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -152,9 +143,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -186,9 +174,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "atender y responder a clientes"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -230,9 +215,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -274,9 +256,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -310,9 +289,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -355,9 +331,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -397,9 +370,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -441,9 +411,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -482,9 +449,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -519,9 +483,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -563,9 +524,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -607,9 +565,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -648,9 +603,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -690,9 +642,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -734,9 +683,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -777,9 +723,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -820,9 +763,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -864,9 +804,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -906,9 +843,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -951,9 +885,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -985,9 +916,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1021,9 +949,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1057,9 +982,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1093,9 +1015,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1129,9 +1048,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1165,9 +1081,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1202,9 +1115,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1236,9 +1146,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -1270,9 +1177,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -1304,9 +1208,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -1338,9 +1239,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "atender y responder a clientes"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1372,9 +1270,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1406,9 +1301,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "atender y responder a clientes"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1440,9 +1332,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1474,9 +1363,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "atender y responder a clientes"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1513,9 +1399,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1551,9 +1434,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1589,9 +1469,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1627,9 +1504,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1666,9 +1540,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1705,9 +1576,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1745,9 +1613,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1785,9 +1650,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1825,9 +1687,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1859,9 +1718,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1893,9 +1749,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1927,9 +1780,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1961,9 +1811,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1995,9 +1842,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2029,9 +1873,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2063,9 +1904,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2097,9 +1935,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2131,9 +1966,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2165,9 +1997,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2199,9 +2028,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2233,9 +2059,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2267,9 +2090,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2301,9 +2121,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2335,9 +2152,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2369,9 +2183,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2405,9 +2216,6 @@
    "certificado": "de pago",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2445,9 +2253,6 @@
    "certificado": "de pago",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2485,9 +2290,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2530,9 +2332,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -2566,9 +2365,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2602,9 +2398,6 @@
    "certificado": "no",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2636,9 +2429,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -2672,9 +2462,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -2706,9 +2493,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -2740,9 +2524,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -2774,9 +2555,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -2808,9 +2586,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -2842,9 +2617,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -2876,9 +2648,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -2919,9 +2688,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2960,9 +2726,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2998,9 +2761,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "atender y responder a clientes"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -3036,9 +2796,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -3070,9 +2827,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -3104,9 +2858,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -3138,9 +2889,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "atender y responder a clientes"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -3172,9 +2920,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": true,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -3206,9 +2951,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -3240,9 +2982,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -3276,9 +3015,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -3310,9 +3046,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -3346,9 +3079,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -3380,9 +3110,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -3414,9 +3141,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -3448,9 +3172,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -3482,9 +3203,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -3516,9 +3234,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -3550,9 +3265,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -3584,10 +3296,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA",
-    "redactar, resumir y manejar documentos"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -3619,10 +3327,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -3660,9 +3364,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -3701,9 +3402,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -3739,9 +3437,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -3775,9 +3470,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -3809,9 +3501,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -3843,9 +3532,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -3879,9 +3565,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -3915,9 +3598,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -3949,9 +3629,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -3983,9 +3660,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -4017,9 +3691,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -4053,9 +3724,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -4087,9 +3755,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -4136,9 +3801,6 @@
    "certificado": "de pago",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -4179,9 +3841,6 @@
    "certificado": "de pago",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -4221,9 +3880,6 @@
    "certificado": "de pago",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -4269,9 +3925,6 @@
    "certificado": "de pago",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -4316,9 +3969,6 @@
    "certificado": "de pago",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -4360,9 +4010,6 @@
    "certificado": "de pago",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -4404,9 +4051,6 @@
    "certificado": "de pago",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -4451,9 +4095,6 @@
    "certificado": "de pago",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -4498,9 +4139,6 @@
    "certificado": "de pago",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -4532,9 +4170,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -4566,9 +4201,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "atender y responder a clientes"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -4600,9 +4232,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -4634,9 +4263,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -4668,9 +4294,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "atender y responder a clientes"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -4706,9 +4329,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -4746,9 +4366,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "redactar, resumir y manejar documentos"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -4784,9 +4401,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -4822,9 +4436,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -4860,9 +4471,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -4898,9 +4506,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -4936,9 +4541,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -4974,9 +4576,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -5012,9 +4611,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -5050,9 +4646,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -5088,9 +4681,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "redactar, resumir y manejar documentos"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -5128,9 +4718,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -5166,9 +4753,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -5204,9 +4788,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -5242,9 +4823,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -5280,9 +4858,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -5314,9 +4889,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -5348,9 +4920,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -5382,9 +4951,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -5416,9 +4982,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -5450,10 +5013,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -5485,9 +5044,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -5525,9 +5081,6 @@
    "certificado": "gratuito",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -5559,9 +5112,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -5593,10 +5143,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -5628,10 +5174,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -5663,9 +5205,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -5700,9 +5239,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -5736,9 +5272,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -5772,9 +5305,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -5806,10 +5336,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA",
-    "redactar, resumir y manejar documentos"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -5843,9 +5369,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -5879,9 +5402,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -5913,9 +5433,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -5949,9 +5466,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -5983,9 +5497,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6019,9 +5530,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6055,9 +5563,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6092,9 +5597,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6128,9 +5630,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6162,9 +5661,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6196,9 +5692,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6230,9 +5723,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6264,9 +5754,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6300,9 +5787,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -6336,9 +5820,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -6370,9 +5851,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -6404,9 +5882,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -6438,9 +5913,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -6472,9 +5944,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -6506,9 +5975,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -6540,9 +6006,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -6574,9 +6037,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -6610,9 +6070,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0 (según el pie de la plataforma; no comprobado curso por curso)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6646,9 +6103,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0 (según el pie de la plataforma; no comprobado curso por curso)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6682,9 +6136,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0 (según el pie de la plataforma; no comprobado curso por curso)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6718,9 +6169,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0 (según el pie de la plataforma; no comprobado curso por curso)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6754,9 +6202,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0 (según el pie de la plataforma; no comprobado curso por curso)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6790,9 +6235,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0 (según el pie de la plataforma; no comprobado curso por curso)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6826,9 +6268,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0 (según el pie de la plataforma; no comprobado curso por curso)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6862,9 +6301,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0 (según el pie de la plataforma; no comprobado curso por curso)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6898,9 +6334,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0 (según el pie de la plataforma; no comprobado curso por curso)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6934,9 +6367,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0 (según el pie de la plataforma; no comprobado curso por curso)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -6970,10 +6400,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0 (según el pie de la plataforma; no comprobado curso por curso)",
-   "tema_demanda": [
-    "enseñar y formar",
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -7009,10 +6435,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0 (según el pie de la plataforma; no comprobado curso por curso)",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico",
-    "enseñar y formar"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -7052,10 +6474,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0 (según el pie de la plataforma; no comprobado curso por curso)",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico",
-    "enseñar y formar"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"

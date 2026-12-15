@@ -61,7 +61,6 @@ cursos de más de 2020 hacia atrás sin actualización, ni cursos de temas ajeno
    "acceso": "libre | registro gratuito | oyente | convocatoria",
    "certificado": "gratuito | de pago | no | sin dato",
    "pago_para_practicar": false, "licencia": "Creative Commons u otra, o sin dato",
-   "tema_demanda": ["temas de demanda, ver abajo"],
    "competencia_unesco": "Planificación y diseño digital | Gobernanza y uso de los datos | Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto | catalogo"}],
@@ -75,12 +74,8 @@ cursos de más de 2020 hacia atrás sin actualización, ni cursos de temas ajeno
 verdadero solo si el curso enseña a usar o construir IA. Los campos que la
 fuente no dé quedan en `null`, lista vacía o «sin dato»: no se inventan.
 
-Temas de demanda (salen de las vacantes): hojas de cálculo, datos y reportes;
-redactar, resumir y manejar documentos; contabilidad, nómina y gestión de
-personal; vender, mercadear y crear contenido; atender y responder a clientes;
-programar, automatizar y dar soporte técnico; enseñar y formar; normas,
-calidad y cumplimiento; logística, compras e inventarios; general:
-alfabetización en IA; ninguno.
+El tema de demanda no lo pone quien busca. Lo asigna después `reia etiquetar`, con
+los temas que salieron de las vacantes (`cualitativo/masivo/temas.json`).
 
 Calidad: A si es de fuente sólida, vigente, práctico y sin costo para
 practicar; B si le falta alguna de esas; C si es aceptable con reservas.

@@ -48,7 +48,7 @@ Temas de formación que salen de las 90.563 vacantes del Servicio Público de Em
   Ventas y negociación (1.6 % de las vacantes): 14 con IA, 14 de nivel inicial, 11 sin herramienta de pago. Estado: con cobertura.
   Derecho laboral, contratos y asuntos jurídicos (1.6 % de las vacantes): 5 con IA, 4 de nivel inicial, 3 sin herramienta de pago. Estado: con cobertura.
   Gestión documental y archivo (1.5 % de las vacantes): 4 con IA, 4 de nivel inicial, 3 sin herramienta de pago. Estado: con cobertura.
-  Desarrollo de software (1.2 % de las vacantes): 65 con IA, 41 de nivel inicial, 47 sin herramienta de pago. Estado: con cobertura.
+  Desarrollo de software (1.3 % de las vacantes): 65 con IA, 41 de nivel inicial, 47 sin herramienta de pago. Estado: con cobertura.
   Dirección comercial (1.1 % de las vacantes): 2 con IA, 1 de nivel inicial, 1 sin herramienta de pago. Estado: cobertura escasa.
   Fidelización de clientes y CRM (0.8 % de las vacantes): 10 con IA, 9 de nivel inicial, 8 sin herramienta de pago. Estado: con cobertura.
   Selección, bienestar y capacitación del personal (0.8 % de las vacantes): 9 con IA, 9 de nivel inicial, 8 sin herramienta de pago. Estado: con cobertura.
@@ -58,7 +58,6 @@ Temas de formación que salen de las 90.563 vacantes del Servicio Público de Em
   Infraestructura de TI y nube (0.6 % de las vacantes): 4 con IA, 2 de nivel inicial, 3 sin herramienta de pago. Estado: con cobertura.
   Inteligencia artificial (0.5 % de las vacantes): 618 con IA, 498 de nivel inicial, 526 sin herramienta de pago. Estado: con cobertura.
   Asistencia administrativa y digitación (0.5 % de las vacantes): 2 con IA, 2 de nivel inicial, 1 sin herramienta de pago. Estado: cobertura escasa.
-  Automatización industrial, PLC y CNC (0.5 % de las vacantes): 0 con IA, 0 de nivel inicial, 0 sin herramienta de pago. Estado: solo sin IA.
   Calidad, auditoría y sistemas HSEQ (0.5 % de las vacantes): 1 con IA, 1 de nivel inicial, 1 sin herramienta de pago. Estado: cobertura escasa.
   Mejora de procesos (0.5 % de las vacantes): 4 con IA, 4 de nivel inicial, 4 sin herramienta de pago. Estado: con cobertura.
   Pedagogía y docencia (0.4 % de las vacantes): 46 con IA, 43 de nivel inicial, 46 sin herramienta de pago. Estado: con cobertura.
@@ -102,6 +101,7 @@ Temas de formación que salen de las 90.563 vacantes del Servicio Público de Em
   Seguridad electrónica (0.0 % de las vacantes): 0 con IA, 0 de nivel inicial, 0 sin herramienta de pago. Estado: solo sin IA.
   Gestión ambiental (0.0 % de las vacantes): 1 con IA, 0 de nivel inicial, 1 sin herramienta de pago. Estado: cobertura escasa.
   Seguridad vial (0.0 % de las vacantes): 0 con IA, 0 de nivel inicial, 0 sin herramienta de pago. Estado: solo sin IA.
+  Automatización industrial y PLC (0.0 % de las vacantes): 0 con IA, 0 de nivel inicial, 0 sin herramienta de pago. Estado: solo sin IA.
 
 OBSERVACIONES Y RECOMENDACIONES
 Por área de búsqueda:

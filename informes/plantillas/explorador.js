@@ -108,10 +108,7 @@ function normalizarTexto(texto) {
 /** @param {Recurso} recurso @param {string} tema */
 function coincideTema(recurso, tema) {
   const clave = normalizarTexto(tema);
-  return recurso.temas_demanda.some(etiqueta => {
-    const valor = normalizarTexto(etiqueta);
-    return valor && (valor.includes(clave) || clave.includes(valor));
-  });
+  return recurso.temas_demanda.some(etiqueta => normalizarTexto(etiqueta) === clave);
 }
 
 /** @param {HTMLFormElement} formulario @param {string} seleccion */

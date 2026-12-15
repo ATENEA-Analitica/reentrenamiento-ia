@@ -58,7 +58,7 @@
   },
   "correspondencias": {
    "renglon": "una pareja de habilidad enseñada y habilidad pedida",
-   "filas": 25096,
+   "filas": 19033,
    "clave_primaria": [
     "id_habilidad",
     "id_concepto"
@@ -75,7 +75,7 @@
   },
   "puntajes": {
    "renglon": "un curso en un tema de formación",
-   "filas": 8196,
+   "filas": 6394,
    "clave_primaria": [
     "id_curso",
     "tema"

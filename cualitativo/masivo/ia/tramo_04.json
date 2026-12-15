@@ -12,7 +12,7 @@
    "id": "c0166",
    "potencial": "medio",
    "uso": "preparar con el asistente respuestas a las preguntas frecuentes y redactar los mensajes de seguimiento al cliente",
-   "tema": "IA para atender y responder a clientes",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -89,14 +89,14 @@
    "id": "c0504",
    "potencial": "medio",
    "uso": "pedirle al asistente argumentos de venta y respuestas a objeciones para cada producto antes de hablar con el cliente",
-   "tema": "IA para vender, mercadear y crear contenido",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c1153",
    "potencial": "medio",
    "uso": "llevar la lista de compromisos y fechas en una hoja y pedirle al asistente que resuma pendientes y redacte los recordatorios",
-   "tema": "IA para planear, coordinar y hacer seguimiento",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -117,7 +117,7 @@
    "id": "c0283",
    "potencial": "medio",
    "uso": "dictar o pegar las notas de la conversación y pedirle al asistente un resumen ordenado para copiarlo al sistema de la empresa",
-   "tema": "IA para redactar, resumir y manejar documentos",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -131,7 +131,7 @@
    "id": "c0671",
    "potencial": "medio",
    "uso": "buscar con el asistente empresas que encajen con el producto y redactar el primer mensaje de contacto para cada una",
-   "tema": "IA para vender, mercadear y crear contenido",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -180,14 +180,14 @@
    "id": "c0977",
    "potencial": "medio",
    "uso": "pedirle al asistente un borrador de la matriz de peligros de una tarea y completarlo con lo que se observa en el sitio",
-   "tema": "IA para normas, calidad y cumplimiento",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0263",
    "potencial": "medio",
    "uso": "armar con el asistente la lista de clientes potenciales y preparar el guion de la primera visita o llamada",
-   "tema": "IA para vender, mercadear y crear contenido",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -222,14 +222,14 @@
    "id": "c0143",
    "potencial": "medio",
    "uso": "pasar los registros de inspección a una hoja y pedirle al asistente que resuma los defectos más repetidos y redacte el informe de calidad",
-   "tema": "IA para normas, calidad y cumplimiento",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0547",
    "potencial": "alto",
    "uso": "pedirle al asistente de la hoja de cálculo que limpie los datos, arme tablas dinámicas y gráficos, y explique qué muestran las cifras",
-   "tema": "IA para hojas de cálculo, datos y reportes",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -250,14 +250,14 @@
    "id": "c0616",
    "potencial": "medio",
    "uso": "redactar con el asistente mensajes de seguimiento y ofertas para clientes que llevan tiempo sin comprar",
-   "tema": "IA para vender, mercadear y crear contenido",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c1126",
    "potencial": "medio",
    "uso": "pedirle al asistente que explique una alerta de la plataforma de monitoreo y redacte el reporte de la novedad",
-   "tema": "IA para programar, automatizar y dar soporte técnico",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -271,14 +271,14 @@
    "id": "c0183",
    "potencial": "medio",
    "uso": "pedirle al asistente que lea la factura escaneada y extraiga los datos a una hoja para revisarlos antes de registrarlos en el sistema contable",
-   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0021",
    "potencial": "medio",
    "uso": "ensayar con el asistente la conversación de venta y pedirle respuestas a las objeciones más comunes",
-   "tema": "IA para vender, mercadear y crear contenido",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -292,7 +292,7 @@
    "id": "c0439",
    "potencial": "alto",
    "uso": "darle al asistente los datos del cliente y los precios para que redacte la propuesta, la cotización y la presentación, y luego ajustarlas",
-   "tema": "IA para vender, mercadear y crear contenido",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -320,21 +320,21 @@
    "id": "c0266",
    "potencial": "medio",
    "uso": "pedirle al asistente de la hoja de cálculo que compare lo presupuestado con lo ejecutado y marque las diferencias que hay que revisar",
-   "tema": "IA para hojas de cálculo, datos y reportes",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0736",
    "potencial": "medio",
    "uso": "investigar con el asistente el negocio del cliente y preparar las preguntas de diagnóstico antes de la reunión",
-   "tema": "IA para vender, mercadear y crear contenido",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0236",
    "potencial": "medio",
    "uso": "redactar con el asistente la propuesta de alianza y el resumen de acuerdos después de cada reunión con el aliado",
-   "tema": "IA para vender, mercadear y crear contenido",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -369,28 +369,28 @@
    "id": "c0167",
    "potencial": "medio",
    "uso": "pedirle al asistente de la hoja de cálculo que cruce los movimientos del banco con los registros y señale los que no coinciden",
-   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0939",
    "potencial": "medio",
    "uso": "redactar con el asistente los mensajes de cobro y ordenar en una hoja los pagos recibidos frente a los saldos pendientes",
-   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c1044",
    "potencial": "medio",
    "uso": "armar con el asistente la programación de despachos en una hoja y redactar los avisos de seguimiento a transportadoras y clientes",
-   "tema": "IA para logística, compras e inventarios",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0875",
    "potencial": "alto",
    "uso": "pasarle al asistente los informes o la hoja de cálculo y pedirle un resumen de lo principal, con las cifras que sustentan cada conclusión",
-   "tema": "IA para hojas de cálculo, datos y reportes",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -418,14 +418,14 @@
    "id": "c0776",
    "potencial": "medio",
    "uso": "pedirle al asistente la lista de requisitos y pasos de un trámite y redactar la nota de la gestión realizada",
-   "tema": "IA para redactar, resumir y manejar documentos",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0651",
    "potencial": "medio",
    "uso": "pedirle al asistente que convierta unidades, explique una especificación técnica y revise el cálculo de incertidumbre en la hoja",
-   "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -446,14 +446,14 @@
    "id": "c0261",
    "potencial": "medio",
    "uso": "pedirle al asistente que explique un requisito de BPM y convierta el procedimiento en una lista de chequeo para el turno",
-   "tema": "IA para normas, calidad y cumplimiento",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0384",
    "potencial": "alto",
    "uso": "pedirle al asistente de la hoja de cálculo que arme el cuadro de costos y el análisis de precios unitarios y explique las variaciones",
-   "tema": "IA para hojas de cálculo, datos y reportes",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -467,21 +467,21 @@
    "id": "c0068",
    "potencial": "medio",
    "uso": "consultar con el asistente los requisitos de una autorización o de un plan de salud y redactar la explicación para el usuario",
-   "tema": "IA en servicios de salud",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0383",
    "potencial": "medio",
    "uso": "pedirle al asistente una lista de controles para un proceso y registrar en una hoja los resultados de cada revisión",
-   "tema": "IA para normas, calidad y cumplimiento",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0678",
    "potencial": "medio",
    "uso": "preparar con el asistente el guion de la llamada en frío y las respuestas a los rechazos más comunes",
-   "tema": "IA para vender, mercadear y crear contenido",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -495,7 +495,7 @@
    "id": "c0744",
    "potencial": "medio",
    "uso": "llevar el registro de lotes y movimientos en una hoja y pedirle al asistente que detecte faltantes entre lo físico y lo documentado",
-   "tema": "IA para logística, compras e inventarios",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -516,7 +516,7 @@
    "id": "c0729",
    "potencial": "medio",
    "uso": "pedirle al asistente que revise que los datos del manifiesto y de los soportes coincidan antes de cargarlos en la plataforma",
-   "tema": "IA para logística, compras e inventarios",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -544,42 +544,42 @@
    "id": "c0145",
    "potencial": "medio",
    "uso": "pedirle al asistente los comandos de configuración de un equipo de red y ayuda para interpretar un error",
-   "tema": "IA para programar, automatizar y dar soporte técnico",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c1160",
    "potencial": "alto",
    "uso": "pedirle al asistente de la hoja de cálculo que encuentre duplicados, corrija formatos y cruce la base con los datos nuevos",
-   "tema": "IA para hojas de cálculo, datos y reportes",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0543",
    "potencial": "medio",
    "uso": "armar con el asistente el cronograma de mantenimiento preventivo a partir de la lista de equipos y sus frecuencias",
-   "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0226",
    "potencial": "medio",
    "uso": "pedirle al asistente los pasos para instalar o configurar un programa y la solución de un error que aparece en pantalla",
-   "tema": "IA para programar, automatizar y dar soporte técnico",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0248",
    "potencial": "medio",
    "uso": "preparar con el asistente el plan y la lista de verificación de la auditoría y redactar el informe de hallazgos",
-   "tema": "IA para normas, calidad y cumplimiento",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0457",
    "potencial": "alto",
    "uso": "usar un asistente de programación para proponer la arquitectura, escribir el código de la solución y documentarla",
-   "tema": "IA para programar, automatizar y dar soporte técnico",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -600,7 +600,7 @@
    "id": "c0602",
    "potencial": "medio",
    "uso": "ordenar la cartera por antigüedad en una hoja con ayuda del asistente y redactar los mensajes de cobro según cada caso",
-   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -621,21 +621,21 @@
    "id": "c0264",
    "potencial": "medio",
    "uso": "consultar con el asistente información de un medicamento y contrastarla con la ficha oficial antes de orientar al usuario",
-   "tema": "IA en servicios de salud",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0956",
    "potencial": "alto",
    "uso": "pedirle al asistente borradores de respuesta para chat, correo y redes a partir de la consulta del cliente, y revisarlos antes de enviar",
-   "tema": "IA para atender y responder a clientes",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0197",
    "potencial": "medio",
    "uso": "armar con el asistente la matriz de riesgos del proceso y redactar los planes de tratamiento",
-   "tema": "IA para normas, calidad y cumplimiento",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -663,7 +663,7 @@
    "id": "c1111",
    "potencial": "medio",
    "uso": "pedirle al asistente un resumen de lo que hace la competencia y de las tendencias del sector a partir de fuentes públicas",
-   "tema": "IA para vender, mercadear y crear contenido",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -712,7 +712,7 @@
    "id": "c1171",
    "potencial": "medio",
    "uso": "armar con el asistente el presupuesto en una hoja de cálculo y hacer seguimiento a lo gastado frente a lo planeado",
-   "tema": "IA para planear, coordinar y hacer seguimiento",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -747,7 +747,7 @@
    "id": "c0823",
    "potencial": "medio",
    "uso": "pedirle al asistente la lista de documentos de cada afiliación y llevar en una hoja el estado de los trámites",
-   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -761,7 +761,7 @@
    "id": "c0493",
    "potencial": "medio",
    "uso": "pedirle al asistente que organice turnos y tareas del equipo y redacte la retroalimentación y los informes de desempeño",
-   "tema": "IA para planear, coordinar y hacer seguimiento",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -789,7 +789,7 @@
    "id": "c1123",
    "potencial": "medio",
    "uso": "redactar con el asistente el aviso de la vacante, resumir hojas de vida frente al perfil y preparar las preguntas de entrevista",
-   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -817,35 +817,35 @@
    "id": "c0245",
    "potencial": "medio",
    "uso": "preparar con el asistente respuestas claras a las solicitudes más frecuentes y revisar el tono antes de contestar",
-   "tema": "IA para atender y responder a clientes",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0338",
    "potencial": "alto",
    "uso": "pedirle al asistente que extraiga los datos de las facturas a una hoja, proponga la cuenta contable y marque las que no cuadran",
-   "tema": "IA para contabilidad, nómina y gestión de personal",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0281",
    "potencial": "medio",
    "uso": "consultar con el asistente el manual del equipo de alarma o cámara para configurarlo y redactar el informe del servicio",
-   "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0803",
    "potencial": "medio",
    "uso": "pedirle al asistente que organice las tareas de la semana, redacte los correos y ordene la información en una hoja",
-   "tema": "IA para planear, coordinar y hacer seguimiento",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0869",
    "potencial": "medio",
    "uso": "llevar el control de kilometraje y mantenimientos de la flota en una hoja y pedirle al asistente alertas de lo que vence",
-   "tema": "IA para logística, compras e inventarios",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -866,7 +866,7 @@
    "id": "c0690",
    "potencial": "medio",
    "uso": "pedirle al asistente que resuma un requisito legal ambiental y actualice la matriz de requisitos de la empresa",
-   "tema": "IA para normas, calidad y cumplimiento",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -880,7 +880,7 @@
    "id": "c0906",
    "potencial": "medio",
    "uso": "pedirle al asistente que explique en lenguaje sencillo un decreto o una resolución y señale qué artículos aplican al caso",
-   "tema": "IA para normas, calidad y cumplimiento",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -894,7 +894,7 @@
    "id": "c0713",
    "potencial": "medio",
    "uso": "buscar con el asistente el procedimiento en el manual tarifario y verificar el valor antes de facturar",
-   "tema": "IA en servicios de salud",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -908,7 +908,7 @@
    "id": "c1191",
    "potencial": "medio",
    "uso": "preparar con el asistente alternativas de pago según el saldo del cliente y redactar el acuerdo por escrito",
-   "tema": "IA para atender y responder a clientes",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -950,14 +950,14 @@
    "id": "c0863",
    "potencial": "medio",
    "uso": "preparar con el asistente el guion de la demostración y una ficha de beneficios del producto",
-   "tema": "IA para vender, mercadear y crear contenido",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c0661",
    "potencial": "medio",
    "uso": "describirle al asistente el código de falla y los síntomas para obtener posibles causas y el orden de las pruebas",
-   "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -985,7 +985,7 @@
    "id": "c1037",
    "potencial": "alto",
    "uso": "pedirle al asistente del procesador de texto y del correo que redacte comunicados, cartas y piezas internas, y ajustarlos antes de enviar",
-   "tema": "IA para redactar, resumir y manejar documentos",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -999,14 +999,14 @@
    "id": "c0931",
    "potencial": "medio",
    "uso": "planear con el asistente la ruta de visitas y redactar los mensajes de seguimiento después de cada cita",
-   "tema": "IA para vender, mercadear y crear contenido",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
    "id": "c1097",
    "potencial": "alto",
    "uso": "usar un asistente de programación para escribir, probar y documentar las APIs y sus integraciones",
-   "tema": "IA para programar, automatizar y dar soporte técnico",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {
@@ -1041,7 +1041,7 @@
    "id": "c0485",
    "potencial": "medio",
    "uso": "consultar con el asistente los pasos y requisitos del trámite antes de diligenciarlo en la plataforma oficial",
-   "tema": "IA para normas, calidad y cumplimiento",
+   "tema": "ninguno",
    "ya_la_nombra": false
   },
   {

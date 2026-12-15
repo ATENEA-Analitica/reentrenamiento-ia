@@ -144,9 +144,23 @@ quitar de la comparación los 37 grupos de la demanda marcados como mezcla.
 
 Los validadores coincidieron en el 91,5 % y el modelo con su decisión final en el
 66,5 %, con 5 errores graves. Se equivoca hacia arriba en 61 parejas y hacia abajo
-en 6. Los puntajes salen entre 7 y 10 puntos altos. Pendiente: corregir `DECIDE`
-para que conocer un tema no cuente como parte de hacerlo, volver a decidir las
-parejas y validar con una muestra nueva.
+en 6. Los puntajes salen entre 7 y 10 puntos altos. De aquí salió `CONFIRMA`, una
+segunda lectura que revisa cada pareja aceptada.
+
+### Cuarta ronda: 200 parejas nuevas de toda la oferta, ya con la segunda lectura
+
+| Agente | Encargo | Resultado |
+|---|---|---|
+| `validador-de-parejas`, instancia 1 | Juzgar a ciegas las 200, de la 1 a la 200 | 43 iguales, 95 en parte, 62 sin relación |
+| `validador-de-parejas`, instancia 2 | Las mismas, de la 200 a la 1 | 51 iguales, 96 en parte, 53 sin relación |
+| `arbitro-de-parejas` | Resolver los 19 desacuerdos | 2 iguales, 8 en parte, 9 sin relación |
+
+Los validadores coincidieron en el 90,5 % y el modelo con su decisión final en el
+73,5 %, con 1 error grave. Se equivoca hacia arriba en 35 parejas y hacia abajo en
+18. Corregir esos errores movería los promedios menos de 2 puntos; el puntaje de
+un curso puede variar entre 6 y 8. Todavía da por igual lo que solo corresponde en
+parte (24 de 60). Después de medir se repartió el concepto que mezclaba PLC, CNC y
+lenguajes de software y se volvieron a juzgar las parejas afectadas.
 
 ## Matriz de Academia Atenea y temas que surgen de los avisos (15 de diciembre de 2026)
 

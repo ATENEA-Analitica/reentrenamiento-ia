@@ -3577,9 +3577,9 @@
   "nombre": "Excel avanzado",
   "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
-  "vacantes": 683,
+  "vacantes": 694,
   "pureza": 1.0,
-  "peso": 683.0
+  "peso": 694.0
  },
  {
   "_id": "c0090",
@@ -4828,9 +4828,9 @@
   "nombre": "Operar y programar torno y máquinas CNC",
   "tema": "",
   "potencial_ia": "bajo",
-  "vacantes": 348,
+  "vacantes": 359,
   "pureza": 0.93,
-  "peso": 324.8
+  "peso": 335.1
  },
  {
   "_id": "c0376",
@@ -5746,9 +5746,9 @@
   "nombre": "Programar en Python, Java y otros lenguajes",
   "tema": "Desarrollo de software",
   "potencial_ia": "alto",
-  "vacantes": 336,
+  "vacantes": 425,
   "pureza": 1.0,
-  "peso": 336.0
+  "peso": 425.0
  },
  {
   "_id": "c0979",
@@ -6435,15 +6435,6 @@
   "peso": 416.6
  },
  {
-  "_id": "c0004",
-  "nombre": "Programar PLC, CNC y lenguajes de software",
-  "tema": "Automatización industrial, PLC y CNC",
-  "potencial_ia": "alto",
-  "vacantes": 427,
-  "pureza": 0.73,
-  "peso": 313.1
- },
- {
   "_id": "c0292",
   "nombre": "Primeros auxilios y atención de urgencias",
   "tema": "",
@@ -6856,6 +6847,15 @@
   "vacantes": 73,
   "pureza": 0.83,
   "peso": 60.8
+ },
+ {
+  "_id": "c1219",
+  "nombre": "Programar y diagnosticar controladores PLC",
+  "tema": "Automatización industrial y PLC",
+  "potencial_ia": "medio",
+  "vacantes": 71,
+  "pureza": 0.93,
+  "peso": 66.3
  },
  {
   "_id": "c1200",

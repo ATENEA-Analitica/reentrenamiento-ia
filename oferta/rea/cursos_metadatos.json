@@ -354,8 +354,8 @@
    "tipo": "lista",
    "fuente": "clasificación",
    "descripcion": "Temas de la demanda (vacantes) a los que responde. Separados por punto y coma.",
-   "con_dato": 1425,
-   "pct_con_dato": 88.9
+   "con_dato": 1416,
+   "pct_con_dato": 88.3
   },
   {
    "campo": "competencia_unesco",

@@ -1064,13 +1064,12 @@
    77
   ]
  ],
- "alfabetizacion_general": 291,
  "con_horas": 1256,
  "cruce": [
   {
    "tema": "Excel y herramientas de oficina",
    "pct_alto": 9.4,
-   "vacantes_alto": 8476,
+   "vacantes_alto": 8477,
    "nivel": {
     "hasta secundaria": 0.019,
     "media": 0.155,
@@ -1381,14 +1380,14 @@
   },
   {
    "tema": "Desarrollo de software",
-   "pct_alto": 1.2,
-   "vacantes_alto": 1106,
+   "pct_alto": 1.3,
+   "vacantes_alto": 1141,
    "nivel": {
-    "hasta secundaria": 0.012,
-    "media": 0.011,
+    "hasta secundaria": 0.011,
+    "media": 0.013,
     "otro": 0.01,
-    "posgrado": 0.088,
-    "técnico o tecnólogo": 0.186,
+    "posgrado": 0.085,
+    "técnico o tecnólogo": 0.188,
     "universitario": 0.693
    },
    "recursos": 181,
@@ -1632,30 +1631,6 @@
    "titulos": [
     "Kiro Getting Started (Español LATAM) (Amazon Web Services (AWS Training and Certification))",
     "Serie de cursos sobre IA de Google para educadores (Google (Google for Education))"
-   ]
-  },
-  {
-   "tema": "Automatización industrial, PLC y CNC",
-   "pct_alto": 0.5,
-   "vacantes_alto": 427,
-   "nivel": {
-    "hasta secundaria": 0.033,
-    "media": 0.124,
-    "otro": 0.007,
-    "posgrado": 0.019,
-    "técnico o tecnólogo": 0.422,
-    "universitario": 0.396
-   },
-   "recursos": 2,
-   "con_ia": 0,
-   "con_ia_inicial": 0,
-   "con_ia_sin_pago": 0,
-   "con_ia_abiertos": 0,
-   "calidad_a": 0,
-   "estado": "solo sin IA",
-   "titulos": [
-    "Programador de microcontroladores (Academia Atenea)",
-    "Operador de impresoras 3D (Academia Atenea)"
    ]
   },
   {
@@ -2647,6 +2622,29 @@
    "titulos": [
     "Monitoreo del transporte terrestre (Servicio Nacional de Aprendizaje (SENA))"
    ]
+  },
+  {
+   "tema": "Automatización industrial y PLC",
+   "pct_alto": 0.0,
+   "vacantes_alto": 0,
+   "nivel": {
+    "media": 0.085,
+    "otro": 0.028,
+    "posgrado": 0.014,
+    "técnico o tecnólogo": 0.718,
+    "universitario": 0.155
+   },
+   "recursos": 2,
+   "con_ia": 0,
+   "con_ia_inicial": 0,
+   "con_ia_sin_pago": 0,
+   "con_ia_abiertos": 0,
+   "calidad_a": 0,
+   "estado": "solo sin IA",
+   "titulos": [
+    "Programador de microcontroladores (Academia Atenea)",
+    "Operador de impresoras 3D (Academia Atenea)"
+   ]
   }
  ],
  "recursos": [
@@ -3400,8 +3398,7 @@
    "horas": 2,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -3467,8 +3464,7 @@
    "horas": 67,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -3524,8 +3520,7 @@
    "horas": 39,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -5337,7 +5332,7 @@
    "horas": 82,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Automatización industrial, PLC y CNC",
+    "Automatización industrial y PLC",
     "Electricidad y electrónica"
    ],
    "competencia": "Planificación y diseño digital",
@@ -7808,7 +7803,7 @@
    "horas": 39,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Automatización industrial, PLC y CNC"
+    "Automatización industrial y PLC"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": false,
@@ -10144,8 +10139,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Gestión ambiental",
-    "general: alfabetización en IA"
+    "Gestión ambiental"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -10320,8 +10314,7 @@
    "horas": 1.25,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -10384,8 +10377,7 @@
    "horas": 1.5,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -10450,8 +10442,7 @@
    "horas": 2.33,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -10581,8 +10572,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Ciberseguridad y protección de datos",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -11063,8 +11053,7 @@
    "horas": 0.25,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -11169,8 +11158,7 @@
    "horas": 0.33,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -13086,8 +13074,7 @@
    "horas": 0.58,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -13876,8 +13863,7 @@
    "horas": 10,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -22487,8 +22473,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -22540,8 +22525,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -22594,8 +22578,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Redacción, informes y comunicación interna",
-    "general: alfabetización en IA"
+    "Redacción, informes y comunicación interna"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -22647,8 +22630,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -23026,8 +23008,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -23079,8 +23060,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -23657,8 +23637,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Análisis de datos y tableros",
-    "general: alfabetización en IA"
+    "Análisis de datos y tableros"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -24290,8 +24269,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Análisis de datos y tableros",
-    "Bases de datos e ingeniería de datos",
-    "general: alfabetización en IA"
+    "Bases de datos e ingeniería de datos"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": false,
@@ -24499,9 +24477,7 @@
    "nivel": "inicial",
    "horas": 0.5,
    "certificado": "no",
-   "temas_demanda": [
-    "general: alfabetización en IA"
-   ],
+   "temas_demanda": [],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
    "region": "Internacional",
@@ -24552,8 +24528,7 @@
    "horas": 30,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -24605,8 +24580,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -24658,8 +24632,7 @@
    "horas": 0.5,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -24763,8 +24736,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -24919,8 +24891,7 @@
    "horas": 0.2,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -24972,8 +24943,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -25709,8 +25679,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -26025,8 +25994,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Riesgos, fraude y cumplimiento",
-    "general: alfabetización en IA"
+    "Riesgos, fraude y cumplimiento"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -26288,8 +26256,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -26342,8 +26309,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Riesgos, fraude y cumplimiento",
-    "general: alfabetización en IA"
+    "Riesgos, fraude y cumplimiento"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -26448,8 +26414,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -26610,8 +26575,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Redacción, informes y comunicación interna",
-    "general: alfabetización en IA"
+    "Redacción, informes y comunicación interna"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -27089,8 +27053,7 @@
    "horas": 12,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -27142,8 +27105,7 @@
    "horas": 1,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -27197,8 +27159,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Automatización digital de procesos",
-    "Ciberseguridad y protección de datos",
-    "general: alfabetización en IA"
+    "Ciberseguridad y protección de datos"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -27938,8 +27899,7 @@
    "horas": 5,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -28321,8 +28281,7 @@
    "horas": 1,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -28387,8 +28346,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Análisis de datos y tableros",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -28636,8 +28594,7 @@
    "horas": 6,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -28818,8 +28775,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Pedagogía y docencia",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -28883,8 +28839,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Pedagogía y docencia",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -28937,8 +28892,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Pedagogía y docencia",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -29046,8 +29000,7 @@
    "horas": 9.8,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -29100,8 +29053,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Automatización digital de procesos",
-    "general: alfabetización en IA"
+    "Automatización digital de procesos"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -29208,8 +29160,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Mejora de procesos",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -29427,8 +29378,7 @@
    "horas": 15,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -29539,8 +29489,7 @@
    "horas": 27,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -29598,8 +29547,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Mercadeo y marketing digital",
-    "Ventas y negociación",
-    "general: alfabetización en IA"
+    "Ventas y negociación"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -29676,8 +29624,7 @@
    "horas": null,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -29729,8 +29676,7 @@
    "horas": 15,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -29847,8 +29793,7 @@
    "temas_demanda": [
     "Ciberseguridad y protección de datos",
     "Ventas y negociación",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -29900,8 +29845,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -29962,8 +29906,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Automatización digital de procesos",
-    "general: alfabetización en IA"
+    "Automatización digital de procesos"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -31113,8 +31056,7 @@
    "horas": 48,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Gestión documental y archivo",
-    "general: alfabetización en IA"
+    "Gestión documental y archivo"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": false,
@@ -31535,8 +31477,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Ciberseguridad y protección de datos",
-    "Riesgos, fraude y cumplimiento",
-    "general: alfabetización en IA"
+    "Riesgos, fraude y cumplimiento"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": false,
@@ -32209,8 +32150,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Servicio al cliente, contact center y telemercadeo",
-    "general: alfabetización en IA"
+    "Servicio al cliente, contact center y telemercadeo"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -32268,8 +32208,7 @@
    "horas": 21,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -32327,8 +32266,7 @@
    "horas": 40,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -32391,8 +32329,7 @@
    "horas": 6,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -32453,8 +32390,7 @@
    "horas": 4,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -32515,8 +32451,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Proyectos, metodologías ágiles y transformación digital",
-    "Planeación e indicadores de gestión",
-    "general: alfabetización en IA"
+    "Planeación e indicadores de gestión"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -32828,8 +32763,7 @@
    "horas": 42,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -33807,8 +33741,7 @@
    "horas": 48,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -33860,8 +33793,7 @@
    "horas": 48,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -33913,8 +33845,7 @@
    "horas": 48,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -34082,8 +34013,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Desarrollo de software",
-    "general: alfabetización en IA"
+    "Desarrollo de software"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -34262,8 +34192,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Redacción, informes y comunicación interna",
-    "Gestión documental y archivo",
-    "general: alfabetización en IA"
+    "Gestión documental y archivo"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -34324,8 +34253,7 @@
    "temas_demanda": [
     "Mercadeo y marketing digital",
     "Diseño gráfico y producción audiovisual",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -34440,8 +34368,7 @@
    "horas": 12,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -34501,8 +34428,7 @@
    "temas_demanda": [
     "Desarrollo de software",
     "Inteligencia artificial",
-    "Análisis de datos y tableros",
-    "general: alfabetización en IA"
+    "Análisis de datos y tableros"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -38912,8 +38838,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Logística, transporte y flotas",
-    "Inventarios y almacén",
-    "general: alfabetización en IA"
+    "Inventarios y almacén"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": false,
@@ -39591,8 +39516,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Redacción, informes y comunicación interna",
-    "general: alfabetización en IA"
+    "Redacción, informes y comunicación interna"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -39653,8 +39577,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Liderazgo y supervisión de equipos",
-    "general: alfabetización en IA"
+    "Liderazgo y supervisión de equipos"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -39768,8 +39691,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Ciberseguridad y protección de datos",
-    "general: alfabetización en IA"
+    "Ciberseguridad y protección de datos"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -39821,8 +39743,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -39874,8 +39795,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -40035,8 +39955,7 @@
    "horas": 48,
    "certificado": "de pago",
    "temas_demanda": [
-    "Pedagogía y docencia",
-    "general: alfabetización en IA"
+    "Pedagogía y docencia"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": false,
@@ -40462,8 +40381,7 @@
    "temas_demanda": [
     "Ciberseguridad y protección de datos",
     "Redes y telecomunicaciones",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -40814,8 +40732,7 @@
    "horas": 18,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -42308,8 +42225,7 @@
    "horas": 9,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -42370,8 +42286,7 @@
    "horas": 4,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -42428,8 +42343,7 @@
    "horas": 6,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -42488,8 +42402,7 @@
    "horas": 14,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -42551,8 +42464,7 @@
    "certificado": "de pago",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Análisis de datos y tableros",
-    "general: alfabetización en IA"
+    "Análisis de datos y tableros"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -42612,8 +42524,7 @@
    "horas": 12,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -42673,8 +42584,7 @@
    "horas": 15,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -42730,8 +42640,7 @@
    "horas": 18,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -42796,8 +42705,7 @@
    "horas": 1,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -42857,8 +42765,7 @@
    "certificado": "de pago",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Ciberseguridad y protección de datos",
-    "general: alfabetización en IA"
+    "Ciberseguridad y protección de datos"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -42916,8 +42823,7 @@
    "certificado": "de pago",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Construcción y obra civil",
-    "general: alfabetización en IA"
+    "Construcción y obra civil"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -45305,8 +45211,7 @@
    "horas": 11,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -46657,8 +46562,7 @@
    "certificado": "de pago",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Redacción, informes y comunicación interna",
-    "general: alfabetización en IA"
+    "Redacción, informes y comunicación interna"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -46769,8 +46673,7 @@
    "horas": null,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -47213,8 +47116,7 @@
    "certificado": "de pago",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Análisis de datos y tableros",
-    "general: alfabetización en IA"
+    "Análisis de datos y tableros"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -47343,8 +47245,7 @@
    "certificado": "de pago",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Riesgos, fraude y cumplimiento",
-    "general: alfabetización en IA"
+    "Riesgos, fraude y cumplimiento"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -47473,8 +47374,7 @@
    "horas": null,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -48195,8 +48095,7 @@
    "horas": null,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -48852,8 +48751,7 @@
    "horas": null,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -48915,8 +48813,7 @@
    "horas": null,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -50069,8 +49966,7 @@
    "certificado": "de pago",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Proyectos, metodologías ágiles y transformación digital",
-    "general: alfabetización en IA"
+    "Proyectos, metodologías ágiles y transformación digital"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -50613,8 +50509,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Servicio al cliente, contact center y telemercadeo",
-    "Análisis de datos y tableros",
-    "general: alfabetización en IA"
+    "Análisis de datos y tableros"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -50679,8 +50574,7 @@
    "horas": 25,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -50807,8 +50701,7 @@
    "certificado": "de pago",
    "temas_demanda": [
     "Excel y herramientas de oficina",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -50876,8 +50769,7 @@
    "horas": 25,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -50944,8 +50836,7 @@
    "certificado": "de pago",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Redacción, informes y comunicación interna",
-    "general: alfabetización en IA"
+    "Redacción, informes y comunicación interna"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -51080,8 +50971,7 @@
    "certificado": "de pago",
    "temas_demanda": [
     "Ciberseguridad y protección de datos",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -51144,8 +51034,7 @@
    "certificado": "de pago",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Mercadeo y marketing digital",
-    "general: alfabetización en IA"
+    "Mercadeo y marketing digital"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -51463,8 +51352,7 @@
    "horas": 8,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -51809,8 +51697,7 @@
    "horas": 30,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -51924,8 +51811,7 @@
    "horas": null,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -51985,8 +51871,7 @@
    "horas": null,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -52042,8 +51927,7 @@
    "horas": null,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -52107,8 +51991,7 @@
    "horas": null,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -52172,8 +52055,7 @@
    "horas": null,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -52231,8 +52113,7 @@
    "horas": null,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -52681,8 +52562,7 @@
    "temas_demanda": [
     "Excel y herramientas de oficina",
     "Ciberseguridad y protección de datos",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": false,
@@ -52815,8 +52695,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -52879,8 +52758,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -53066,8 +52944,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Ciberseguridad y protección de datos",
-    "general: alfabetización en IA"
+    "Ciberseguridad y protección de datos"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -53140,8 +53017,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Ciberseguridad y protección de datos",
-    "general: alfabetización en IA"
+    "Ciberseguridad y protección de datos"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -53506,8 +53382,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Riesgos, fraude y cumplimiento",
-    "general: alfabetización en IA"
+    "Riesgos, fraude y cumplimiento"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -53691,8 +53566,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -53754,8 +53628,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Análisis de datos y tableros",
-    "general: alfabetización en IA"
+    "Análisis de datos y tableros"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -54235,8 +54108,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -54351,8 +54223,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Ciberseguridad y protección de datos",
-    "general: alfabetización en IA"
+    "Ciberseguridad y protección de datos"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": false,
@@ -54405,8 +54276,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Ciberseguridad y protección de datos",
-    "Excel y herramientas de oficina",
-    "general: alfabetización en IA"
+    "Excel y herramientas de oficina"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": false,
@@ -54458,8 +54328,7 @@
    "horas": 0.17,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -54517,8 +54386,7 @@
    "horas": 0.33,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -54579,9 +54447,7 @@
    "nivel": "inicial",
    "horas": 0.33,
    "certificado": "gratuito",
-   "temas_demanda": [
-    "general: alfabetización en IA"
-   ],
+   "temas_demanda": [],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
    "region": "Internacional",
@@ -54644,8 +54510,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Ciberseguridad y protección de datos",
-    "general: alfabetización en IA"
+    "Ciberseguridad y protección de datos"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -54715,8 +54580,7 @@
    "horas": 0.5,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -54854,8 +54718,7 @@
    "horas": 0.42,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -54917,8 +54780,7 @@
    "horas": 0.17,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -55291,8 +55153,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Riesgos, fraude y cumplimiento",
-    "general: alfabetización en IA"
+    "Riesgos, fraude y cumplimiento"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -55429,8 +55290,7 @@
    "horas": 10.7,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -55556,8 +55416,7 @@
    "horas": 8,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -55686,8 +55545,7 @@
    "horas": 8,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -55818,8 +55676,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Automatización digital de procesos",
-    "general: alfabetización en IA"
+    "Automatización digital de procesos"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -55882,8 +55739,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Diseño gráfico y producción audiovisual",
-    "Excel y herramientas de oficina",
-    "general: alfabetización en IA"
+    "Excel y herramientas de oficina"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -56264,8 +56120,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Riesgos, fraude y cumplimiento",
-    "Ciberseguridad y protección de datos",
-    "general: alfabetización en IA"
+    "Ciberseguridad y protección de datos"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -56383,8 +56238,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Ciberseguridad y protección de datos",
-    "Riesgos, fraude y cumplimiento",
-    "general: alfabetización en IA"
+    "Riesgos, fraude y cumplimiento"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": false,
@@ -56444,8 +56298,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Automatización digital de procesos",
-    "general: alfabetización en IA"
+    "Automatización digital de procesos"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -56627,8 +56480,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -57082,8 +56934,7 @@
    "horas": 8.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -57139,8 +56990,7 @@
    "horas": 0.5,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -57476,8 +57326,7 @@
    "horas": 0.5,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -57876,8 +57725,7 @@
    "horas": 1.5,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -57936,8 +57784,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Proyectos, metodologías ágiles y transformación digital",
-    "general: alfabetización en IA"
+    "Proyectos, metodologías ágiles y transformación digital"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -57992,8 +57839,7 @@
    "horas": 0.22,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -58176,8 +58022,7 @@
    "horas": 1.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -58306,8 +58151,7 @@
    "horas": 1.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -58368,8 +58212,7 @@
    "horas": 1.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -58429,8 +58272,7 @@
    "temas_demanda": [
     "Proyectos, metodologías ágiles y transformación digital",
     "Inteligencia artificial",
-    "Riesgos, fraude y cumplimiento",
-    "general: alfabetización en IA"
+    "Riesgos, fraude y cumplimiento"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -58485,8 +58327,7 @@
    "horas": 0.5,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -58545,8 +58386,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Proyectos, metodologías ágiles y transformación digital",
-    "general: alfabetización en IA"
+    "Proyectos, metodologías ágiles y transformación digital"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -58601,8 +58441,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Proyectos, metodologías ágiles y transformación digital",
-    "general: alfabetización en IA"
+    "Proyectos, metodologías ágiles y transformación digital"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -58662,8 +58501,7 @@
    "horas": 1.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -58788,9 +58626,7 @@
    "nivel": "inicial",
    "horas": 3.5,
    "certificado": "sin dato",
-   "temas_demanda": [
-    "general: alfabetización en IA"
-   ],
+   "temas_demanda": [],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
    "region": "Internacional",
@@ -58903,8 +58739,7 @@
    "horas": 0.5,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -59552,8 +59387,7 @@
    "horas": 2.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Infraestructura de TI y nube",
-    "general: alfabetización en IA"
+    "Infraestructura de TI y nube"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": false,
@@ -59615,9 +59449,7 @@
    "nivel": "inicial",
    "horas": 0.22,
    "certificado": "sin dato",
-   "temas_demanda": [
-    "general: alfabetización en IA"
-   ],
+   "temas_demanda": [],
    "competencia": "Planificación y diseño digital",
    "usa_ia": false,
    "region": "Internacional",
@@ -59673,8 +59505,7 @@
    "horas": 0.5,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Selección, bienestar y capacitación del personal",
-    "general: alfabetización en IA"
+    "Selección, bienestar y capacitación del personal"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": false,
@@ -60084,8 +59915,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Proyectos, metodologías ágiles y transformación digital",
-    "general: alfabetización en IA"
+    "Proyectos, metodologías ágiles y transformación digital"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -61732,8 +61562,7 @@
    "horas": 0.8,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -62033,8 +61862,7 @@
    "horas": 9,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -62101,8 +61929,7 @@
    "horas": 10,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -62171,8 +61998,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Proyectos, metodologías ágiles y transformación digital",
-    "Riesgos, fraude y cumplimiento",
-    "general: alfabetización en IA"
+    "Riesgos, fraude y cumplimiento"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -62230,8 +62056,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Proyectos, metodologías ágiles y transformación digital",
-    "Riesgos, fraude y cumplimiento",
-    "general: alfabetización en IA"
+    "Riesgos, fraude y cumplimiento"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -62456,8 +62281,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Proyectos, metodologías ágiles y transformación digital",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -62513,8 +62337,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Análisis de datos y tableros",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -62629,8 +62452,7 @@
    "horas": 0.58,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -62796,8 +62618,7 @@
    "horas": 0.08,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -63129,8 +62950,7 @@
    "horas": 3.25,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -63191,8 +63011,7 @@
    "horas": 5.72,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -63257,9 +63076,7 @@
    "nivel": "inicial",
    "horas": 1.33,
    "certificado": "gratuito",
-   "temas_demanda": [
-    "general: alfabetización en IA"
-   ],
+   "temas_demanda": [],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
    "region": "Internacional",
@@ -63316,8 +63133,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Proyectos, metodologías ágiles y transformación digital",
-    "general: alfabetización en IA"
+    "Proyectos, metodologías ágiles y transformación digital"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -63375,8 +63191,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Análisis de datos y tableros",
-    "general: alfabetización en IA"
+    "Análisis de datos y tableros"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -63434,8 +63249,7 @@
    "temas_demanda": [
     "Excel y herramientas de oficina",
     "Ventas y negociación",
-    "Mercadeo y marketing digital",
-    "general: alfabetización en IA"
+    "Mercadeo y marketing digital"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -63505,8 +63319,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Pedagogía y docencia",
-    "Ciberseguridad y protección de datos",
-    "general: alfabetización en IA"
+    "Ciberseguridad y protección de datos"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -63569,8 +63382,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Pedagogía y docencia",
-    "general: alfabetización en IA"
+    "Pedagogía y docencia"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -63634,8 +63446,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Pedagogía y docencia",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -63888,8 +63699,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -63955,8 +63765,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Pedagogía y docencia",
-    "general: alfabetización en IA"
+    "Pedagogía y docencia"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -64220,8 +64029,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -64951,8 +64759,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Pedagogía y docencia",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -65017,8 +64824,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Pedagogía y docencia",
-    "general: alfabetización en IA"
+    "Pedagogía y docencia"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -65138,8 +64944,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -65934,8 +65739,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Riesgos, fraude y cumplimiento",
-    "Ciberseguridad y protección de datos",
-    "general: alfabetización en IA"
+    "Ciberseguridad y protección de datos"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": false,
@@ -66660,9 +66464,7 @@
    "nivel": "sin dato",
    "horas": null,
    "certificado": "no",
-   "temas_demanda": [
-    "general: alfabetización en IA"
-   ],
+   "temas_demanda": [],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
    "region": "España",
@@ -66713,8 +66515,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Derecho laboral, contratos y asuntos jurídicos",
-    "general: alfabetización en IA"
+    "Derecho laboral, contratos y asuntos jurídicos"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -68494,8 +68295,7 @@
    "horas": 1.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -70441,8 +70241,7 @@
    "temas_demanda": [
     "Desarrollo de software",
     "Automatización digital de procesos",
-    "Análisis de datos y tableros",
-    "general: alfabetización en IA"
+    "Análisis de datos y tableros"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -71844,8 +71643,7 @@
    "horas": 1.0,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -71897,8 +71695,7 @@
    "horas": 1.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -71950,8 +71747,7 @@
    "horas": 10.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -72003,8 +71799,7 @@
    "horas": 0.25,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -72056,8 +71851,7 @@
    "horas": 0.33,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -72109,8 +71903,7 @@
    "horas": 0.25,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -73693,8 +73486,7 @@
    "horas": 1.5,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -73809,8 +73601,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Diseño gráfico y producción audiovisual",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -73924,8 +73715,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Mercadeo y marketing digital",
-    "general: alfabetización en IA"
+    "Mercadeo y marketing digital"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -73983,8 +73773,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Diseño gráfico y producción audiovisual",
-    "Mercadeo y marketing digital",
-    "general: alfabetización en IA"
+    "Mercadeo y marketing digital"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -74042,8 +73831,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Mercadeo y marketing digital",
-    "Diseño gráfico y producción audiovisual",
-    "general: alfabetización en IA"
+    "Diseño gráfico y producción audiovisual"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -74442,8 +74230,7 @@
    "horas": 1.0,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -74614,8 +74401,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -74667,8 +74453,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -74772,8 +74557,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -74826,8 +74610,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Riesgos, fraude y cumplimiento",
-    "general: alfabetización en IA"
+    "Riesgos, fraude y cumplimiento"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -74879,8 +74662,7 @@
    "horas": 3.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -74932,8 +74714,7 @@
    "horas": 4.0,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -74991,8 +74772,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -75045,8 +74825,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Ciberseguridad y protección de datos",
-    "general: alfabetización en IA"
+    "Ciberseguridad y protección de datos"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -75098,8 +74877,7 @@
    "horas": null,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -75151,8 +74929,7 @@
    "horas": 8.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -75204,8 +74981,7 @@
    "horas": 10.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -75370,8 +75146,7 @@
    "horas": 1.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -75423,8 +75198,7 @@
    "horas": 1.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -75534,8 +75308,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Proyectos, metodologías ágiles y transformación digital",
-    "general: alfabetización en IA"
+    "Proyectos, metodologías ágiles y transformación digital"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -76547,8 +76320,7 @@
    "horas": 4.0,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -77312,8 +77084,7 @@
    "horas": 0.5,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -77804,8 +77575,7 @@
    "horas": 0.5,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -77868,8 +77638,7 @@
    "horas": 3,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -77937,8 +77706,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Proyectos, metodologías ágiles y transformación digital",
-    "general: alfabetización en IA"
+    "Proyectos, metodologías ágiles y transformación digital"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -78003,8 +77771,7 @@
    "horas": 1,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -78068,8 +77835,7 @@
    "horas": 1.25,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -78133,8 +77899,7 @@
    "horas": 1.75,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -78201,8 +77966,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Servicio al cliente, contact center y telemercadeo",
-    "general: alfabetización en IA"
+    "Servicio al cliente, contact center y telemercadeo"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -78267,8 +78031,7 @@
    "horas": 0.75,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -78406,8 +78169,7 @@
    "horas": 1.5,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -78533,8 +78295,7 @@
    "horas": 0.75,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -78596,8 +78357,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Mercadeo y marketing digital",
-    "general: alfabetización en IA"
+    "Mercadeo y marketing digital"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -78911,8 +78671,7 @@
    "horas": 0.17,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -79449,8 +79208,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Bases de datos e ingeniería de datos",
-    "Infraestructura de TI y nube",
-    "general: alfabetización en IA"
+    "Infraestructura de TI y nube"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": false,
@@ -80250,8 +80008,7 @@
    "horas": 4.67,
    "certificado": "gratuito",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -80316,8 +80073,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Automatización digital de procesos",
-    "general: alfabetización en IA"
+    "Automatización digital de procesos"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -80487,8 +80243,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Excel y herramientas de oficina",
-    "Mercadeo y marketing digital",
-    "general: alfabetización en IA"
+    "Mercadeo y marketing digital"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -80563,8 +80318,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Excel y herramientas de oficina",
-    "general: alfabetización en IA"
+    "Excel y herramientas de oficina"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -80790,8 +80544,7 @@
    "horas": 0.75,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -81123,8 +80876,7 @@
    "horas": 0.17,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -81604,8 +81356,7 @@
    "temas_demanda": [
     "Pedagogía y docencia",
     "Inteligencia artificial",
-    "Asistencia administrativa y digitación",
-    "general: alfabetización en IA"
+    "Asistencia administrativa y digitación"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -81667,9 +81418,7 @@
    "nivel": "inicial",
    "horas": 1,
    "certificado": "sin dato",
-   "temas_demanda": [
-    "general: alfabetización en IA"
-   ],
+   "temas_demanda": [],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
    "region": "Internacional",
@@ -81730,8 +81479,7 @@
    "horas": 1,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -81783,8 +81531,7 @@
    "horas": 3,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Mercadeo y marketing digital",
-    "general: alfabetización en IA"
+    "Mercadeo y marketing digital"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -81838,9 +81585,7 @@
    "nivel": "inicial",
    "horas": 0.83,
    "certificado": "sin dato",
-   "temas_demanda": [
-    "general: alfabetización en IA"
-   ],
+   "temas_demanda": [],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
    "region": "Internacional",
@@ -81959,8 +81704,7 @@
    "horas": 4,
    "certificado": "sin dato",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -83251,8 +82995,7 @@
    "horas": 1.3,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -83520,8 +83263,7 @@
    "horas": 0.8,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -83589,8 +83331,7 @@
    "horas": 0.5,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -83657,8 +83398,7 @@
    "horas": 1.8,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -84026,8 +83766,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Excel y herramientas de oficina",
-    "general: alfabetización en IA"
+    "Excel y herramientas de oficina"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -84092,8 +83831,7 @@
    "horas": 0.5,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -84160,8 +83898,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Excel y herramientas de oficina",
-    "Redacción, informes y comunicación interna",
-    "general: alfabetización en IA"
+    "Redacción, informes y comunicación interna"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -84363,8 +84100,7 @@
    "horas": 0.2,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -84491,8 +84227,7 @@
    "horas": 0.9,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -84558,8 +84293,7 @@
    "horas": 4.6,
    "certificado": "no",
    "temas_demanda": [
-    "Ventas y negociación",
-    "general: alfabetización en IA"
+    "Ventas y negociación"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -84622,8 +84356,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Proyectos, metodologías ágiles y transformación digital",
-    "general: alfabetización en IA"
+    "Proyectos, metodologías ágiles y transformación digital"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -84682,8 +84415,7 @@
    "horas": 1.0,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -84742,8 +84474,7 @@
    "horas": 1.1,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -84805,8 +84536,7 @@
    "temas_demanda": [
     "Redacción, informes y comunicación interna",
     "Análisis de datos y tableros",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -84868,8 +84598,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Pedagogía y docencia",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -84929,8 +84658,7 @@
    "horas": 1.8,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -84991,8 +84719,7 @@
    "horas": 0.3,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -85061,8 +84788,7 @@
    "horas": 0.8,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -85127,8 +84853,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Ciberseguridad y protección de datos",
-    "general: alfabetización en IA"
+    "Ciberseguridad y protección de datos"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -85201,8 +84926,7 @@
    "horas": 0.7,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -85266,8 +84990,7 @@
    "horas": 0.6,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -85332,8 +85055,7 @@
    "horas": 0.3,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -85673,8 +85395,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Pedagogía y docencia",
-    "general: alfabetización en IA"
+    "Pedagogía y docencia"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -85739,8 +85460,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Pedagogía y docencia",
-    "general: alfabetización en IA"
+    "Pedagogía y docencia"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -86062,8 +85782,7 @@
    "horas": 2.2,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -87506,8 +87225,7 @@
    "horas": 3.9,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -87693,8 +87411,7 @@
    "horas": 0.7,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -87759,8 +87476,7 @@
    "horas": 0.5,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -87821,8 +87537,7 @@
    "horas": 0.4,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -90216,8 +89931,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Análisis de datos y tableros",
-    "Planeación e indicadores de gestión",
-    "general: alfabetización en IA"
+    "Planeación e indicadores de gestión"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": false,
@@ -91052,8 +90766,7 @@
    "certificado": "gratuito",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Ciberseguridad y protección de datos",
-    "general: alfabetización en IA"
+    "Ciberseguridad y protección de datos"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -91118,8 +90831,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Riesgos, fraude y cumplimiento",
-    "general: alfabetización en IA"
+    "Riesgos, fraude y cumplimiento"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -91239,8 +90951,7 @@
    "certificado": "de pago",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Redacción, informes y comunicación interna",
-    "general: alfabetización en IA"
+    "Redacción, informes y comunicación interna"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -91302,8 +91013,7 @@
    "horas": null,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -91365,8 +91075,7 @@
    "horas": null,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -92342,8 +92051,7 @@
    "horas": null,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -92917,8 +92625,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Desarrollo de software",
-    "general: alfabetización en IA"
+    "Desarrollo de software"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -95215,8 +94922,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -95394,8 +95100,7 @@
    "certificado": "no",
    "temas_demanda": [
     "Análisis de datos y tableros",
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gobernanza y uso de los datos",
    "usa_ia": true,
@@ -95449,9 +95154,7 @@
    "nivel": "inicial",
    "horas": null,
    "certificado": "sin dato",
-   "temas_demanda": [
-    "general: alfabetización en IA"
-   ],
+   "temas_demanda": [],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
    "region": "España",
@@ -95554,8 +95257,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -95620,8 +95322,7 @@
    "horas": 6,
    "certificado": "de pago",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -95683,8 +95384,7 @@
    "horas": null,
    "certificado": "no",
    "temas_demanda": [
-    "Inteligencia artificial",
-    "general: alfabetización en IA"
+    "Inteligencia artificial"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,
@@ -95815,8 +95515,7 @@
    "temas_demanda": [
     "Inteligencia artificial",
     "Redacción, informes y comunicación interna",
-    "Automatización digital de procesos",
-    "general: alfabetización en IA"
+    "Automatización digital de procesos"
    ],
    "competencia": "Gestión y ejecución digital",
    "usa_ia": true,
@@ -98480,8 +98179,7 @@
    "certificado": "sin dato",
    "temas_demanda": [
     "Inteligencia artificial",
-    "Desarrollo de software",
-    "general: alfabetización en IA"
+    "Desarrollo de software"
    ],
    "competencia": "Planificación y diseño digital",
    "usa_ia": true,

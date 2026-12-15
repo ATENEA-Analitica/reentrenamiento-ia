@@ -396,7 +396,7 @@ c0512,Gestionar y autorizar citas y servicios médicos,Administración de salud 
 c0322,Manejar herramientas manuales y eléctricas,,bajo,737,1.0,737.0
 c0129,Actualizar información en sistemas y registros,Asistencia administrativa y digitación,medio,704,1.0,704.0
 c0894,Atender y asesorar clientes,"Servicio al cliente, contact center y telemercadeo",medio,698,1.0,698.0
-c0574,Excel avanzado,Excel y herramientas de oficina,alto,683,1.0,683.0
+c0574,Excel avanzado,Excel y herramientas de oficina,alto,694,1.0,694.0
 c0090,Atender al cliente con excelencia,,bajo,673,0.87,583.3
 c0495,Coordinar con otras áreas,,medio,667,0.9,600.3
 c0486,Hacer rutas de entrega,"Logística, transporte y flotas",medio,658,0.87,570.3
@@ -535,7 +535,7 @@ c0720,Dar soporte técnico en campo y remoto,Soporte técnico de TI,medio,369,0.
 c0970,Atender pacientes en su domicilio,,bajo,360,0.9,324.0
 c0532,Conocer referencia y contrarreferencia,Administración de salud y cuentas médicas,medio,355,1.0,355.0
 c0885,Contactar clientes potenciales,Ventas y negociación,medio,352,0.83,293.3
-c1101,Operar y programar torno y máquinas CNC,,bajo,348,0.93,324.8
+c1101,Operar y programar torno y máquinas CNC,,bajo,359,0.93,335.1
 c0376,Registrar y validar facturas de proveedores,Contabilidad y facturación,medio,344,1.0,344.0
 c0745,"Cocinar en parrilla, plancha y freidora",,bajo,338,0.83,281.7
 c0321,Cumplir metas y programas de producción,,bajo,336,0.8,268.8
@@ -637,7 +637,7 @@ c1108,Elaborar y presentar propuestas,Ventas y negociación,alto,360,0.8,288.0
 c0438,Cortar y porcionar carnes,,bajo,358,0.6,214.8
 c0327,Mantenimiento de maquinaria industrial,Mantenimiento industrial,medio,351,0.87,304.2
 c1000,"Reclutar y contratar personal, a veces masivo","Selección, bienestar y capacitación del personal",medio,338,0.77,259.1
-c0920,"Programar en Python, Java y otros lenguajes",Desarrollo de software,alto,336,1.0,336.0
+c0920,"Programar en Python, Java y otros lenguajes",Desarrollo de software,alto,425,1.0,425.0
 c0979,Preparar bebidas,,bajo,330,0.97,319.0
 c0851,Normas NIIF,Contabilidad y facturación,medio,328,1.0,328.0
 c0515,Normas ISO,"Calidad, auditoría y sistemas HSEQ",medio,255,1.0,255.0
@@ -714,7 +714,6 @@ c1138,Dirigir proyectos y obras,Construcción y obra civil,medio,444,0.83,370.0
 c0934,Elaborar informes de resultados,"Redacción, informes y comunicación interna",alto,437,0.53,233.1
 c0378,"Vender de forma presencial, tienda a tienda y puerta a puerta",Ventas y negociación,medio,434,0.87,376.1
 c0726,Conducir con seguridad vial,,bajo,431,0.97,416.6
-c0004,"Programar PLC, CNC y lenguajes de software","Automatización industrial, PLC y CNC",alto,427,0.73,313.1
 c0292,Primeros auxilios y atención de urgencias,,bajo,415,0.9,373.5
 c0431,Dominar el inglés,Inglés,medio,411,0.73,301.4
 c0026,Aplicar técnicas de venta,Ventas y negociación,medio,398,1.0,398.0
@@ -761,6 +760,7 @@ c0262,Elaborar y seguir planes anuales,Planeación e indicadores de gestión,med
 c1113,Hacer arreglos locativos,,bajo,102,1.0,102.0
 c1167,Manejar Office avanzado,Excel y herramientas de oficina,alto,96,0.97,92.8
 c0225,"Conocer las normas ISO 9001, 14001 y 45001","Calidad, auditoría y sistemas HSEQ",medio,73,0.83,60.8
+c1219,Programar y diagnosticar controladores PLC,Automatización industrial y PLC,medio,71,0.93,66.3
 c1200,Custodiar información confidencial,,bajo,207,1.0,207.0
 c1201,Aplicar fundamentos de seguridad informática,Ciberseguridad y protección de datos,medio,179,1.0,179.0
 c1202,Cumplir políticas de seguridad de la información,Ciberseguridad y protección de datos,medio,28,1.0,28.0

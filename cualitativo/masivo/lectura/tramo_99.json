@@ -2,6 +2,22 @@
  "tramo": "revision",
  "decisiones": [
   {
+   "id": "c1219",
+   "nombre": "Programar y diagnosticar controladores PLC",
+   "decision": "encaja",
+   "categoria": "Mantener y reparar equipos e instalaciones",
+   "nota": "Configurar, programar, poner en marcha y revisar controladores lógicos programables y los sistemas de control de una planta.",
+   "incipiente": false
+  },
+  {
+   "id": "c0004",
+   "nombre": "Programar PLC, CNC y lenguajes de software",
+   "decision": "mezcla",
+   "categoria": "",
+   "nota": "Su núcleo pasó a programación de máquinas y de software.",
+   "incipiente": true
+  },
+  {
    "id": "c1200",
    "nombre": "Custodiar información confidencial",
    "decision": "encaja",
@@ -1136,14 +1152,6 @@
    "categoria": "Trabajar el metal: soldar, armar y mecanizar",
    "nota": "Máquinas nombradas por referencia (fresadora, troqueladora, minicargador, retroexcavadora, sierra); el torno y la fresa lindan con el oficio metalmecánico.",
    "incipiente": false
-  },
-  {
-   "id": "c0004",
-   "nombre": "Programar PLC, CNC y lenguajes de software",
-   "decision": "nueva",
-   "categoria": "Trabajar el metal: soldar, armar y mecanizar",
-   "nota": "El libro tenía programar como construir software. Aquí la programación entra al taller: PLC, tornos CNC con Mastercam, Mazatrol y programación conversacional, pedida a torneros e instrumentistas. Cohesión al límite (0,60): junta eso con C#, Kotlin o Flutter.",
-   "incipiente": true
   },
   {
    "id": "c0141",

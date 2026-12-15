@@ -172,6 +172,9 @@ def revisar() -> dict:
             m = cc["norma"].isin(set(c["codigos"]))
             tocados |= set(cc.loc[m, "concepto"])
             cc.loc[m, "concepto"] = int(c["id"][1:])
+            if c.get("ya_existe"):  # los códigos pasan a una habilidad que ya estaba leída
+                tocados.add(int(c["id"][1:]))
+                continue
             nuevos.append(c["id"])
             cambian[c["id"]] = {"id": c["id"], "nombre": c["nombre"], "decision": "nueva", "categoria": c.get("categoria", campo["categoria"]),
                                 "nota": c["definicion"], "incipiente": False}

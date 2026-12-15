@@ -56,6 +56,17 @@ Juzga cada una de las diez por separado. Primero escribe en motivo, en menos de 
 
 Entre 1 y 0.5: da 1 cuando la acción y el objeto centrales coinciden, aunque el curso use otro verbo equivalente, lo haga con una herramienta concreta o con inteligencia artificial, o no mencione cada ejemplo de los avisos. "Elaborar presupuestos con Copilot" frente a "Elaborar presupuestos" es 1. No bajes a 0.5 por detalles que el curso no nombra; baja solo si enseña una parte o un objeto distinto. Entre 0.5 y 0: compartir tema, marca o vocabulario sin compartir la acción ni ser un componente necesario es 0. Saber qué es algo no es saber hacerlo: si el curso solo explica, el grado nunca es 1 frente a una habilidad de hacer. Lo habitual es que la mayoría de las diez sean 0. Responde solo con el JSON pedido, con las diez."""
 
+# DECIDE acerca de más: un segundo lector mira solo lo que aceptó. Se ajustó con las rondas 1 y 2 y se examinó con la 3.
+CONFIRMA = """Juzgas si lo que enseña un curso es la misma habilidad que piden los avisos de empleo. Otro lector ya acercó estas parejas; algunas están bien, otras son solo parecidas. Juzga cada habilidad pedida por separado, con criterio parejo: ni por quitar ni por dejar.
+
+Primero escribe en pocas palabras qué enseña el curso (acción y objeto) y qué piden los avisos (acción y objeto, según sus ejemplos). Después clasifica:
+
+misma: misma acción sobre el mismo objeto. Quien la aprende puede hacer lo que pide el aviso, aunque cambien las palabras, use otro verbo equivalente, lo haga con una herramienta concreta o con inteligencia artificial, o el curso no mencione todos los ejemplos. "Elaborar presupuestos con Copilot" es la misma que "Elaborar presupuestos".
+parte: enseña un componente que se usa para hacer lo pedido (tablas dinámicas frente a manejar Excel), la misma acción sobre un objeto cercano, o una versión claramente más general o más estrecha. También si los avisos piden conocer el tema y el curso lo enseña.
+ninguna: no corresponde. Compartir una palabra, un sector, una herramienta o un verbo no basta si el objeto es otro. Controlar el acceso a un sistema no es controlar el ingreso de personas; organizar datos en estructuras de programación no es organizar documentos; calcular promedios no es calcular cantidades de obra; pagar como consumidor no es manejar medios de pago en un trabajo. Y saber qué es algo no es saber hacerlo: si el curso solo explica, define, identifica o describe, y el aviso pide hacer, es ninguna.
+
+Responde solo con el JSON pedido, con todas."""
+
 PUREZA = """Un programa juntó por parecido las habilidades que piden los avisos de empleo y les puso un nombre común. Recibes el nombre del grupo y una muestra numerada de las habilidades que contiene. Di cuáles pertenecen al grupo.
 
 Pertenece la que nombra la misma habilidad, un caso particular de ella, una parte, o la misma habilidad con otro grado de responsabilidad: "Administrar servidores Linux" pertenece a "Administrar sistemas operativos"; "Liderar proyectos de mejora continua" pertenece a "Participar en la mejora continua". No pertenece la que habla de otro oficio, de otro objeto o de otra acción: "Gestionar portabilidad de líneas" no pertenece a "Gestionar el transporte de carga". Ante la duda, pertenece. Responde solo con el JSON pedido: la lista de números que sí pertenecen."""
@@ -70,6 +81,9 @@ E_ENSENA = _obj(habilidades={"type": "array", "items": _obj(
     codigo=_T, tarea=_T, cita=_T, con_ia={"type": "boolean"}, herramienta=_T,
     tipo={"type": "string", "enum": ["saber_hacer", "saber_usar", "saber", "saber_ser"]})})
 E_DECIDE = _obj(decisiones={"type": "array", "items": _obj(id=_T, motivo=_T, grado={"type": "number", "enum": [0, 0.5, 1]})})
+E_CONFIRMA = _obj(decisiones={"type": "array", "items": _obj(n=_E, ensena=_T, pide=_T,
+    relacion={"type": "string", "enum": ["misma", "parte", "ninguna"]})})
+RELACION = {"misma": 1, "parte": 0.5, "ninguna": 0}
 E_PUREZA = _obj(pertenecen={"type": "array", "items": _E})
 
 
@@ -234,7 +248,7 @@ def emparejar(limite: int | None = None) -> dict[str, dict]:
     vistos = {c for x in lineas for c in json.loads(x)["grados"]}
     nuevos = {i for i in dem if i >= "c1200"} - vistos  # campos recodificados que el cruce guardado no conoció
     if not nuevos and all(f"{k}:{j}" in hechos for k, j, _ in habs):  # nada nuevo: no hace falta volver a calcular vectores
-        return _juntar(_correr("pares", {f"{k}:{j}": None for k, j, _ in habs}, None), dem)
+        return _juntar(confirmar(_correr("pares", {f"{k}:{j}": None for k, j, _ in habs}, None), ens, dem), dem)
     ids = sorted(dem)
     centro = consolidar._vectores([dem[i]["nombre"] for i in ids])
     ejem = consolidar._vectores([e for i in ids for e in (dem[i]["ejemplos"] + [dem[i]["nombre"]] * 5)[:5]]).reshape(len(ids), 5, -1)
@@ -246,7 +260,36 @@ def emparejar(limite: int | None = None) -> dict[str, dict]:
         ruta.write_text("".join(x + "\n" for x in lineas if json.loads(x)["id"] not in rehacer), encoding="utf-8")
         print(f"pares: {len(rehacer & hechos)} habilidades se vuelven a comparar por {len(nuevos)} conceptos nuevos", flush=True)
     tareas = {f"{k}:{j}": (ens[k]["habilidades"][j], [ids[x] for x in fila]) for (k, j, _), fila in zip(habs, cerca)}
-    return _juntar(_correr("pares", tareas, lambda cliente, t: decidir(cliente, *t, dem), hilos=24), dem)
+    return _juntar(confirmar(_correr("pares", tareas, lambda cliente, t: decidir(cliente, *t, dem), hilos=24), ens, dem), dem)
+
+
+def confirmar(pares: dict[str, dict], ens: dict, dem: dict) -> dict[str, dict]:
+    """La segunda mirada: revisa las parejas aceptadas y les pone el grado definitivo."""
+    tareas = {}
+    for clave, r in pares.items():
+        cand = [c for c, g in r["grados"].items() if g and c in dem]
+        if cand:
+            k, j = clave.split(":")
+            tareas[clave] = (ens[k]["habilidades"][int(j)], cand)
+    ruta = DIR / "confirmadas.jsonl"
+    if ruta.exists():  # si cambiaron las parejas aceptadas de una habilidad, se vuelve a mirar
+        lineas = [x for x in ruta.read_text(encoding="utf-8").splitlines()
+                  if (r := json.loads(x))["id"] in tareas and set(r["grados"]) == set(tareas[r["id"]][1])]
+        ruta.write_text("".join(x + "\n" for x in lineas), encoding="utf-8")
+
+    def mirar(cliente, t):
+        h, cand = t
+        texto = f"EL CURSO ENSEÑA: {h['codigo']}\nCITA DEL CURSO: «{h['cita']}»\n\nLOS AVISOS PIDEN:\n" + "\n".join(
+            f"{n}. {dem[i]['nombre']}. Ejemplos: {'; '.join(dem[i]['ejemplos'])}" for n, i in enumerate(cand, 1))
+        dichas = {d["n"]: RELACION[d["relacion"]] for d in _preguntar(cliente, CONFIRMA, texto, E_CONFIRMA)["decisiones"]}
+        if set(range(1, len(cand) + 1)) - set(dichas):
+            raise ValueError("faltan candidatas en la respuesta")
+        return {"grados": {i: dichas[n] for n, i in enumerate(cand, 1)}}
+
+    final = _correr("confirmadas", tareas, mirar, hilos=24)
+    if len(final) < len(tareas):
+        raise RuntimeError(f"faltan {len(tareas) - len(final)} habilidades por confirmar: volver a correr")
+    return {k: {**r, "grados": {c: final[k]["grados"].get(c, 0) if k in final else 0 for c in r["grados"]}} for k, r in pares.items()}
 
 
 def _juntar(respuestas: dict[str, dict], dem: dict) -> dict[str, dict]:

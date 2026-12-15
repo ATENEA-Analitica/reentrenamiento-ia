@@ -353,7 +353,7 @@ def construir(compilar: bool = True):
         w(r"\item \textbf{Versión en curso.} %s" % tex(D["en_curso"]))
     if D.get("pertinencia"):
         R = D["pertinencia"]
-        w(r"\item \textbf{Match entre oferta y demanda.} Las fichas de %s recursos permitieron comparar %s habilidades con los requisitos de las vacantes. Los porcentajes son provisionales: sirven para ordenar cursos y salen entre 7 y 10 puntos altos. Otros %s recursos carecen de información suficiente para calcular un puntaje." % (n(R["evaluados"]), n(R["habilidades"]), n(R["sin_evidencia"])))
+        w(r"\item \textbf{Match entre oferta y demanda.} Las fichas de %s recursos permitieron comparar %s habilidades con los requisitos de las vacantes. Los porcentajes sirven para comparar cursos; el de cada uno puede variar entre 6 y 8 puntos. Otros %s recursos carecen de información suficiente para calcular un puntaje." % (n(R["evaluados"]), n(R["habilidades"]), n(R["sin_evidencia"])))
         if R.get("academia"):
             G, S = R["academia"]["total"], R["academia"]["seleccion"]
             w(r"\item \textbf{Los cursos de la casa.} La matriz y el catálogo de Academia Atenea aportan %s cursos, %s de ellos de la selección TIC. Responden al menos a un tema de la demanda %s, y %s enseñan IA." % (n(G["cursos"]), n(S["cursos"]), n(G["pertinentes"]), n(G["con_ia"])))

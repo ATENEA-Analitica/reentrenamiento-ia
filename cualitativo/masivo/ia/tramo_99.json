@@ -2,6 +2,21 @@
  "tramo": "revision",
  "lectura": [
   {
+   "id": "c1219",
+   "potencial": "medio",
+   "uso": "Explicar un programa de control, proponer un borrador de la lógica y ordenar causas de una falla; la prueba en el equipo la hace la persona.",
+   "tema": "Automatización industrial y PLC",
+   "ya_la_nombra": false,
+   "campo": "Automatización industrial y PLC"
+  },
+  {
+   "id": "c0004",
+   "potencial": "no_aplica",
+   "uso": "",
+   "tema": "ninguno",
+   "ya_la_nombra": false
+  },
+  {
    "id": "c1200",
    "potencial": "bajo",
    "uso": "Puede explicar qué información es sensible y ayudar a redactar pautas de manejo; la reserva depende de la conducta de la persona.",
@@ -2982,14 +2997,6 @@
    "campo": "Mecánica automotriz"
   },
   {
-   "id": "c0004",
-   "potencial": "alto",
-   "uso": "Pedirle al asistente de programación que escriba, explique o corrija el código (un programa, una rutina de PLC o de CNC) y probarlo antes de usarlo.",
-   "tema": "Automatización industrial, PLC y CNC",
-   "ya_la_nombra": false,
-   "campo": "Automatización industrial, PLC y CNC"
-  },
-  {
    "id": "c0281",
    "potencial": "medio",
    "uso": "consultar con el asistente el manual del equipo de alarma o cámara para configurarlo y redactar el informe del servicio",
@@ -4132,161 +4139,7 @@
    "tema": "ninguno",
    "ya_la_nombra": false,
    "motivo": "Junta alertas clínicas, de seguridad física y de sistemas. Las informáticas ya tienen su propia habilidad en ciberseguridad."
-  },
-  {
-   "id": "c0687",
-   "potencial": "medio",
-   "uso": "pasar los registros del día a una plantilla y pedirle al asistente que arme el reporte diario y señale descuadres; el recaudo y el cuadre físico siguen siendo manuales",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c0992",
-   "potencial": "medio",
-   "uso": "grabar o anotar la reunión con el usuario y pedirle al asistente que redacte los requerimientos funcionales, los casos de uso y las preguntas que faltan",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c0556",
-   "potencial": "medio",
-   "uso": "pedirle al asistente borradores de programaciones, comunicados y fichas de la oferta académica para estudiantes y familias",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c0654",
-   "potencial": "medio",
-   "uso": "redactar con el asistente las respuestas y publicaciones para los canales digitales y ordenar el seguimiento de los contactos que llegan",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c0068",
-   "potencial": "medio",
-   "uso": "consultar con el asistente los requisitos de una autorización o de un plan de salud y redactar la explicación para el usuario",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c0383",
-   "potencial": "medio",
-   "uso": "pedirle al asistente una lista de controles para un proceso y registrar en una hoja los resultados de cada revisión",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c0823",
-   "potencial": "medio",
-   "uso": "pedirle al asistente la lista de documentos de cada afiliación y llevar en una hoja el estado de los trámites",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c1031",
-   "potencial": "medio",
-   "uso": "Pedirle al asistente que reparta tareas y clientes entre el equipo comercial y resuma el avance semanal frente a la meta.",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c1004",
-   "potencial": "medio",
-   "uso": "Preparar con el asistente las preguntas de sondeo y convertir las notas de la reunión en una propuesta a la medida del cliente.",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c0640",
-   "potencial": "medio",
-   "uso": "Pedirle al asistente que resuma el pliego de condiciones, liste los requisitos y redacte las observaciones.",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c0610",
-   "potencial": "medio",
-   "uso": "Preguntarle al asistente qué exige un estándar como HACCP o BASC y pedirle la lista de verificación para la auditoría.",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c0503",
-   "potencial": "medio",
-   "uso": "pedirle al asistente que revise soportes de gastos contra la política de anticipos y arme el cuadro de legalización",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c1104",
-   "potencial": "medio",
-   "uso": "usar el asistente para resumir reuniones del proyecto, repartir tareas y documentar las decisiones de diseño",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c0624",
-   "potencial": "medio",
-   "uso": "consolidar la productividad de los asesores en una hoja y pedirle al asistente el resumen por persona y los puntos de retroalimentación",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c1150",
-   "potencial": "medio",
-   "uso": "usar asistentes para generar vistas e imágenes de un diseño, escribir pequeñas rutinas del programa de modelado o esbozar un modelo de datos",
-   "tema": "ninguno",
-   "ya_la_nombra": true
-  },
-  {
-   "id": "c0526",
-   "potencial": "medio",
-   "uso": "pedirle al asistente que dibuje el paso a paso de un proceso, señale cuellos de botella y proponga mejoras",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c0094",
-   "potencial": "medio",
-   "uso": "Pedirle al asistente que extraiga los datos de una factura escaneada y los compare con la orden de compra para señalar diferencias.",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c1069",
-   "potencial": "medio",
-   "uso": "Pedirle al generador de imágenes bocetos o vistas de una propuesta de diseño y al asistente que revise la norma de diseño que aplica.",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c0647",
-   "potencial": "medio",
-   "uso": "Pedirle al asistente que redacte la retroalimentación a partir de las notas de la evaluación y proponga el plan de desarrollo.",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c1175",
-   "potencial": "medio",
-   "uso": "Pedirle al asistente que resuma las llamadas o chats del día, saque los motivos de contacto y proponga guiones para el equipo.",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c1120",
-   "potencial": "medio",
-   "uso": "Pedirle al asistente de programación que escriba o corrija el archivo de configuración del despliegue automático y explique el error.",
-   "tema": "ninguno",
-   "ya_la_nombra": false
-  },
-  {
-   "id": "c1023",
-   "potencial": "medio",
-   "uso": "Pedirle al asistente un borrador de minuta o de material de educación nutricional para que el profesional lo ajuste al paciente.",
-   "tema": "ninguno",
-   "ya_la_nombra": false
   }
  ],
- "memo": "Partí de los campos en que coinciden los dos lectores y releí las frases de los avisos donde difieren. Un campo se separa cuando tiene su propio saber, su gente y sus cursos; se agrupa en un tema solo si el nombre del tema lo deja ver. Un grupo de frases mezcladas queda sin tema, salvo que sea el único que nombra un saber que desaparecería: así entraron MIPRES y lavado de activos. Las 19 habilidades de seguridad de la información recodificadas no traían propuesta de los lectores: 17 entran en los tres campos de ciberseguridad, las copias de seguridad van a infraestructura y la venta de soluciones va a ventas. Límites dudosos: manejar bases de datos (c0558) mezcla administración técnica con listas de contactos y puede inflar su campo; sistemas de información y POS (c0432) es en parte genérica; monitorear por plataformas (c1126) toca seguridad electrónica; programar PLC y CNC (c0004) trae también lenguajes de software; alertas e incidentes (c0460) incluye signos de alarma clínicos; prevenir y gestionar riesgos (c0529) mezcla salud y trabajo; diseñar estrategias de ventas y mercadeo (c0573) cabría en dirección comercial."
+ "memo": "Partí de los campos en que coinciden los dos lectores y releí las frases de los avisos donde difieren. Un campo se separa cuando tiene su propio saber, su gente y sus cursos; se agrupa en un tema solo si el nombre del tema lo deja ver. Un grupo de frases mezcladas queda sin tema, salvo que sea el único que nombra un saber que desaparecería: así entraron MIPRES y lavado de activos. Las 19 habilidades de seguridad de la información recodificadas no traían propuesta de los lectores: 17 entran en los tres campos de ciberseguridad, las copias de seguridad van a infraestructura y la venta de soluciones va a ventas. Límites dudosos: manejar bases de datos (c0558) mezcla administración técnica con listas de contactos y puede inflar su campo; sistemas de información y POS (c0432) es en parte genérica; monitorear por plataformas (c1126) toca seguridad electrónica; alertas e incidentes (c0460) incluye signos de alarma clínicos; prevenir y gestionar riesgos (c0529) mezcla salud y trabajo; diseñar estrategias de ventas y mercadeo (c0573) cabría en dirección comercial. Después se repartió c0004, que mezclaba PLC, CNC y lenguajes de software: cada parte pasó a la habilidad que le corresponde y el tema quedó solo con PLC."
 }

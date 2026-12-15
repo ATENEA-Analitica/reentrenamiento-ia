@@ -309,10 +309,10 @@
    "por_que": "Taller, equipos y repuestos propios."
   },
   {
-   "tema": "Automatización industrial, PLC y CNC",
-   "definicion": "Programar máquinas y controladores.",
+   "tema": "Automatización industrial y PLC",
+   "definicion": "Programar y revisar los controladores de una planta.",
    "campos": [
-    "Automatización industrial, PLC y CNC"
+    "Automatización industrial y PLC"
    ],
    "por_que": "Se programa la planta; no es desarrollo de software ni automatización de oficina."
   },
@@ -1148,10 +1148,10 @@
     "c0342"
    ]
   },
-  "Automatización industrial, PLC y CNC": {
-   "definicion": "Programar controladores PLC y máquinas CNC.",
+  "Automatización industrial y PLC": {
+   "definicion": "Programar y diagnosticar controladores PLC y sistemas de control.",
    "ids": [
-    "c0004"
+    "c1219"
    ]
   },
   "Seguridad electrónica": {
@@ -1878,5 +1878,5 @@
    "por_que": "Su gente es la de enfermería, distinta de quien diagnostica; el tema la nombra."
   }
  ],
- "memo": "Partí de los campos en que coinciden los dos lectores y releí las frases de los avisos donde difieren. Un campo se separa cuando tiene su propio saber, su gente y sus cursos; se agrupa en un tema solo si el nombre del tema lo deja ver. Un grupo de frases mezcladas queda sin tema, salvo que sea el único que nombra un saber que desaparecería: así entraron MIPRES y lavado de activos. Las 19 habilidades de seguridad de la información recodificadas no traían propuesta de los lectores: 17 entran en los tres campos de ciberseguridad, las copias de seguridad van a infraestructura y la venta de soluciones va a ventas. Límites dudosos: manejar bases de datos (c0558) mezcla administración técnica con listas de contactos y puede inflar su campo; sistemas de información y POS (c0432) es en parte genérica; monitorear por plataformas (c1126) toca seguridad electrónica; programar PLC y CNC (c0004) trae también lenguajes de software; alertas e incidentes (c0460) incluye signos de alarma clínicos; prevenir y gestionar riesgos (c0529) mezcla salud y trabajo; diseñar estrategias de ventas y mercadeo (c0573) cabría en dirección comercial."
+ "memo": "Partí de los campos en que coinciden los dos lectores y releí las frases de los avisos donde difieren. Un campo se separa cuando tiene su propio saber, su gente y sus cursos; se agrupa en un tema solo si el nombre del tema lo deja ver. Un grupo de frases mezcladas queda sin tema, salvo que sea el único que nombra un saber que desaparecería: así entraron MIPRES y lavado de activos. Las 19 habilidades de seguridad de la información recodificadas no traían propuesta de los lectores: 17 entran en los tres campos de ciberseguridad, las copias de seguridad van a infraestructura y la venta de soluciones va a ventas. Límites dudosos: manejar bases de datos (c0558) mezcla administración técnica con listas de contactos y puede inflar su campo; sistemas de información y POS (c0432) es en parte genérica; monitorear por plataformas (c1126) toca seguridad electrónica; alertas e incidentes (c0460) incluye signos de alarma clínicos; prevenir y gestionar riesgos (c0529) mezcla salud y trabajo; diseñar estrategias de ventas y mercadeo (c0573) cabría en dirección comercial. Después se repartió c0004, que mezclaba PLC, CNC y lenguajes de software: cada parte pasó a la habilidad que le corresponde y el tema quedó solo con PLC."
 }

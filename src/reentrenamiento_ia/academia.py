@@ -193,7 +193,7 @@ def integrar(recursos: list[dict]) -> list[dict]:
             "URL": url, "Título": m["titulo"], "Institución": INSTITUCION, "País": "Colombia", "Tipo_Recurso": "curso en línea",
             "Temas_Específicos": m["eje"], "Idioma": "español", "Fecha_Publicación": m["fecha_publicacion"], "Calidad": "",
             "Fecha_Búsqueda": doc["fecha"], "Observaciones": "", "area_guia": c["area_guia"], "competencia_unesco": c["competencia_unesco"],
-            "tema_demanda": c["tema_demanda"], "usa_ia": c["usa_ia"], "nivel": m["nivel"], "horas": m["horas"], "publico": m["publico"],
+            "usa_ia": c["usa_ia"], "nivel": m["nivel"], "horas": m["horas"], "publico": m["publico"],
             "acceso": "registro gratuito", "verificacion": "catalogo", "plataforma": m["aliado"], "descripcion": m["descripcion"],
             "contenidos": m["contenidos"], "resultados_aprendizaje": m["resultados_aprendizaje"], "pago_para_practicar": False,
         }, "Matriz de Academia Atenea", 3, "academia/matriz.json")
@@ -205,7 +205,7 @@ def integrar(recursos: list[dict]) -> list[dict]:
                 nuevo[k] = nuevo[k] or base[k]
             nuevo["descripcion"] = max(nuevo["descripcion"], base["descripcion"], key=len)
             if base["contenidos"]:  # se clasificó con el temario a la vista
-                nuevo.update({k: base[k] for k in ("usa_ia", "temas_demanda", "area", "competencia")})
+                nuevo.update({k: base[k] for k in ("usa_ia", "area", "competencia")})
         nuevo.update(academia=SELECCION if m["hoja"] == "TIC" else MATRIZ_OTROS, en_catalogo=m["en_catalogo"], aliado=m["aliado"],
                      url_aliado=m["url_aliado"], eje=m["eje"], ruta=m.get("ruta", ""))
         casa.append(nuevo)

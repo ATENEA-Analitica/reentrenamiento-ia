@@ -42,7 +42,6 @@
       "nivel": "inicial",
       "horas": 60,
       "certificado": false,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": false
     },
@@ -61,7 +60,6 @@
       "nivel": "inicial",
       "horas": 4.5,
       "certificado": false,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": false
     },
@@ -80,7 +78,6 @@
       "nivel": "intermedio",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": false
     },
@@ -99,7 +96,6 @@
       "nivel": "intermedio",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["hojas de cálculo, datos y reportes", "programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     },
@@ -118,7 +114,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico", "redactar, resumir y manejar documentos"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": true
     },
@@ -137,7 +132,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": false
     },
@@ -156,7 +150,6 @@
       "nivel": "intermedio",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["hojas de cálculo, datos y reportes", "programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": false
     },
@@ -175,7 +168,6 @@
       "nivel": "intermedio",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": true
     },
@@ -194,7 +186,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["atender y responder a clientes", "programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Planificación y diseño digital",
       "usa_ia": true
     },
@@ -213,7 +204,6 @@
       "nivel": "intermedio",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico", "redactar, resumir y manejar documentos"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": true
     },
@@ -232,7 +222,6 @@
       "nivel": "intermedio",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": true
     },
@@ -251,7 +240,6 @@
       "nivel": "avanzado",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Planificación y diseño digital",
       "usa_ia": true
     },
@@ -270,7 +258,6 @@
       "nivel": "avanzado",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": true
     },
@@ -289,7 +276,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["general: alfabetización en IA", "redactar, resumir y manejar documentos"],
       "competencia_unesco": "Planificación y diseño digital",
       "usa_ia": true
     },
@@ -308,7 +294,6 @@
       "nivel": "intermedio",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": true
     }

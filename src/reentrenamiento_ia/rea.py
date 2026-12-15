@@ -40,7 +40,6 @@ COMPETENCIAS = ["Planificación y diseño digital", "Gobernanza y uso de los dat
 LATAM = {"colombia", "mexico", "argentina", "chile", "peru", "brasil", "uruguay", "ecuador", "costa rica",
          "bolivia", "paraguay", "venezuela", "panama", "guatemala", "cuba", "republica dominicana",
          "el salvador", "honduras", "nicaragua", "america latina", "latinoamerica", "regional"}
-GENERAL = "general: alfabetización en IA"
 
 
 def _lista(v) -> list[str]:
@@ -168,11 +167,10 @@ def leer() -> dict:
 
     recursos = academia.integrar(recursos)
     ruta = REA / "temas_cursos.json"
-    if ruta.exists():  # los buscadores etiquetaron con una lista cerrada: mandan los temas que salieron de las vacantes
+    if ruta.exists():  # los únicos temas son los que salieron de las vacantes (reia etiquetar)
         temas = json.loads(ruta.read_text(encoding="utf-8"))
         for r in recursos:
-            general = [t for t in r["temas_demanda"] if normalizar(t).startswith("general")]
-            r["temas_demanda"] = temas.get(_id(r["URL"], r["Título"]), []) + general
+            r["temas_demanda"] = temas.get(_id(r["URL"], r["Título"]), [])
     for c in catalogos:  # lo que quedó de cada catálogo después de fundir los cursos de la casa
         suyos = [r for r in recursos if r["archivo"] == c["archivo"]]
         c.update(incluidos=len(suyos), abiertos=sum(r["verificacion"] == "abierto" for r in suyos))
@@ -193,8 +191,7 @@ def cruce(recursos: list[dict]) -> list[dict]:
     filas = []
     for t in json.loads(ruta.read_text(encoding="utf-8"))["temas"]:
         corto = _tema_corto(t["tema"])
-        suyos = [r for r in recursos if any(normalizar(x) == corto or normalizar(x) in corto or corto in normalizar(x)
-                                            for x in r["temas_demanda"])]
+        suyos = [r for r in recursos if any(normalizar(x) == corto for x in r["temas_demanda"])]
         con_ia = [r for r in suyos if r["usa_ia"]]
         inicial = [r for r in con_ia if r["nivel"] == "inicial"]
         if not suyos:
@@ -230,7 +227,6 @@ def resumen(d: dict) -> dict:
     rec = d["recursos"]
     primera = [r for r in rec if r["pasada"] == 1]
     revisados = len(primera) + len(d["excluidos"])  # la tasa de validacion de la guia solo aplica a la primera pasada
-    generales = [r for r in rec if any(normalizar(x).startswith("general") for x in r["temas_demanda"])]
     return {
         "nota": ("Recursos educativos abiertos y cursos gratuitos en español, buscados con la guía de Academia Atenea "
                  "en dos pasadas: una al pie de la letra, abriendo cada recurso, y otra recorriendo catálogos curso por "
@@ -269,7 +265,6 @@ def resumen(d: dict) -> dict:
         "ia_por_verificacion": _cuenta(r["verificacion"] for r in rec if r["usa_ia"]),
         "ia_por_acceso": _cuenta(r["acceso"] for r in rec if r["usa_ia"]),
         "ia_por_region": _cuenta(r["region"] for r in rec if r["usa_ia"]),
-        "alfabetizacion_general": len(generales),
         "con_horas": sum(r["horas"] is not None for r in rec),
         "cruce": cruce(rec),
         "recursos": rec,

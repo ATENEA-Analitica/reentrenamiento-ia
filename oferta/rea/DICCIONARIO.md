@@ -57,7 +57,7 @@ Método: Cursos de la matriz de Academia Atenea y dos pasadas hechas por agentes
 | `ensena_ia` | sí o no | clasificación | Sí cuando el curso enseña a usar o a construir IA. No cuando es una habilidad de base (hojas de cálculo, contabilidad, ventas, programación) sin IA. | sí (656); no (947) | 100.0 % |
 | `area_tematica` | categoría | calculado | Área del curso, normalizada. El texto original va en area_detalle. | Habilidades de base sin IA (317); Alfabetización en IA (133); IA aplicada al trabajo (303); Ciberseguridad, privacidad y ética (218); Aprendizaje automático (116); Programación y automatización (238); Datos (276); sin clasificar (2) | 100.0 % |
 | `area_detalle` | texto | clasificación | Área tal como la anotó quien revisó el curso. | texto libre | 100.0 % |
-| `temas_demanda` | lista | clasificación | Temas de la demanda (vacantes) a los que responde. Separados por punto y coma. | texto libre | 88.9 % |
+| `temas_demanda` | lista | clasificación | Temas de la demanda (vacantes) a los que responde. Separados por punto y coma. | texto libre | 88.3 % |
 | `competencia_unesco` | categoría | clasificación | Competencia del marco de Unesco que más trabaja. | Planificación y diseño digital (279); Gobernanza y uso de los datos (446); Gestión y ejecución digital (758); sin dato (120) | 92.5 % |
 | `nivel` | categoría | clasificación | Nivel de entrada. | inicial (1182); intermedio (360); avanzado (42); sin dato (19) | 98.8 % |
 | `horas` | número | fuente | Horas que declara la fuente. Vacío si no las publica. | texto libre | 78.4 % |

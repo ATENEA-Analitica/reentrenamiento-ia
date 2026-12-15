@@ -45,7 +45,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["hojas de cálculo, datos y reportes"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     },
@@ -64,7 +63,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["hojas de cálculo, datos y reportes", "general: alfabetización en IA"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": true
     },
@@ -83,7 +81,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["hojas de cálculo, datos y reportes", "normas, calidad y cumplimiento"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     },
@@ -102,7 +99,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["hojas de cálculo, datos y reportes"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     },
@@ -121,7 +117,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["hojas de cálculo, datos y reportes"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": true
     },
@@ -140,7 +135,6 @@
       "nivel": "intermedio",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["hojas de cálculo, datos y reportes"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": true
     },
@@ -159,7 +153,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["hojas de cálculo, datos y reportes"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": false
     },
@@ -178,7 +171,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico", "hojas de cálculo, datos y reportes"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": false
     },
@@ -197,7 +189,6 @@
       "nivel": "intermedio",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["hojas de cálculo, datos y reportes", "programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     },
@@ -216,7 +207,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["hojas de cálculo, datos y reportes"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     },
@@ -235,7 +225,6 @@
       "nivel": "intermedio",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["hojas de cálculo, datos y reportes", "programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     },
@@ -254,7 +243,6 @@
       "nivel": "inicial",
       "horas": 20,
       "certificado": false,
-      "tema_demanda": ["hojas de cálculo, datos y reportes"],
       "competencia_unesco": "Planificación y diseño digital",
       "usa_ia": false
     },
@@ -273,7 +261,6 @@
       "nivel": "inicial",
       "horas": 48,
       "certificado": true,
-      "tema_demanda": ["vender, mercadear y crear contenido", "hojas de cálculo, datos y reportes"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": false
     },
@@ -292,41 +279,156 @@
       "nivel": "intermedio",
       "horas": 45,
       "certificado": false,
-      "tema_demanda": ["general: alfabetización en IA", "hojas de cálculo, datos y reportes"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     }
   ],
   "excluidos": [
-    {"URL": "https://cursos.iadb.org/es/node/1508", "Título": "Datos para la efectividad de las políticas públicas (BID)", "motivo": "No verificable hoy: el sitio de cursos del BID respondió error 503 en dos intentos. Candidato fuerte (gratuito, español, 40 horas, datos de la región según el buscador); revisar cuando el sitio vuelva."},
-    {"URL": "https://cursos.iadb.org/es/node/1785", "Título": "Curso del BID sobre uso de datos en organizaciones (título no confirmado)", "motivo": "No verificable hoy: error 503 del servidor en dos intentos. El buscador lo describe como curso masivo gratuito en español de 15 horas."},
-    {"URL": "https://cursos.iadb.org/es/node/1822", "Título": "Curso del BID sobre datos (título no confirmado)", "motivo": "No verificable hoy: error 503 del servidor."},
-    {"URL": "https://cursos.iadb.org/es/node/1821", "Título": "Curso del BID sobre datos (título no confirmado)", "motivo": "No verificable hoy: error 503 del servidor."},
-    {"URL": "https://www.edx.org/es/course/datos-para-la-efectividad-de-las-politicas-publicas-2", "Título": "Datos para la efectividad de las políticas públicas (IDBx en edX)", "motivo": "La URL devuelve error 404."},
-    {"URL": "https://www.coursera.org/learn/gemini-in-google-sheets-es", "Título": "Gemini in Google Sheets - Español (Google Cloud)", "motivo": "Requiere pago: la página indica que solo está disponible para quienes pagaron o recibieron ayuda financiera. Además es muy breve (9 minutos de video)."},
-    {"URL": "https://www.skills.google/course_templates/1479?locale=es", "Título": "AI Boost Bites: Análisis avanzado en Hojas de cálculo (Google Skills)", "motivo": "Un solo video de 10 minutos, sin ejercicios, y la página no indica si es gratuito. Contenido didáctico insuficiente; puede servir como cápsula complementaria."},
-    {"URL": "https://edx.org/es/course/bases-de-datos", "Título": "Bases de datos (Universidad del Rosario en edX)", "motivo": "La URL devuelve error 404 en ambas variantes probadas; no se pudo abrir. Candidato colombiano a buscar de nuevo en el catálogo de edX."},
-    {"URL": "https://www.edx.org/es/course/excel-fundamentos-y-herramientas-upvalenciax-xls101x", "Título": "Excel: fundamentos y herramientas (UPV en edX)", "motivo": "La URL devuelve error 404."},
-    {"URL": "https://www.edx.org/es/learn/excel/universitat-politecnica-de-valencia-excel-gestion-de-datos", "Título": "Excel: gestión de datos (UPV en edX)", "motivo": "La página no confirma que la auditoría sea gratuita, no da fecha ni duración y rotula el idioma como inglés. De España; sin datos suficientes para validarlo."},
-    {"URL": "https://www.edx.org/es/learn/data-visualization/tecnologico-de-monterrey-visualizacion-de-datos-y-storytelling", "Título": "Visualización de Datos y Storytelling (Tecnológico de Monterrey en edX)", "motivo": "Exige conocimientos previos de programación (Python), no da fecha ni duración, no confirma gratuidad de la auditoría y la ficha rotula el idioma como inglés."},
-    {"URL": "https://www.edx.org/es/learn/statistics/tecnologico-de-monterrey-introduccion-a-ciencias-de-datos-y-estadistica-basica-para-negocios", "Título": "Introducción a Ciencias de Datos y Estadística Básica para Negocios (Tecnológico de Monterrey en edX)", "motivo": "Nivel avanzado con requisito de licenciatura, fuera del público objetivo; sin fecha ni confirmación de gratuidad."},
-    {"URL": "https://www.coursera.org/learn/visualizacion-de-datos-impacto-en-la-gestion-empresarial", "Título": "Visualización de Datos: Gestión Empresarial (Tecnológico de Monterrey en Coursera)", "motivo": "La página no ofrece auditoría gratuita; el acceso a materiales requiere pago o suscripción. Contenido de buena calidad (Tableau, Power BI) si el equipo consigue acceso institucional."},
-    {"URL": "https://www.coursera.org/learn/mineria-de-datos-introduccion", "Título": "Introducción a la Minería de Datos (Pontificia Universidad Católica de Chile en Coursera)", "motivo": "No se confirma acceso gratuito a los materiales y el contenido (clasificación, agrupamiento) corresponde al área de aprendizaje automático y modelado, no a esta."},
-    {"URL": "https://www.coursera.org/learn/pythonexplorador", "Título": "Python: de usuario a explorador de datos (UNAM en Coursera)", "motivo": "No se confirma acceso gratuito a los materiales; exige base de Python y encaja mejor en el área de programación y sistemas. Sugerido para el curador de esa área."},
-    {"URL": "https://www.tableau.com/es-es/learn/data-literacy", "Título": "Alfabetización de datos para todos (Tableau)", "motivo": "No verificable: el sitio respondió error 403 a la lectura automática. Revisar a mano; el buscador lo describe como capacitación gratuita en español."},
-    {"URL": "https://es.khanacademy.org/math/statistics-probability", "Título": "Estadística y probabilidad (Khan Academy en español)", "motivo": "No verificable con la herramienta: la página no carga su contenido sin un navegador completo (tres intentos). Candidato evidente para revisión manual."},
-    {"URL": "https://es.khanacademy.org/computing/computer-programming/sql", "Título": "Introducción a SQL (Khan Academy en español)", "motivo": "No verificable con la herramienta por la misma razón técnica."},
-    {"URL": "https://capacitateparaelempleo.org/", "Título": "Capacítate para el Empleo (Fundación Carlos Slim)", "motivo": "No verificable: el catálogo no se muestra a la lectura automática y no se halló la URL directa de un curso de datos. La prensa menciona cursos de analista de datos y visualizador de macrodatos con prerrequisitos encadenados."},
-    {"URL": "https://alison.com/es/curso/conceptos-basicos-del-analisis-de-datos-en-excel", "Título": "Conceptos básicos del análisis de datos en Excel (Alison)", "motivo": "La ficha redirigió a la portada y no se pudo leer. Además la plataforma traduce de forma automática cursos en inglés y cobra el certificado."},
-    {"URL": "https://www.datacamp.com/es/courses/microsoft-copilot-in-excel", "Título": "Microsoft Copilot in Excel (DataCamp)", "motivo": "Modelo de suscripción: solo el inicio es gratuito. Se descarta por el mismo motivo toda la oferta de DataCamp vista en las búsquedas."},
-    {"URL": "https://fundaciontelefonica.com/empleabilidad/formacion-online/autoaprendizaje/", "Título": "Cursos de autoaprendizaje de Conecta Empleo (Fundación Telefónica)", "motivo": "La URL devuelve error 404 y la página de formación abierta no lista cursos de datos. La oferta funciona por convocatorias con plazo; no se halló una vigente verificable."},
-    {"URL": "https://www.dane.gov.co/index.php/actualidad-dane/5888-inscribase-a-los-cursos-virtuales-gratuitos-del-dane-en-2026-y-amplie-sus-conocimientos-estadisticos", "Título": "Cursos virtuales gratuitos del DANE y el Sistema Estadístico Nacional, 2026", "motivo": "Oferta por ciclos con inscripción cerrada (el cuarto ciclo terminó el 21 de noviembre de 2026) y temas dirigidos a quienes producen estadística oficial (norma técnica, registros administrativos, planes estadísticos), no a quien usa datos en su oficio. Gratuitos y con certificado; vale seguir el curso «Diseño y construcción de indicadores» en 2027."},
-    {"URL": "https://www.netacad.com/es/courses/data-analytics-essentials", "Título": "Introducción a los conceptos básicos del análisis de datos (Cisco Networking Academy)", "motivo": "No verificable: la página solo entregó el título y la marca de gratuito; no se pudo leer temario, idioma real, duración ni fecha. Candidato para revisión manual."},
-    {"URL": "https://skillsbuild.org/es/adult-learners/explore-learning/data-analyst", "Título": "Catálogo de formación de IBM SkillsBuild (datos)", "motivo": "No verificable: la página abierta es solo navegación y no muestra cursos, horas ni idioma del contenido; el catálogo exige registro."},
-    {"URL": "https://zajuna.sena.edu.co/", "Título": "Cursos cortos virtuales del SENA (Zajuna)", "motivo": "No verificable: ni Zajuna ni la página de cursos cortos (ejecucionformacion.sena.edu.co/cursos-cortos) muestran el listado a la lectura automática. La prensa menciona Excel y visualización con Power BI de 48 horas, por convocatoria."},
-    {"URL": "https://edu.gcfglobal.org/es/excel-2016/", "Título": "Excel 2016 (GCFGlobal en español)", "motivo": "La URL redirige a learnfree.org, cuya página se mostró en inglés y sin contenido de lecciones; no se pudo confirmar idioma ni vigencia."},
-    {"URL": "https://applieddigitalskills.withgoogle.com/c/es-419/curriculum.html", "Título": "Habilidades digitales aplicadas (Google)", "motivo": "Contenido retirado: redirige a una página que indica que ya no está disponible."},
-    {"URL": "https://www.freecodecamp.org/espanol/news/tag/analisis-de-datos/", "Título": "Artículos de análisis de datos en freeCodeCamp en español", "motivo": "Cinco artículos sueltos de hace cuatro a cinco años, centrados en Python y pandas; pertenecen más al área de programación y no forman un recurso didáctico estructurado."}
+    {
+      "URL": "https://cursos.iadb.org/es/node/1508",
+      "Título": "Datos para la efectividad de las políticas públicas (BID)",
+      "motivo": "No verificable hoy: el sitio de cursos del BID respondió error 503 en dos intentos. Candidato fuerte (gratuito, español, 40 horas, datos de la región según el buscador); revisar cuando el sitio vuelva."
+    },
+    {
+      "URL": "https://cursos.iadb.org/es/node/1785",
+      "Título": "Curso del BID sobre uso de datos en organizaciones (título no confirmado)",
+      "motivo": "No verificable hoy: error 503 del servidor en dos intentos. El buscador lo describe como curso masivo gratuito en español de 15 horas."
+    },
+    {
+      "URL": "https://cursos.iadb.org/es/node/1822",
+      "Título": "Curso del BID sobre datos (título no confirmado)",
+      "motivo": "No verificable hoy: error 503 del servidor."
+    },
+    {
+      "URL": "https://cursos.iadb.org/es/node/1821",
+      "Título": "Curso del BID sobre datos (título no confirmado)",
+      "motivo": "No verificable hoy: error 503 del servidor."
+    },
+    {
+      "URL": "https://www.edx.org/es/course/datos-para-la-efectividad-de-las-politicas-publicas-2",
+      "Título": "Datos para la efectividad de las políticas públicas (IDBx en edX)",
+      "motivo": "La URL devuelve error 404."
+    },
+    {
+      "URL": "https://www.coursera.org/learn/gemini-in-google-sheets-es",
+      "Título": "Gemini in Google Sheets - Español (Google Cloud)",
+      "motivo": "Requiere pago: la página indica que solo está disponible para quienes pagaron o recibieron ayuda financiera. Además es muy breve (9 minutos de video)."
+    },
+    {
+      "URL": "https://www.skills.google/course_templates/1479?locale=es",
+      "Título": "AI Boost Bites: Análisis avanzado en Hojas de cálculo (Google Skills)",
+      "motivo": "Un solo video de 10 minutos, sin ejercicios, y la página no indica si es gratuito. Contenido didáctico insuficiente; puede servir como cápsula complementaria."
+    },
+    {
+      "URL": "https://edx.org/es/course/bases-de-datos",
+      "Título": "Bases de datos (Universidad del Rosario en edX)",
+      "motivo": "La URL devuelve error 404 en ambas variantes probadas; no se pudo abrir. Candidato colombiano a buscar de nuevo en el catálogo de edX."
+    },
+    {
+      "URL": "https://www.edx.org/es/course/excel-fundamentos-y-herramientas-upvalenciax-xls101x",
+      "Título": "Excel: fundamentos y herramientas (UPV en edX)",
+      "motivo": "La URL devuelve error 404."
+    },
+    {
+      "URL": "https://www.edx.org/es/learn/excel/universitat-politecnica-de-valencia-excel-gestion-de-datos",
+      "Título": "Excel: gestión de datos (UPV en edX)",
+      "motivo": "La página no confirma que la auditoría sea gratuita, no da fecha ni duración y rotula el idioma como inglés. De España; sin datos suficientes para validarlo."
+    },
+    {
+      "URL": "https://www.edx.org/es/learn/data-visualization/tecnologico-de-monterrey-visualizacion-de-datos-y-storytelling",
+      "Título": "Visualización de Datos y Storytelling (Tecnológico de Monterrey en edX)",
+      "motivo": "Exige conocimientos previos de programación (Python), no da fecha ni duración, no confirma gratuidad de la auditoría y la ficha rotula el idioma como inglés."
+    },
+    {
+      "URL": "https://www.edx.org/es/learn/statistics/tecnologico-de-monterrey-introduccion-a-ciencias-de-datos-y-estadistica-basica-para-negocios",
+      "Título": "Introducción a Ciencias de Datos y Estadística Básica para Negocios (Tecnológico de Monterrey en edX)",
+      "motivo": "Nivel avanzado con requisito de licenciatura, fuera del público objetivo; sin fecha ni confirmación de gratuidad."
+    },
+    {
+      "URL": "https://www.coursera.org/learn/visualizacion-de-datos-impacto-en-la-gestion-empresarial",
+      "Título": "Visualización de Datos: Gestión Empresarial (Tecnológico de Monterrey en Coursera)",
+      "motivo": "La página no ofrece auditoría gratuita; el acceso a materiales requiere pago o suscripción. Contenido de buena calidad (Tableau, Power BI) si el equipo consigue acceso institucional."
+    },
+    {
+      "URL": "https://www.coursera.org/learn/mineria-de-datos-introduccion",
+      "Título": "Introducción a la Minería de Datos (Pontificia Universidad Católica de Chile en Coursera)",
+      "motivo": "No se confirma acceso gratuito a los materiales y el contenido (clasificación, agrupamiento) corresponde al área de aprendizaje automático y modelado, no a esta."
+    },
+    {
+      "URL": "https://www.coursera.org/learn/pythonexplorador",
+      "Título": "Python: de usuario a explorador de datos (UNAM en Coursera)",
+      "motivo": "No se confirma acceso gratuito a los materiales; exige base de Python y encaja mejor en el área de programación y sistemas. Sugerido para el curador de esa área."
+    },
+    {
+      "URL": "https://www.tableau.com/es-es/learn/data-literacy",
+      "Título": "Alfabetización de datos para todos (Tableau)",
+      "motivo": "No verificable: el sitio respondió error 403 a la lectura automática. Revisar a mano; el buscador lo describe como capacitación gratuita en español."
+    },
+    {
+      "URL": "https://es.khanacademy.org/math/statistics-probability",
+      "Título": "Estadística y probabilidad (Khan Academy en español)",
+      "motivo": "No verificable con la herramienta: la página no carga su contenido sin un navegador completo (tres intentos). Candidato evidente para revisión manual."
+    },
+    {
+      "URL": "https://es.khanacademy.org/computing/computer-programming/sql",
+      "Título": "Introducción a SQL (Khan Academy en español)",
+      "motivo": "No verificable con la herramienta por la misma razón técnica."
+    },
+    {
+      "URL": "https://capacitateparaelempleo.org/",
+      "Título": "Capacítate para el Empleo (Fundación Carlos Slim)",
+      "motivo": "No verificable: el catálogo no se muestra a la lectura automática y no se halló la URL directa de un curso de datos. La prensa menciona cursos de analista de datos y visualizador de macrodatos con prerrequisitos encadenados."
+    },
+    {
+      "URL": "https://alison.com/es/curso/conceptos-basicos-del-analisis-de-datos-en-excel",
+      "Título": "Conceptos básicos del análisis de datos en Excel (Alison)",
+      "motivo": "La ficha redirigió a la portada y no se pudo leer. Además la plataforma traduce de forma automática cursos en inglés y cobra el certificado."
+    },
+    {
+      "URL": "https://www.datacamp.com/es/courses/microsoft-copilot-in-excel",
+      "Título": "Microsoft Copilot in Excel (DataCamp)",
+      "motivo": "Modelo de suscripción: solo el inicio es gratuito. Se descarta por el mismo motivo toda la oferta de DataCamp vista en las búsquedas."
+    },
+    {
+      "URL": "https://fundaciontelefonica.com/empleabilidad/formacion-online/autoaprendizaje/",
+      "Título": "Cursos de autoaprendizaje de Conecta Empleo (Fundación Telefónica)",
+      "motivo": "La URL devuelve error 404 y la página de formación abierta no lista cursos de datos. La oferta funciona por convocatorias con plazo; no se halló una vigente verificable."
+    },
+    {
+      "URL": "https://www.dane.gov.co/index.php/actualidad-dane/5888-inscribase-a-los-cursos-virtuales-gratuitos-del-dane-en-2026-y-amplie-sus-conocimientos-estadisticos",
+      "Título": "Cursos virtuales gratuitos del DANE y el Sistema Estadístico Nacional, 2026",
+      "motivo": "Oferta por ciclos con inscripción cerrada (el cuarto ciclo terminó el 21 de noviembre de 2026) y temas dirigidos a quienes producen estadística oficial (norma técnica, registros administrativos, planes estadísticos), no a quien usa datos en su oficio. Gratuitos y con certificado; vale seguir el curso «Diseño y construcción de indicadores» en 2027."
+    },
+    {
+      "URL": "https://www.netacad.com/es/courses/data-analytics-essentials",
+      "Título": "Introducción a los conceptos básicos del análisis de datos (Cisco Networking Academy)",
+      "motivo": "No verificable: la página solo entregó el título y la marca de gratuito; no se pudo leer temario, idioma real, duración ni fecha. Candidato para revisión manual."
+    },
+    {
+      "URL": "https://skillsbuild.org/es/adult-learners/explore-learning/data-analyst",
+      "Título": "Catálogo de formación de IBM SkillsBuild (datos)",
+      "motivo": "No verificable: la página abierta es solo navegación y no muestra cursos, horas ni idioma del contenido; el catálogo exige registro."
+    },
+    {
+      "URL": "https://zajuna.sena.edu.co/",
+      "Título": "Cursos cortos virtuales del SENA (Zajuna)",
+      "motivo": "No verificable: ni Zajuna ni la página de cursos cortos (ejecucionformacion.sena.edu.co/cursos-cortos) muestran el listado a la lectura automática. La prensa menciona Excel y visualización con Power BI de 48 horas, por convocatoria."
+    },
+    {
+      "URL": "https://edu.gcfglobal.org/es/excel-2016/",
+      "Título": "Excel 2016 (GCFGlobal en español)",
+      "motivo": "La URL redirige a learnfree.org, cuya página se mostró en inglés y sin contenido de lecciones; no se pudo confirmar idioma ni vigencia."
+    },
+    {
+      "URL": "https://applieddigitalskills.withgoogle.com/c/es-419/curriculum.html",
+      "Título": "Habilidades digitales aplicadas (Google)",
+      "motivo": "Contenido retirado: redirige a una página que indica que ya no está disponible."
+    },
+    {
+      "URL": "https://www.freecodecamp.org/espanol/news/tag/analisis-de-datos/",
+      "Título": "Artículos de análisis de datos en freeCodeCamp en español",
+      "motivo": "Cinco artículos sueltos de hace cuatro a cinco años, centrados en Python y pandas; pertenecen más al área de programación y no forman un recurso didáctico estructurado."
+    }
   ],
   "notas": "CIFRAS. 14 incluidos de 43 revisados (33 %). De los 29 descartes, 14 fueron por fallos técnicos de acceso (errores 503, 404, 403 o páginas que no cargan sin navegador), no por juicio de calidad; sobre los 29 recursos que sí se pudieron leer la tasa es 48 %. Se hicieron 26 búsquedas. Distribución de calidad: 3 A, 7 B, 4 C. Por país: México o América Latina 4, Colombia 2, organismo regional 1, España 3, Estados Unidos 4. VACÍOS DE COBERTURA. (1) Hojas de cálculo desde cero con video e interactividad en español: lo hallado es texto con capturas; Khan Academy, GCFGlobal y SENA no se pudieron abrir. (2) IA aplicada al análisis de datos: solo dos recursos lo enseñan de verdad (Escuela de Datos y Microsoft Learn) y el segundo depende de una licencia de pago de Copilot; no se halló nada gratuito y verificable sobre Gemini en Hojas de cálculo. (3) Estadística básica e interpretación de gráficos para no especialistas: sin recurso verificado. (4) Alfabetización de datos con mirada regional: los cursos del BID son los candidatos naturales y su sitio estuvo caído durante toda la sesión. (5) Oferta colombiana abierta y permanente: casi toda (SENA, MinTIC, DANE, Fundación Telefónica) funciona por convocatoria con cupos y fechas, lo que choca con la idea de recurso abierto. (6) Simuladores: ninguno. AMBIGÜEDADES DE LA GUÍA Y PREGUNTAS PARA EL EQUIPO. (a) ¿Los cursos por convocatoria con inscripción y plazo cuentan como recurso abierto? Se incluyó uno (Social Tech) con calidad C y la advertencia. (b) ¿Se acepta la modalidad de oyente de Coursera y edX cuando la gratuidad solo se comprueba al inscribirse y puede tener límite de tiempo? Se incluyeron dos con la advertencia y se descartaron los que la página declara de pago. (c) ¿Un curso archivado con materiales accesibles es válido? (d) ¿Cuenta como gratuito un recurso de lectura libre cuya práctica exige software de pago (Copilot en Excel)? (e) La ventana de fechas: se aceptó 2020 a 2026 según la precisión recibida; la unidad didáctica de datos.gob.es es de 2017 con actualización de 2025 y se dejó a criterio del equipo. (f) ¿Cuántos registros de una misma organización se admiten? Escuela de Datos aporta cuatro y datos.gob.es tres; pueden fusionarse en uno por plataforma si se prefiere. (g) La ficha de edX rotula como inglés cursos cuyo título y temario están en español; hay que confirmar el idioma dentro del curso. (h) Los campos nivel, horas, certificado, tema_demanda, competencia_unesco y usa_ia son juicio del curador a partir de la página; las horas quedan en null cuando la página no las declara. (i) El tutorial de IA generativa de Escuela de Datos no enseña a contrastar los resultados de la IA; conviene que Atenea añada esa pauta al usarlo. PENDIENTES SUGERIDOS. Revisar a mano con navegador: cursos del BID (cursos.iadb.org), Khan Academy en español (estadística y SQL), Cisco Networking Academy (análisis de datos), IBM SkillsBuild, Capacítate para el Empleo, Tableau (alfabetización de datos), SENA Zajuna y el curso de bases de datos de la Universidad del Rosario en edX. No se entregan el CSV ni el documento ejecutivo de la sección 7 de la guía porque el encargo pidió solo este JSON."
 }

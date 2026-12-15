@@ -74,11 +74,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "enseñar y formar",
-    "normas, calidad y cumplimiento",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -121,11 +116,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "enseñar y formar",
-    "redactar, resumir y manejar documentos",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -166,10 +156,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "enseñar y formar",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -213,9 +199,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "enseñar y formar"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -259,10 +242,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "enseñar y formar",
-    "redactar, resumir y manejar documentos"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -303,10 +282,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "enseñar y formar",
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -351,11 +326,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "enseñar y formar",
-    "programar, automatizar y dar soporte técnico",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -400,11 +370,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "enseñar y formar",
-    "redactar, resumir y manejar documentos",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -449,10 +414,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "enseñar y formar",
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -496,9 +457,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "enseñar y formar"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -545,10 +503,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "enseñar y formar",
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -591,9 +545,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -643,9 +594,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -690,10 +638,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes",
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -740,9 +684,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -783,9 +724,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -834,10 +772,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico",
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -886,9 +820,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -935,9 +866,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -978,9 +906,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1025,9 +950,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC-SA (según la página de créditos del libro «IA en el diseño curricular»; no comprobado libro por libro)",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1078,10 +1000,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-NC (indicada en la página del libro)",
-   "tema_demanda": [
-    "enseñar y formar",
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1125,11 +1043,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0",
-   "tema_demanda": [
-    "enseñar y formar",
-    "redactar, resumir y manejar documentos",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -1168,11 +1081,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato comprobado en la página del curso (las microformaciones del mismo sitio declaran Creative Commons BY-SA 4.0)",
-   "tema_demanda": [
-    "enseñar y formar",
-    "general: alfabetización en IA",
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -1211,10 +1119,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato comprobado en la página del curso (las microformaciones del mismo sitio declaran Creative Commons BY-SA 4.0)",
-   "tema_demanda": [
-    "enseñar y formar",
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -1256,10 +1160,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato comprobado en la página del curso (las microformaciones del mismo sitio declaran Creative Commons BY-SA 4.0)",
-   "tema_demanda": [
-    "general: alfabetización en IA",
-    "enseñar y formar"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -1303,9 +1203,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato comprobado en la página del curso (las microformaciones del mismo sitio declaran Creative Commons BY-SA 4.0)",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1344,9 +1241,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato comprobado en la página del curso (las microformaciones del mismo sitio declaran Creative Commons BY-SA 4.0)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1386,10 +1280,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato comprobado en la página del curso (las microformaciones del mismo sitio declaran Creative Commons BY-SA 4.0)",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento",
-    "enseñar y formar"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1429,10 +1319,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "Creative Commons BY-SA 4.0",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento",
-    "enseñar y formar"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1478,10 +1364,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento",
-    "atender y responder a clientes"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1522,9 +1404,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1576,9 +1455,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1618,9 +1494,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1660,9 +1533,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1694,9 +1564,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -1735,10 +1602,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento",
-    "enseñar y formar"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1776,10 +1639,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento",
-    "enseñar y formar"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1819,10 +1678,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1866,9 +1721,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "vender, mercadear y crear contenido"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1915,9 +1767,6 @@
    "certificado": "sin dato",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -1962,10 +1811,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes",
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -2008,11 +1853,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico",
-    "redactar, resumir y manejar documentos",
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -2058,9 +1898,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -2102,10 +1939,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes",
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": true,
    "verificacion": "abierto"
@@ -2148,10 +1981,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes",
-    "logística, compras e inventarios"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "abierto"
@@ -2185,10 +2014,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes",
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -2222,10 +2047,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes",
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -2257,9 +2078,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -2291,9 +2109,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": false,
    "verificacion": "catalogo"
@@ -2325,10 +2140,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "catalogo"
@@ -2360,10 +2171,6 @@
    "certificado": "no",
    "pago_para_practicar": false,
    "licencia": "sin dato",
-   "tema_demanda": [
-    "normas, calidad y cumplimiento",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true,
    "verificacion": "catalogo"

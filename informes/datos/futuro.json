@@ -220,21 +220,21 @@
    "pct_vacantes": 16.7,
    "puestos": 140477,
    "pct_puestos": 11.2,
-   "pct_alto": 16.3
+   "pct_alto": 16.0
   },
   "estable": {
    "vacantes": 17228,
    "pct_vacantes": 19.0,
    "puestos": 257808,
    "pct_puestos": 20.6,
-   "pct_alto": 16.9
+   "pct_alto": 16.7
   },
   "sin_familia": {
    "vacantes": 42020,
    "pct_vacantes": 46.4,
-   "pct_alto": 37.3
+   "pct_alto": 37.0
   },
-  "pct_alto_total": 30.6
+  "pct_alto_total": 30.4
  },
  "roles": [
   {
@@ -425,8 +425,8 @@
    "pct_vacantes": 0.5,
    "puestos": 1294,
    "pct_puestos": 0.1,
-   "pct_alto": 75.7,
-   "vacantes_alto": 340,
+   "pct_alto": 74.2,
+   "vacantes_alto": 333,
    "nivel": {
     "universitario": 0.566,
     "técnico o tecnólogo": 0.292,
@@ -647,8 +647,8 @@
    "pct_vacantes": 1.7,
    "puestos": 4179,
    "pct_puestos": 0.3,
-   "pct_alto": 85.1,
-   "vacantes_alto": 1282,
+   "pct_alto": 84.9,
+   "vacantes_alto": 1279,
    "nivel": {
     "técnico o tecnólogo": 0.776,
     "universitario": 0.179,
@@ -737,8 +737,8 @@
    "pct_vacantes": 1.7,
    "puestos": 19641,
    "pct_puestos": 1.6,
-   "pct_alto": 60.8,
-   "vacantes_alto": 957,
+   "pct_alto": 60.7,
+   "vacantes_alto": 956,
    "nivel": {
     "técnico o tecnólogo": 0.608,
     "media": 0.255,
@@ -827,8 +827,8 @@
    "pct_vacantes": 0.9,
    "puestos": 4528,
    "pct_puestos": 0.4,
-   "pct_alto": 33.6,
-   "vacantes_alto": 259,
+   "pct_alto": 33.5,
+   "vacantes_alto": 258,
    "nivel": {
     "media": 0.444,
     "técnico o tecnólogo": 0.375,
@@ -1270,8 +1270,8 @@
    "pct_vacantes": 0.8,
    "puestos": 2734,
    "pct_puestos": 0.2,
-   "pct_alto": 10.1,
-   "vacantes_alto": 74,
+   "pct_alto": 10.0,
+   "vacantes_alto": 73,
    "nivel": {
     "universitario": 0.658,
     "posgrado": 0.268,
@@ -1533,8 +1533,8 @@
    "pct_vacantes": 0.3,
    "puestos": 543,
    "pct_puestos": 0.0,
-   "pct_alto": 52.4,
-   "vacantes_alto": 150,
+   "pct_alto": 51.0,
+   "vacantes_alto": 146,
    "nivel": {
     "universitario": 0.696,
     "técnico o tecnólogo": 0.168,
@@ -1578,8 +1578,8 @@
    "pct_vacantes": 3.0,
    "puestos": 12003,
    "pct_puestos": 1.0,
-   "pct_alto": 9.5,
-   "vacantes_alto": 261,
+   "pct_alto": 8.3,
+   "vacantes_alto": 228,
    "nivel": {
     "técnico o tecnólogo": 0.575,
     "media": 0.264,
@@ -1709,8 +1709,8 @@
    "pct_vacantes": 3.5,
    "puestos": 46362,
    "pct_puestos": 3.7,
-   "pct_alto": 1.8,
-   "vacantes_alto": 56,
+   "pct_alto": 1.7,
+   "vacantes_alto": 54,
    "nivel": {
     "media": 0.589,
     "hasta secundaria": 0.333,
@@ -1754,8 +1754,8 @@
    "pct_vacantes": 1.1,
    "puestos": 19427,
    "pct_puestos": 1.6,
-   "pct_alto": 7.9,
-   "vacantes_alto": 79,
+   "pct_alto": 7.8,
+   "vacantes_alto": 78,
    "nivel": {
     "media": 0.571,
     "hasta secundaria": 0.269,
@@ -1799,8 +1799,8 @@
    "pct_vacantes": 0.7,
    "puestos": 1253,
    "pct_puestos": 0.1,
-   "pct_alto": 67.8,
-   "vacantes_alto": 453,
+   "pct_alto": 67.7,
+   "vacantes_alto": 452,
    "nivel": {
     "técnico o tecnólogo": 0.433,
     "universitario": 0.421,
@@ -1934,8 +1934,8 @@
    "pct_vacantes": 5.0,
    "puestos": 68862,
    "pct_puestos": 5.5,
-   "pct_alto": 2.7,
-   "vacantes_alto": 121,
+   "pct_alto": 2.2,
+   "vacantes_alto": 100,
    "nivel": {
     "media": 0.634,
     "hasta secundaria": 0.234,
@@ -1978,8 +1978,8 @@
    "pct_vacantes": 0.8,
    "puestos": 12075,
    "pct_puestos": 1.0,
-   "pct_alto": 7.5,
-   "vacantes_alto": 55,
+   "pct_alto": 6.9,
+   "vacantes_alto": 50,
    "nivel": {
     "media": 0.782,
     "hasta secundaria": 0.15,

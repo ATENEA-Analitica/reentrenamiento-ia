@@ -128,3 +128,13 @@ def test_toda_habilidad_con_potencial_tiene_tema():
               and decision[i] != "mezcla" and i not in con_tema | set(final["sin_tema"])]
     assert not faltan
     assert {c for t in final["temas"] for c in t["campos"]} == set(final["campos"])
+
+
+def test_no_quedan_temas_de_lista_fija():
+    """Los temas de los cursos y de las lecturas son solo los que surgieron de los avisos."""
+    masivo = config.RAIZ / "cualitativo" / "masivo"
+    emergen = {t["tema"] for t in json.loads((masivo / "temas.json").read_text(encoding="utf-8"))["temas"]}
+    cursos = json.loads((config.RAIZ / "oferta" / "rea" / "cursos.json").read_text(encoding="utf-8"))
+    assert {t for c in cursos for t in c["temas_demanda"]} <= emergen
+    for ruta in (masivo / "ia").glob("tramo_*.json"):
+        assert {x["tema"] for x in json.loads(ruta.read_text(encoding="utf-8"))["lectura"]} <= emergen | {"ninguno", "otro"}, ruta.name

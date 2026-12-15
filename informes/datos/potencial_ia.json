@@ -1,12 +1,12 @@
 {
  "total_vacantes": 90563,
  "total_puestos": 1250255,
- "conceptos_leidos": 1217,
+ "conceptos_leidos": 1218,
  "conceptos_por_potencial": {
-  "alto": 109,
-  "medio": 425,
+  "alto": 108,
+  "medio": 426,
   "bajo": 283,
-  "no_aplica": 400
+  "no_aplica": 401
  },
  "por_semana": [
   {
@@ -133,7 +133,7 @@
    "inicio": "2026-10-05",
    "fin": "2026-10-11",
    "menciones": 5,
-   "alto": 117,
+   "alto": 116,
    "bogota": [
     48,
     37,
@@ -157,7 +157,7 @@
    "inicio": "2026-10-12",
    "fin": "2026-10-18",
    "menciones": 57,
-   "alto": 2739,
+   "alto": 2725,
    "bogota": [
     295,
     1746,
@@ -181,7 +181,7 @@
    "inicio": "2026-10-19",
    "fin": "2026-10-25",
    "menciones": 83,
-   "alto": 3320,
+   "alto": 3300,
    "bogota": [
     1728,
     1830,
@@ -205,7 +205,7 @@
    "inicio": "2026-10-26",
    "fin": "2026-11-01",
    "menciones": 52,
-   "alto": 2567,
+   "alto": 2556,
    "bogota": [
     316,
     1614,
@@ -229,7 +229,7 @@
    "inicio": "2026-11-02",
    "fin": "2026-11-08",
    "menciones": 63,
-   "alto": 3528,
+   "alto": 3501,
    "bogota": [
     340,
     2334,
@@ -253,7 +253,7 @@
    "inicio": "2026-11-09",
    "fin": "2026-11-15",
    "menciones": 70,
-   "alto": 4056,
+   "alto": 4027,
    "bogota": [
     1791,
     1776,
@@ -277,7 +277,7 @@
    "inicio": "2026-11-16",
    "fin": "2026-11-22",
    "menciones": 54,
-   "alto": 2916,
+   "alto": 2900,
    "bogota": [
     303,
     1775,
@@ -301,7 +301,7 @@
    "inicio": "2026-11-23",
    "fin": "2026-11-29",
    "menciones": 55,
-   "alto": 3413,
+   "alto": 3394,
    "bogota": [
     1855,
     1758,
@@ -325,7 +325,7 @@
    "inicio": "2026-11-30",
    "fin": "2026-12-06",
    "menciones": 63,
-   "alto": 3942,
+   "alto": 3908,
    "bogota": [
     2003,
     2366,
@@ -349,7 +349,7 @@
    "inicio": "2026-12-07",
    "fin": "2026-12-08",
    "menciones": 9,
-   "alto": 662,
+   "alto": 660,
    "bogota": [
     1833,
     156
@@ -362,23 +362,23 @@
  ],
  "resumen": {
   "alto": {
-   "vacantes": 27703,
-   "puestos": 220700,
-   "pct_vacantes": 30.6
+   "vacantes": 27527,
+   "puestos": 219721,
+   "pct_vacantes": 30.4
   },
   "alto_o_medio": {
-   "vacantes": 72744,
-   "puestos": 956305,
+   "vacantes": 72719,
+   "puestos": 956015,
    "pct_vacantes": 80.3
   },
   "solo_medio": {
-   "vacantes": 45041,
-   "puestos": 735605,
-   "pct_vacantes": 49.7
+   "vacantes": 45192,
+   "puestos": 736294,
+   "pct_vacantes": 49.9
   },
   "sin_apoyo_claro": {
-   "vacantes": 17819,
-   "puestos": 293950,
+   "vacantes": 17844,
+   "puestos": 294240,
    "pct_vacantes": 19.7
   },
   "nombra_ia": {
@@ -387,9 +387,9 @@
    "pct_vacantes": 0.6
   },
   "alto_sin_nombrar": {
-   "vacantes": 27194,
-   "puestos": 219732,
-   "pct_vacantes": 30.0
+   "vacantes": 27018,
+   "puestos": 218753,
+   "pct_vacantes": 29.8
   },
   "razon": 53,
   "altas_por_vacante": 1.8
@@ -398,53 +398,53 @@
   {
    "nivel": "hasta secundaria",
    "vacantes": 8296,
-   "pct_alto": 7.2,
-   "pct_medio": 47.2,
+   "pct_alto": 7.1,
+   "pct_medio": 47.3,
    "pct_nombra": 0.01
   },
   {
    "nivel": "media",
    "vacantes": 33712,
-   "pct_alto": 12.5,
-   "pct_medio": 59.1,
+   "pct_alto": 12.4,
+   "pct_medio": 59.2,
    "pct_nombra": 0.04
   },
   {
    "nivel": "otro",
    "vacantes": 875,
-   "pct_alto": 16.3,
-   "pct_medio": 49.6,
+   "pct_alto": 16.1,
+   "pct_medio": 49.8,
    "pct_nombra": 0.69
   },
   {
    "nivel": "posgrado",
    "vacantes": 2856,
-   "pct_alto": 48.9,
-   "pct_medio": 47.1,
+   "pct_alto": 48.8,
+   "pct_medio": 47.2,
    "pct_nombra": 1.93
   },
   {
    "nivel": "técnico o tecnólogo",
    "vacantes": 25703,
-   "pct_alto": 42.8,
-   "pct_medio": 47.0,
+   "pct_alto": 42.4,
+   "pct_medio": 47.4,
    "pct_nombra": 0.5
   },
   {
    "nivel": "universitario",
    "vacantes": 19121,
-   "pct_alto": 54.1,
-   "pct_medio": 38.4,
+   "pct_alto": 54.0,
+   "pct_medio": 38.5,
    "pct_nombra": 1.64
   }
  ],
  "temas": [
   {
    "tema": "Excel y herramientas de oficina",
-   "vacantes": 9137,
-   "puestos": 50920,
+   "vacantes": 9138,
+   "puestos": 50921,
    "pct_vacantes": 10.1,
-   "vacantes_alto": 8476,
+   "vacantes_alto": 8477,
    "pct_alto": 9.4,
    "nombra_ia": 111,
    "conceptos": 18,
@@ -480,7 +480,7 @@
     },
     {
      "concepto": "Manejar Excel avanzado",
-     "vacantes": 683,
+     "vacantes": 694,
      "potencial": "alto",
      "uso": "Pedirle al asistente de la hoja de cálculo que arme la tabla dinámica, escriba la fórmula o la macro y explique cómo funciona.",
      "cita": "muy buen manejo de Excel"
@@ -1602,19 +1602,19 @@
   },
   {
    "tema": "Desarrollo de software",
-   "vacantes": 1106,
-   "puestos": 2271,
-   "pct_vacantes": 1.2,
-   "vacantes_alto": 1106,
-   "pct_alto": 1.2,
-   "nombra_ia": 129,
+   "vacantes": 1141,
+   "puestos": 2322,
+   "pct_vacantes": 1.3,
+   "vacantes_alto": 1141,
+   "pct_alto": 1.3,
+   "nombra_ia": 136,
    "conceptos": 6,
    "nivel": {
-    "hasta secundaria": 0.012,
-    "media": 0.011,
+    "hasta secundaria": 0.011,
+    "media": 0.013,
     "otro": 0.01,
-    "posgrado": 0.088,
-    "técnico o tecnólogo": 0.186,
+    "posgrado": 0.085,
+    "técnico o tecnólogo": 0.188,
     "universitario": 0.693
    },
    "principales": [
@@ -1626,18 +1626,18 @@
      "cita": "Desarrollo de plugins nativos con Kotlin, Swift y Platform Channels."
     },
     {
+     "concepto": "Programar en Python",
+     "vacantes": 425,
+     "potencial": "alto",
+     "uso": "usar un asistente de programación para escribir, explicar, probar y corregir código",
+     "cita": "Dominio avanzado de Flutter y Dart, programación asíncrona, Futures, Streams e Isolates."
+    },
+    {
      "concepto": "Implementar soluciones tecnológicas",
      "vacantes": 407,
      "potencial": "alto",
      "uso": "usar un asistente de programación para proponer la arquitectura, escribir el código de la solución y documentarla",
      "cita": "Analizar y desarrollar los SKU a nivel nacional del cliente."
-    },
-    {
-     "concepto": "Programar en Python",
-     "vacantes": 336,
-     "potencial": "alto",
-     "uso": "usar un asistente de programación para escribir, explicar, probar y corregir código",
-     "cita": "Dominio avanzado de Flutter y Dart, programación asíncrona, Futures, Streams e Isolates."
     },
     {
      "concepto": "Probar APIs",
@@ -1672,7 +1672,7 @@
     },
     {
      "cargo": "Analista de datos",
-     "vacantes": 6
+     "vacantes": 7
     },
     {
      "cargo": "Desarrollador fullstack",
@@ -2449,59 +2449,6 @@
     {
      "cargo": "Asistente de gerencia",
      "vacantes": 23
-    }
-   ]
-  },
-  {
-   "tema": "Automatización industrial, PLC y CNC",
-   "vacantes": 427,
-   "puestos": 1452,
-   "pct_vacantes": 0.5,
-   "vacantes_alto": 427,
-   "pct_alto": 0.5,
-   "nombra_ia": 23,
-   "conceptos": 1,
-   "nivel": {
-    "hasta secundaria": 0.033,
-    "media": 0.124,
-    "otro": 0.007,
-    "posgrado": 0.019,
-    "técnico o tecnólogo": 0.422,
-    "universitario": 0.396
-   },
-   "principales": [
-    {
-     "concepto": "Programar PLC",
-     "vacantes": 427,
-     "potencial": "alto",
-     "uso": "Pedirle al asistente de programación que escriba, explique o corrija el código (un programa, una rutina de PLC o de CNC) y probarlo antes de usarlo.",
-     "cita": "Excelente manejo de Ofimática tablas de Excel y macros (si tiene certificado de la competencia mejor)"
-    }
-   ],
-   "cargos": [
-    {
-     "cargo": "Tornero cnc",
-     "vacantes": 7
-    },
-    {
-     "cargo": "Desarrollador .net",
-     "vacantes": 3
-    },
-    {
-     "cargo": "Tornero cnc para funza",
-     "vacantes": 3
-    },
-    {
-     "cargo": "Desarrollador junior",
-     "vacantes": 3
-    },
-    {
-     "cargo": "Instrumentista industrial",
-     "vacantes": 3
-    },
-    {
-     "cargo": "Técnico instrumentista soacha con disponibilidad viajar a nivel nacional",
-     "vacantes": 3
     }
    ]
   },
@@ -5767,6 +5714,58 @@
      "vacantes": 2
     }
    ]
+  },
+  {
+   "tema": "Automatización industrial y PLC",
+   "vacantes": 71,
+   "puestos": 175,
+   "pct_vacantes": 0.1,
+   "vacantes_alto": 0,
+   "pct_alto": 0.0,
+   "nombra_ia": 0,
+   "conceptos": 1,
+   "nivel": {
+    "media": 0.085,
+    "otro": 0.028,
+    "posgrado": 0.014,
+    "técnico o tecnólogo": 0.718,
+    "universitario": 0.155
+   },
+   "principales": [
+    {
+     "concepto": "Programar PLC",
+     "vacantes": 71,
+     "potencial": "medio",
+     "uso": "Explicar un programa de control, proponer un borrador de la lógica y ordenar causas de una falla; la prueba en el equipo la hace la persona.",
+     "cita": "Conocimientos en automatización industrial y PLC (deseable)"
+    }
+   ],
+   "cargos": [
+    {
+     "cargo": "Instrumentista industrial",
+     "vacantes": 3
+    },
+    {
+     "cargo": "Técnico instrumentista soacha con disponibilidad viajar a nivel nacional",
+     "vacantes": 3
+    },
+    {
+     "cargo": "Técnico de mantenimiento",
+     "vacantes": 3
+    },
+    {
+     "cargo": "Electromecanicos",
+     "vacantes": 2
+    },
+    {
+     "cargo": "Técnico en mantenimiento refrigeración",
+     "vacantes": 2
+    },
+    {
+     "cargo": "Electromecanico",
+     "vacantes": 2
+    }
+   ]
   }
  ],
  "habilidades": [
@@ -5884,7 +5883,7 @@
   },
   {
    "concepto": "Manejar Excel avanzado",
-   "vacantes": 683,
+   "vacantes": 694,
    "pct_vacantes": 0.8,
    "tema": "Excel y herramientas de oficina",
    "uso": "Pedirle al asistente de la hoja de cálculo que arme la tabla dinámica, escriba la fórmula o la macro y explique cómo funciona."
@@ -5949,11 +5948,12 @@
  "nota": "El potencial es una estimación de lectura hecha concepto por concepto; no es una medición ni un pronóstico.",
  "lectura": [
   "La demanda de formación en IA no está en los avisos que la nombran (0,6%), sino en las habilidades de oficina que ya se piden: 3 de cada 10 vacantes exigen al menos una tarea en la que la IA de uso general hace hoy buena parte del trabajo.",
-  "El primer candidato a curso es IA para hojas de cálculo, datos y reportes: 15% de las vacantes piden Excel, informes, indicadores o manejo de bases de datos. Lo piden sobre todo cargos de auxiliar y analista contable y administrativo, de nivel técnico y universitario.",
-  "El segundo es IA para redactar, resumir y manejar documentos (8,5%): ofimática, validación de documentos, contratos y respuestas escritas. Tiene el público más técnico y tecnólogo.",
-  "Siguen tres temas aplicados a un oficio: contabilidad y nómina (4,6%), ventas y contenido (4,0%) y atención por canales escritos (3,6%). En estos dos últimos el público es sobre todo de educación media, la población más numerosa del mercado.",
+  "El primer candidato a curso es Excel y herramientas de oficina con IA: 9,4% de las vacantes piden hojas de cálculo, programas de oficina o manejo de archivos en un nivel que la IA puede apoyar. Lo piden sobre todo cargos técnicos y tecnológicos, y universitarios.",
+  "Le siguen redactar documentos, informes y comunicaciones (4,1%), y analizar datos y armar tableros (2,4%). Son habilidades que cruzan muchos oficios.",
+  "Después vienen temas propios de un oficio: atender clientes por canales escritos (3,6%), finanzas y presupuestos (3,3%), y contabilidad y facturación (3,1%). En atención al cliente la mitad de las vacantes es de educación media, la población más numerosa del mercado.",
   "La brecha por nivel es grande: la mitad de las vacantes para universitarios y 43% de las de técnicos y tecnólogos piden una habilidad con apoyo alto de IA, frente a 12,5% de las de educación media. Un curso de entrada para media tendría que partir de la atención al cliente y la venta, no de Excel.",
-  "En temas como planeación, logística, normas, mantenimiento y salud la IA ayuda a preparar o consultar, pero el núcleo del trabajo es presencial o de responsabilidad propia. Sirven más como módulos dentro de otra formación que como cursos aparte.",
+  "En inventarios, logística, mantenimiento, salud o liderazgo la IA ayuda a preparar o consultar, pero el núcleo del trabajo es presencial o de responsabilidad propia. Sirven más como módulos dentro de otra formación que como cursos aparte.",
+  "Hay campos que no dependen del apoyo de la IA y conviene mirar aparte. Inglés lo piden 3.325 vacantes (3,7%). Ciberseguridad y protección de datos, 506 (0,6%): es una demanda pequeña, especializada y sobre todo universitaria.",
   "Estas cifras son una estimación de lectura: los lectores juzgaron cada grupo de habilidades por lo que la IA de uso general hace hoy. Conviene que alguien que conozca los oficios revise la clasificación antes de usarla para decidir la oferta."
  ]
 }

@@ -1,2399 +1,1721 @@
 {
  "tic-001": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-002": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-003": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-004": {
   "usa_ia": false,
-  "tema_demanda": [
-   "normas, calidad y cumplimiento"
-  ],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-005": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-006": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-007": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-008": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-009": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-010": {
   "usa_ia": false,
-  "tema_demanda": [
-   "vender, mercadear y crear contenido"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-011": {
   "usa_ia": false,
-  "tema_demanda": [
-   "redactar, resumir y manejar documentos",
-   "planear, coordinar y hacer seguimiento"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-012": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-013": {
   "usa_ia": false,
-  "tema_demanda": [
-   "redactar, resumir y manejar documentos",
-   "normas, calidad y cumplimiento"
-  ],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-014": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-015": {
   "usa_ia": true,
-  "tema_demanda": [
-   "general: alfabetización en IA"
-  ],
   "area_guia": "Alfabetización en IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-016": {
   "usa_ia": true,
-  "tema_demanda": [
-   "general: alfabetización en IA"
-  ],
   "area_guia": "Alfabetización en IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-017": {
   "usa_ia": true,
-  "tema_demanda": [
-   "general: alfabetización en IA"
-  ],
   "area_guia": "IA aplicada al trabajo",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-018": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-019": {
   "usa_ia": false,
-  "tema_demanda": [
-   "normas, calidad y cumplimiento"
-  ],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-020": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-021": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-022": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-023": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico",
-   "normas, calidad y cumplimiento"
-  ],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-024": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-025": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-026": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-027": {
   "usa_ia": false,
-  "tema_demanda": [
-   "redactar, resumir y manejar documentos"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-028": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes",
-   "redactar, resumir y manejar documentos"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-029": {
   "usa_ia": false,
-  "tema_demanda": [
-   "redactar, resumir y manejar documentos",
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-030": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-031": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-032": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-033": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-034": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-035": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-036": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-037": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-038": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-039": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-040": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-041": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-042": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico",
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-043": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-044": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-045": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-046": {
   "usa_ia": false,
-  "tema_demanda": [
-   "vender, mercadear y crear contenido"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-047": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-048": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-049": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-050": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-051": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-052": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-053": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-054": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-055": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-056": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-057": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-058": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-059": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-060": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-061": {
   "usa_ia": false,
-  "tema_demanda": [
-   "vender, mercadear y crear contenido"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-062": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-063": {
   "usa_ia": false,
-  "tema_demanda": [
-   "planear, coordinar y hacer seguimiento"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-064": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-065": {
   "usa_ia": false,
-  "tema_demanda": [
-   "vender, mercadear y crear contenido"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-066": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-067": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-068": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-069": {
   "usa_ia": false,
-  "tema_demanda": [
-   "planear, coordinar y hacer seguimiento",
-   "normas, calidad y cumplimiento"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-070": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes",
-   "redactar, resumir y manejar documentos"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-071": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-072": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-073": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-074": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-075": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-076": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-077": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-078": {
   "usa_ia": false,
-  "tema_demanda": [
-   "planear, coordinar y hacer seguimiento"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-079": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-080": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-081": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-082": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes",
-   "planear, coordinar y hacer seguimiento"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-083": {
   "usa_ia": false,
-  "tema_demanda": [
-   "planear, coordinar y hacer seguimiento",
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-084": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-085": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-086": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "tic-087": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-088": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-089": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-090": {
   "usa_ia": false,
-  "tema_demanda": [
-   "vender, mercadear y crear contenido"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-091": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-092": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-093": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-094": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-095": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-096": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "tic-097": {
   "usa_ia": true,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Aprendizaje automático",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-098": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-099": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-100": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "tic-101": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-102": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-103": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico",
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-104": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico",
-   "normas, calidad y cumplimiento"
-  ],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-105": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "tic-106": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes",
-   "planear, coordinar y hacer seguimiento"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-107": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico",
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-108": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico",
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-109": {
   "usa_ia": false,
-  "tema_demanda": [
-   "normas, calidad y cumplimiento",
-   "planear, coordinar y hacer seguimiento"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "tic-110": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-111": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico",
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-112": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-113": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "tic-114": {
   "usa_ia": false,
-  "tema_demanda": [
-   "vender, mercadear y crear contenido"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-115": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-116": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-117": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "tic-118": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico",
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-119": {
   "usa_ia": false,
-  "tema_demanda": [
-   "planear, coordinar y hacer seguimiento",
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-120": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-121": {
   "usa_ia": false,
-  "tema_demanda": [
-   "redactar, resumir y manejar documentos"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-122": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "tic-123": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-124": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico",
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "tic-125": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico",
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "matematicas-251": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-252": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-253": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-254": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-255": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-256": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-257": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-258": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-259": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-260": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-261": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-262": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-263": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-264": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-265": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-266": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-267": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-268": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-269": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-270": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-271": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-272": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": ""
  },
  "matematicas-273": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": ""
  },
  "matematicas-274": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": ""
  },
  "matematicas-275": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": ""
  },
  "matematicas-276": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": ""
  },
  "matematicas-277": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Datos",
   "competencia_unesco": ""
  },
  "matematicas-278": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-279": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-280": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-281": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-282": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "matematicas-283": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-284": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-285": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-286": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-287": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-288": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-289": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-290": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-291": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-292": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-293": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-294": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-295": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-296": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-297": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-298": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-299": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-300": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-301": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-302": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-303": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-304": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-305": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-306": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-307": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-308": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-309": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-310": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-311": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-312": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-313": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-314": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-315": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-316": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-317": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-318": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-319": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-320": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-321": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-322": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-323": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-324": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-325": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-326": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-327": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-328": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-329": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-330": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-331": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-333": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-334": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-335": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-336": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-337": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-338": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-339": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-340": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-341": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-342": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-343": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-344": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-127": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-128": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-129": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-130": {
   "usa_ia": true,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico",
-   "atender y responder a clientes"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-131": {
   "usa_ia": false,
-  "tema_demanda": [
-   "enseñar y formar"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-132": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes",
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-133": {
   "usa_ia": false,
-  "tema_demanda": [
-   "vender, mercadear y crear contenido"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-134": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-144": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-149": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-150": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-151": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-152": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-153": {
   "usa_ia": false,
-  "tema_demanda": [
-   "planear, coordinar y hacer seguimiento"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-154": {
   "usa_ia": false,
-  "tema_demanda": [
-   "planear, coordinar y hacer seguimiento"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-155": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-156": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-157": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-158": {
   "usa_ia": true,
-  "tema_demanda": [
-   "general: alfabetización en IA"
-  ],
   "area_guia": "Alfabetización en IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-159": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-160": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-161": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-162": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-163": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-164": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-165": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-166": {
   "usa_ia": false,
-  "tema_demanda": [
-   "planear, coordinar y hacer seguimiento"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-167": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-168": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-169": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes",
-   "planear, coordinar y hacer seguimiento"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-170": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-171": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-172": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-173": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-174": {
   "usa_ia": true,
-  "tema_demanda": [
-   "general: alfabetización en IA"
-  ],
   "area_guia": "Alfabetización en IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-175": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-176": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-177": {
   "usa_ia": true,
-  "tema_demanda": [
-   "general: alfabetización en IA"
-  ],
   "area_guia": "Alfabetización en IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-178": {
   "usa_ia": true,
-  "tema_demanda": [
-   "general: alfabetización en IA"
-  ],
   "area_guia": "Alfabetización en IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-179": {
   "usa_ia": true,
-  "tema_demanda": [
-   "general: alfabetización en IA"
-  ],
   "area_guia": "Aprendizaje automático",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-180": {
   "usa_ia": true,
-  "tema_demanda": [
-   "general: alfabetización en IA"
-  ],
   "area_guia": "Aprendizaje automático",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-181": {
   "usa_ia": true,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Aprendizaje automático",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-182": {
   "usa_ia": true,
-  "tema_demanda": [
-   "general: alfabetización en IA",
-   "normas, calidad y cumplimiento"
-  ],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-183": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-185": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-186": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-187": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-188": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-189": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-190": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-191": {
   "usa_ia": false,
-  "tema_demanda": [
-   "diagnóstico, mantenimiento y diseño técnico",
-   "planear, coordinar y hacer seguimiento"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-192": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-193": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-194": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-195": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-196": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-197": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-198": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-199": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-200": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-201": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-202": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-203": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-204": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-205": {
   "usa_ia": false,
-  "tema_demanda": [
-   "hojas de cálculo, datos y reportes"
-  ],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-206": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-207": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-208": {
   "usa_ia": true,
-  "tema_demanda": [
-   "general: alfabetización en IA"
-  ],
   "area_guia": "Alfabetización en IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-209": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-210": {
   "usa_ia": true,
-  "tema_demanda": [
-   "general: alfabetización en IA"
-  ],
   "area_guia": "Alfabetización en IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-224": {
   "usa_ia": false,
-  "tema_demanda": [
-   "planear, coordinar y hacer seguimiento"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-225": {
   "usa_ia": false,
-  "tema_demanda": [
-   "vender, mercadear y crear contenido"
-  ],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-243": {
   "usa_ia": false,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-245": {
   "usa_ia": true,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-246": {
   "usa_ia": true,
-  "tema_demanda": [
-   "programar, automatizar y dar soporte técnico"
-  ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "lectura_critica-247": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "lectura_critica-248": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "lectura_critica-249": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "lectura_critica-250": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "ciencia_y_tecnologia-332": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-126": {
   "usa_ia": true,
-  "tema_demanda": [],
   "area_guia": "Aprendizaje automático",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-135": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-136": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-137": {
   "usa_ia": true,
-  "tema_demanda": [],
   "area_guia": "Alfabetización en IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-138": {
   "usa_ia": true,
-  "tema_demanda": [],
   "area_guia": "Alfabetización en IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-139": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-140": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-141": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-142": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-143": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-145": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-146": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-147": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-148": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-184": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-211": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-212": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-213": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-214": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-215": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-216": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-217": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-218": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-219": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-220": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-221": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-222": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-223": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-226": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-227": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-228": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-229": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-230": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-231": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": ""
  },
  "digitales-232": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-233": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-234": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-235": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-236": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-237": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-238": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Datos",
   "competencia_unesco": "Gobernanza y uso de los datos"
  },
  "digitales-239": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-240": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Planificación y diseño digital"
  },
  "digitales-241": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Habilidades de base sin IA",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-242": {
   "usa_ia": false,
-  "tema_demanda": [],
   "area_guia": "Ciberseguridad, privacidad y ética",
   "competencia_unesco": "Gestión y ejecución digital"
  },
  "digitales-244": {
   "usa_ia": true,
-  "tema_demanda": [],
   "area_guia": "Alfabetización en IA",
   "competencia_unesco": "Gestión y ejecución digital"
  }

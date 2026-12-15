@@ -47,10 +47,6 @@
    "nivel": "intermedio",
    "horas": 60,
    "certificado": true,
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico",
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": true
   },
@@ -69,10 +65,6 @@
    "nivel": "intermedio",
    "horas": 20,
    "certificado": false,
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico",
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": true
   },
@@ -91,10 +83,6 @@
    "nivel": "intermedio",
    "horas": null,
    "certificado": false,
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico",
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": true
   },
@@ -113,9 +101,6 @@
    "nivel": "inicial",
    "horas": 0.5,
    "certificado": false,
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true
   },
@@ -134,9 +119,6 @@
    "nivel": "inicial",
    "horas": 30,
    "certificado": true,
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true
   },
@@ -155,10 +137,6 @@
    "nivel": "inicial",
    "horas": null,
    "certificado": false,
-   "tema_demanda": [
-    "general: alfabetización en IA",
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": true
   },
@@ -177,10 +155,6 @@
    "nivel": "inicial",
    "horas": 0.5,
    "certificado": true,
-   "tema_demanda": [
-    "general: alfabetización en IA",
-    "redactar, resumir y manejar documentos"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true
   },
@@ -199,9 +173,6 @@
    "nivel": "intermedio",
    "horas": null,
    "certificado": false,
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true
   },
@@ -220,10 +191,6 @@
    "nivel": "inicial",
    "horas": null,
    "certificado": false,
-   "tema_demanda": [
-    "general: alfabetización en IA",
-    "enseñar y formar"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true
   },
@@ -242,10 +209,6 @@
    "nivel": "intermedio",
    "horas": null,
    "certificado": false,
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico",
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": true
   },
@@ -264,9 +227,6 @@
    "nivel": "avanzado",
    "horas": null,
    "certificado": false,
-   "tema_demanda": [
-    "programar, automatizar y dar soporte técnico"
-   ],
    "competencia_unesco": "Gestión y ejecución digital",
    "usa_ia": true
   },
@@ -285,9 +245,6 @@
    "nivel": "inicial",
    "horas": 0.2,
    "certificado": false,
-   "tema_demanda": [
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true
   },
@@ -306,10 +263,6 @@
    "nivel": "inicial",
    "horas": null,
    "certificado": false,
-   "tema_demanda": [
-    "enseñar y formar",
-    "general: alfabetización en IA"
-   ],
    "competencia_unesco": "Planificación y diseño digital",
    "usa_ia": true
   },
@@ -328,9 +281,6 @@
    "nivel": "intermedio",
    "horas": 0.5,
    "certificado": false,
-   "tema_demanda": [
-    "hojas de cálculo, datos y reportes"
-   ],
    "competencia_unesco": "Gobernanza y uso de los datos",
    "usa_ia": true
   }

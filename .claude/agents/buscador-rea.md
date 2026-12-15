@@ -35,7 +35,6 @@ Salida: un JSON en `oferta/rea/busquedas/<archivo>.json` con esta forma.
    "Fecha_Publicación": "", "Calidad": "A, B o C", "Fecha_Búsqueda": "AAAA-MM-DD",
    "Observaciones": "justificación, características, requisitos, licencia",
    "nivel": "inicial, intermedio o avanzado", "horas": null, "certificado": null,
-   "tema_demanda": ["uno o varios temas de demanda"],
    "competencia_unesco": "una de las tres áreas de competencia de la guía",
    "usa_ia": true}],
  "excluidos": [{"URL": "", "Título": "", "motivo": ""}],
@@ -43,10 +42,9 @@ Salida: un JSON en `oferta/rea/busquedas/<archivo>.json` con esta forma.
  "notas": "ambigüedades de la guía y preguntas para el equipo"}
 ```
 
-Los temas de demanda salen de las vacantes: usa los nombres exactos de
-`cualitativo/masivo/temas.json`, o «general: alfabetización en IA» o «ninguno».
-Si el recurso trata un campo que no está, escribe `nuevo: nombre`. Busca también
-para los temas pequeños, como ciberseguridad o inglés.
+No asignes temas de demanda: lo hace después `reia etiquetar`, con los que salieron
+de las vacantes (`cualitativo/masivo/temas.json`). Lee esa lista solo para saber qué
+buscar, incluidos los temas pequeños, como ciberseguridad o inglés.
 
 `usa_ia` es verdadero solo si el recurso enseña a usar o construir IA; si
 enseña la tarea sin IA (por ejemplo, Excel a secas) es falso.

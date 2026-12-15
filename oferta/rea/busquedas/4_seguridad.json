@@ -45,7 +45,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": true,
-      "tema_demanda": ["normas, calidad y cumplimiento"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     },
@@ -64,7 +63,6 @@
       "nivel": "inicial",
       "horas": 16,
       "certificado": false,
-      "tema_demanda": ["normas, calidad y cumplimiento", "programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     },
@@ -83,7 +81,6 @@
       "nivel": "inicial",
       "horas": 45,
       "certificado": false,
-      "tema_demanda": ["normas, calidad y cumplimiento"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     },
@@ -102,7 +99,6 @@
       "nivel": "intermedio",
       "horas": 40,
       "certificado": true,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": false
     },
@@ -121,7 +117,6 @@
       "nivel": "inicial",
       "horas": 15,
       "certificado": false,
-      "tema_demanda": ["general: alfabetización en IA", "normas, calidad y cumplimiento"],
       "competencia_unesco": "Planificación y diseño digital",
       "usa_ia": true
     },
@@ -140,7 +135,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["normas, calidad y cumplimiento", "programar, automatizar y dar soporte técnico"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     },
@@ -159,7 +153,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["normas, calidad y cumplimiento", "enseñar y formar"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     },
@@ -178,7 +171,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["programar, automatizar y dar soporte técnico", "normas, calidad y cumplimiento"],
       "competencia_unesco": "Gestión y ejecución digital",
       "usa_ia": false
     },
@@ -197,7 +189,6 @@
       "nivel": "inicial",
       "horas": 20,
       "certificado": null,
-      "tema_demanda": ["normas, calidad y cumplimiento"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": false
     },
@@ -216,7 +207,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["general: alfabetización en IA"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": true
     },
@@ -235,7 +225,6 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["normas, calidad y cumplimiento", "general: alfabetización en IA"],
       "competencia_unesco": "Planificación y diseño digital",
       "usa_ia": true
     },
@@ -254,7 +243,6 @@
       "nivel": "intermedio",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["normas, calidad y cumplimiento"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": true
     },
@@ -273,40 +261,151 @@
       "nivel": "inicial",
       "horas": null,
       "certificado": false,
-      "tema_demanda": ["general: alfabetización en IA"],
       "competencia_unesco": "Gobernanza y uso de los datos",
       "usa_ia": true
     }
   ],
   "excluidos": [
-    {"URL": "https://cursos.iadb.org/es/node/1677", "Título": "Microcurso: Ciberseguridad para MiPyMEs (BID)", "motivo": "El servidor devolvió error 503 en tres intentos; no se pudo abrir ni verificar. Candidato fuerte (latinoamericano, para mipymes, con insignia): revisar a mano."},
-    {"URL": "https://cursos.iadb.org/es/node/1906", "Título": "Inteligencia Artificial Generativa: fundamentos para la función pública de América Latina y el Caribe, 2.ª edición (BID)", "motivo": "Error 503; no se pudo abrir. Además está dirigido a funcionarios públicos."},
-    {"URL": "https://www.incibe.es/empresas/formacion/ciberseguridad-para-micropymes-y-autonomos", "Título": "Ciberseguridad para microempresas y autónomos (INCIBE)", "motivo": "Abre y es gratuito (30 horas, 15 unidades), pero la inscripción figura cerrada y los contenidos no están disponibles fuera de convocatoria; la página no da fecha de la próxima edición."},
-    {"URL": "https://www.netacad.com/es/courses/introduction-to-cybersecurity", "Título": "Introducción a la Ciberseguridad (Cisco Networking Academy)", "motivo": "La URL responde y el título confirma que es gratuito y en español, pero el contenido se carga con programación del navegador y no se pudo leer duración, módulos, fecha ni certificado; la dirección en Skills for All devolvió error 403. Por la regla de no incluir lo no verificado queda fuera; candidato prioritario para revisión manual."},
-    {"URL": "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/438848:Cursos-gratis-de-ciberseguridad-y-productividad-digital-MinTIC-y-Cisco-abren-nueva-convocatoria", "Título": "Conciencia sobre seguridad y protección digital (AvanzaTEC, MinTIC y Cisco)", "motivo": "Convocatoria cerrada: inscripciones hasta el 24 de junio de 2026 y certificación hasta el 15 de julio de 2026. El formulario de AvanzaTEC abre pero no describe el curso."},
-    {"URL": "https://zajuna.sena.edu.co/", "Título": "Cursos cortos virtuales del SENA en seguridad informática (Zajuna)", "motivo": "El portal abre, pero el catálogo de cursos cortos (ejecucionformacion.sena.edu.co/cursos-cortos) no muestra su listado sin navegador; no se pudo verificar ningún curso concreto ni su fecha. La prensa menciona «Controles y seguridad informática» de 40 horas: revisar a mano."},
-    {"URL": "https://edx.org/es/learn/cybersecurity/universidad-del-rosario-introduccion-a-la-ciberseguridad", "Título": "Introducción a la ciberseguridad (URosarioX)", "motivo": "Exige conocimientos previos de programación (Python, Java o C++) y álgebra lineal; nivel intermedio. No encaja con el público que busca aplicar la IA en su oficio. La página no muestra fechas ni duración."},
-    {"URL": "https://edx.org/es/learn/cybersecurity/inter-american-development-bank-fundamentos-de-ciberseguridad-un-enfoque-practico", "Título": "Fundamentos de Ciberseguridad: un enfoque práctico (BID y Universidad Carlos III de Madrid)", "motivo": "Contenido técnico especializado (informática forense, ingeniería inversa, pruebas de penetración) con requisitos de máquina virtual, programación y redes; excede la ciberseguridad básica del área."},
-    {"URL": "https://www.coursera.org/specializations/ciberseguridad", "Título": "Especialización en Ciberseguridad (Universidad de los Andes)", "motivo": "La página indica que la especialización completa no puede tomarse gratis. Se incluyó por separado su primer curso, que sí permite auditar."},
-    {"URL": "https://www.coursera.org/learn/ia-etica", "Título": "IA: Ética en la Inteligencia Artificial Educativa (UNAM)", "motivo": "La página no confirma acceso gratuito a los materiales (pide comprar la experiencia con certificado o suscripción) y el foco es la educación, no el uso en oficios. Nivel intermedio."},
-    {"URL": "https://www.coursera.org/learn/global-mooc-on-the-ethics-of-ai", "Título": "Global MOOC on the Ethics of AI (UNESCO y LG AI Research)", "motivo": "Gratuito, con certificado y actualizado en julio de 2026, pero se imparte en inglés; la página dice que hay 12 idiomas disponibles sin nombrarlos y no se pudo confirmar el español ni la calidad de la traducción. Candidato a incluir si el equipo confirma subtítulos en español."},
-    {"URL": "https://openlearning.unesco.org/courses/course-v1:UNESCO+ETHICSAI101+2026_T3/about", "Título": "Página del curso de ética de la IA en UNESCO Open Learning", "motivo": "Es una ficha de catálogo que remite a Coursera y a otros cursos en inglés; no aporta contenido propio en español."},
-    {"URL": "https://www.coursera.org/learn/proteccion-datos", "Título": "Ley de protección de datos. Conoce tus derechos (Universitat Autònoma de Barcelona)", "motivo": "Trata el reglamento europeo (RGPD), no la norma colombiana, y la página no ofrece auditoría gratuita: el acceso a materiales exige pago o ayuda financiera."},
-    {"URL": "https://www.coursera.org/learn/introduccin-a-la-seguridad-en-el-mundo-de-la-ia-es", "Título": "Introducción a la seguridad en el mundo de la IA (Google Cloud)", "motivo": "Requiere pago o suscripción; la página indica que no se puede auditar gratis."},
-    {"URL": "https://www.coursera.org/learn/ciberseguridad-para-pymes", "Título": "Ciberseguridad para PYMES (SAE Institute México)", "motivo": "No se pudo confirmar acceso gratuito (figura dentro de la suscripción de pago) ni fecha de actualización."},
-    {"URL": "https://www.gub.uy/unidad-reguladora-control-datos-personales/comunicacion/noticias/curso-gratuito-sobre-proteccion-datos-personales-para-pymes", "Título": "Protección de datos personales para pymes (URCDP de Uruguay, FIAP, Alianza Digital UE-ALC)", "motivo": "Curso gratuito de 10 horas con certificado, pero de acceso por postulación sujeta a confirmación, con plazo que cerró el 12 de octubre (nota de julio de 2025); no es de acceso abierto permanente."},
-    {"URL": "https://www.eset.com/latam/blog/cultura-y-seguridad-digital/academia-se-muda-al-canal-de-youtube-de-eset-latinoamerica/", "Título": "Academia ESET: cursos gratuitos en video (Seguridad para PyMEs, Red hogareña segura, Gestión de incidentes)", "motivo": "El anuncio abre (febrero de 2026), pero las listas de video no mostraron títulos, número de videos ni fechas, así que el contenido no se pudo verificar. Además es un proveedor comercial de antivirus."},
-    {"URL": "https://www.hazloconia.cl/", "Título": "Hazlo con IA (CENIA y SOFOFA, Chile)", "motivo": "Gratuito y con diploma, pero el catálogo solo se ve tras registrarse; la página no muestra el curso de ética y uso responsable que menciona la prensa, y el foco es productividad con IA, no seguridad ni privacidad. Puede interesar a otra área temática."},
-    {"URL": "https://buenosaires.gob.ar/inscripciones/ai-fluency-explore-responsible-ai", "Título": "AI Fluency: Explore responsible AI (Buenos Aires Ciudad)", "motivo": "Es una página intermediaria que remite al módulo de Microsoft Learn; se incluyó la fuente primaria."},
-    {"URL": "https://grow.google/intl/es/improve-online-security/", "Título": "Mejora la ciberseguridad de tu negocio (Google)", "motivo": "La página de presentación abre y describe seis módulos gratuitos, pero el enlace al curso en Skillshop responde «Este contenido ya no está disponible»."},
-    {"URL": "https://colombiaaprende.edu.co/recurso-coleccion/aprender-con-campus-virtual-sic", "Título": "Aprender con Campus Virtual SIC (Colombia Aprende)", "motivo": "Es una ficha de agregador (actualizada el 14 de mayo de 2026); se incluyó la fuente primaria de la SIC."},
-    {"URL": "https://skillsbuild.org/es/college-students/course-catalog/cybersecurity-fundamentals", "Título": "Fundamentos de ciberseguridad (IBM SkillsBuild)", "motivo": "La dirección abre el catálogo general en español, no la ficha del curso; no se pudo verificar idioma del curso, duración ni insignia sin registrarse."},
-    {"URL": "https://capacitateparaelempleo.org/", "Título": "Fundamentos de seguridad informática (Capacítate para el Empleo, Fundación Carlos Slim)", "motivo": "El portal solo devolvió el título; no se pudo leer ningún curso ni su fecha."},
-    {"URL": "https://dplnews.com/?p=246576", "Título": "Ciberseguridad para pymes: protege tus recursos digitales (Movistar Empresas Colombia)", "motivo": "Fueron dos sesiones en vivo de agosto de 2024, ya realizadas; la nota es de prensa y no da acceso a una grabación ni a materiales."},
-    {"URL": "https://www.fundaciontelefonica.com/empleabilidad/cursos-online-gratuitos/", "Título": "Cursos gratuitos de ciberseguridad de Conecta Empleo (Fundación Telefónica)", "motivo": "La dirección devolvió error 404 y la búsqueda solo arrojó convocatorias vencidas de 2024 y 2025."},
-    {"URL": "https://edx.org/es/course/fundamentos-de-ciberseguridad-para-usuarios", "Título": "Fundamentos de ciberseguridad para usuarios (UPValenciaX)", "motivo": "Error 404 en las dos direcciones probadas; no se pudo verificar."},
-    {"URL": "https://edx.org/es/course/ciberseguridad-bases-y-estructuras-para-la-proteccion-de-la-informacion", "Título": "Ciberseguridad: bases y estructuras para la protección de la información (edX)", "motivo": "Error 404; no se pudo verificar ni la institución."},
-    {"URL": "https://www.gob.pe/14963", "Título": "Seguridad digital (Gobierno del Perú)", "motivo": "El servidor rechazó la consulta (error 418); no se pudo abrir."}
+    {
+      "URL": "https://cursos.iadb.org/es/node/1677",
+      "Título": "Microcurso: Ciberseguridad para MiPyMEs (BID)",
+      "motivo": "El servidor devolvió error 503 en tres intentos; no se pudo abrir ni verificar. Candidato fuerte (latinoamericano, para mipymes, con insignia): revisar a mano."
+    },
+    {
+      "URL": "https://cursos.iadb.org/es/node/1906",
+      "Título": "Inteligencia Artificial Generativa: fundamentos para la función pública de América Latina y el Caribe, 2.ª edición (BID)",
+      "motivo": "Error 503; no se pudo abrir. Además está dirigido a funcionarios públicos."
+    },
+    {
+      "URL": "https://www.incibe.es/empresas/formacion/ciberseguridad-para-micropymes-y-autonomos",
+      "Título": "Ciberseguridad para microempresas y autónomos (INCIBE)",
+      "motivo": "Abre y es gratuito (30 horas, 15 unidades), pero la inscripción figura cerrada y los contenidos no están disponibles fuera de convocatoria; la página no da fecha de la próxima edición."
+    },
+    {
+      "URL": "https://www.netacad.com/es/courses/introduction-to-cybersecurity",
+      "Título": "Introducción a la Ciberseguridad (Cisco Networking Academy)",
+      "motivo": "La URL responde y el título confirma que es gratuito y en español, pero el contenido se carga con programación del navegador y no se pudo leer duración, módulos, fecha ni certificado; la dirección en Skills for All devolvió error 403. Por la regla de no incluir lo no verificado queda fuera; candidato prioritario para revisión manual."
+    },
+    {
+      "URL": "https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/438848:Cursos-gratis-de-ciberseguridad-y-productividad-digital-MinTIC-y-Cisco-abren-nueva-convocatoria",
+      "Título": "Conciencia sobre seguridad y protección digital (AvanzaTEC, MinTIC y Cisco)",
+      "motivo": "Convocatoria cerrada: inscripciones hasta el 24 de junio de 2026 y certificación hasta el 15 de julio de 2026. El formulario de AvanzaTEC abre pero no describe el curso."
+    },
+    {
+      "URL": "https://zajuna.sena.edu.co/",
+      "Título": "Cursos cortos virtuales del SENA en seguridad informática (Zajuna)",
+      "motivo": "El portal abre, pero el catálogo de cursos cortos (ejecucionformacion.sena.edu.co/cursos-cortos) no muestra su listado sin navegador; no se pudo verificar ningún curso concreto ni su fecha. La prensa menciona «Controles y seguridad informática» de 40 horas: revisar a mano."
+    },
+    {
+      "URL": "https://edx.org/es/learn/cybersecurity/universidad-del-rosario-introduccion-a-la-ciberseguridad",
+      "Título": "Introducción a la ciberseguridad (URosarioX)",
+      "motivo": "Exige conocimientos previos de programación (Python, Java o C++) y álgebra lineal; nivel intermedio. No encaja con el público que busca aplicar la IA en su oficio. La página no muestra fechas ni duración."
+    },
+    {
+      "URL": "https://edx.org/es/learn/cybersecurity/inter-american-development-bank-fundamentos-de-ciberseguridad-un-enfoque-practico",
+      "Título": "Fundamentos de Ciberseguridad: un enfoque práctico (BID y Universidad Carlos III de Madrid)",
+      "motivo": "Contenido técnico especializado (informática forense, ingeniería inversa, pruebas de penetración) con requisitos de máquina virtual, programación y redes; excede la ciberseguridad básica del área."
+    },
+    {
+      "URL": "https://www.coursera.org/specializations/ciberseguridad",
+      "Título": "Especialización en Ciberseguridad (Universidad de los Andes)",
+      "motivo": "La página indica que la especialización completa no puede tomarse gratis. Se incluyó por separado su primer curso, que sí permite auditar."
+    },
+    {
+      "URL": "https://www.coursera.org/learn/ia-etica",
+      "Título": "IA: Ética en la Inteligencia Artificial Educativa (UNAM)",
+      "motivo": "La página no confirma acceso gratuito a los materiales (pide comprar la experiencia con certificado o suscripción) y el foco es la educación, no el uso en oficios. Nivel intermedio."
+    },
+    {
+      "URL": "https://www.coursera.org/learn/global-mooc-on-the-ethics-of-ai",
+      "Título": "Global MOOC on the Ethics of AI (UNESCO y LG AI Research)",
+      "motivo": "Gratuito, con certificado y actualizado en julio de 2026, pero se imparte en inglés; la página dice que hay 12 idiomas disponibles sin nombrarlos y no se pudo confirmar el español ni la calidad de la traducción. Candidato a incluir si el equipo confirma subtítulos en español."
+    },
+    {
+      "URL": "https://openlearning.unesco.org/courses/course-v1:UNESCO+ETHICSAI101+2026_T3/about",
+      "Título": "Página del curso de ética de la IA en UNESCO Open Learning",
+      "motivo": "Es una ficha de catálogo que remite a Coursera y a otros cursos en inglés; no aporta contenido propio en español."
+    },
+    {
+      "URL": "https://www.coursera.org/learn/proteccion-datos",
+      "Título": "Ley de protección de datos. Conoce tus derechos (Universitat Autònoma de Barcelona)",
+      "motivo": "Trata el reglamento europeo (RGPD), no la norma colombiana, y la página no ofrece auditoría gratuita: el acceso a materiales exige pago o ayuda financiera."
+    },
+    {
+      "URL": "https://www.coursera.org/learn/introduccin-a-la-seguridad-en-el-mundo-de-la-ia-es",
+      "Título": "Introducción a la seguridad en el mundo de la IA (Google Cloud)",
+      "motivo": "Requiere pago o suscripción; la página indica que no se puede auditar gratis."
+    },
+    {
+      "URL": "https://www.coursera.org/learn/ciberseguridad-para-pymes",
+      "Título": "Ciberseguridad para PYMES (SAE Institute México)",
+      "motivo": "No se pudo confirmar acceso gratuito (figura dentro de la suscripción de pago) ni fecha de actualización."
+    },
+    {
+      "URL": "https://www.gub.uy/unidad-reguladora-control-datos-personales/comunicacion/noticias/curso-gratuito-sobre-proteccion-datos-personales-para-pymes",
+      "Título": "Protección de datos personales para pymes (URCDP de Uruguay, FIAP, Alianza Digital UE-ALC)",
+      "motivo": "Curso gratuito de 10 horas con certificado, pero de acceso por postulación sujeta a confirmación, con plazo que cerró el 12 de octubre (nota de julio de 2025); no es de acceso abierto permanente."
+    },
+    {
+      "URL": "https://www.eset.com/latam/blog/cultura-y-seguridad-digital/academia-se-muda-al-canal-de-youtube-de-eset-latinoamerica/",
+      "Título": "Academia ESET: cursos gratuitos en video (Seguridad para PyMEs, Red hogareña segura, Gestión de incidentes)",
+      "motivo": "El anuncio abre (febrero de 2026), pero las listas de video no mostraron títulos, número de videos ni fechas, así que el contenido no se pudo verificar. Además es un proveedor comercial de antivirus."
+    },
+    {
+      "URL": "https://www.hazloconia.cl/",
+      "Título": "Hazlo con IA (CENIA y SOFOFA, Chile)",
+      "motivo": "Gratuito y con diploma, pero el catálogo solo se ve tras registrarse; la página no muestra el curso de ética y uso responsable que menciona la prensa, y el foco es productividad con IA, no seguridad ni privacidad. Puede interesar a otra área temática."
+    },
+    {
+      "URL": "https://buenosaires.gob.ar/inscripciones/ai-fluency-explore-responsible-ai",
+      "Título": "AI Fluency: Explore responsible AI (Buenos Aires Ciudad)",
+      "motivo": "Es una página intermediaria que remite al módulo de Microsoft Learn; se incluyó la fuente primaria."
+    },
+    {
+      "URL": "https://grow.google/intl/es/improve-online-security/",
+      "Título": "Mejora la ciberseguridad de tu negocio (Google)",
+      "motivo": "La página de presentación abre y describe seis módulos gratuitos, pero el enlace al curso en Skillshop responde «Este contenido ya no está disponible»."
+    },
+    {
+      "URL": "https://colombiaaprende.edu.co/recurso-coleccion/aprender-con-campus-virtual-sic",
+      "Título": "Aprender con Campus Virtual SIC (Colombia Aprende)",
+      "motivo": "Es una ficha de agregador (actualizada el 14 de mayo de 2026); se incluyó la fuente primaria de la SIC."
+    },
+    {
+      "URL": "https://skillsbuild.org/es/college-students/course-catalog/cybersecurity-fundamentals",
+      "Título": "Fundamentos de ciberseguridad (IBM SkillsBuild)",
+      "motivo": "La dirección abre el catálogo general en español, no la ficha del curso; no se pudo verificar idioma del curso, duración ni insignia sin registrarse."
+    },
+    {
+      "URL": "https://capacitateparaelempleo.org/",
+      "Título": "Fundamentos de seguridad informática (Capacítate para el Empleo, Fundación Carlos Slim)",
+      "motivo": "El portal solo devolvió el título; no se pudo leer ningún curso ni su fecha."
+    },
+    {
+      "URL": "https://dplnews.com/?p=246576",
+      "Título": "Ciberseguridad para pymes: protege tus recursos digitales (Movistar Empresas Colombia)",
+      "motivo": "Fueron dos sesiones en vivo de agosto de 2024, ya realizadas; la nota es de prensa y no da acceso a una grabación ni a materiales."
+    },
+    {
+      "URL": "https://www.fundaciontelefonica.com/empleabilidad/cursos-online-gratuitos/",
+      "Título": "Cursos gratuitos de ciberseguridad de Conecta Empleo (Fundación Telefónica)",
+      "motivo": "La dirección devolvió error 404 y la búsqueda solo arrojó convocatorias vencidas de 2024 y 2025."
+    },
+    {
+      "URL": "https://edx.org/es/course/fundamentos-de-ciberseguridad-para-usuarios",
+      "Título": "Fundamentos de ciberseguridad para usuarios (UPValenciaX)",
+      "motivo": "Error 404 en las dos direcciones probadas; no se pudo verificar."
+    },
+    {
+      "URL": "https://edx.org/es/course/ciberseguridad-bases-y-estructuras-para-la-proteccion-de-la-informacion",
+      "Título": "Ciberseguridad: bases y estructuras para la protección de la información (edX)",
+      "motivo": "Error 404; no se pudo verificar ni la institución."
+    },
+    {
+      "URL": "https://www.gob.pe/14963",
+      "Título": "Seguridad digital (Gobierno del Perú)",
+      "motivo": "El servidor rechazó la consulta (error 418); no se pudo abrir."
+    }
   ],
   "notas": "Tasa de validación: 13 incluidos sobre 41 revisados, 32 %, por debajo de la meta de 40 a 70 %. La causa principal es técnica y de vigencia, no de calidad: 10 de los 28 descartes son páginas que no abrieron o no fueron legibles sin navegador (dos del BID, Cisco, SENA, IBM, Fundación Carlos Slim, Fundación Telefónica, dos de edX y Perú), y otros 5 son convocatorias cerradas o eventos ya realizados. Si se cuentan solo los recursos que sí pudieron leerse, la tasa es de 13 sobre 31, 42 %. Se hicieron 26 búsquedas. Vacíos de cobertura: (1) no se encontró ningún curso abierto, autogestionado y siempre disponible centrado en la Ley 1581 de 2012 fuera de la SIC, cuyo campus funciona por cohortes mensuales y cuyo ingreso directo falló por certificado del servidor; (2) casi no hay material en español sobre uso seguro de asistentes de IA en el trabajo (qué datos no pegar, confidencialidad, datos de clientes) hecho por una entidad pública o universidad; lo disponible viene de los propios proveedores (Microsoft, OpenAI) y es traducido; (3) no se halló ningún recurso que relacione la Circular Externa 002 de 2024 de la SIC sobre datos personales en sistemas de IA con un material didáctico; (4) faltan simuladores y contenido audiovisual latinoamericano verificable de ciberseguridad básica; (5) la oferta colombiana de ciberseguridad (MinTIC, AvanzaTEC, ColCERT, SENA) es por convocatoria con fecha de cierre, lo que la hace inestable para un repositorio. Revisión manual recomendada, por orden: Cisco Introducción a la Ciberseguridad, microcurso del BID para mipymes, catálogo de cursos cortos del SENA, curso de la UNESCO en Coursera (confirmar español), IBM SkillsBuild. Ambigüedades de la guía y preguntas al equipo: (a) ¿un curso que se puede auditar gratis pero cobra el certificado cumple «acceso libre»? Aquí se aceptó y se marcó certificado como falso; el campo certificado es verdadero solo si el certificado es gratuito. (b) ¿Cuentan los proveedores de tecnología (Microsoft, OpenAI, Cisco, Google) como «plataformas EdTech reconocidas»? Se aceptaron con calidad B o C y aviso de sesgo comercial. (c) ¿Las convocatorias con cupos y fecha de cierre son REA? Se excluyeron las cerradas y se incluyó Ciberseguridad 360 con advertencia, porque no se pudo confirmar su estado. (d) La guía excluye «libros completos en PDF»; se interpretó que una guía institucional de 62 páginas de una autoridad de datos no es un libro, pero conviene confirmarlo. (e) La guía pide fecha de publicación, pero los cursos en línea solo muestran la edición vigente; se anotó el año de la edición o de la última actualización visible y se dejó N/D cuando no había ninguna. (f) En tres cursos hispanos de edX la ficha marca «inglés» como idioma aunque todo el contenido visible está en español; se incluyeron dos con advertencia y conviene que alguien lo confirme entrando al curso. (g) Varios recursos incluidos no tratan de IA (usa_ia falso); se entendió que el área de ciberseguridad y privacidad los admite como base. (h) El país de los organismos internacionales se anotó como «Internacional»."
 }

@@ -1,115 +1,172 @@
 {
- "corto": "Los porcentajes son provisionales y salen altos, entre 7 y 10 puntos. Sirven para ordenar cursos, no como medida exacta.",
- "texto": "Se hicieron dos revisiones a ciegas, cada una con 200 parejas nuevas, dos agentes y un tercero que resolvió sus desacuerdos. En la segunda, hecha solo con cursos de Academia Atenea, los agentes coincidieron entre ellos en el 91,5% y el programa coincidió con su decisión final en el 66,5%; en la primera, con toda la oferta, había sido el 71,5%. El error va casi siempre hacia el mismo lado: cuenta como relación parcial conocer un tema sin practicarlo, o compartir una palabra. Con esos errores corregidos, los porcentajes bajarían entre 7 y 10 puntos, con un margen de 8 a 9. El orden de los cursos se parece bastante (0,83 sobre 1) y el tema principal no cambia en el 80% de los casos. La validación la hicieron agentes, que son modelos de la misma familia que el programa; falta la revisión de personas.",
- "ronda": 3,
+ "corto": "Usa los puntajes para comparar cursos. El puntaje de un curso puede variar entre 6 y 8 puntos.",
+ "texto": "Se hicieron tres revisiones a ciegas, cada una con 200 parejas nuevas, dos agentes y un tercero que resolvió sus desacuerdos. Las dos primeras mostraron que el programa veía relación donde no la había: los porcentajes salían altos, hasta 10 puntos en los cursos de Academia Atenea. Por eso se agregó una segunda lectura que revisa cada pareja aceptada. En la tercera revisión, con toda la oferta, los agentes coincidieron entre ellos en el 90,5% y el programa coincidió con su decisión final en el 73,5%, con un solo error grave. Los errores ya casi se compensan: corregirlos movería los promedios menos de 2 puntos, aunque el puntaje de un curso puede variar entre 6 y 8. El orden de los cursos se parece mucho (0,90 sobre 1) y el tema principal no cambia en el 87% de los casos. La validación la hicieron agentes, que son modelos de la misma familia que el programa; falta la revisión de personas.",
+ "ronda": 4,
  "medicion": {
   "parejas": 200,
-  "validadores_coinciden": 91.5,
-  "kappa_validadores": 0.87,
-  "modelo_acierta": 66.5,
-  "kappa_modelo": 0.5,
-  "modelo_acierta_ponderado": 75.8,
+  "validadores_coinciden": 90.5,
+  "kappa_validadores": 0.85,
+  "modelo_acierta": 73.5,
+  "kappa_modelo": 0.59,
+  "modelo_acierta_ponderado": 80.2,
   "acierto_por_grado": {
-   "1.0": 58.3,
-   "0.0": 98.3,
-   "0.5": 48.8
+   "0.5": 76.2,
+   "0.0": 85.0,
+   "1.0": 58.3
   },
-  "errores_graves": 5,
-  "modelo_por_encima": 61,
-  "modelo_por_debajo": 6,
+  "errores_graves": 1,
+  "modelo_por_encima": 35,
+  "modelo_por_debajo": 18,
   "cruce": {
-   "modelo 0 referencia 0": 59,
-   "modelo 0 referencia 0.5": 1,
-   "modelo 0.5 referencia 0": 36,
-   "modelo 0.5 referencia 0.5": 39,
-   "modelo 0.5 referencia 1": 5,
-   "modelo 1 referencia 0": 5,
-   "modelo 1 referencia 0.5": 20,
+   "modelo 0 referencia 0": 51,
+   "modelo 0 referencia 0.5": 9,
+   "modelo 0.5 referencia 0": 10,
+   "modelo 0.5 referencia 0.5": 61,
+   "modelo 0.5 referencia 1": 9,
+   "modelo 1 referencia 0": 1,
+   "modelo 1 referencia 0.5": 24,
    "modelo 1 referencia 1": 35
   }
  },
  "sensibilidad": {
   "cursos": 1370,
-  "orden": 0.83,
-  "tema_principal_igual": 80.5,
+  "orden": 0.9,
+  "tema_principal_igual": 87.4,
   "tramos": [
    {
     "desde": 20,
-    "cursos": 473,
-    "publicado": 27.2,
-    "corregido": 20.5,
-    "margen": 7.8
+    "cursos": 459,
+    "publicado": 26.9,
+    "corregido": 28.2,
+    "margen": 6.4
    },
    {
     "desde": 35,
-    "cursos": 348,
-    "publicado": 41.2,
-    "corregido": 33.2,
-    "margen": 8.9
+    "cursos": 254,
+    "publicado": 41.3,
+    "corregido": 41.8,
+    "margen": 7.5
    },
    {
     "desde": 50,
-    "cursos": 190,
-    "publicado": 59.8,
-    "corregido": 49.4,
-    "margen": 9.3
+    "cursos": 132,
+    "publicado": 60.1,
+    "corregido": 58.3,
+    "margen": 7.6
    }
   ]
  },
  "ronda_anterior": {
-  "ronda": 2,
+  "ronda": 3,
   "medicion": {
    "parejas": 200,
-   "validadores_coinciden": 87.0,
-   "kappa_validadores": 0.8,
-   "modelo_acierta": 71.5,
-   "kappa_modelo": 0.57,
-   "modelo_acierta_ponderado": 74.0,
+   "validadores_coinciden": 91.5,
+   "kappa_validadores": 0.87,
+   "modelo_acierta": 66.5,
+   "kappa_modelo": 0.5,
+   "modelo_acierta_ponderado": 75.8,
    "acierto_por_grado": {
-    "0.5": 63.7,
-    "0.0": 86.7,
-    "1.0": 66.7
+    "1.0": 58.3,
+    "0.0": 98.3,
+    "0.5": 48.8
    },
-   "errores_graves": 0,
-   "modelo_por_encima": 44,
-   "modelo_por_debajo": 13,
+   "errores_graves": 5,
+   "modelo_por_encima": 61,
+   "modelo_por_debajo": 6,
    "cruce": {
-    "modelo 0 referencia 0": 52,
-    "modelo 0 referencia 0.5": 8,
-    "modelo 0.5 referencia 0": 24,
-    "modelo 0.5 referencia 0.5": 51,
+    "modelo 0 referencia 0": 59,
+    "modelo 0 referencia 0.5": 1,
+    "modelo 0.5 referencia 0": 36,
+    "modelo 0.5 referencia 0.5": 39,
     "modelo 0.5 referencia 1": 5,
+    "modelo 1 referencia 0": 5,
     "modelo 1 referencia 0.5": 20,
-    "modelo 1 referencia 1": 40
+    "modelo 1 referencia 1": 35
    }
   },
   "sensibilidad": {
-   "cursos": 1104,
-   "orden": 0.9,
-   "tema_principal_igual": 92.6,
+   "cursos": 1370,
+   "orden": 0.83,
+   "tema_principal_igual": 80.5,
    "tramos": [
     {
      "desde": 20,
-     "cursos": 423,
-     "publicado": 26.6,
-     "corregido": 24.6,
-     "margen": 5.3
+     "cursos": 473,
+     "publicado": 27.2,
+     "corregido": 20.5,
+     "margen": 7.8
     },
     {
      "desde": 35,
-     "cursos": 169,
-     "publicado": 41.4,
-     "corregido": 38.2,
-     "margen": 6.0
+     "cursos": 348,
+     "publicado": 41.2,
+     "corregido": 33.2,
+     "margen": 8.9
     },
     {
      "desde": 50,
-     "cursos": 96,
-     "publicado": 61.7,
-     "corregido": 56.3,
-     "margen": 6.8
+     "cursos": 190,
+     "publicado": 59.8,
+     "corregido": 49.4,
+     "margen": 9.3
     }
    ]
+  },
+  "ronda_anterior": {
+   "ronda": 2,
+   "medicion": {
+    "parejas": 200,
+    "validadores_coinciden": 87.0,
+    "kappa_validadores": 0.8,
+    "modelo_acierta": 71.5,
+    "kappa_modelo": 0.57,
+    "modelo_acierta_ponderado": 74.0,
+    "acierto_por_grado": {
+     "0.5": 63.7,
+     "0.0": 86.7,
+     "1.0": 66.7
+    },
+    "errores_graves": 0,
+    "modelo_por_encima": 44,
+    "modelo_por_debajo": 13,
+    "cruce": {
+     "modelo 0 referencia 0": 52,
+     "modelo 0 referencia 0.5": 8,
+     "modelo 0.5 referencia 0": 24,
+     "modelo 0.5 referencia 0.5": 51,
+     "modelo 0.5 referencia 1": 5,
+     "modelo 1 referencia 0.5": 20,
+     "modelo 1 referencia 1": 40
+    }
+   },
+   "sensibilidad": {
+    "cursos": 1104,
+    "orden": 0.9,
+    "tema_principal_igual": 92.6,
+    "tramos": [
+     {
+      "desde": 20,
+      "cursos": 423,
+      "publicado": 26.6,
+      "corregido": 24.6,
+      "margen": 5.3
+     },
+     {
+      "desde": 35,
+      "cursos": 169,
+      "publicado": 41.4,
+      "corregido": 38.2,
+      "margen": 6.0
+     },
+     {
+      "desde": 50,
+      "cursos": 96,
+      "publicado": 61.7,
+      "corregido": 56.3,
+      "margen": 6.8
+     }
+    ]
+   }
   }
  }
 }

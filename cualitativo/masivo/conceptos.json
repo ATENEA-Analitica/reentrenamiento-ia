@@ -14818,6 +14818,61 @@
    ]
   },
   {
+   "id": "c0574",
+   "codigos": [
+    "Manejar Excel avanzado (505)",
+    "Manejar Microsoft Excel avanzado (16)",
+    "Manejar Excel a nivel avanzado (8)",
+    "Manejar Excel de forma avanzada (8)",
+    "Manejar Excel en nivel avanzado (8)",
+    "Manejar avanzado de Excel (6)",
+    "Crear macros en Excel (3)",
+    "Manejar Excel nivel avanzado (3)",
+    "Programar macros en Excel (3)",
+    "Manejar avanzado de Microsoft Excel (3)"
+   ],
+   "mas_centrales": [
+    "Manejar Excel avanzado",
+    "Manejar avanzado Excel",
+    "Manejar Microsoft Excel avanzado"
+   ],
+   "codigos_distintos": 38,
+   "cohesion": 0.887,
+   "textos": 589,
+   "vacantes": 694,
+   "puestos": 4180,
+   "pct_vacantes": 0.77,
+   "tipo": {
+    "saber_usar": 1.0
+   },
+   "exigencia": {
+    "requisito": 0.91,
+    "deseable": 0.08,
+    "implicita_en_tareas": 0.01
+   },
+   "nivel": {
+    "media": 0.06,
+    "otro": 0.01,
+    "posgrado": 0.07,
+    "técnico o tecnólogo": 0.28,
+    "universitario": 0.57
+   },
+   "razon_reciente": 0.95,
+   "cargos": [
+    "Analista de Datos",
+    "Auxiliar contable",
+    "Enfermero/a auditor de red externa",
+    "auxiliar contable",
+    "Analista contable"
+   ],
+   "citas": [
+    "muy buen manejo de Excel",
+    "Manejo de Excel Avanzado",
+    "Excelente manejo de Ofimática tablas de Excel y macros (si tiene certificado de la competencia mejor)",
+    "Manejo de Excel nivel Avanzado"
+   ]
+  },
+  {
    "id": "c1147",
    "codigos": [
     "Cumplir estándares de calidad (100)",
@@ -15168,61 +15223,6 @@
     "Analizar datos y tendencias de mantenimiento para la toma de decisión y la proyección de gastos asociados al mantenimiento de la flota",
     "Analizar y reportar datos de las interacciones para mejorar los procesos.",
     "Se requiere experiencia demostrable en análisis de datos."
-   ]
-  },
-  {
-   "id": "c0574",
-   "codigos": [
-    "Manejar Excel avanzado (505)",
-    "Manejar Microsoft Excel avanzado (16)",
-    "Manejar Excel de forma avanzada (8)",
-    "Manejar Excel a nivel avanzado (8)",
-    "Manejar Excel en nivel avanzado (8)",
-    "Manejar avanzado de Excel (6)",
-    "Manejar Excel nivel avanzado (3)",
-    "Manejar avanzado de Microsoft Excel (3)",
-    "Manejar avanzado Microsoft Excel (2)",
-    "Manejar Excel avanzado con macros (2)"
-   ],
-   "mas_centrales": [
-    "Manejar Excel avanzado",
-    "Manejar avanzado Excel",
-    "Manejar Microsoft Excel avanzado"
-   ],
-   "codigos_distintos": 32,
-   "cohesion": 0.887,
-   "textos": 583,
-   "vacantes": 683,
-   "puestos": 4168,
-   "pct_vacantes": 0.75,
-   "tipo": {
-    "saber_usar": 1.0
-   },
-   "exigencia": {
-    "requisito": 0.91,
-    "deseable": 0.08,
-    "implicita_en_tareas": 0.01
-   },
-   "nivel": {
-    "media": 0.06,
-    "otro": 0.01,
-    "posgrado": 0.07,
-    "técnico o tecnólogo": 0.29,
-    "universitario": 0.57
-   },
-   "razon_reciente": 0.94,
-   "cargos": [
-    "Analista de Datos",
-    "Auxiliar contable",
-    "Enfermero/a auditor de red externa",
-    "auxiliar contable",
-    "Analista contable"
-   ],
-   "citas": [
-    "muy buen manejo de Excel",
-    "Manejo de Excel Avanzado",
-    "Manejo de Excel nivel Avanzado",
-    "Manejo de Excel nivel Avanzado"
    ]
   },
   {
@@ -36881,67 +36881,6 @@
    ]
   },
   {
-   "id": "c0004",
-   "codigos": [
-    "Programar PLC (7)",
-    "Programar en C# (6)",
-    "Programar en PL/SQL (6)",
-    "Programar y manejar PLC (5)",
-    "Programar con Mastercam (5)",
-    "Programar controladores PLC (5)",
-    "Programar en BrightScript y SceneGraph (4)",
-    "Aplicar programación orientada a objetos (4)",
-    "Programar en Kotlin (4)",
-    "Programar de forma conversacional (4)"
-   ],
-   "mas_centrales": [
-    "Programar PLC",
-    "Realizar programación",
-    "Programar y operar PLC"
-   ],
-   "codigos_distintos": 281,
-   "cohesion": 0.601,
-   "textos": 377,
-   "vacantes": 427,
-   "puestos": 1452,
-   "pct_vacantes": 0.47,
-   "tipo": {
-    "saber_usar": 0.42,
-    "saber_hacer": 0.41,
-    "saber": 0.14,
-    "condicion": 0.01,
-    "saber_ser": 0.01
-   },
-   "exigencia": {
-    "requisito": 0.63,
-    "implicita_en_tareas": 0.31,
-    "deseable": 0.05,
-    "se_forma_en_el_cargo": 0.0
-   },
-   "nivel": {
-    "hasta secundaria": 0.03,
-    "media": 0.12,
-    "otro": 0.01,
-    "posgrado": 0.02,
-    "técnico o tecnólogo": 0.42,
-    "universitario": 0.4
-   },
-   "razon_reciente": 0.9,
-   "cargos": [
-    "Tornero cnc",
-    "Tornero CNC para Funza",
-    "Tornero CNC",
-    "Técnico Instrumentista Soacha con Disponibilidad viajar a nivel nacional",
-    "Desarrollador Junior"
-   ],
-   "citas": [
-    "Excelente manejo de Ofimática tablas de Excel y macros (si tiene certificado de la competencia mejor)",
-    "Experiencia en programación conversacional.",
-    "Dominio avanzado de Flutter y Dart, programación asíncrona, Futures, Streams e Isolates.",
-    "Manejo de programación y operación en MAZATROL."
-   ]
-  },
-  {
    "id": "c0213",
    "codigos": [
     "Gestionar pedidos (28)",
@@ -37233,6 +37172,66 @@
     "Turnos flexibles",
     "Disponibilidad para trabajar por eventos (turnos variables)",
     "Capacidad para trabajar en turnos fijos, con domingos libres."
+   ]
+  },
+  {
+   "id": "c0920",
+   "codigos": [
+    "Programar en Python (67)",
+    "Programar en Java (18)",
+    "Programar en Python avanzado (11)",
+    "Programar en JavaScript (10)",
+    "Programar en C# (6)",
+    "Programar en PL/SQL (6)",
+    "Programar en Python o R (6)",
+    "Aplicar programación orientada a objetos (4)",
+    "Programar en Kotlin (4)",
+    "Programar en Java, Python y PHP (4)"
+   ],
+   "mas_centrales": [
+    "Programar con Python",
+    "Programar en Python",
+    "Programar en Java o Python"
+   ],
+   "codigos_distintos": 248,
+   "cohesion": 0.68,
+   "textos": 392,
+   "vacantes": 425,
+   "puestos": 727,
+   "pct_vacantes": 0.47,
+   "tipo": {
+    "saber_usar": 0.57,
+    "saber_hacer": 0.21,
+    "saber": 0.21,
+    "saber_ser": 0.0,
+    "condicion": 0.0
+   },
+   "exigencia": {
+    "requisito": 0.77,
+    "implicita_en_tareas": 0.11,
+    "deseable": 0.11
+   },
+   "nivel": {
+    "hasta secundaria": 0.01,
+    "media": 0.01,
+    "otro": 0.01,
+    "posgrado": 0.06,
+    "técnico o tecnólogo": 0.2,
+    "universitario": 0.72
+   },
+   "razon_reciente": 0.68,
+   "cargos": [
+    "2512",
+    "Analista de Datos",
+    "Desarrollador Junior",
+    "Desarrollador .NET",
+    "Desarrollador/a Cells Junior"
+   ],
+   "citas": [
+    "Dominio avanzado de Flutter y Dart, programación asíncrona, Futures, Streams e Isolates.",
+    "Dominio avanzado de Flutter y Dart, programación asíncrona, Futures, Streams e Isolates.",
+    "manejo de Python, R, Power BI y Excel avanzado",
+    "manejo de Python, R, Power BI y Excel avanzado"
    ]
   },
   {
@@ -45737,6 +45736,66 @@
    ]
   },
   {
+   "id": "c1101",
+   "codigos": [
+    "Operar máquinas CNC (28)",
+    "Operar torno convencional (26)",
+    "Programar máquinas CNC (21)",
+    "Operar torno CNC (15)",
+    "Manejar torno convencional (9)",
+    "Operar torno (9)",
+    "Operar centros de mecanizado CNC (6)",
+    "Operar tornos convencionales (6)",
+    "Programar con Mastercam (5)",
+    "Operar fresadora CNC (5)"
+   ],
+   "mas_centrales": [
+    "Operar torno CNC",
+    "Operar máquinas CNC",
+    "Operar máquinas de mecanizado CNC"
+   ],
+   "codigos_distintos": 221,
+   "cohesion": 0.77,
+   "textos": 274,
+   "vacantes": 359,
+   "puestos": 1802,
+   "pct_vacantes": 0.4,
+   "tipo": {
+    "saber_usar": 0.64,
+    "saber_hacer": 0.25,
+    "condicion": 0.08,
+    "saber": 0.03
+   },
+   "exigencia": {
+    "requisito": 0.75,
+    "implicita_en_tareas": 0.2,
+    "deseable": 0.03,
+    "se_forma_en_el_cargo": 0.01
+   },
+   "nivel": {
+    "hasta secundaria": 0.09,
+    "media": 0.42,
+    "otro": 0.0,
+    "posgrado": 0.0,
+    "técnico o tecnólogo": 0.41,
+    "universitario": 0.08
+   },
+   "razon_reciente": 1.06,
+   "cargos": [
+    "Operario CNC",
+    "Tornero",
+    "tornero/a",
+    "Tornero cnc",
+    "Tornero CNC"
+   ],
+   "citas": [
+    "importante habilidad para el torno CNC",
+    "Experiencia en operación y programación de centros de mecanizado de 4 ejes.",
+    "con experiencia en torno y fresa",
+    "Programación y operación de máquinas CNC."
+   ]
+  },
+  {
    "id": "c0234",
    "codigos": [
     "Título en ingeniería industrial (24)",
@@ -47124,66 +47183,6 @@
    ]
   },
   {
-   "id": "c1101",
-   "codigos": [
-    "Operar máquinas CNC (28)",
-    "Operar torno convencional (26)",
-    "Programar máquinas CNC (21)",
-    "Operar torno CNC (15)",
-    "Manejar torno convencional (9)",
-    "Operar torno (9)",
-    "Operar centros de mecanizado CNC (6)",
-    "Operar tornos convencionales (6)",
-    "Operar fresadora CNC (5)",
-    "Programar torno CNC (4)"
-   ],
-   "mas_centrales": [
-    "Operar torno CNC",
-    "Operar máquinas CNC",
-    "Operar máquinas de mecanizado CNC"
-   ],
-   "codigos_distintos": 189,
-   "cohesion": 0.77,
-   "textos": 266,
-   "vacantes": 348,
-   "puestos": 1778,
-   "pct_vacantes": 0.38,
-   "tipo": {
-    "saber_usar": 0.66,
-    "saber_hacer": 0.23,
-    "condicion": 0.09,
-    "saber": 0.02
-   },
-   "exigencia": {
-    "requisito": 0.76,
-    "implicita_en_tareas": 0.19,
-    "deseable": 0.03,
-    "se_forma_en_el_cargo": 0.02
-   },
-   "nivel": {
-    "hasta secundaria": 0.09,
-    "media": 0.42,
-    "otro": 0.0,
-    "posgrado": 0.0,
-    "técnico o tecnólogo": 0.4,
-    "universitario": 0.07
-   },
-   "razon_reciente": 1.06,
-   "cargos": [
-    "Operario CNC",
-    "Tornero",
-    "tornero/a",
-    "Tornero cnc",
-    "Doblador CNC"
-   ],
-   "citas": [
-    "importante habilidad para el torno CNC",
-    "con experiencia en torno y fresa",
-    "Experiencia en operación y programación de centros de mecanizado de 4 ejes.",
-    "Programación y operación de máquinas CNC."
-   ]
-  },
-  {
    "id": "c0538",
    "codigos": [
     "Experiencia en tiendas de ropa (17)",
@@ -48523,63 +48522,6 @@
     "garantizando elcumplimiento del programa de producción con altos estándares de calidad",
     "Trabajar en equipo para garantizar la producción y entrega oportuna de los productos.",
     "Cumplir con metas de producción y tiempos establecidos."
-   ]
-  },
-  {
-   "id": "c0920",
-   "codigos": [
-    "Programar en Python (67)",
-    "Programar en Java (18)",
-    "Programar en Python avanzado (11)",
-    "Programar en JavaScript (10)",
-    "Programar en Python o R (6)",
-    "Programar en Java, Python y PHP (4)",
-    "Programar con lenguajes y herramientas (4)",
-    "Programar en Java y Python (4)",
-    "Programar en Python y R (4)",
-    "Programar en TypeScript (4)"
-   ],
-   "mas_centrales": [
-    "Programar con Python",
-    "Programar en Python",
-    "Programar en Java o Python"
-   ],
-   "codigos_distintos": 165,
-   "cohesion": 0.68,
-   "textos": 310,
-   "vacantes": 336,
-   "puestos": 604,
-   "pct_vacantes": 0.37,
-   "tipo": {
-    "saber_usar": 0.66,
-    "saber": 0.17,
-    "saber_hacer": 0.17
-   },
-   "exigencia": {
-    "requisito": 0.78,
-    "deseable": 0.12,
-    "implicita_en_tareas": 0.1
-   },
-   "nivel": {
-    "hasta secundaria": 0.01,
-    "otro": 0.01,
-    "posgrado": 0.07,
-    "técnico o tecnólogo": 0.18,
-    "universitario": 0.73
-   },
-   "razon_reciente": 0.63,
-   "cargos": [
-    "Analista de Datos",
-    "2512",
-    "Desarrollador/a Cells Junior",
-    "Desarrollador de sistemas",
-    "Practicante universitario, Desarrollo de Software"
-   ],
-   "citas": [
-    "Dominio avanzado de Flutter y Dart, programación asíncrona, Futures, Streams e Isolates.",
-    "manejo de Python, R, Power BI y Excel avanzado",
-    "Experiencia indispensable con .NET, Python y Angular.",
-    "Bases sólidas en Go o Java (al menos uno de los dos)."
    ]
   },
   {
@@ -66471,6 +66413,65 @@
    ]
   },
   {
+   "id": "c0004",
+   "codigos": [
+    "Derivar minuta patrón en ciclos de menú (3)",
+    "Programar infraestructura como código (3)",
+    "Programar obras (3)",
+    "Programar máquinas (3)",
+    "Programar sistemas Crestron, Lutron y Control4 (3)",
+    "Usar escáner de códigos (3)",
+    "Programar sistemas de control IP (2)",
+    "Leer códigos de barras con PDA (2)",
+    "Elaborar ruteo y programación de distribución (2)",
+    "Seguir programación del taller (2)"
+   ],
+   "mas_centrales": [
+    "Programar PLC",
+    "Realizar programación",
+    "Programar y operar PLC"
+   ],
+   "codigos_distintos": 116,
+   "cohesion": 0.601,
+   "textos": 136,
+   "vacantes": 144,
+   "puestos": 854,
+   "pct_vacantes": 0.16,
+   "tipo": {
+    "saber_hacer": 0.62,
+    "saber_usar": 0.27,
+    "saber": 0.05,
+    "condicion": 0.04,
+    "saber_ser": 0.02
+   },
+   "exigencia": {
+    "implicita_en_tareas": 0.55,
+    "requisito": 0.43,
+    "deseable": 0.02
+   },
+   "nivel": {
+    "hasta secundaria": 0.06,
+    "media": 0.17,
+    "posgrado": 0.03,
+    "técnico o tecnólogo": 0.4,
+    "universitario": 0.34
+   },
+   "razon_reciente": 0.71,
+   "cargos": [
+    "Coordinador de Operaciones",
+    "Senior Automation Programmer",
+    "Técnico Mecánico  C  Electromecánico",
+    "Analista de validaciones",
+    "Técnico(a) Instrumentista y de Programación"
+   ],
+   "citas": [
+    "Derivación de la minuta patrón en los ciclos de menú.",
+    "la programación de sensores",
+    "Disponibilidad para trabajar en diferentes programaciones",
+    "Registrar y respaldar documentadamente los parámetros de programación y modificaciones técnicas realizadas."
+   ]
+  },
+  {
    "id": "c0957",
    "codigos": [
     "Visitar clientes en terreno (18)",
@@ -69739,6 +69740,64 @@
     "Valoramos profundamente el dominio técnico en la norma ISO 45001",
     "ISO 45001 y PESV",
     "Conocimiento en normas ISO 9001, ISO 14001 y ISO 45001"
+   ]
+  },
+  {
+   "id": "c1219",
+   "codigos": [
+    "Programar PLC (7)",
+    "Programar controladores PLC (5)",
+    "Programar y manejar PLC (5)",
+    "Configurar controladores lógicos programables (3)",
+    "Programar controladores lógicos programables (3)",
+    "Programar y operar PLC (3)",
+    "Programar controladores lógicos PLC (2)",
+    "Programar automatización industrial y PLC (2)",
+    "Programar brazos robóticos (2)",
+    "Configurar PLC controladores lógicos programables (2)"
+   ],
+   "mas_centrales": [
+    "Programar y controlar PLC",
+    "Programar y manejar PLC",
+    "Programar y operar PLC"
+   ],
+   "codigos_distintos": 44,
+   "cohesion": 0.808,
+   "textos": 66,
+   "vacantes": 71,
+   "puestos": 175,
+   "pct_vacantes": 0.08,
+   "tipo": {
+    "saber_usar": 0.76,
+    "saber_hacer": 0.15,
+    "saber": 0.08
+   },
+   "exigencia": {
+    "requisito": 0.71,
+    "implicita_en_tareas": 0.18,
+    "deseable": 0.08,
+    "se_forma_en_el_cargo": 0.03
+   },
+   "nivel": {
+    "media": 0.08,
+    "otro": 0.03,
+    "posgrado": 0.01,
+    "técnico o tecnólogo": 0.72,
+    "universitario": 0.15
+   },
+   "razon_reciente": 0.82,
+   "cargos": [
+    "Técnico Instrumentista Soacha con Disponibilidad viajar a nivel nacional",
+    "Instrumentista Industrial",
+    "Técnico en mantenimiento refrigeración",
+    "Electromecanico",
+    "Electromecanicos"
+   ],
+   "citas": [
+    "Conocimientos en automatización industrial y PLC (deseable)",
+    "Conocimiento clave en sistemas PLC, variadores de frecuencia",
+    "Logicas de Control",
+    "Conocimiento clave en sistemas PLC"
    ]
   },
   {
