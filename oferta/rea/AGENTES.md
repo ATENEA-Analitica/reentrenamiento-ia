@@ -134,19 +134,33 @@ Pendiente que dejó el árbitro: aclarar en la instrucción que, si cambia la
 acción, el grado es 0 aunque el objeto sea el mismo. De esta ronda salió también
 quitar de la comparación los 37 grupos de la demanda marcados como mezcla.
 
+### Tercera ronda: 200 parejas nuevas, solo de la matriz de Academia
+
+| Agente | Encargo | Resultado |
+|---|---|---|
+| `validador-de-parejas`, instancia 1 | Juzgar a ciegas las 200, de la 1 a la 200 | 51 iguales, 54 en parte, 95 sin relación |
+| `validador-de-parejas`, instancia 2 | Las mismas, de la 200 a la 1 | 40 iguales, 61 en parte, 99 sin relación |
+| `arbitro-de-parejas` | Resolver los 17 desacuerdos | 11 en parte, 6 sin relación |
+
+Los validadores coincidieron en el 91,5 % y el modelo con su decisión final en el
+66,5 %, con 5 errores graves. Se equivoca hacia arriba en 61 parejas y hacia abajo
+en 6. Los puntajes salen entre 7 y 10 puntos altos. Pendiente: corregir `DECIDE`
+para que conocer un tema no cuente como parte de hacerlo, volver a decidir las
+parejas y validar con una muestra nueva.
+
 ## Matriz de Academia Atenea y temas que surgen de los avisos (15 de diciembre de 2026)
 
 | Agente | Encargo | Resultado |
 |---|---|---|
-| `clasificador-de-academia`, dos instancias | Clasificar curso por curso la matriz de Academia | 293 cursos publicados, 125 de la selección TIC |
+| `clasificador-de-academia`, dos instancias | Clasificar curso por curso la matriz de Academia | 344 cursos, 125 de la selección TIC |
 | `axial-de-temas`, dos instancias | Agrupar a ciegas las habilidades con potencial | 84 y 72 campos; las dos separan seguridad de la información, inglés e IA |
 | `revisor-de-categorias` | Volver a comparar cada categoría con todo lo que reunió | 41 entradas separadas, 32 campos nuevos |
 | `recodificador` | Repartir los códigos de conceptos mezclados | 686 de 778 códigos en 19 conceptos |
 | `integrador-de-temas` | Unir las dos lecturas | 66 temas |
 
 El tema de cada curso lo asigna Claude Haiku 5.5 (`reia etiquetar`) con los temas
-que surgieron de los avisos. Con la matriz, el conjunto queda en 1.552 cursos:
-652 enseñan IA y 314 son de Academia Atenea. Los conteos de las secciones
+que surgieron de los avisos. Con la matriz, el conjunto queda en 1.603 cursos:
+656 enseñan IA y 365 son de Academia Atenea. Los conteos de las secciones
 anteriores son los de su momento.
 
 ## Visión de futuro

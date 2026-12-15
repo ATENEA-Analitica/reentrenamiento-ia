@@ -1,0 +1,52 @@
+{
+ "fuente": "Presentación de la oferta de Academia Atenea, diciembre de 2026",
+ "rutas": [
+  {
+   "ruta": "Fundamentos de la Inteligencia artificial",
+   "aliado": "IBM SkillsBuild",
+   "componentes": [
+    "Cómo la IA está mejorando el baloncesto profesional",
+    "IA en el fútbol: Entienda cómo funciona la nueva era del deporte",
+    "¿Cómo se utiliza la tecnología en el tenis?",
+    "¿Cómo se usa la tecnología en los conciertos?",
+    "Introducción a la Inteligencia Artificial",
+    "Procesamiento del lenguaje natural y visión por ordenador",
+    "Aprendizaje automático y aprendizaje profundo",
+    "Ejecutar modelos de IA con IBM Watson Studio",
+    "Ética de la IA",
+    "Su futuro e IA: el panorama laboral"
+   ]
+  },
+  {
+   "ruta": "Gen AI - Inteligencia Artificial Generativa con AWS",
+   "aliado": "AWS - Entrena Bogotá",
+   "componentes": [
+    "Gen AI Fundamentos",
+    "Gen AI Intermedio",
+    "Gen AI Avanzado"
+   ]
+  },
+  {
+   "ruta": "Fundamentos de los Datos",
+   "aliado": "IBM SkillsBuild",
+   "componentes": [
+    "Introducción a los conceptos de datos",
+    "La ciencia de datos en nuestro mundo",
+    "Descripción general de herramientas y lenguajes de datos",
+    "Limpia, refina y visualiza datos con IBM Watson Studio",
+    "Tu Futuro en Datos: Panorama Laboral"
+   ]
+  },
+  {
+   "ruta": "Fundamentos de Sostenibilidad y Tecnología",
+   "aliado": "IBM SkillsBuild",
+   "componentes": [
+    "De la Conservación a la Sostenibilidad",
+    "Genere Impacto con el Análisis de Datos",
+    "Genera Impacto con la IA",
+    "Genere impacto con la Nube Híbrida",
+    "Genere Impacto con la Tecnnología del Futuro"
+   ]
+  }
+ ]
+}

@@ -10,6 +10,7 @@ import json
 import re
 import shutil
 import subprocess
+import unicodedata
 
 from . import descriptivo
 
@@ -85,7 +86,7 @@ def divergentes(filas, ancho="0.42\\textwidth", texto="9.4cm") -> str:
 
 
 def tex(s) -> str:
-    s = str(s if s is not None else "")
+    s = unicodedata.normalize("NFC", str(s if s is not None else ""))
     for a, b in (("\\", r"\textbackslash{}"), ("&", r"\&"), ("%", r"\%"), ("$", r"\$"), ("#", r"\#"), ("_", r"\_"),
                  ("{", r"\{"), ("}", r"\}"), ("~", r"\textasciitilde{}"), ("^", r"\textasciicircum{}")):
         s = s.replace(a, b) if a != "\\" else s.replace(a, "\x00")
@@ -247,20 +248,21 @@ def _pertinencia(w, R: dict) -> None:
     w(r"\begin{itemize}\item \textbf{Match:} qué parte de lo que enseña el curso piden los avisos en ese tema.\item \textbf{Cobertura:} cuánto de lo más pedido en el tema cubre, frente al máximo posible para un curso con ese número de habilidades.\item \textbf{Pertinencia:} la media armónica de las dos; solo es alta si ambas lo son.\end{itemize}")
     if R["confianza"]:
         w(r"\textbf{Qué tan confiable es.} " + tex(R["confianza"]["texto"]))
-    w("La tabla muestra, por tema, qué parte de lo pedido (en vacantes) corresponde a habilidades que al menos dos cursos enseñan por completo, qué parte se enseña además con IA, y cuántos cursos llegan a 50\\,\\%% de pertinencia. Solo cuenta cursos con al menos %s habilidades leídas." % R["min_lista"])
-    w(r"\begin{center}\small\begin{tabularx}{\textwidth}{@{}X R{0.14\textwidth} R{0.14\textwidth} R{0.14\textwidth} R{0.14\textwidth}@{}}\toprule")
-    w(r"\textbf{Tema de formación} & \textbf{Pedido que enseñan dos cursos o más} & \textbf{Pedido que se enseña con IA} & \textbf{Cursos de IA desde 50\,\%} & \textbf{Cursos de base desde 50\,\%} \\ \midrule")
-    for t in R["temas"]:
+    con = [t for t in R["temas"] if t["ia"]["cursos"] + t["base"]["cursos"]]
+    w("La tabla muestra, por tema, qué parte de lo pedido (en vacantes) corresponde a habilidades que al menos dos cursos enseñan por completo, qué parte se enseña además con IA, y cuántos cursos llegan a 50\\,\\%% de pertinencia. Solo cuenta cursos con al menos %s habilidades leídas, y deja fuera los %s temas en los que ningún curso llega al mínimo." % (R["min_lista"], len(R["temas"]) - len(con)))
+    w(r"{\small\begin{longtable}{@{}L{0.34\textwidth} R{0.13\textwidth} R{0.13\textwidth} R{0.13\textwidth} R{0.13\textwidth}@{}}\toprule")
+    w(r"\textbf{Tema de formación} & \textbf{Pedido que enseñan dos cursos o más} & \textbf{Pedido que se enseña con IA} & \textbf{Cursos de IA desde 50\,\%} & \textbf{Cursos de base desde 50\,\%} \\ \midrule\endhead")
+    for t in con:
         w(r"%s & %s\,\%% & %s\,\%% & %s & %s \\[2pt]" % (tex(corto(t["tema"])), p(t["pct_peso_igual"], 0), p(t["pct_peso_igual_ia"], 0), n(t["ia"]["desde_50"]), n(t["base"]["desde_50"])))
-    w(r"\bottomrule\end{tabularx}\end{center}")
+    w(r"\bottomrule\end{longtable}}")
     for clave, titulo in (("ia", "El curso de IA más pertinente en cada tema"), ("base", "El curso de habilidades de base más pertinente en cada tema")):
-        w(r"\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.25\textwidth} X R{0.08\textwidth} R{0.10\textwidth} R{0.12\textwidth}@{}}\multicolumn{5}{@{}l}{\textbf{%s}} \\[4pt] \toprule" % titulo)
-        w(r"\textbf{Tema} & \textbf{Curso} & \textbf{Match} & \textbf{Cobertura} & \textbf{Pertinencia} \\ \midrule")
-        for t in R["temas"]:
+        w(r"{\small\begin{longtable}{@{}L{0.25\textwidth} L{0.34\textwidth} R{0.07\textwidth} R{0.10\textwidth} R{0.11\textwidth}@{}}\multicolumn{5}{@{}l}{\textbf{%s}} \\[4pt] \toprule" % titulo)
+        w(r"\textbf{Tema} & \textbf{Curso} & \textbf{Match} & \textbf{Cobertura} & \textbf{Pertinencia} \\ \midrule\endhead")
+        for t in con:
             c = next(iter(t[clave]["primeros"]), None)
             if c:
                 w(r"%s & %s. \textit{%s} & %s\,\%% & %s\,\%% & %s\,\%% \\[2pt]" % (tex(corto(t["tema"])), tex(c["titulo"]), tex(c["institucion"]), p(c["match"], 0), p(c["cobertura"], 0), p(c["pertinencia"], 0)))
-        w(r"\bottomrule\end{tabularx}\end{center}")
+        w(r"\bottomrule\end{longtable}}")
     w(r"Los porcentajes reflejan la correspondencia entre las habilidades publicadas y la demanda laboral. El nivel de detalle de cada ficha influye en la comparación. El análisis no mide la calidad pedagógica ni el aprendizaje alcanzado. Las tablas completas se pueden consultar en el tablero, en Informes y datos.")
 
 
@@ -272,26 +274,30 @@ def _academia(w, O: dict, R: dict | None) -> None:
     tic = g.get("selección TIC", 0)
     w(r"\subsection{Los cursos de la casa}")
     w(r"\noindent\includegraphics[width=4.6cm]{../plantillas/academia.png}\par\smallskip")
-    w("Academia Atenea es la curadora de esta parte del inventario. Su matriz de formación aporta %s cursos: %s de la selección TIC, que es la lista que escogió, y %s de sus otras hojas (habilidades digitales, matemáticas, lectura crítica y ciencias). Otros %s cursos están en su catálogo público y no en la matriz. En total son %s cursos de la casa, que en el tablero van marcados y de primeros." % (
+    w("Academia Atenea es la curadora de esta parte del inventario. Su matriz de curaduría aporta %s cursos: %s de la selección TIC, que es la lista que escogió, y %s de una catalogación más amplia (habilidades digitales, matemáticas, lectura crítica y ciencias). Otros %s cursos están en su catálogo público y no en la matriz. En total son %s cursos de la casa, que en el tablero van marcados y de primeros." % (
         n(tic + g.get("otros de la matriz", 0)), n(tic), n(g.get("otros de la matriz", 0)), n(g.get("otros de su catálogo", 0)), n(A["total"])))
     w("La selección TIC cubre estos ejes: %s. Sus cursos los produce la Fundación Carlos Slim y Academia lleva hasta ellos. El %s, %s de los %s aparecían en el catálogo público de Academia; los otros %s no." % (
         "; ".join("%s (%s)" % (tex(a.lower()), n(b)) for a, b in A["seleccion_por_eje"]), fecha(A["consulta"]), n(cat.get("selección TIC|sí", 0)), n(tic), n(cat.get("selección TIC|no", 0))))
+    portada = sum(x["enlace_a_portada"] for x in O["recursos"] if x["academia"] != "no")
+    w("Además de la selección TIC, la oferta actual de Academia tiene %s rutas: %s. Sus %s cursos están en el inventario y van marcados. Figurar en el inventario no acredita vigencia ni un convenio con el aliado. El enlace de %s cursos de la catalogación amplia lleva hoy a la portada del proveedor, y hay que confirmar si siguen abiertos." % (
+        len(A["rutas"]), "; ".join("%s (%s cursos)" % (tex(a), n(b)) for a, b in A["rutas"]), n(sum(b for _, b in A["rutas"])), n(portada)))
     if not R:
         return
     G, S = R["academia"]["total"], R["academia"]["seleccion"]
     w("Se les aplicó la misma lectura que al resto. Hay evidencia suficiente para evaluar %s de los %s cursos de la casa, y %s de los %s de la selección TIC. De ellos, %s y %s responden al menos a un tema de la demanda. Enseñan IA %s cursos de la casa, %s de la selección." % (
         n(G["evaluados"]), n(G["cursos"]), n(S["evaluados"]), n(S["cursos"]), n(G["pertinentes"]), n(S["pertinentes"]), n(G["con_ia"]), n(S["con_ia"])))
-    w(r"\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.25\textwidth} R{0.09\textwidth} R{0.10\textwidth} X R{0.12\textwidth} R{0.13\textwidth}@{}}\toprule")
-    w(r"\textbf{Tema} & \textbf{Cursos de la casa} & \textbf{De la selección TIC} & \textbf{El más pertinente} & \textbf{Pertinencia} & \textbf{Pedido que enseñan dos o más} \\ \midrule")
-    for t in R["temas"]:
+    w(r"{\small\begin{longtable}{@{}L{0.24\textwidth} R{0.08\textwidth} R{0.09\textwidth} L{0.24\textwidth} R{0.11\textwidth} R{0.11\textwidth}@{}}\toprule")
+    w(r"\textbf{Tema} & \textbf{Cursos de la casa} & \textbf{De la selección TIC} & \textbf{El más pertinente} & \textbf{Pertinencia} & \textbf{Pedido que enseñan dos o más} \\ \midrule\endhead")
+    for t in sorted((t for t in R["temas"] if t["academia"]["cursos"]), key=lambda t: -t["academia"]["cursos"]):
         a = t["academia"]
         c = next(iter(a["primeros"]), None)
         w(r"%s & %s & %s & %s & %s & %s\,\%% \\[2pt]" % (tex(corto(t["tema"])), n(a["cursos"]), n(a["seleccion"]), tex(c["titulo"]) if c else "ninguno llega al mínimo",
                                                        p(c["pertinencia"], 0) + r"\,\%" if c else "", p(a["pct_peso_igual"], 0)))
-    w(r"\bottomrule\end{tabularx}\end{center}")
+    w(r"\bottomrule\end{longtable}}")
     otros = [(t["tema"], t["academia"]["solo_en_otros"]) for t in R["temas"] if t["academia"]["solo_en_otros"]]
+    otros = sorted(otros, key=lambda x: -x[1][0]["vacantes"])[:12]
     if otros:
-        w(r"\textbf{Lo que se pide, enseñan otras instituciones y no se encontró en la casa.} Son candidatos para conversar con el equipo de Academia, no una recomendación cerrada. Se listan las tres habilidades más pedidas de cada tema.")
+        w(r"\textbf{Lo que se pide, enseñan otras instituciones y no se encontró en la casa.} Son candidatos para conversar con el equipo de Academia, no una recomendación cerrada. Se listan los temas con más demanda y, en cada uno, hasta tres habilidades.")
         w(r"\begin{itemize}" + "".join(r"\item \textbf{%s.} %s." % (tex(corto(t)), tex("; ".join(x["concepto"] for x in v[:3]))) for t, v in otros) + r"\end{itemize}")
 
 
@@ -347,7 +353,7 @@ def construir(compilar: bool = True):
         w(r"\item \textbf{Versión en curso.} %s" % tex(D["en_curso"]))
     if D.get("pertinencia"):
         R = D["pertinencia"]
-        w(r"\item \textbf{Match entre oferta y demanda.} Las fichas de %s recursos permitieron comparar %s habilidades con los requisitos de las vacantes. Otros %s recursos carecen de información suficiente para calcular un puntaje." % (n(R["evaluados"]), n(R["habilidades"]), n(R["sin_evidencia"])))
+        w(r"\item \textbf{Match entre oferta y demanda.} Las fichas de %s recursos permitieron comparar %s habilidades con los requisitos de las vacantes. Los porcentajes son provisionales: sirven para ordenar cursos y salen entre 7 y 10 puntos altos. Otros %s recursos carecen de información suficiente para calcular un puntaje." % (n(R["evaluados"]), n(R["habilidades"]), n(R["sin_evidencia"])))
         if R.get("academia"):
             G, S = R["academia"]["total"], R["academia"]["seleccion"]
             w(r"\item \textbf{Los cursos de la casa.} La matriz y el catálogo de Academia Atenea aportan %s cursos, %s de ellos de la selección TIC. Responden al menos a un tema de la demanda %s, y %s enseñan IA." % (n(G["cursos"]), n(S["cursos"]), n(G["pertinentes"]), n(G["con_ia"])))

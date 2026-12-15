@@ -1,11 +1,11 @@
 {
  "modelo": "claude-haiku-5-5",
- "cursos": 1339,
- "evaluados": 1204,
+ "cursos": 1603,
+ "evaluados": 1500,
  "tablas": {
   "conceptos": {
    "renglon": "una habilidad que piden los avisos y que se puede formar",
-   "filas": 763,
+   "filas": 781,
    "clave_primaria": [
     "id_concepto"
    ],
@@ -22,7 +22,7 @@
   },
   "evaluacion": {
    "renglon": "un curso del catálogo",
-   "filas": 1339,
+   "filas": 1603,
    "clave_primaria": [
     "id_curso"
    ],
@@ -38,7 +38,7 @@
   },
   "habilidades": {
    "renglon": "una habilidad que enseña un curso",
-   "filas": 8895,
+   "filas": 11398,
    "clave_primaria": [
     "id_habilidad"
    ],
@@ -58,7 +58,7 @@
   },
   "correspondencias": {
    "renglon": "una pareja de habilidad enseñada y habilidad pedida",
-   "filas": 20130,
+   "filas": 25096,
    "clave_primaria": [
     "id_habilidad",
     "id_concepto"
@@ -75,7 +75,7 @@
   },
   "puntajes": {
    "renglon": "un curso en un tema de formación",
-   "filas": 4175,
+   "filas": 8196,
    "clave_primaria": [
     "id_curso",
     "tema"

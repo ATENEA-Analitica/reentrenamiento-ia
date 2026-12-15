@@ -1,6 +1,7 @@
 """Los cursos de la casa: la matriz de Academia Atenea dentro del conjunto de cursos.
 
   preparar()   matriz_tic.xlsx y catálogo público de Academia -> oferta/rea/academia/matriz.json
+  rutas()      las cuatro rutas de la oferta actual, de la presentación de Academia -> oferta/rea/academia/rutas.json
   integrar()   funde cada curso de la matriz con la ficha que ya hubiera de él
 
 La matriz trae el contenido; el catálogo público, la dirección en Academia y si el
@@ -19,6 +20,7 @@ from . import config
 from .texto import normalizar
 
 MATRIZ = config.RAIZ / "data" / "entrada" / "academia" / "matriz_tic.xlsx"
+PRESENTACION = MATRIZ.with_name("ppt_academia.pptx")
 PUBLICO = config.INTERMEDIO / "academia" / "cursos.html"
 DIR = config.RAIZ / "oferta" / "rea" / "academia"
 SITIO = "https://academia.agenciaatenea.gov.co/cursos/"
@@ -46,6 +48,16 @@ def _nivel(t: str) -> str:
     return "inicial" if re.match(r"b.{0,2}sico|nivelacion", t) else "intermedio" if t.startswith("intermedio") else "avanzado" if t.startswith("avanzado") else "sin dato"
 
 
+def _horas(t: str) -> float | None:
+    """«1 hora 15 minutos» son 1,25 horas; un número solo ya viene en horas."""
+    h = re.search(r"(\d+(?:[.,]\d+)?)\s*h", t)
+    m = re.search(r"(\d+)\s*min", t)
+    solo = re.fullmatch(r"\s*(\d+(?:[.,]\d+)?)\s*", t)
+    total = float((h or solo).group(1).replace(",", ".")) if h or solo else 0
+    total += int(m.group(1)) / 60 if m else 0
+    return (int(total) if total == int(total) else round(total, 2)) if total else None
+
+
 def _partir(texto: str) -> tuple[str, list[str], list[str]]:
     """Separa la descripción de «Lo que aprenderá» y «Lecciones», como las escribe IBM."""
     trozos = re.split(r"\n\s*(Lo que aprenderá[s]?|Lecciones|Contenidos?|Temario|Módulos)\s*:?\s*\n", "\n" + texto)
@@ -71,6 +83,32 @@ def publico(descargar: bool = False) -> list[dict]:
             f = re.search(r"(\d\d)/(\d\d)/(\d{4})", c.get_text(" "))
             sal[a["href"]] = {"url": a["href"], "titulo": c.h3.get_text(" ", strip=True), "fecha": "-".join(f.groups()[::-1]) if f else "N/D"}
     return list(sal.values())
+
+
+def rutas() -> list[dict]:
+    """Las rutas de la oferta actual y sus componentes. De la presentación solo se toma eso."""
+    destino = DIR / "rutas.json"
+    if not PRESENTACION.exists():
+        return json.loads(destino.read_text(encoding="utf-8"))["rutas"] if destino.exists() else []
+    from pptx import Presentation
+
+    def textos(formas):
+        for f in formas:
+            if f.shape_type == 6:
+                yield from textos(f.shapes)
+            elif f.has_text_frame and f.text_frame.text.strip():
+                yield " ".join(f.text_frame.text.split())
+
+    sal = []
+    for lamina in Presentation(PRESENTACION).slides:
+        t = list(textos(lamina.shapes))
+        nombre = next((x for x in t if re.match(r"Ruta \d+ ·", x)), None)
+        if nombre:
+            comp = [re.sub(r"\*.*", "", a) for a, b in zip(t, t[1:]) if re.match(r"\d+ ?(h|min)", b)]
+            sal.append({"ruta": nombre.split("·", 1)[1].strip(), "aliado": next(x for x in t if "Duración de ruta" in x).split("·")[0].strip(), "componentes": comp})
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    destino.write_text(json.dumps({"fuente": "Presentación de la oferta de Academia Atenea, diciembre de 2026", "rutas": sal}, ensure_ascii=False, indent=1), encoding="utf-8")
+    return sal
 
 
 def preparar(descargar: bool = False) -> dict:
@@ -102,24 +140,22 @@ def preparar(descargar: bool = False) -> dict:
                 cont = cont or [x.strip() for x in re.split(r",|\n", v("descripcion del item")) if len(x.strip()) > 3]
                 res = res or [" ".join(v("habilidades especificas").split())]
             codigo = next((x for c, x in f.items() if c.startswith("codigo alfanumerico de")), "").strip()
-            horas = re.match(r"\s*(\d+)", v("duracion"))
             sal.append({
                 "id_matriz": f"{normalizar(hoja).replace(' ', '_')}-{len(sal) + 1:03d}", "hoja": hoja, "titulo": titulo, "aliado": aliado,
                 "pais": PAIS.get(aliado, "Colombia"), "url_academia": ficha["url"] if ficha else "", "url_aliado": url_aliado,
                 "codigo": codigo, "en_catalogo": "sí" if ficha and not ficha.get("sin_publicar") else "no",
                 "fecha_publicacion": ficha["fecha"] if ficha else "N/D", "acceso": v("tipo de acceso"), "eje": ERRATAS.get(v("eje tematico", "grupo de competencias"), v("eje tematico", "grupo de competencias")),
                 "cualificacion": v("codigo cualificacion") if hoja == "TIC" else "", "nivel": _nivel(v("nivel de complejidad")),
-                "horas": int(horas.group(1)) if horas else None, "publico": v("poblacion objetivo") if "mayores" in normalizar(v("poblacion objetivo")) else "",
+                "horas": _horas(v("duracion")), "publico": v("poblacion objetivo") if "mayores" in normalizar(v("poblacion objetivo")) else "",
                 "descripcion": desc, "contenidos": cont, "resultados_aprendizaje": [x for x in res if x]})
-    # el repositorio es público: de las hojas ocultas de la matriz solo sale lo que Academia ya muestra en su sitio
-    aparte = [c for c in sal if c["hoja"] != "TIC" and c["en_catalogo"] == "no"]
-    (PUBLICO.parent / "sin_publicar.json").write_text(json.dumps(aparte, ensure_ascii=False, indent=1), encoding="utf-8")
-    sal = [c for c in sal if c not in aparte]
+    de_ruta = {_clave(x): r["ruta"] for r in rutas() for x in r["componentes"]}
+    for c in sal:  # el mismo título puede ser de otro aliado
+        c["ruta"] = de_ruta.get(_clave(c["titulo"]), "") if re.match("IBM|Amazon", c["aliado"]) else ""
     DIR.mkdir(parents=True, exist_ok=True)
     (DIR / "matriz.json").write_text(json.dumps({"fuente": MATRIZ.name, "catalogo_publico": SITIO, "fecha": date.today().isoformat(),
                                                  "cursos_en_el_catalogo_publico": len(publico()), "cursos": sal,
                                                  "publico": [{"url": c["url"], "titulo": c["titulo"]} for c in publico()]}, ensure_ascii=False, indent=1), encoding="utf-8")
-    return {"cursos": len(sal), "sin_publicar": len(aparte), "en_catalogo": sum(c["en_catalogo"] == "sí" for c in sal), "con_resultados": sum(bool(c["resultados_aprendizaje"]) for c in sal)}
+    return {"cursos": len(sal), "en_rutas": sum(bool(c["ruta"]) for c in sal), "en_catalogo": sum(c["en_catalogo"] == "sí" for c in sal), "con_resultados": sum(bool(c["resultados_aprendizaje"]) for c in sal)}
 
 
 SELECCION, MATRIZ_OTROS, CATALOGO, NO = "selección TIC", "otros de la matriz", "otros de su catálogo", "no"
@@ -171,12 +207,12 @@ def integrar(recursos: list[dict]) -> list[dict]:
             if base["contenidos"]:  # se clasificó con el temario a la vista
                 nuevo.update({k: base[k] for k in ("usa_ia", "temas_demanda", "area", "competencia")})
         nuevo.update(academia=SELECCION if m["hoja"] == "TIC" else MATRIZ_OTROS, en_catalogo=m["en_catalogo"], aliado=m["aliado"],
-                     url_aliado=m["url_aliado"], eje=m["eje"])
+                     url_aliado=m["url_aliado"], eje=m["eje"], ruta=m.get("ruta", ""))
         casa.append(nuevo)
-    casa.sort(key=lambda r: r["academia"] != SELECCION)
+    casa.sort(key=lambda r: (r["academia"] != SELECCION, not r["ruta"]))
     resto = [(i, r) for i, r in enumerate(recursos) if i not in usadas]
     publicos = {_url(c["url"]) for c in doc.get("publico", [])}
-    otras = [{**r, "academia": CATALOGO, "en_catalogo": "sí" if _url(r["URL"]) in publicos else "no", "aliado": "", "url_aliado": "", "eje": ""}
+    otras = [{**r, "academia": CATALOGO, "en_catalogo": "sí" if _url(r["URL"]) in publicos else "no", "aliado": "", "url_aliado": "", "eje": "", "ruta": ""}
              for i, r in resto if i in propias]
-    fuera = [{**r, "academia": NO, "en_catalogo": "no aplica", "aliado": "", "url_aliado": "", "eje": ""} for i, r in resto if i not in propias]
+    fuera = [{**r, "academia": NO, "en_catalogo": "no aplica", "aliado": "", "url_aliado": "", "eje": "", "ruta": ""} for i, r in resto if i not in propias]
     return casa + otras + fuera

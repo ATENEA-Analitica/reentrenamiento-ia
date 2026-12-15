@@ -32,8 +32,8 @@ abre con doble clic y no necesita conexión.
 
 ### El conjunto de datos de cursos
 
-`oferta/rea/cursos.csv` (y `cursos.json`) tiene un registro por curso: 1.552,
-de los que 652 enseñan IA. Los 314 de Academia Atenea llevan el campo
+`oferta/rea/cursos.csv` (y `cursos.json`) tiene un registro por curso: 1.603,
+de los que 656 enseñan IA. Los 365 de Academia Atenea llevan el campo
 `academia_atenea`, y los 125 que escogió Academia están marcados como
 «selección TIC». Los demás vienen de las dos pasadas de búsqueda. Su ficha y su
 diccionario de campos están en [oferta/rea/DICCIONARIO.md](oferta/rea/DICCIONARIO.md)

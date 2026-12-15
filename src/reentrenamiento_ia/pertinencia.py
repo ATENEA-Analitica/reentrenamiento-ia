@@ -454,6 +454,9 @@ def resumen() -> dict:
     corr = d["correspondencias"].merge(hab[["id_habilidad", "id_curso", "habilidad", "con_ia"]], on="id_habilidad").merge(
         con[["id_concepto", "nombre", "tema"]], on="id_concepto")
     pun = d["puntajes"].merge(ev, left_on="id_curso", right_index=True)
+    # un curso cuyo enlace cae en la portada del proveedor conserva su puntaje, pero no se recomienda ni cuenta como oferta
+    cerrados = set(cat.index[[rea.a_portada(f) for f in cat.to_dict("records")]])
+    corr, pun = corr[~corr["id_curso"].isin(cerrados)], pun[~pun["id_curso"].isin(cerrados)]
     temas = []
     for tema, g in con[con["tema"].notna()].groupby("tema"):
         ct = corr[corr["tema"] == tema]
@@ -506,7 +509,7 @@ def resumen() -> dict:
          "conceptos": int(len(con)), "conceptos_con_tema": int(con["tema"].notna().sum()), "min_lista": MIN_LISTA, "min_pertinencia": MIN_PERTINENCIA,
          "demandado": {k: float(si[si["ensena_ia"] == v]["pct_demandado"].median()) for k, v in (("ia", "sí"), ("base", "no"))},
          "evaluados_por_lista": {k: int((si["ensena_ia"] == v).sum()) for k, v in (("ia", "sí"), ("base", "no"))},
-         "sin_pareja": int((~hab["id_habilidad"].isin(corr["id_habilidad"])).sum()), "temas": temas,
+         "sin_confirmar": len(cerrados), "sin_pareja": int((~hab["id_habilidad"].isin(d["correspondencias"]["id_habilidad"])).sum()), "temas": temas,
          "academia": {"total": grupo(casa), "seleccion": grupo(seleccion), "otros_de_la_casa": grupo(casa - seleccion), "fuera": grupo(set(ev.index) - casa)},
          "confianza": json.loads(conf.read_text(encoding="utf-8")) if conf.exists() else None}
     (ruta / "pertinencia.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")

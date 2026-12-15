@@ -2,16 +2,16 @@
  "nota": "Lecturas candidatas después de integrar los cursos de Academia Atenea, de las dos pasadas de búsqueda y de validar las direcciones. Son propuestas para discutir con el equipo pedagógico, no decisiones.",
  "lecturas": [
   [
-   "El inventario pasa de 1.500 cursos, y menos de la mitad enseña IA",
-   "Se reunieron 1.552 cursos y recursos gratuitos en español. De ellos, 652 enseñan a usar o construir IA. Los otros 900 son habilidades de base (hojas de cálculo, programación, seguridad, contabilidad, ventas, ciencias) sin IA."
+   "El inventario llega a 1.603 cursos, y menos de la mitad enseña IA",
+   "Se reunieron 1.603 cursos y recursos gratuitos en español. De ellos, 656 enseñan a usar o construir IA. Los otros 947 son habilidades de base (hojas de cálculo, programación, seguridad, contabilidad, ventas, ciencias) sin IA."
   ],
   [
-   "Lo que se puede usar sin reparos son 392",
-   "De los 652 que enseñan IA, 392 cumplen todo a la vez: la gratuidad está confirmada, no dependen de una convocatoria, se pueden practicar sin pagar una herramienta y su dirección respondió o están en el catálogo público de Academia Atenea. En 74 la gratuidad no está confirmada, 41 son por convocatoria y 100 piden una herramienta de pago para practicar."
+   "Lo que se puede usar sin reparos son 393",
+   "De los 656 que enseñan IA, 393 cumplen todo a la vez: la gratuidad está confirmada, no dependen de una convocatoria, se pueden practicar sin pagar una herramienta y su dirección respondió o están en el catálogo público de Academia Atenea. En 74 la gratuidad no está confirmada, 41 son por convocatoria y 100 piden una herramienta de pago para practicar."
   ],
   [
    "La oferta de IA es de fabricantes y en buena parte traducida",
-   "Microsoft, Amazon, Google, IBM y Salesforce firman o producen cerca de la mitad de los 652 cursos de IA. La mitad del total (327) es traducción del inglés y 72 de esas son traducción automática. Enseñan la herramienta del fabricante, no la tarea del oficio en el contexto colombiano."
+   "Microsoft, Amazon, Google, IBM y Salesforce firman o producen cerca de la mitad de los 656 cursos de IA. La mitad del total (327) es traducción del inglés y 72 de esas son traducción automática. Enseñan la herramienta del fabricante, no la tarea del oficio en el contexto colombiano."
   ],
   [
    "Para contabilidad e impuestos hay poca oferta con IA",
@@ -19,7 +19,7 @@
   ],
   [
    "Academia Atenea ya tiene base digital; le falta IA",
-   "De los 125 cursos de la selección TIC, 4 enseñan IA. En todos los cursos de la casa son 27. Lo que más ofrece son habilidades digitales, programación, datos y seguridad, que sirven de escalón previo. Entre los demás cursos colombianos de IA, 31 abren solo por temporadas."
+   "Su oferta actual son 125 cursos TIC, de los que 4 enseñan IA, y cuatro rutas de IA, datos y sostenibilidad con 23 cursos cortos. Con lo que ha catalogado llega a 365 cursos, 31 de ellos con IA. Lo que más ofrece son habilidades digitales, programación, datos y seguridad, que sirven de escalón previo. Entre los demás cursos colombianos de IA, 31 abren solo por temporadas."
   ],
   [
    "La oferta pública de otros países sirve de referencia, no de oferta",
@@ -27,11 +27,11 @@
   ],
   [
    "Para ciberseguridad hay cursos; para inglés la búsqueda no miró",
-   "198 cursos tratan la ciberseguridad o la protección de datos, frente a una demanda de 506 vacantes. Inglés lo piden 3.325 vacantes y el inventario no tiene cursos porque la búsqueda no los incluyó: es un vacío de la búsqueda, no de la oferta."
+   "206 cursos tratan la ciberseguridad o la protección de datos, frente a una demanda de 506 vacantes. Inglés lo piden 3.325 vacantes y el inventario no tiene cursos porque la búsqueda no los incluyó: es un vacío de la búsqueda, no de la oferta."
   ],
   [
    "La validación automática confirma direcciones, no cursos",
-   "De las 1.552 direcciones, 1.177 responden, 150 redirigen, una bloquea la consulta automática y seis no respondieron. Las otras 218 son del aula de Academia Atenea, que no admite consultas automáticas; para ellas vale su catálogo público. Que una dirección responda no prueba que el curso siga vigente."
+   "De las 1.603 direcciones, 1.179 responden, 195 redirigen, una bloquea la consulta automática y seis no respondieron. Las otras 222 no se comprobaron así, casi todas porque el aula de Academia Atenea no admite consultas automáticas. Entre las que redirigen hay 30 cursos de Fundación Telefónica que hoy llevan a la portada de la fundación: siguen en el catálogo con un aviso, pero no se recomiendan. Que una dirección responda no prueba que el curso siga vigente."
   ]
  ],
  "preguntas": [

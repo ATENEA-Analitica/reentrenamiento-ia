@@ -244,6 +244,7 @@ def resumen(d: dict) -> dict:
             "total": sum(r["academia"] != "no" for r in rec), "por_grupo": _cuenta(r["academia"] for r in rec if r["academia"] != "no"),
             "en_catalogo": _cuenta(f'{r["academia"]}|{r["en_catalogo"]}' for r in rec if r["academia"] != "no"),
             "seleccion_por_eje": _cuenta(r["eje"] for r in rec if r["academia"] == "selección TIC"),
+            "rutas": _cuenta(r["ruta"] for r in rec if r["ruta"]),
             "ia": _cuenta(r["academia"] for r in rec if r["academia"] != "no" and r["usa_ia"])},
         "tasa_validacion": round(100 * len(primera) / revisados, 1) if revisados else None,
         "busquedas": len(d["busquedas"]),
@@ -285,7 +286,7 @@ def _csv(rec: list[dict]):
             w.writeheader()
             w.writerows(sorted((r for r in rec if r["usa_ia"] == con_ia and r["Calidad"]),
                                key=lambda r: (r["pasada"], r["Calidad"], r["area"], r["Título"])))
-    extra = ["academia", "en_catalogo", "aliado", "url_aliado", "eje", "pasada", "verificacion", "area", "plataforma", "tipo", "acceso", "pago_para_practicar", "nivel", "horas",
+    extra = ["academia", "en_catalogo", "aliado", "url_aliado", "eje", "ruta", "pasada", "verificacion", "area", "plataforma", "tipo", "acceso", "pago_para_practicar", "nivel", "horas",
              "modalidad", "certificado", "licencia", "temas_demanda", "competencia", "usa_ia", "region", "publico",
              "requisitos", "herramientas", "descripcion", "contenidos", "resultados_aprendizaje"]
     with (REA / "rea_clasificacion.csv").open("w", encoding="utf-8-sig", newline="") as f:
@@ -414,6 +415,7 @@ CAMPOS = [
     ("aliado", "texto", "Academia", "Entidad que produce el curso que ofrece Academia.", None),
     ("url_aliado", "texto", "Academia", "Página del curso en el sitio del aliado.", None),
     ("eje_academia", "texto", "Academia", "Eje temático que le asigna la matriz.", None),
+    ("ruta_academia", "texto", "Academia", "Ruta de formación de Academia a la que pertenece el curso, según la presentación de su oferta de diciembre de 2026.", None),
     ("pais", "texto", "guía", "País de la institución.", None),
     ("region", "categoría", "calculado", "Agrupación del país.",
      ["Colombia", "Resto de América Latina", "España", "Internacional"]),
@@ -493,7 +495,7 @@ def conjunto(rec: list[dict]) -> list[dict]:
         filas.append({
             "id": _id(r["URL"], r["Título"]), "url": r["URL"], "titulo": r["Título"], "institucion": r["Institución"],
             "academia_atenea": r["academia"], "en_catalogo_academia": r["en_catalogo"], "aliado": r["aliado"], "url_aliado": r["url_aliado"],
-            "eje_academia": r["eje"], "pais": r["País"], "region": r["region"], "plataforma": r["plataforma"], "tipo_recurso": r["tipo"],
+            "eje_academia": r["eje"], "ruta_academia": r["ruta"], "pais": r["País"], "region": r["region"], "plataforma": r["plataforma"], "tipo_recurso": r["tipo"],
             "idioma": _idioma(r["Idioma"]), "idioma_detalle": r["Idioma"], "fecha_publicacion": r["Fecha_Publicación"],
             "ensena_ia": sn(r["usa_ia"]),
             "area_tematica": _area(r["area"]),
@@ -655,6 +657,11 @@ def validar(solo_faltantes: bool = False) -> dict:
     return dict(cuenta)
 
 
+def a_portada(f: dict) -> bool:
+    """La dirección del curso terminó en la portada de un sitio: casi siempre es que lo retiraron."""
+    return f["validacion_estado"] == "redirige" and bool(re.search(r": https?://[^/\s]+/?$", f["validacion_detalle"] or ""))
+
+
 def construir() -> dict:
     s = resumen(leer())
     lec = DATOS / "oferta_lectura.json"
@@ -668,6 +675,7 @@ def construir() -> dict:
     for r, f in zip(s["recursos"], filas):  # lo que el tablero necesita para filtrar
         r.update({k: f[k] for k in ("id", "gratuidad", "area_tematica", "validacion_estado", "validacion_titulo")})
         r["idioma_tipo"] = f["idioma"]
+        r["enlace_a_portada"] = a_portada(f)
     ia = [f for f in filas if f["ensena_ia"] == "sí"]
     s["ia"] = {
         "total": len(ia),

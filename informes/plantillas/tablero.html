@@ -914,7 +914,7 @@ $('t-cargos').innerHTML = '<thead><tr><th>Cargo</th><th class="n">Ofertas</th><t
     const conIA = relacionados.filter(r => r.usa_ia);
     const sinPago = conIA.filter(r => !r.pago_para_practicar);
     const cantidadCursos = conIA.filter(r => formatoCurso(r).id === 0).length;
-    const ejemploRecurso = sinPago.find(r => r.nivel === 'inicial') || sinPago[0] || conIA[0] || relacionados[0];
+    const ejemploRecurso = sinPago.find(r => r.nivel === 'inicial') || sinPago[0] || conIA[0] || relacionados.find(r => !r.enlace_a_portada);
     const buscar = (filtro, texto) =>
       `<a href="#recursos" data-s="recursos" data-tema="${esc(tema)}" data-seleccion="${filtro}">${texto} →</a>`;
     $('comparacion').innerHTML = `
@@ -970,10 +970,12 @@ function mostrarAcademia(O) {
     <p><b>Los cursos de la casa van primero.</b> Academia Atenea seleccionó ${n(tic.length)} cursos TIC. Con el resto de su oferta suman ${n(casa.length)}.</p>
     <div>${irAcademia('seleccion',`Selección TIC (${n(tic.length)})`)}${irAcademia('atenea',`Toda Academia (${n(casa.length)})`)}</div></div>`;
   const G = D.pertinencia?.academia;
+  const rutas = A.rutas.map(([ruta]) => ({ruta, cursos:casa.filter(r => r.ruta === ruta)}));
+  const portada = casa.filter(r => r.enlace_a_portada).length;
   const temas = (D.pertinencia?.temas || []).filter(t => t.academia?.cursos).sort((a,b) => b.academia.cursos - a.academia.cursos);
   $('academia-c').innerHTML = `<div class="academia">
     <header>${logo}<div><h3>La selección de Academia Atenea</h3>
-      <p>Academia Atenea es la curadora de esta parte: escogió ${n(tic.length)} cursos TIC para su matriz de formación, que están aquí junto con los demás cursos de su oferta.</p></div></header>
+      <p>Academia Atenea es la curadora de esta parte: su oferta actual son ${n(tic.length)} cursos TIC y ${n(rutas.length)} rutas de IA, datos y sostenibilidad. También están los demás cursos que ha catalogado.</p></div></header>
     <div class="cifras-academia">
       <div><strong>${n(tic.length)}</strong><b>Selección TIC</b>${irAcademia('seleccion','Ver los cursos')}</div>
       <div><strong>${n(casa.length)}</strong><b>Cursos de la casa en total</b>${irAcademia('atenea','Ver los cursos')}</div>
@@ -982,6 +984,10 @@ function mostrarAcademia(O) {
     </div>
     <h4>De qué tratan los ${n(tic.length)} cursos de la selección</h4>
     <ul class="ejes">${A.seleccion_por_eje.map(([eje,total]) => `<li><b>${n(total)}</b> ${esc(eje)}</li>`).join('')}</ul>
+    <h4>Las ${n(rutas.length)} rutas de la oferta actual</h4>
+    ${rutas.map(({ruta,cursos}) => `<details class="cat"><summary><b>${esc(ruta)}</b><span>${esc(cursos[0].aliado)} · ${n(cursos.length)} cursos</span></summary>
+      <ul>${cursos.map(r => `<li><button type="button" data-ficha="${O.recursos.indexOf(r)}" aria-haspopup="dialog">${esc(r.Título)}</button></li>`).join('')}</ul></details>`).join('')}
+    <p class="nota-inicio">Figurar aquí no acredita vigencia ni un convenio con el aliado.${portada ? ` El enlace de ${n(portada)} cursos lleva hoy a la portada del proveedor; hay que confirmar si siguen abiertos.` : ''}</p>
     ${temas.length ? `<h4>El curso de la casa que mejor responde a cada tarea</h4>
     <div class="desl"><table><thead><tr><th>Tarea que piden los avisos</th><th>Curso de Academia Atenea</th><th class="n">Pertinencia</th><th class="n">Cursos de la casa</th></tr></thead>
     <tbody>${temas.map(t => { const c = t.academia.primeros[0], i = O.recursos.findIndex(r => r.URL === c.url && r.Título === c.titulo);
@@ -1035,12 +1041,13 @@ function mostrarPertinencia() {
         <div class="color-3"><b>Pertinencia</b>Combina Match y cobertura mediante la media armónica. Un valor alto requiere que ambos sean altos.</div>
       </div>
     </details>
+    ${R.confianza?.corto ? `<p class="nota-inicio"><b>${esc(R.confianza.corto)}</b> <a href="#criterios-match" onclick="event.preventDefault();event.stopPropagation();const c=document.getElementById('criterios-match');c.open=true;c.scrollIntoView()">Por qué</a></p>` : ''}
     <div id="casa-match"></div>
     <div class="resultados-match"><h3 id="cuenta-match" role="status"></h3></div>
     <div id="lista-match"></div>
     <button class="ampliar" id="mas-match" type="button">Ver más resultados ↓</button>
     <div id="pert-tema"></div>
-    <p class="nota-inicio">La lista incluye recursos con al menos ${R.min_lista} habilidades identificadas y ${R.min_pertinencia}% de pertinencia en el tema. El puntaje mide la correspondencia con la demanda según los contenidos publicados. La calidad pedagógica y el desempeño de los participantes quedan fuera de esta medición.</p>
+    <p class="nota-inicio">La lista incluye recursos con al menos ${R.min_lista} habilidades identificadas y ${R.min_pertinencia}% de pertinencia en el tema.${R.sin_confirmar ? ` Deja fuera ${n(R.sin_confirmar)} cursos cuyo enlace lleva a la portada del proveedor.` : ''} El puntaje mide la correspondencia con la demanda según los contenidos publicados. La calidad pedagógica y el desempeño de los participantes quedan fuera de esta medición.</p>
     <details class="cat" id="criterios-match"><summary><b>Cómo se calcula el Match</b><span>Método y alcance</span></summary>
       <p>Una coincidencia completa suma un punto y una parcial suma medio. Se toma la mejor coincidencia por habilidad y se divide el total por el número de habilidades del curso. La cobertura pondera la demanda de cada habilidad y la compara con el máximo alcanzable para un curso de ese tamaño.</p>
       ${R.confianza ? `<p>${esc(R.confianza.texto)}</p>` : ''}
@@ -1079,7 +1086,7 @@ function mostrarPertinencia() {
   }
   function cambiarTema() {
     const t = temas.find(x=>x.tema===$('tema-pert').value);
-    resultados = catalogo.map((r,pos)=>({r,pos,p:r.puntajes?.[t.i]})).filter(({p})=>p?.parejas);
+    resultados = catalogo.map((r,pos)=>({r,pos,p:r.puntajes?.[t.i]})).filter(({r,p})=>p?.parejas && !r.enlace_a_portada);
     $('tipo-pert').value = 'todos';
     const casa = resultados.filter(({r})=>esAtenea(r)).sort((a,b)=>b.p.pertinencia-a.p.pertinencia);
     const tic = casa.filter(({r})=>esSeleccion(r)).length;
@@ -1374,6 +1381,7 @@ function mostrarFicha(recurso) {
   const area = areaCurso(recurso);
   const formato = formatoCurso(recurso);
   const campos = [
+    ['Ruta de Academia', recurso.ruta], ['Enlace', recurso.enlace_a_portada ? 'Lleva a la portada del proveedor: vigencia por confirmar' : ''],
     ['Eje en la matriz de Academia', recurso.eje], ['En el catálogo público de Academia', esAtenea(recurso) ? recurso.en_catalogo === 'sí' ? 'Sí' : 'No aparecía al consultarlo' : ''],
     ['Plataforma', recurso.plataforma], ['Idioma', recurso.Idioma],
     ['Formato', formato.nombre], ['Nivel', recurso.nivel],

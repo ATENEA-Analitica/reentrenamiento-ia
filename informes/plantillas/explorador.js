@@ -6,7 +6,7 @@
  * plataforma?:string, horas?:number|null, herramientas?:string[], contenidos?:string[],
  * resultados_aprendizaje?:string[], descripcion?:string, certificado?:boolean|string,
  * acceso?:string, publico?:string, requisitos?:string, academia?:string, aliado?:string,
- * en_catalogo?:string}} Recurso
+ * en_catalogo?:string, ruta?:string, enlace_a_portada?:boolean}} Recurso
  */
 
 /** @param {unknown} valor */
@@ -92,7 +92,7 @@ function esSeleccion(r) {
 
 /** @param {Recurso} r */
 function selloAcademia(r) {
-  return esAtenea(r) ? `<span class="sello-academia"><i class="logo-academia" role="img" aria-label="Academia Atenea"></i>${esSeleccion(r) ? '<b>Selección TIC</b>' : ''}</span>` : '';
+  return esAtenea(r) ? `<span class="sello-academia"><i class="logo-academia" role="img" aria-label="Academia Atenea"></i>${esSeleccion(r) ? '<b>Selección TIC</b>' : ''}${r.ruta ? '<b>Ruta de Academia</b>' : ''}</span>` : '';
 }
 
 /** @param {Recurso} r */
@@ -264,6 +264,7 @@ function prepararExplorador(recursos, mostrar) {
         <div class="condiciones"><b>${esc(accesoCurso(r))}</b>
           <small>${r.pago_para_practicar ? 'Práctica con herramienta de pago' : 'Sin herramienta de pago identificada'}</small>
           ${esAtenea(r) && r.en_catalogo === 'no' ? '<small>No aparecía en el catálogo público de Academia al consultarlo</small>' : ''}
+          ${r.enlace_a_portada ? '<small>Su enlace lleva a la portada del proveedor: vigencia por confirmar</small>' : ''}
           ${r.verificacion === 'catalogo' && !esAtenea(r) ? '<small>Datos de la ficha del catálogo</small>' : ''}
         </div>
       </div>

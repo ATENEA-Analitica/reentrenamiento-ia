@@ -47,7 +47,14 @@
 "c024e708999": [
 "Desarrollo de software"
 ],
+"c02b2427bc9": [
+"Mercadeo y marketing digital",
+"Ventas y negociación"
+],
 "c02e8675261": [],
+"c03167be9c0": [
+"Excel y herramientas de oficina"
+],
 "c031bd9fc53": [
 "Servicio al cliente, contact center y telemercadeo"
 ],
@@ -209,8 +216,14 @@
 "c0c13732d4e": [
 "Inteligencia artificial"
 ],
+"c0c2b89ae0b": [
+"Infraestructura de TI y nube"
+],
 "c0c61fee7d1": [
 "Ventas y negociación"
+],
+"c0cbf130bcb": [
+"Inteligencia artificial"
 ],
 "c0cca78ceae": [
 "Inteligencia artificial",
@@ -242,6 +255,9 @@
 ],
 "c0dd0b88be1": [
 "Selección, bienestar y capacitación del personal",
+"Inteligencia artificial"
+],
+"c0ddc8caa4d": [
 "Inteligencia artificial"
 ],
 "c0e06ef3433": [
@@ -441,6 +457,9 @@
 "c161091414e": [
 "Mercadeo y marketing digital"
 ],
+"c1615fef882": [
+"Proyectos, metodologías ágiles y transformación digital"
+],
 "c161734cb27": [
 "Inteligencia artificial"
 ],
@@ -601,6 +620,7 @@
 "Ciberseguridad y protección de datos",
 "Inteligencia artificial"
 ],
+"c1fb957e1f0": [],
 "c1fe2dc0108": [],
 "c200e0ebfd5": [],
 "c205c179ed5": [
@@ -815,6 +835,9 @@
 "c2b2345f24b": [
 "Ciberseguridad y protección de datos"
 ],
+"c2b56534da9": [
+"Desarrollo de software"
+],
 "c2b7d1c7fd7": [
 "Inteligencia artificial"
 ],
@@ -965,6 +988,9 @@
 ],
 "c33102707e6": [
 "Automatización digital de procesos"
+],
+"c332833f576": [
+"Mercadeo y marketing digital"
 ],
 "c335320f959": [],
 "c3362cf6b63": [
@@ -1294,6 +1320,7 @@
 "Mercadeo y marketing digital",
 "Fidelización de clientes y CRM"
 ],
+"c42e7a5bf6a": [],
 "c42ff4cbaf7": [
 "Inteligencia artificial"
 ],
@@ -1342,6 +1369,9 @@
 ],
 "c458b3cc5a4": [
 "Ciberseguridad y protección de datos"
+],
+"c463398b693": [
+"Análisis de datos y tableros"
 ],
 "c4680f7a862": [
 "Inteligencia artificial",
@@ -1572,6 +1602,10 @@
 "Excel y herramientas de oficina",
 "Redacción, informes y comunicación interna"
 ],
+"c53dd26c0c7": [
+"Riesgos, fraude y cumplimiento",
+"Ciberseguridad y protección de datos"
+],
 "c53e0bea59f": [
 "Inteligencia artificial"
 ],
@@ -1732,6 +1766,9 @@
 "c5ca0ca796d": [
 "Ciberseguridad y protección de datos"
 ],
+"c5ca463b60b": [
+"Desarrollo de software"
+],
 "c5caf7e57af": [
 "Bases de datos e ingeniería de datos"
 ],
@@ -1881,6 +1918,10 @@
 "Desarrollo de software"
 ],
 "c63870a3687": [],
+"c63b75f05b3": [],
+"c63ea023ef2": [
+"Infraestructura de TI y nube"
+],
 "c63f2d6a70c": [
 "Redes y telecomunicaciones"
 ],
@@ -1905,6 +1946,7 @@
 "Inteligencia artificial",
 "Redacción, informes y comunicación interna"
 ],
+"c66692b112c": [],
 "c66c900f9c6": [
 "Inteligencia artificial"
 ],
@@ -2085,6 +2127,9 @@
 "Bases de datos e ingeniería de datos",
 "Análisis de datos y tableros"
 ],
+"c6d60f74bb9": [
+"Redes y telecomunicaciones"
+],
 "c6d82a35dde": [
 "Inteligencia artificial"
 ],
@@ -2213,6 +2258,10 @@
 "c73a7928a4b": [
 "Análisis de datos y tableros"
 ],
+"c73ce2e5202": [
+"Excel y herramientas de oficina",
+"Análisis de datos y tableros"
+],
 "c740a568d88": [
 "Gestión documental y archivo"
 ],
@@ -2288,6 +2337,9 @@
 "c791dcea272": [
 "Bases de datos e ingeniería de datos"
 ],
+"c7942db8e7a": [
+"Desarrollo de software"
+],
 "c7967514100": [
 "Infraestructura de TI y nube"
 ],
@@ -2339,6 +2391,7 @@
 "c7c01ae52b6": [
 "Inteligencia artificial"
 ],
+"c7c6dbcff28": [],
 "c7c7ed1beba": [
 "Excel y herramientas de oficina"
 ],
@@ -2381,6 +2434,12 @@
 "Impuestos",
 "Inteligencia artificial",
 "Riesgos, fraude y cumplimiento"
+],
+"c7e459c58a4": [
+"Mercadeo y marketing digital"
+],
+"c7e486cec50": [
+"Ciberseguridad y protección de datos"
 ],
 "c7e707c0576": [
 "Inteligencia artificial",
@@ -2451,6 +2510,9 @@
 "Desarrollo de software",
 "Inteligencia artificial"
 ],
+"c823103492e": [
+"Diseño gráfico y producción audiovisual"
+],
 "c82607b9fcb": [
 "Automatización digital de procesos"
 ],
@@ -2501,6 +2563,9 @@
 "c842e33f7ae": [
 "Análisis de datos y tableros",
 "Bases de datos e ingeniería de datos"
+],
+"c844f93f9d5": [
+"Mercadeo y marketing digital"
 ],
 "c845e6801d1": [
 "Análisis de datos y tableros",
@@ -2601,6 +2666,7 @@
 "Inteligencia artificial",
 "Pedagogía y docencia"
 ],
+"c87d3082e29": [],
 "c87dee2c278": [
 "Ciberseguridad y protección de datos"
 ],
@@ -2754,6 +2820,9 @@
 "Inteligencia artificial"
 ],
 "c912a65be73": [],
+"c9137c05149": [
+"Ciberseguridad y protección de datos"
+],
 "c918c27277a": [
 "Análisis de datos y tableros"
 ],
@@ -2849,6 +2918,10 @@
 ],
 "c95a349cc0f": [
 "Trabajo con comunidades y grupos de interés"
+],
+"c95c27ba7e1": [
+"Riesgos, fraude y cumplimiento",
+"Finanzas, presupuestos y tesorería"
 ],
 "c95cb042f5b": [],
 "c961bbca2fc": [
@@ -3097,6 +3170,9 @@
 "c9f7d70d05a": [
 "Inteligencia artificial"
 ],
+"c9fa54a6a97": [
+"Redacción, informes y comunicación interna"
+],
 "c9fe4173854": [
 "Desarrollo de software"
 ],
@@ -3190,6 +3266,9 @@
 "Ciberseguridad y protección de datos"
 ],
 "ca2d39552a4": [],
+"ca2d77989bd": [
+"Excel y herramientas de oficina"
+],
 "ca31689d8fe": [
 "Excel y herramientas de oficina",
 "Análisis de datos y tableros"
@@ -3254,6 +3333,10 @@
 "ca4e6e6788a": [],
 "ca500a95a7a": [
 "Inteligencia artificial"
+],
+"ca52622e98a": [
+"Diseño gráfico y producción audiovisual",
+"Proyectos, metodologías ágiles y transformación digital"
 ],
 "ca5ce515041": [
 "Excel y herramientas de oficina"
@@ -3361,6 +3444,10 @@
 "Ventas y negociación",
 "Mercadeo y marketing digital"
 ],
+"ca9e9567fbf": [
+"Análisis de datos y tableros",
+"Mercadeo y marketing digital"
+],
 "caa1bb20b72": [
 "Electricidad y electrónica"
 ],
@@ -3416,6 +3503,9 @@
 ],
 "cabe8598859": [
 "Desarrollo de software"
+],
+"cac099d81a8": [
+"Análisis de datos y tableros"
 ],
 "cac9ab9a612": [
 "Mercadeo y marketing digital"
@@ -3817,6 +3907,11 @@
 "cc0cfea6920": [
 "Gestión ambiental"
 ],
+"cc11e3aa88b": [
+"Ciberseguridad y protección de datos",
+"Redes y telecomunicaciones",
+"Infraestructura de TI y nube"
+],
 "cc13fec9393": [
 "Inteligencia artificial"
 ],
@@ -3870,6 +3965,9 @@
 "cc397d52136": [
 "Servicio al cliente, contact center y telemercadeo",
 "Soporte técnico de TI"
+],
+"cc3c71de212": [
+"Ciberseguridad y protección de datos"
 ],
 "cc3c73a7c5b": [
 "Dirección comercial",
@@ -3965,6 +4063,9 @@
 "Inteligencia artificial",
 "Proyectos, metodologías ágiles y transformación digital"
 ],
+"cc7d5d8d0be": [
+"Desarrollo de software"
+],
 "cc7d6de46cf": [
 "Mercadeo y marketing digital",
 "Inteligencia artificial"
@@ -4006,6 +4107,9 @@
 "Finanzas, presupuestos y tesorería",
 "Inteligencia artificial",
 "SAP y otros sistemas ERP"
+],
+"cc914cb0188": [
+"Análisis de datos y tableros"
 ],
 "cc97dc33dbd": [
 "Inteligencia artificial",
@@ -4053,6 +4157,7 @@
 "Automatización digital de procesos",
 "Excel y herramientas de oficina"
 ],
+"ccbabcdc884": [],
 "ccbc7a6b687": [
 "Desarrollo de software",
 "Inteligencia artificial"
@@ -4115,6 +4220,7 @@
 "Automatización digital de procesos",
 "Análisis de datos y tableros"
 ],
+"ccdf55e803e": [],
 "cce01427762": [
 "Mercadeo y marketing digital"
 ],
@@ -4160,6 +4266,9 @@
 "Desarrollo de software"
 ],
 "cd0a2e3cc08": [],
+"cd0b5101c52": [
+"Ciberseguridad y protección de datos"
+],
 "cd0f4052a16": [
 "Mercadeo y marketing digital",
 "Análisis de datos y tableros",
@@ -4202,6 +4311,7 @@
 "cd2e125f8cc": [
 "Inteligencia artificial"
 ],
+"cd2e8e383cb": [],
 "cd31b768898": [
 "Infraestructura de TI y nube",
 "Bases de datos e ingeniería de datos"
@@ -4285,6 +4395,9 @@
 "Liderazgo y supervisión de equipos",
 "Selección, bienestar y capacitación del personal"
 ],
+"cd7a42ad226": [
+"Inteligencia artificial"
+],
 "cd7b908d402": [
 "Inteligencia artificial"
 ],
@@ -4311,6 +4424,9 @@
 ],
 "cd8430dc29b": [
 "Mercadeo y marketing digital"
+],
+"cd8457efe70": [
+"Inteligencia artificial"
 ],
 "cd8551ba704": [
 "Excel y herramientas de oficina"
@@ -4378,6 +4494,9 @@
 "cdc53178a08": [
 "Gestión ambiental"
 ],
+"cdc5b717602": [
+"Ciberseguridad y protección de datos"
+],
 "cdc64d8cfb0": [
 "Análisis de datos y tableros"
 ],
@@ -4391,6 +4510,7 @@
 "cdcee358678": [
 "Inteligencia artificial"
 ],
+"cdd688c0c0f": [],
 "cddb22ec8ab": [
 "Inteligencia artificial",
 "Desarrollo de software"
@@ -4414,7 +4534,14 @@
 "Desarrollo de software",
 "Inteligencia artificial"
 ],
+"cde62cb7ffe": [
+"Desarrollo de software"
+],
 "cde8a7d9346": [
+"Mercadeo y marketing digital",
+"Fidelización de clientes y CRM"
+],
+"cdea82a031e": [
 "Mercadeo y marketing digital",
 "Fidelización de clientes y CRM"
 ],
@@ -4474,6 +4601,7 @@
 "ce1c9e466c4": [
 "Desarrollo de software"
 ],
+"ce1deafd426": [],
 "ce22fb3a716": [
 "Inteligencia artificial",
 "Excel y herramientas de oficina",
@@ -4730,6 +4858,11 @@
 "Análisis de datos y tableros",
 "Inteligencia artificial"
 ],
+"cee66c61a9a": [
+"Ciberseguridad y protección de datos",
+"Riesgos, fraude y cumplimiento",
+"Calidad, auditoría y sistemas HSEQ"
+],
 "cee684a8c88": [
 "Inteligencia artificial"
 ],
@@ -4777,6 +4910,9 @@
 "cef9a0cc2f9": [
 "Análisis de datos y tableros",
 "Inteligencia artificial"
+],
+"cefbb01650a": [
+"Desarrollo de software"
 ],
 "cefcfd9900b": [
 "Inteligencia artificial",
@@ -4840,6 +4976,10 @@
 ],
 "cf2920e6f6b": [
 "Análisis de datos y tableros"
+],
+"cf2ad713150": [
+"Análisis de datos y tableros",
+"Inteligencia artificial"
 ],
 "cf2b705455d": [
 "Inventarios y almacén"
@@ -5065,6 +5205,9 @@
 "Excel y herramientas de oficina",
 "Inteligencia artificial",
 "Análisis de datos y tableros"
+],
+"cfe07534e02": [
+"Inteligencia artificial"
 ],
 "cfe18a645df": [],
 "cfed6fee3c1": [],

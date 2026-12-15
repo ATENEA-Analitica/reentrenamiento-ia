@@ -2090,5 +2090,311 @@
   ],
   "area_guia": "Programación y automatización",
   "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "lectura_critica-247": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": ""
+ },
+ "lectura_critica-248": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": ""
+ },
+ "lectura_critica-249": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": ""
+ },
+ "lectura_critica-250": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": ""
+ },
+ "ciencia_y_tecnologia-332": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": ""
+ },
+ "digitales-126": {
+  "usa_ia": true,
+  "tema_demanda": [],
+  "area_guia": "Aprendizaje automático",
+  "competencia_unesco": "Planificación y diseño digital"
+ },
+ "digitales-135": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Programación y automatización",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-136": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Programación y automatización",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-137": {
+  "usa_ia": true,
+  "tema_demanda": [],
+  "area_guia": "Alfabetización en IA",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-138": {
+  "usa_ia": true,
+  "tema_demanda": [],
+  "area_guia": "Alfabetización en IA",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-139": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Ciberseguridad, privacidad y ética",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-140": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Ciberseguridad, privacidad y ética",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-141": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Ciberseguridad, privacidad y ética",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-142": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Datos",
+  "competencia_unesco": "Gobernanza y uso de los datos"
+ },
+ "digitales-143": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Datos",
+  "competencia_unesco": "Gobernanza y uso de los datos"
+ },
+ "digitales-145": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-146": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-147": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-148": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Planificación y diseño digital"
+ },
+ "digitales-184": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Ciberseguridad, privacidad y ética",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-211": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Ciberseguridad, privacidad y ética",
+  "competencia_unesco": "Gobernanza y uso de los datos"
+ },
+ "digitales-212": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": ""
+ },
+ "digitales-213": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Ciberseguridad, privacidad y ética",
+  "competencia_unesco": "Gobernanza y uso de los datos"
+ },
+ "digitales-214": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Programación y automatización",
+  "competencia_unesco": "Planificación y diseño digital"
+ },
+ "digitales-215": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Programación y automatización",
+  "competencia_unesco": "Planificación y diseño digital"
+ },
+ "digitales-216": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Datos",
+  "competencia_unesco": "Gobernanza y uso de los datos"
+ },
+ "digitales-217": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Programación y automatización",
+  "competencia_unesco": "Planificación y diseño digital"
+ },
+ "digitales-218": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Programación y automatización",
+  "competencia_unesco": "Planificación y diseño digital"
+ },
+ "digitales-219": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Programación y automatización",
+  "competencia_unesco": "Planificación y diseño digital"
+ },
+ "digitales-220": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Planificación y diseño digital"
+ },
+ "digitales-221": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Programación y automatización",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-222": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Programación y automatización",
+  "competencia_unesco": "Planificación y diseño digital"
+ },
+ "digitales-223": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Planificación y diseño digital"
+ },
+ "digitales-226": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Planificación y diseño digital"
+ },
+ "digitales-227": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Planificación y diseño digital"
+ },
+ "digitales-228": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-229": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-230": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": ""
+ },
+ "digitales-231": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": ""
+ },
+ "digitales-232": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-233": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-234": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Datos",
+  "competencia_unesco": "Gobernanza y uso de los datos"
+ },
+ "digitales-235": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Ciberseguridad, privacidad y ética",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-236": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-237": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Datos",
+  "competencia_unesco": "Gobernanza y uso de los datos"
+ },
+ "digitales-238": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Datos",
+  "competencia_unesco": "Gobernanza y uso de los datos"
+ },
+ "digitales-239": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-240": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Planificación y diseño digital"
+ },
+ "digitales-241": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Habilidades de base sin IA",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-242": {
+  "usa_ia": false,
+  "tema_demanda": [],
+  "area_guia": "Ciberseguridad, privacidad y ética",
+  "competencia_unesco": "Gestión y ejecución digital"
+ },
+ "digitales-244": {
+  "usa_ia": true,
+  "tema_demanda": [],
+  "area_guia": "Alfabetización en IA",
+  "competencia_unesco": "Gestión y ejecución digital"
  }
 }

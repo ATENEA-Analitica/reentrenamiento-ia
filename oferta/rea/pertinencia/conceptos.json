@@ -2,16 +2,16 @@
  {
   "_id": "c0558",
   "nombre": "Manejar bases de datos",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Bases de datos e ingeniería de datos",
   "potencial_ia": "alto",
-  "vacantes": 1346,
-  "pureza": 1.0,
-  "peso": 1346.0
+  "vacantes": 1345,
+  "pureza": 0.93,
+  "peso": 1255.3
  },
  {
   "_id": "c1145",
   "nombre": "Manejar Excel básico",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 1276,
   "pureza": 1.0,
@@ -29,7 +29,7 @@
  {
   "_id": "c0042",
   "nombre": "Ofrecer y promocionar productos",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 1015,
   "pureza": 1.0,
@@ -38,7 +38,7 @@
  {
   "_id": "c0630",
   "nombre": "Asesorar al cliente sobre productos",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 952,
   "pureza": 0.9,
@@ -47,7 +47,7 @@
  {
   "_id": "c0073",
   "nombre": "Negociar con proveedores",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Compras y proveedores",
   "potencial_ia": "medio",
   "vacantes": 922,
   "pureza": 0.57,
@@ -58,9 +58,9 @@
   "nombre": "Aplicar protocolos de seguridad y bioseguridad",
   "tema": "",
   "potencial_ia": "bajo",
-  "vacantes": 851,
+  "vacantes": 843,
   "pureza": 0.97,
-  "peso": 822.6
+  "peso": 814.9
  },
  {
   "_id": "c0315",
@@ -92,7 +92,7 @@
  {
   "_id": "c0567",
   "nombre": "Vender productos financieros",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Productos financieros y crédito",
   "potencial_ia": "medio",
   "vacantes": 743,
   "pureza": 0.97,
@@ -101,16 +101,16 @@
  {
   "_id": "c0300",
   "nombre": "Supervisar personal operativo",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
-  "vacantes": 712,
-  "pureza": 1.0,
-  "peso": 712.0
+  "vacantes": 709,
+  "pureza": 0.3,
+  "peso": 212.7
  },
  {
   "_id": "c0181",
   "nombre": "Seguir indicadores comerciales",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Dirección comercial",
   "potencial_ia": "alto",
   "vacantes": 702,
   "pureza": 0.9,
@@ -119,7 +119,7 @@
  {
   "_id": "c0703",
   "nombre": "Elaborar informes de gestión",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Redacción, informes y comunicación interna",
   "potencial_ia": "alto",
   "vacantes": 670,
   "pureza": 0.97,
@@ -155,11 +155,11 @@
  {
   "_id": "c0432",
   "nombre": "Manejar sistemas de información y POS",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Administración de tiendas y puntos de venta",
   "potencial_ia": "medio",
-  "vacantes": 623,
-  "pureza": 0.83,
-  "peso": 519.2
+  "vacantes": 614,
+  "pureza": 0.87,
+  "peso": 532.1
  },
  {
   "_id": "c0169",
@@ -173,7 +173,7 @@
  {
   "_id": "c0596",
   "nombre": "Llevar procesos administrativos",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "medio",
   "vacantes": 597,
   "pureza": 0.6,
@@ -191,7 +191,7 @@
  {
   "_id": "c0299",
   "nombre": "Gestionar tesorería, activos fijos y el área contable",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "medio",
   "vacantes": 583,
   "pureza": 0.7,
@@ -200,7 +200,7 @@
  {
   "_id": "c0286",
   "nombre": "Conocer el producto y sus beneficios",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 579,
   "pureza": 0.9,
@@ -209,11 +209,11 @@
  {
   "_id": "c0501",
   "nombre": "Conocer electricidad y electrónica",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Electricidad y electrónica",
   "potencial_ia": "medio",
   "vacantes": 573,
-  "pureza": 0.53,
-  "peso": 305.6
+  "pureza": 0.87,
+  "peso": 496.6
  },
  {
   "_id": "c0152",
@@ -236,7 +236,7 @@
  {
   "_id": "c0656",
   "nombre": "Gestión documental y archivo",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Gestión documental y archivo",
   "potencial_ia": "medio",
   "vacantes": 545,
   "pureza": 0.93,
@@ -263,7 +263,7 @@
  {
   "_id": "c0667",
   "nombre": "Liquidar y gestionar nómina",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Nómina y seguridad social",
   "potencial_ia": "medio",
   "vacantes": 528,
   "pureza": 0.63,
@@ -272,7 +272,7 @@
  {
   "_id": "c0123",
   "nombre": "Diagnosticar fallas eléctricas, mecánicas y electrónicas",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Electricidad y electrónica",
   "potencial_ia": "medio",
   "vacantes": 524,
   "pureza": 1.0,
@@ -281,7 +281,7 @@
  {
   "_id": "c0259",
   "nombre": "Conocer la legislación laboral",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Derecho laboral, contratos y asuntos jurídicos",
   "potencial_ia": "medio",
   "vacantes": 509,
   "pureza": 0.97,
@@ -290,7 +290,7 @@
  {
   "_id": "c1186",
   "nombre": "Hacer inventarios de mercancía",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 505,
   "pureza": 0.93,
@@ -299,11 +299,11 @@
  {
   "_id": "c0190",
   "nombre": "Verificar que el producto o el trabajo cumple la especificación",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
-  "vacantes": 500,
+  "vacantes": 499,
   "pureza": 0.8,
-  "peso": 400.0
+  "peso": 399.2
  },
  {
   "_id": "c0177",
@@ -317,7 +317,7 @@
  {
   "_id": "c0390",
   "nombre": "Tener conocimientos contables",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 489,
   "pureza": 1.0,
@@ -362,7 +362,7 @@
  {
   "_id": "c0370",
   "nombre": "Gestionar afiliaciones a seguridad social",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Nómina y seguridad social",
   "potencial_ia": "medio",
   "vacantes": 465,
   "pureza": 0.6,
@@ -389,11 +389,11 @@
  {
   "_id": "c0421",
   "nombre": "Cumplir políticas y procedimientos internos",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "",
   "potencial_ia": "medio",
-  "vacantes": 446,
-  "pureza": 0.87,
-  "peso": 386.5
+  "vacantes": 438,
+  "pureza": 0.83,
+  "peso": 365.0
  },
  {
   "_id": "c0659",
@@ -407,7 +407,7 @@
  {
   "_id": "c0285",
   "nombre": "Apoyar actividades de bienestar y ambiente de trabajo seguro",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "medio",
   "vacantes": 438,
   "pureza": 0.9,
@@ -425,16 +425,16 @@
  {
   "_id": "c0542",
   "nombre": "Usar herramientas de inteligencia artificial",
-  "tema": "",
+  "tema": "Inteligencia artificial",
   "potencial_ia": "alto",
   "vacantes": 434,
-  "pureza": 0.5,
-  "peso": 217.0
+  "pureza": 0.4,
+  "peso": 173.6
  },
  {
   "_id": "c0410",
   "nombre": "Crear contenido para redes sociales",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Mercadeo y marketing digital",
   "potencial_ia": "alto",
   "vacantes": 430,
   "pureza": 0.33,
@@ -443,7 +443,7 @@
  {
   "_id": "c0213",
   "nombre": "Gestionar pedidos",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
   "vacantes": 427,
   "pureza": 1.0,
@@ -452,7 +452,7 @@
  {
   "_id": "c0976",
   "nombre": "Registrar y actualizar información de clientes",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "medio",
   "vacantes": 422,
   "pureza": 0.63,
@@ -461,7 +461,7 @@
  {
   "_id": "c0326",
   "nombre": "Conocer motores y electricidad automotriz",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Mecánica automotriz",
   "potencial_ia": "medio",
   "vacantes": 418,
   "pureza": 0.8,
@@ -470,7 +470,7 @@
  {
   "_id": "c0777",
   "nombre": "Hacer seguimiento al estado del paciente",
-  "tema": "IA en servicios de salud",
+  "tema": "Atención clínica y enfermería",
   "potencial_ia": "medio",
   "vacantes": 415,
   "pureza": 0.83,
@@ -479,11 +479,11 @@
  {
   "_id": "c0091",
   "nombre": "Levantar y documentar procesos",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Mejora de procesos",
   "potencial_ia": "alto",
-  "vacantes": 410,
-  "pureza": 0.8,
-  "peso": 328.0
+  "vacantes": 409,
+  "pureza": 0.7,
+  "peso": 286.3
  },
  {
   "_id": "c0882",
@@ -542,16 +542,16 @@
  {
   "_id": "c0962",
   "nombre": "Hacer marketing y pauta digital",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Mercadeo y marketing digital",
   "potencial_ia": "alto",
-  "vacantes": 366,
-  "pureza": 0.67,
-  "peso": 244.0
+  "vacantes": 365,
+  "pureza": 0.8,
+  "peso": 292.0
  },
  {
   "_id": "c0371",
   "nombre": "Preparar y presentar declaraciones tributarias",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Impuestos",
   "potencial_ia": "medio",
   "vacantes": 362,
   "pureza": 1.0,
@@ -560,7 +560,7 @@
  {
   "_id": "c0096",
   "nombre": "Dar soporte a usuarios por llamada y chat",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 359,
   "pureza": 0.97,
@@ -578,7 +578,7 @@
  {
   "_id": "c0680",
   "nombre": "Identificar y prevenir riesgos laborales",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "medio",
   "vacantes": 343,
   "pureza": 0.9,
@@ -596,7 +596,7 @@
  {
   "_id": "c0049",
   "nombre": "Analizar datos para decidir",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Análisis de datos y tableros",
   "potencial_ia": "alto",
   "vacantes": 329,
   "pureza": 1.0,
@@ -623,7 +623,7 @@
  {
   "_id": "c1089",
   "nombre": "Hacer seguimiento a planes de acción",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Planeación e indicadores de gestión",
   "potencial_ia": "medio",
   "vacantes": 312,
   "pureza": 0.3,
@@ -632,7 +632,7 @@
  {
   "_id": "c0330",
   "nombre": "Gestionar compras y logística internacional",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Comercio exterior y aduanas",
   "potencial_ia": "medio",
   "vacantes": 302,
   "pureza": 0.9,
@@ -650,7 +650,7 @@
  {
   "_id": "c0839",
   "nombre": "Cumplir obligaciones tributarias",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Impuestos",
   "potencial_ia": "medio",
   "vacantes": 285,
   "pureza": 0.87,
@@ -668,7 +668,7 @@
  {
   "_id": "c1073",
   "nombre": "Manejar un ERP contable",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 277,
   "pureza": 0.9,
@@ -695,7 +695,7 @@
  {
   "_id": "c0737",
   "nombre": "Construir tableros de control",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Análisis de datos y tableros",
   "potencial_ia": "alto",
   "vacantes": 262,
   "pureza": 0.83,
@@ -722,7 +722,7 @@
  {
   "_id": "c1142",
   "nombre": "Dominar Excel avanzado",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 238,
   "pureza": 1.0,
@@ -740,16 +740,16 @@
  {
   "_id": "c0135",
   "nombre": "Aplicar la normatividad vigente",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "",
   "potencial_ia": "medio",
-  "vacantes": 220,
+  "vacantes": 217,
   "pureza": 1.0,
-  "peso": 220.0
+  "peso": 217.0
  },
  {
   "_id": "c1159",
   "nombre": "Publicar vacantes",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "alto",
   "vacantes": 216,
   "pureza": 0.83,
@@ -758,7 +758,7 @@
  {
   "_id": "c1076",
   "nombre": "Conciliar diferencias de inventario",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 207,
   "pureza": 1.0,
@@ -776,7 +776,7 @@
  {
   "_id": "c0975",
   "nombre": "Hacer selección masiva",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "medio",
   "vacantes": 188,
   "pureza": 1.0,
@@ -785,7 +785,7 @@
  {
   "_id": "c0436",
   "nombre": "Manejar fuentes de reclutamiento",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "medio",
   "vacantes": 160,
   "pureza": 0.43,
@@ -821,7 +821,7 @@
  {
   "_id": "c0566",
   "nombre": "Conocer y aplicar el Plan Estratégico de Seguridad Vial",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad vial",
   "potencial_ia": "medio",
   "vacantes": 95,
   "pureza": 0.6,
@@ -839,7 +839,7 @@
  {
   "_id": "c1041",
   "nombre": "Negociar con clientes",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 1527,
   "pureza": 1.0,
@@ -848,7 +848,7 @@
  {
   "_id": "c1039",
   "nombre": "Liderar equipos de trabajo",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
   "vacantes": 1193,
   "pureza": 1.0,
@@ -857,7 +857,7 @@
  {
   "_id": "c0033",
   "nombre": "Gestionar ventas y el ciclo comercial",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 1032,
   "pureza": 0.87,
@@ -866,7 +866,7 @@
  {
   "_id": "c0005",
   "nombre": "Hacer conciliaciones bancarias",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "alto",
   "vacantes": 989,
   "pureza": 0.93,
@@ -875,7 +875,7 @@
  {
   "_id": "c1082",
   "nombre": "Hacer seguimiento a indicadores",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Planeación e indicadores de gestión",
   "potencial_ia": "alto",
   "vacantes": 966,
   "pureza": 1.0,
@@ -893,7 +893,7 @@
  {
   "_id": "c0634",
   "nombre": "Atender y orientar usuarios",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 897,
   "pureza": 1.0,
@@ -911,7 +911,7 @@
  {
   "_id": "c0974",
   "nombre": "Diagnosticar fallas",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Mantenimiento industrial",
   "potencial_ia": "medio",
   "vacantes": 826,
   "pureza": 0.93,
@@ -920,7 +920,7 @@
  {
   "_id": "c0277",
   "nombre": "Gestionar cobros y pagos",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Cobranza y recuperación de cartera",
   "potencial_ia": "medio",
   "vacantes": 778,
   "pureza": 1.0,
@@ -929,7 +929,7 @@
  {
   "_id": "c1099",
   "nombre": "Hacer y recibir llamadas (telemercadeo)",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 756,
   "pureza": 0.93,
@@ -938,7 +938,7 @@
  {
   "_id": "c1129",
   "nombre": "Vender créditos y tarjetas",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Productos financieros y crédito",
   "potencial_ia": "medio",
   "vacantes": 752,
   "pureza": 0.87,
@@ -947,7 +947,7 @@
  {
   "_id": "c0124",
   "nombre": "Manejar CRM",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "alto",
   "vacantes": 742,
   "pureza": 1.0,
@@ -956,11 +956,11 @@
  {
   "_id": "c0800",
   "nombre": "Reportar condiciones inseguras, fallas y anomalías",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "medio",
-  "vacantes": 721,
+  "vacantes": 719,
   "pureza": 1.0,
-  "peso": 721.0
+  "peso": 719.0
  },
  {
   "_id": "c0448",
@@ -983,11 +983,11 @@
  {
   "_id": "c0541",
   "nombre": "Hacer y atender auditorías",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
-  "vacantes": 676,
-  "pureza": 0.97,
-  "peso": 653.5
+  "vacantes": 668,
+  "pureza": 0.6,
+  "peso": 400.8
  },
  {
   "_id": "c0535",
@@ -1010,16 +1010,16 @@
  {
   "_id": "c0904",
   "nombre": "Conocer la normatividad en salud y otras",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Administración de salud y cuentas médicas",
   "potencial_ia": "medio",
-  "vacantes": 633,
-  "pureza": 0.97,
-  "peso": 611.9
+  "vacantes": 629,
+  "pureza": 0.47,
+  "peso": 293.5
  },
  {
   "_id": "c0496",
   "nombre": "Liderar equipos de ventas o de tienda",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Dirección comercial",
   "potencial_ia": "medio",
   "vacantes": 623,
   "pureza": 0.8,
@@ -1028,7 +1028,7 @@
  {
   "_id": "c0810",
   "nombre": "Gestionar PQRS",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "alto",
   "vacantes": 587,
   "pureza": 1.0,
@@ -1037,7 +1037,7 @@
  {
   "_id": "c0109",
   "nombre": "Planear y organizar actividades",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Planeación e indicadores de gestión",
   "potencial_ia": "medio",
   "vacantes": 582,
   "pureza": 0.97,
@@ -1046,7 +1046,7 @@
  {
   "_id": "c0072",
   "nombre": "Apoyar cierres contables",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 577,
   "pureza": 1.0,
@@ -1055,7 +1055,7 @@
  {
   "_id": "c0347",
   "nombre": "Vender productos y servicios",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 570,
   "pureza": 1.0,
@@ -1073,7 +1073,7 @@
  {
   "_id": "c0854",
   "nombre": "Promoción y prevención en salud",
-  "tema": "IA en servicios de salud",
+  "tema": "Promoción y prevención en salud",
   "potencial_ia": "medio",
   "vacantes": 552,
   "pureza": 0.93,
@@ -1082,7 +1082,7 @@
  {
   "_id": "c0440",
   "nombre": "Gestionar cartera de clientes",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "medio",
   "vacantes": 549,
   "pureza": 0.9,
@@ -1100,7 +1100,7 @@
  {
   "_id": "c0138",
   "nombre": "Hacer seguimiento a clientes",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "medio",
   "vacantes": 532,
   "pureza": 0.9,
@@ -1118,7 +1118,7 @@
  {
   "_id": "c0244",
   "nombre": "Manejar ofimática básica",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 523,
   "pureza": 1.0,
@@ -1127,7 +1127,7 @@
  {
   "_id": "c0862",
   "nombre": "Aplicar estándares de calidad",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
   "vacantes": 519,
   "pureza": 0.6,
@@ -1136,7 +1136,7 @@
  {
   "_id": "c0170",
   "nombre": "Manejar herramientas digitales",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "medio",
   "vacantes": 504,
   "pureza": 0.47,
@@ -1145,7 +1145,7 @@
  {
   "_id": "c0099",
   "nombre": "Cobrar cartera",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Cobranza y recuperación de cartera",
   "potencial_ia": "medio",
   "vacantes": 499,
   "pureza": 0.77,
@@ -1154,16 +1154,16 @@
  {
   "_id": "c0949",
   "nombre": "Conocer redes de telecomunicaciones y fibra óptica",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Redes y telecomunicaciones",
   "potencial_ia": "medio",
-  "vacantes": 498,
-  "pureza": 0.87,
-  "peso": 431.6
+  "vacantes": 495,
+  "pureza": 1.0,
+  "peso": 495.0
  },
  {
   "_id": "c0683",
   "nombre": "Conocer la normativa tributaria",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Impuestos",
   "potencial_ia": "medio",
   "vacantes": 493,
   "pureza": 0.73,
@@ -1172,7 +1172,7 @@
  {
   "_id": "c0743",
   "nombre": "Aplicar estrategias pedagógicas",
-  "tema": "IA para enseñar y formar",
+  "tema": "Pedagogía y docencia",
   "potencial_ia": "medio",
   "vacantes": 489,
   "pureza": 0.57,
@@ -1181,7 +1181,7 @@
  {
   "_id": "c0735",
   "nombre": "Gestionar y resolver incidentes",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Soporte técnico de TI",
   "potencial_ia": "medio",
   "vacantes": 485,
   "pureza": 0.87,
@@ -1190,7 +1190,7 @@
  {
   "_id": "c1158",
   "nombre": "Organizar y archivar documentos contables",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 481,
   "pureza": 1.0,
@@ -1208,7 +1208,7 @@
  {
   "_id": "c0251",
   "nombre": "Hablar inglés avanzado (u otro idioma)",
-  "tema": "",
+  "tema": "Inglés",
   "potencial_ia": "medio",
   "vacantes": 473,
   "pureza": 0.97,
@@ -1217,7 +1217,7 @@
  {
   "_id": "c0965",
   "nombre": "Gestionar correspondencia y correo",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Gestión documental y archivo",
   "potencial_ia": "medio",
   "vacantes": 469,
   "pureza": 0.63,
@@ -1226,7 +1226,7 @@
  {
   "_id": "c0764",
   "nombre": "Capacitar al equipo y a clientes",
-  "tema": "IA para enseñar y formar",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "medio",
   "vacantes": 458,
   "pureza": 0.93,
@@ -1235,7 +1235,7 @@
  {
   "_id": "c0573",
   "nombre": "Diseñar estrategias de ventas y mercadeo",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Mercadeo y marketing digital",
   "potencial_ia": "alto",
   "vacantes": 454,
   "pureza": 0.87,
@@ -1271,7 +1271,7 @@
  {
   "_id": "c0010",
   "nombre": "Gestionar compras y abastecimiento",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Compras y proveedores",
   "potencial_ia": "medio",
   "vacantes": 435,
   "pureza": 0.57,
@@ -1280,7 +1280,7 @@
  {
   "_id": "c0070",
   "nombre": "Hacer seguimiento a proveedores, cotizaciones y posventa",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "medio",
   "vacantes": 426,
   "pureza": 0.73,
@@ -1289,7 +1289,7 @@
  {
   "_id": "c1070",
   "nombre": "Coordinar con proveedores y contratistas",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Compras y proveedores",
   "potencial_ia": "medio",
   "vacantes": 422,
   "pureza": 0.97,
@@ -1298,11 +1298,11 @@
  {
   "_id": "c0911",
   "nombre": "Liderar estrategias e iniciativas",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Planeación e indicadores de gestión",
   "potencial_ia": "medio",
-  "vacantes": 415,
-  "pureza": 0.97,
-  "peso": 401.2
+  "vacantes": 408,
+  "pureza": 0.67,
+  "peso": 272.0
  },
  {
   "_id": "c0160",
@@ -1388,7 +1388,7 @@
  {
   "_id": "c0967",
   "nombre": "Emitir facturación electrónica",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 370,
   "pureza": 0.63,
@@ -1397,7 +1397,7 @@
  {
   "_id": "c1048",
   "nombre": "Conocer procesos logísticos",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
   "vacantes": 365,
   "pureza": 1.0,
@@ -1415,7 +1415,7 @@
  {
   "_id": "c0935",
   "nombre": "Revisar soportes y comprobantes contables",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "alto",
   "vacantes": 349,
   "pureza": 0.9,
@@ -1424,7 +1424,7 @@
  {
   "_id": "c0802",
   "nombre": "Acompañar el desarrollo y el cuidado de niños",
-  "tema": "IA para enseñar y formar",
+  "tema": "Desarrollo y cuidado infantil",
   "potencial_ia": "medio",
   "vacantes": 337,
   "pureza": 0.73,
@@ -1433,7 +1433,7 @@
  {
   "_id": "c0770",
   "nombre": "Gestionar documentación de comercio exterior",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Comercio exterior y aduanas",
   "potencial_ia": "alto",
   "vacantes": 334,
   "pureza": 1.0,
@@ -1451,7 +1451,7 @@
  {
   "_id": "c0740",
   "nombre": "Gestionar importaciones y exportaciones",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Comercio exterior y aduanas",
   "potencial_ia": "medio",
   "vacantes": 327,
   "pureza": 1.0,
@@ -1460,7 +1460,7 @@
  {
   "_id": "c1042",
   "nombre": "Verificar inventarios",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 311,
   "pureza": 1.0,
@@ -1469,7 +1469,7 @@
  {
   "_id": "c0835",
   "nombre": "Consultar bases de datos con SQL",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Bases de datos e ingeniería de datos",
   "potencial_ia": "alto",
   "vacantes": 308,
   "pureza": 0.77,
@@ -1496,7 +1496,7 @@
  {
   "_id": "c0724",
   "nombre": "Hacer seguimiento a la operación",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
   "vacantes": 284,
   "pureza": 0.9,
@@ -1505,11 +1505,11 @@
  {
   "_id": "c0252",
   "nombre": "Administrar sistemas operativos",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Infraestructura de TI y nube",
   "potencial_ia": "alto",
-  "vacantes": 280,
-  "pureza": 0.97,
-  "peso": 270.7
+  "vacantes": 279,
+  "pureza": 1.0,
+  "peso": 279.0
  },
  {
   "_id": "c0045",
@@ -1541,7 +1541,7 @@
  {
   "_id": "c0619",
   "nombre": "Comunicarse con persuasión",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 258,
   "pureza": 0.93,
@@ -1550,7 +1550,7 @@
  {
   "_id": "c1195",
   "nombre": "Negociar acuerdos de pago con deudores",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Cobranza y recuperación de cartera",
   "potencial_ia": "medio",
   "vacantes": 245,
   "pureza": 0.73,
@@ -1568,7 +1568,7 @@
  {
   "_id": "c0467",
   "nombre": "Planear y decidir estratégicamente",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Planeación e indicadores de gestión",
   "potencial_ia": "medio",
   "vacantes": 232,
   "pureza": 0.8,
@@ -1586,7 +1586,7 @@
  {
   "_id": "c1146",
   "nombre": "Asesorar clientes en el punto de venta",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 224,
   "pureza": 0.87,
@@ -1595,7 +1595,7 @@
  {
   "_id": "c0191",
   "nombre": "Hacer trámites ante la DIAN",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Impuestos",
   "potencial_ia": "medio",
   "vacantes": 220,
   "pureza": 0.63,
@@ -1613,7 +1613,7 @@
  {
   "_id": "c0615",
   "nombre": "Orientar procesos de enseñanza y aprendizaje",
-  "tema": "IA para enseñar y formar",
+  "tema": "Pedagogía y docencia",
   "potencial_ia": "medio",
   "vacantes": 206,
   "pureza": 0.47,
@@ -1622,7 +1622,7 @@
  {
   "_id": "c0195",
   "nombre": "Vender y conocer consumo masivo",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 202,
   "pureza": 1.0,
@@ -1631,7 +1631,7 @@
  {
   "_id": "c0706",
   "nombre": "Hacer seguimiento a presupuestos",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "alto",
   "vacantes": 198,
   "pureza": 0.93,
@@ -1658,7 +1658,7 @@
  {
   "_id": "c0369",
   "nombre": "Manejar tablas dinámicas en Excel",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 173,
   "pureza": 0.93,
@@ -1685,7 +1685,7 @@
  {
   "_id": "c0987",
   "nombre": "Recomendar productos según la necesidad",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 158,
   "pureza": 0.93,
@@ -1694,7 +1694,7 @@
  {
   "_id": "c0397",
   "nombre": "Elaborar matrices de peligros y riesgos",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "alto",
   "vacantes": 148,
   "pureza": 0.9,
@@ -1703,7 +1703,7 @@
  {
   "_id": "c0957",
   "nombre": "Visitar clientes en campo",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 144,
   "pureza": 1.0,
@@ -1721,7 +1721,7 @@
  {
   "_id": "c0751",
   "nombre": "Elaborar informes de seguimiento",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Redacción, informes y comunicación interna",
   "potencial_ia": "alto",
   "vacantes": 94,
   "pureza": 0.93,
@@ -1730,7 +1730,7 @@
  {
   "_id": "c0458",
   "nombre": "Controlar inventarios",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 2306,
   "pureza": 1.0,
@@ -1739,7 +1739,7 @@
  {
   "_id": "c0101",
   "nombre": "Excel intermedio",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 1904,
   "pureza": 0.87,
@@ -1748,7 +1748,7 @@
  {
   "_id": "c0416",
   "nombre": "Manejar herramientas ofimáticas",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 1448,
   "pureza": 1.0,
@@ -1757,7 +1757,7 @@
  {
   "_id": "c0061",
   "nombre": "Reportar novedades",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "",
   "potencial_ia": "medio",
   "vacantes": 1344,
   "pureza": 0.8,
@@ -1775,7 +1775,7 @@
  {
   "_id": "c0351",
   "nombre": "Asesorar al cliente de forma personalizada",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 1187,
   "pureza": 1.0,
@@ -1793,7 +1793,7 @@
  {
   "_id": "c0487",
   "nombre": "Atender clientes por chat y llamadas",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "alto",
   "vacantes": 1029,
   "pureza": 0.97,
@@ -1804,14 +1804,14 @@
   "nombre": "Cumplir estándares de calidad y seguridad",
   "tema": "",
   "potencial_ia": "bajo",
-  "vacantes": 988,
-  "pureza": 1.0,
-  "peso": 988.0
+  "vacantes": 987,
+  "pureza": 0.93,
+  "peso": 921.2
  },
  {
   "_id": "c0861",
   "nombre": "Gestionar inventarios",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 963,
   "pureza": 1.0,
@@ -1829,7 +1829,7 @@
  {
   "_id": "c0031",
   "nombre": "Gestionar la operación de transporte de carga",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
   "vacantes": 877,
   "pureza": 0.73,
@@ -1838,7 +1838,7 @@
  {
   "_id": "c0753",
   "nombre": "Gestionar facturación",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 849,
   "pureza": 1.0,
@@ -1847,7 +1847,7 @@
  {
   "_id": "c0074",
   "nombre": "Comunicarse en inglés",
-  "tema": "",
+  "tema": "Inglés",
   "potencial_ia": "medio",
   "vacantes": 824,
   "pureza": 0.97,
@@ -1856,7 +1856,7 @@
  {
   "_id": "c0097",
   "nombre": "Resolver dudas sobre productos o servicios",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 774,
   "pureza": 0.97,
@@ -1865,11 +1865,11 @@
  {
   "_id": "c0385",
   "nombre": "Realizar inspecciones de seguridad",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "medio",
-  "vacantes": 751,
+  "vacantes": 749,
   "pureza": 1.0,
-  "peso": 751.0
+  "peso": 749.0
  },
  {
   "_id": "c0078",
@@ -1883,7 +1883,7 @@
  {
   "_id": "c0077",
   "nombre": "Analizar información comercial y de mercado",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Mercadeo y marketing digital",
   "potencial_ia": "alto",
   "vacantes": 730,
   "pureza": 1.0,
@@ -1901,7 +1901,7 @@
  {
   "_id": "c0207",
   "nombre": "Manejar y controlar presupuestos",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "alto",
   "vacantes": 711,
   "pureza": 1.0,
@@ -1919,7 +1919,7 @@
  {
   "_id": "c1029",
   "nombre": "Analizar información financiera",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "alto",
   "vacantes": 662,
   "pureza": 0.97,
@@ -1928,7 +1928,7 @@
  {
   "_id": "c1176",
   "nombre": "Apoyar el control de inventarios",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 644,
   "pureza": 1.0,
@@ -1937,16 +1937,16 @@
  {
   "_id": "c0425",
   "nombre": "Garantizar la confiabilidad de la información",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "medio",
-  "vacantes": 631,
+  "vacantes": 630,
   "pureza": 0.97,
-  "peso": 610.0
+  "peso": 609.0
  },
  {
   "_id": "c0583",
   "nombre": "Manejar procesos contables",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 603,
   "pureza": 0.9,
@@ -1955,7 +1955,7 @@
  {
   "_id": "c0664",
   "nombre": "Aplicar metodologías con nombre (ágiles, 5S, Lean, BIM)",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Proyectos, metodologías ágiles y transformación digital",
   "potencial_ia": "medio",
   "vacantes": 594,
   "pureza": 0.8,
@@ -1973,11 +1973,11 @@
  {
   "_id": "c0339",
   "nombre": "Automatizar procesos",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Automatización digital de procesos",
   "potencial_ia": "alto",
   "vacantes": 582,
-  "pureza": 0.93,
-  "peso": 543.2
+  "pureza": 0.83,
+  "peso": 485.0
  },
  {
   "_id": "c0565",
@@ -1991,11 +1991,11 @@
  {
   "_id": "c0179",
   "nombre": "Desarrollar negocios comerciales",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 562,
-  "pureza": 0.53,
-  "peso": 299.7
+  "pureza": 0.67,
+  "peso": 374.7
  },
  {
   "_id": "c0017",
@@ -2027,7 +2027,7 @@
  {
   "_id": "c0879",
   "nombre": "Realizar conciliaciones contables",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "alto",
   "vacantes": 523,
   "pureza": 0.97,
@@ -2036,7 +2036,7 @@
  {
   "_id": "c0905",
   "nombre": "Gestionar procesos de talento humano",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "medio",
   "vacantes": 519,
   "pureza": 0.8,
@@ -2054,7 +2054,7 @@
  {
   "_id": "c1133",
   "nombre": "Instalar y mantener sistemas de refrigeración",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Refrigeración y aire acondicionado",
   "potencial_ia": "medio",
   "vacantes": 508,
   "pureza": 0.67,
@@ -2063,7 +2063,7 @@
  {
   "_id": "c0203",
   "nombre": "Valorar y diagnosticar pacientes",
-  "tema": "IA en servicios de salud",
+  "tema": "Atención clínica y enfermería",
   "potencial_ia": "medio",
   "vacantes": 504,
   "pureza": 0.8,
@@ -2072,7 +2072,7 @@
  {
   "_id": "c0216",
   "nombre": "Asegurar el cumplimiento de procesos",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "",
   "potencial_ia": "medio",
   "vacantes": 499,
   "pureza": 1.0,
@@ -2081,7 +2081,7 @@
  {
   "_id": "c1131",
   "nombre": "Gestionar novedades operativas",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "",
   "potencial_ia": "medio",
   "vacantes": 497,
   "pureza": 1.0,
@@ -2108,7 +2108,7 @@
  {
   "_id": "c0334",
   "nombre": "Organizar información y documentación",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Gestión documental y archivo",
   "potencial_ia": "alto",
   "vacantes": 484,
   "pureza": 1.0,
@@ -2126,7 +2126,7 @@
  {
   "_id": "c1071",
   "nombre": "Reparar equipos y sistemas eléctricos",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Electricidad y electrónica",
   "potencial_ia": "medio",
   "vacantes": 465,
   "pureza": 1.0,
@@ -2153,7 +2153,7 @@
  {
   "_id": "c0679",
   "nombre": "Manejar software contable",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 454,
   "pureza": 0.93,
@@ -2162,7 +2162,7 @@
  {
   "_id": "c0154",
   "nombre": "Identificar oportunidades de mejora en procesos",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Mejora de procesos",
   "potencial_ia": "medio",
   "vacantes": 451,
   "pureza": 0.9,
@@ -2171,11 +2171,11 @@
  {
   "_id": "c1109",
   "nombre": "Diseñar y coordinar programas de capacitación",
-  "tema": "IA para enseñar y formar",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "alto",
-  "vacantes": 449,
-  "pureza": 0.67,
-  "peso": 299.3
+  "vacantes": 448,
+  "pureza": 0.93,
+  "peso": 418.1
  },
  {
   "_id": "c0579",
@@ -2198,7 +2198,7 @@
  {
   "_id": "c0389",
   "nombre": "Hacer mantenimiento eléctrico y electromecánico",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Electricidad y electrónica",
   "potencial_ia": "medio",
   "vacantes": 438,
   "pureza": 1.0,
@@ -2207,7 +2207,7 @@
  {
   "_id": "c0773",
   "nombre": "Usar herramientas ofimáticas",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 433,
   "pureza": 1.0,
@@ -2216,7 +2216,7 @@
  {
   "_id": "c0603",
   "nombre": "Liderar equipos comerciales",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Dirección comercial",
   "potencial_ia": "medio",
   "vacantes": 429,
   "pureza": 1.0,
@@ -2225,7 +2225,7 @@
  {
   "_id": "c0531",
   "nombre": "Desarrollar software",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Desarrollo de software",
   "potencial_ia": "alto",
   "vacantes": 426,
   "pureza": 0.83,
@@ -2234,7 +2234,7 @@
  {
   "_id": "c1184",
   "nombre": "Ofrecer el portafolio de productos",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 421,
   "pureza": 0.97,
@@ -2252,7 +2252,7 @@
  {
   "_id": "c0111",
   "nombre": "Gestionar compras",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Compras y proveedores",
   "potencial_ia": "medio",
   "vacantes": 402,
   "pureza": 1.0,
@@ -2261,7 +2261,7 @@
  {
   "_id": "c0412",
   "nombre": "Diligenciar historias clínicas",
-  "tema": "IA en servicios de salud",
+  "tema": "Atención clínica y enfermería",
   "potencial_ia": "medio",
   "vacantes": 397,
   "pureza": 0.77,
@@ -2288,7 +2288,7 @@
  {
   "_id": "c0928",
   "nombre": "Conocer el sector asegurador",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Seguros",
   "potencial_ia": "medio",
   "vacantes": 383,
   "pureza": 0.8,
@@ -2306,7 +2306,7 @@
  {
   "_id": "c0357",
   "nombre": "Liquidar impuestos",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Impuestos",
   "potencial_ia": "medio",
   "vacantes": 369,
   "pureza": 0.7,
@@ -2315,7 +2315,7 @@
  {
   "_id": "c0981",
   "nombre": "Trabajar con inmuebles y propiedad horizontal",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Gestión inmobiliaria y propiedad horizontal",
   "potencial_ia": "medio",
   "vacantes": 359,
   "pureza": 1.0,
@@ -2324,7 +2324,7 @@
  {
   "_id": "c0644",
   "nombre": "Manejar programas de diseño asistido",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Dibujo técnico, planos y CAD",
   "potencial_ia": "medio",
   "vacantes": 357,
   "pureza": 1.0,
@@ -2333,7 +2333,7 @@
  {
   "_id": "c0642",
   "nombre": "Manejar impuestos y retenciones",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Impuestos",
   "potencial_ia": "medio",
   "vacantes": 346,
   "pureza": 0.97,
@@ -2342,7 +2342,7 @@
  {
   "_id": "c0239",
   "nombre": "Liderar y motivar equipos",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
   "vacantes": 341,
   "pureza": 0.83,
@@ -2351,7 +2351,7 @@
  {
   "_id": "c0958",
   "nombre": "Facturar y auditar cuentas médicas",
-  "tema": "IA en servicios de salud",
+  "tema": "Administración de salud y cuentas médicas",
   "potencial_ia": "medio",
   "vacantes": 337,
   "pureza": 0.9,
@@ -2360,16 +2360,16 @@
  {
   "_id": "c0968",
   "nombre": "Administrar infraestructura en la nube",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Infraestructura de TI y nube",
   "potencial_ia": "alto",
-  "vacantes": 334,
-  "pureza": 0.77,
-  "peso": 256.1
+  "vacantes": 325,
+  "pureza": 0.8,
+  "peso": 260.0
  },
  {
   "_id": "c0320",
   "nombre": "Registrar movimientos de inventario",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 329,
   "pureza": 0.77,
@@ -2405,7 +2405,7 @@
  {
   "_id": "c0381",
   "nombre": "Producir contenido audiovisual",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Diseño gráfico y producción audiovisual",
   "potencial_ia": "alto",
   "vacantes": 289,
   "pureza": 0.83,
@@ -2414,7 +2414,7 @@
  {
   "_id": "c0157",
   "nombre": "Gestionar el sistema de seguridad y salud en el trabajo",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "medio",
   "vacantes": 286,
   "pureza": 1.0,
@@ -2432,7 +2432,7 @@
  {
   "_id": "c0650",
   "nombre": "Manejar Office básico",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 273,
   "pureza": 1.0,
@@ -2441,25 +2441,25 @@
  {
   "_id": "c0675",
   "nombre": "Manejar herramientas ofimáticas y de gestión",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
-  "vacantes": 258,
-  "pureza": 0.8,
-  "peso": 206.4
+  "vacantes": 243,
+  "pureza": 0.83,
+  "peso": 202.5
  },
  {
   "_id": "c0400",
   "nombre": "Promover cultura de seguridad y autocuidado",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "medio",
-  "vacantes": 251,
-  "pureza": 0.47,
-  "peso": 117.1
+  "vacantes": 249,
+  "pureza": 0.43,
+  "peso": 107.9
  },
  {
   "_id": "c0075",
   "nombre": "Reportar faltantes y pedir reposición",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 236,
   "pureza": 0.67,
@@ -2468,7 +2468,7 @@
  {
   "_id": "c0785",
   "nombre": "Gestionar campañas de pauta digital",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Mercadeo y marketing digital",
   "potencial_ia": "alto",
   "vacantes": 223,
   "pureza": 1.0,
@@ -2486,7 +2486,7 @@
  {
   "_id": "c0637",
   "nombre": "Manejar paquete Office",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 212,
   "pureza": 1.0,
@@ -2495,7 +2495,7 @@
  {
   "_id": "c1021",
   "nombre": "Preparar información exógena",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Impuestos",
   "potencial_ia": "medio",
   "vacantes": 191,
   "pureza": 1.0,
@@ -2504,7 +2504,7 @@
  {
   "_id": "c0871",
   "nombre": "Atender la mesa de ayuda",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Soporte técnico de TI",
   "potencial_ia": "medio",
   "vacantes": 182,
   "pureza": 0.93,
@@ -2513,7 +2513,7 @@
  {
   "_id": "c0707",
   "nombre": "Liquidar nómina y prestaciones sociales",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Nómina y seguridad social",
   "potencial_ia": "medio",
   "vacantes": 172,
   "pureza": 0.83,
@@ -2522,7 +2522,7 @@
  {
   "_id": "c0763",
   "nombre": "Administrar la flota de vehículos",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
   "vacantes": 167,
   "pureza": 0.87,
@@ -2531,7 +2531,7 @@
  {
   "_id": "c0194",
   "nombre": "Registrar operaciones en SAP",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "SAP y otros sistemas ERP",
   "potencial_ia": "medio",
   "vacantes": 159,
   "pureza": 0.83,
@@ -2540,7 +2540,7 @@
  {
   "_id": "c0852",
   "nombre": "Gestionar recursos humanos, técnicos y materiales",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "",
   "potencial_ia": "medio",
   "vacantes": 157,
   "pureza": 1.0,
@@ -2549,7 +2549,7 @@
  {
   "_id": "c0833",
   "nombre": "Gestionar riesgos operativos",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Riesgos, fraude y cumplimiento",
   "potencial_ia": "medio",
   "vacantes": 143,
   "pureza": 0.93,
@@ -2558,7 +2558,7 @@
  {
   "_id": "c0554",
   "nombre": "Aplicar retención en la fuente",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Impuestos",
   "potencial_ia": "medio",
   "vacantes": 106,
   "pureza": 0.8,
@@ -2567,7 +2567,7 @@
  {
   "_id": "c1038",
   "nombre": "Hacer seguimiento a candidatos",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "medio",
   "vacantes": 61,
   "pureza": 1.0,
@@ -2576,7 +2576,7 @@
  {
   "_id": "c0166",
   "nombre": "Atender y servir al cliente",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 2303,
   "pureza": 1.0,
@@ -2585,7 +2585,7 @@
  {
   "_id": "c0098",
   "nombre": "Inglés con nivel B2",
-  "tema": "",
+  "tema": "Inglés",
   "potencial_ia": "medio",
   "vacantes": 1440,
   "pureza": 0.73,
@@ -2603,7 +2603,7 @@
  {
   "_id": "c0504",
   "nombre": "Vender productos",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 1003,
   "pureza": 0.83,
@@ -2612,7 +2612,7 @@
  {
   "_id": "c1153",
   "nombre": "Hacer seguimiento a compromisos y actividades",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Planeación e indicadores de gestión",
   "potencial_ia": "medio",
   "vacantes": 984,
   "pureza": 0.73,
@@ -2630,7 +2630,7 @@
  {
   "_id": "c0283",
   "nombre": "Registrar información en sistemas",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "medio",
   "vacantes": 911,
   "pureza": 0.87,
@@ -2639,7 +2639,7 @@
  {
   "_id": "c0671",
   "nombre": "Prospectar y captar clientes nuevos",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 868,
   "pureza": 1.0,
@@ -2684,16 +2684,16 @@
  {
   "_id": "c0977",
   "nombre": "Identificar peligros y evaluar riesgos",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "medio",
-  "vacantes": 754,
-  "pureza": 0.7,
-  "peso": 527.8
+  "vacantes": 723,
+  "pureza": 0.57,
+  "peso": 409.7
  },
  {
   "_id": "c0263",
   "nombre": "Prospectar clientes",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 747,
   "pureza": 0.87,
@@ -2711,7 +2711,7 @@
  {
   "_id": "c0143",
   "nombre": "Hacer control de calidad",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
   "vacantes": 698,
   "pureza": 0.87,
@@ -2720,7 +2720,7 @@
  {
   "_id": "c0547",
   "nombre": "Analizar datos",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Análisis de datos y tableros",
   "potencial_ia": "alto",
   "vacantes": 683,
   "pureza": 0.87,
@@ -2738,7 +2738,7 @@
  {
   "_id": "c0616",
   "nombre": "Fidelizar y retener clientes",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "medio",
   "vacantes": 661,
   "pureza": 1.0,
@@ -2747,16 +2747,16 @@
  {
   "_id": "c1126",
   "nombre": "Monitorear por plataformas",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Infraestructura de TI y nube",
   "potencial_ia": "medio",
-  "vacantes": 650,
-  "pureza": 0.67,
-  "peso": 433.3
+  "vacantes": 636,
+  "pureza": 0.5,
+  "peso": 318.0
  },
  {
   "_id": "c0183",
   "nombre": "Registrar facturas",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 629,
   "pureza": 0.97,
@@ -2765,7 +2765,7 @@
  {
   "_id": "c0021",
   "nombre": "Persuadir al cliente",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 616,
   "pureza": 0.93,
@@ -2783,7 +2783,7 @@
  {
   "_id": "c0439",
   "nombre": "Elaborar propuestas comerciales",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "alto",
   "vacantes": 593,
   "pureza": 0.67,
@@ -2810,7 +2810,7 @@
  {
   "_id": "c0266",
   "nombre": "Detectar desviaciones e inconsistencias",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
   "vacantes": 569,
   "pureza": 0.7,
@@ -2819,7 +2819,7 @@
  {
   "_id": "c0736",
   "nombre": "Venta consultiva",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 562,
   "pureza": 1.0,
@@ -2828,7 +2828,7 @@
  {
   "_id": "c0236",
   "nombre": "Crear alianzas y relaciones con aliados",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "medio",
   "vacantes": 551,
   "pureza": 0.97,
@@ -2846,7 +2846,7 @@
  {
   "_id": "c0167",
   "nombre": "Controlar operaciones financieras y activos fijos",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "medio",
   "vacantes": 526,
   "pureza": 1.0,
@@ -2855,7 +2855,7 @@
  {
   "_id": "c0939",
   "nombre": "Recaudar y cobrar a clientes",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "medio",
   "vacantes": 523,
   "pureza": 0.67,
@@ -2864,7 +2864,7 @@
  {
   "_id": "c1044",
   "nombre": "Gestionar despachos",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
   "vacantes": 518,
   "pureza": 0.93,
@@ -2873,7 +2873,7 @@
  {
   "_id": "c0875",
   "nombre": "Analizar información",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Análisis de datos y tableros",
   "potencial_ia": "alto",
   "vacantes": 512,
   "pureza": 0.87,
@@ -2900,7 +2900,7 @@
  {
   "_id": "c0776",
   "nombre": "Registrar gestiones y hacer trámites",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "",
   "potencial_ia": "medio",
   "vacantes": 496,
   "pureza": 0.8,
@@ -2909,7 +2909,7 @@
  {
   "_id": "c0651",
   "nombre": "Metrología y conversión de medidas",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Metrología",
   "potencial_ia": "medio",
   "vacantes": 491,
   "pureza": 0.93,
@@ -2927,7 +2927,7 @@
  {
   "_id": "c0261",
   "nombre": "Aplicar BPM",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Buenas prácticas de manufactura e inocuidad",
   "potencial_ia": "medio",
   "vacantes": 480,
   "pureza": 0.83,
@@ -2936,7 +2936,7 @@
  {
   "_id": "c0384",
   "nombre": "Analizar costos y presupuestos",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "alto",
   "vacantes": 475,
   "pureza": 1.0,
@@ -2945,7 +2945,7 @@
  {
   "_id": "c0678",
   "nombre": "Ventas en frío",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 460,
   "pureza": 0.97,
@@ -2954,7 +2954,7 @@
  {
   "_id": "c0744",
   "nombre": "Garantizar la trazabilidad",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
   "vacantes": 454,
   "pureza": 1.0,
@@ -2981,7 +2981,7 @@
  {
   "_id": "c0729",
   "nombre": "Manejar manifiestos y documentos de transporte",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
   "vacantes": 446,
   "pureza": 1.0,
@@ -2990,16 +2990,16 @@
  {
   "_id": "c0145",
   "nombre": "Configurar y operar redes",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Redes y telecomunicaciones",
   "potencial_ia": "medio",
-  "vacantes": 432,
-  "pureza": 0.97,
-  "peso": 417.6
+  "vacantes": 410,
+  "pureza": 0.6,
+  "peso": 246.0
  },
  {
   "_id": "c1160",
   "nombre": "Actualizar bases de datos",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "alto",
   "vacantes": 429,
   "pureza": 1.0,
@@ -3008,7 +3008,7 @@
  {
   "_id": "c0543",
   "nombre": "Planear y programar el mantenimiento",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Mantenimiento industrial",
   "potencial_ia": "medio",
   "vacantes": 425,
   "pureza": 0.93,
@@ -3017,29 +3017,29 @@
  {
   "_id": "c0226",
   "nombre": "Manejar software del oficio",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "",
   "potencial_ia": "medio",
-  "vacantes": 420,
-  "pureza": 0.33,
-  "peso": 140.0
+  "vacantes": 415,
+  "pureza": 0.43,
+  "peso": 179.8
  },
  {
   "_id": "c0248",
   "nombre": "Hacer auditorías internas",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
-  "vacantes": 417,
-  "pureza": 0.8,
-  "peso": 333.6
+  "vacantes": 416,
+  "pureza": 1.0,
+  "peso": 416.0
  },
  {
   "_id": "c0457",
   "nombre": "Diseñar e implementar soluciones tecnológicas",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Desarrollo de software",
   "potencial_ia": "alto",
-  "vacantes": 412,
-  "pureza": 0.77,
-  "peso": 315.9
+  "vacantes": 407,
+  "pureza": 0.6,
+  "peso": 244.2
  },
  {
   "_id": "c0150",
@@ -3062,7 +3062,7 @@
  {
   "_id": "c0602",
   "nombre": "Recuperar cartera",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Cobranza y recuperación de cartera",
   "potencial_ia": "medio",
   "vacantes": 397,
   "pureza": 1.0,
@@ -3080,7 +3080,7 @@
  {
   "_id": "c0264",
   "nombre": "Conocer medicamentos y productos farmacéuticos",
-  "tema": "IA en servicios de salud",
+  "tema": "Servicios farmacéuticos",
   "potencial_ia": "medio",
   "vacantes": 387,
   "pureza": 0.67,
@@ -3089,7 +3089,7 @@
  {
   "_id": "c0956",
   "nombre": "Atender por varios canales",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "alto",
   "vacantes": 386,
   "pureza": 0.8,
@@ -3098,16 +3098,16 @@
  {
   "_id": "c0197",
   "nombre": "Gestionar riesgos",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Riesgos, fraude y cumplimiento",
   "potencial_ia": "medio",
-  "vacantes": 382,
+  "vacantes": 367,
   "pureza": 0.93,
-  "peso": 356.5
+  "peso": 342.5
  },
  {
   "_id": "c1111",
   "nombre": "Analizar tendencias del mercado",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Mercadeo y marketing digital",
   "potencial_ia": "medio",
   "vacantes": 369,
   "pureza": 0.77,
@@ -3134,7 +3134,7 @@
  {
   "_id": "c0728",
   "nombre": "Inglés básico o intermedio",
-  "tema": "",
+  "tema": "Inglés",
   "potencial_ia": "medio",
   "vacantes": 356,
   "pureza": 0.53,
@@ -3152,7 +3152,7 @@
  {
   "_id": "c1171",
   "nombre": "Administrar recursos",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "medio",
   "vacantes": 346,
   "pureza": 0.67,
@@ -3170,7 +3170,7 @@
  {
   "_id": "c0493",
   "nombre": "Supervisar equipos de trabajo",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
   "vacantes": 314,
   "pureza": 0.97,
@@ -3197,7 +3197,7 @@
  {
   "_id": "c1123",
   "nombre": "Apoyar selección y contratación",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "medio",
   "vacantes": 296,
   "pureza": 0.8,
@@ -3215,7 +3215,7 @@
  {
   "_id": "c0245",
   "nombre": "Garantizar atención oportuna y de calidad",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 283,
   "pureza": 0.93,
@@ -3224,7 +3224,7 @@
  {
   "_id": "c0338",
   "nombre": "Causar facturas",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "alto",
   "vacantes": 280,
   "pureza": 0.93,
@@ -3233,16 +3233,16 @@
  {
   "_id": "c0281",
   "nombre": "Instalar sistemas de seguridad electrónica",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Seguridad electrónica",
   "potencial_ia": "medio",
-  "vacantes": 275,
-  "pureza": 0.4,
-  "peso": 110.0
+  "vacantes": 272,
+  "pureza": 0.27,
+  "peso": 72.5
  },
  {
   "_id": "c0803",
   "nombre": "Organizar el trabajo administrativo",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "medio",
   "vacantes": 273,
   "pureza": 0.3,
@@ -3251,7 +3251,7 @@
  {
   "_id": "c0869",
   "nombre": "Controlar la flota vehicular",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
   "vacantes": 266,
   "pureza": 0.83,
@@ -3260,11 +3260,11 @@
  {
   "_id": "c0690",
   "nombre": "Cumplir la normativa ambiental y regulatoria",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Gestión ambiental",
   "potencial_ia": "medio",
-  "vacantes": 248,
-  "pureza": 0.9,
-  "peso": 223.2
+  "vacantes": 247,
+  "pureza": 0.5,
+  "peso": 123.5
  },
  {
   "_id": "c0108",
@@ -3278,11 +3278,11 @@
  {
   "_id": "c0906",
   "nombre": "Conocer decretos y resoluciones por número",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "",
   "potencial_ia": "medio",
-  "vacantes": 236,
-  "pureza": 0.73,
-  "peso": 173.1
+  "vacantes": 235,
+  "pureza": 0.83,
+  "peso": 195.8
  },
  {
   "_id": "c0780",
@@ -3296,7 +3296,7 @@
  {
   "_id": "c0713",
   "nombre": "Aplicar manuales tarifarios",
-  "tema": "IA en servicios de salud",
+  "tema": "Administración de salud y cuentas médicas",
   "potencial_ia": "medio",
   "vacantes": 228,
   "pureza": 0.37,
@@ -3314,7 +3314,7 @@
  {
   "_id": "c1191",
   "nombre": "Negociar acuerdos de pago",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Cobranza y recuperación de cartera",
   "potencial_ia": "medio",
   "vacantes": 220,
   "pureza": 1.0,
@@ -3341,7 +3341,7 @@
  {
   "_id": "c0863",
   "nombre": "Hacer demostraciones de producto",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 187,
   "pureza": 1.0,
@@ -3350,7 +3350,7 @@
  {
   "_id": "c0661",
   "nombre": "Diagnosticar con equipos y software",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Mecánica automotriz",
   "potencial_ia": "medio",
   "vacantes": 181,
   "pureza": 1.0,
@@ -3368,7 +3368,7 @@
  {
   "_id": "c1037",
   "nombre": "Comunicación interna y correspondencia",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Redacción, informes y comunicación interna",
   "potencial_ia": "alto",
   "vacantes": 154,
   "pureza": 0.9,
@@ -3377,7 +3377,7 @@
  {
   "_id": "c0931",
   "nombre": "Ventas externas",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 143,
   "pureza": 0.83,
@@ -3386,7 +3386,7 @@
  {
   "_id": "c1097",
   "nombre": "Construir e integrar APIs",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Desarrollo de software",
   "potencial_ia": "alto",
   "vacantes": 134,
   "pureza": 1.0,
@@ -3395,7 +3395,7 @@
  {
   "_id": "c0485",
   "nombre": "Manejar plataformas del Estado (MIPRES, MUISCA)",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Administración de salud y cuentas médicas",
   "potencial_ia": "medio",
   "vacantes": 87,
   "pureza": 0.53,
@@ -3404,7 +3404,7 @@
  {
   "_id": "c0118",
   "nombre": "Cumplir metas comerciales",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 1866,
   "pureza": 0.97,
@@ -3433,14 +3433,14 @@
   "nombre": "Cumplir normas de seguridad industrial",
   "tema": "",
   "potencial_ia": "bajo",
-  "vacantes": 1099,
+  "vacantes": 1097,
   "pureza": 1.0,
-  "peso": 1099.0
+  "peso": 1097.0
  },
  {
   "_id": "c0636",
   "nombre": "Construir relaciones comerciales con clientes",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "medio",
   "vacantes": 1052,
   "pureza": 0.97,
@@ -3476,7 +3476,7 @@
  {
   "_id": "c1122",
   "nombre": "Identificar oportunidades de negocio",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 943,
   "pureza": 0.97,
@@ -3485,7 +3485,7 @@
  {
   "_id": "c1103",
   "nombre": "Atender clientes en call center",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 911,
   "pureza": 0.63,
@@ -3512,7 +3512,7 @@
  {
   "_id": "c0849",
   "nombre": "Liderar equipos",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
   "vacantes": 790,
   "pureza": 0.97,
@@ -3521,7 +3521,7 @@
  {
   "_id": "c0908",
   "nombre": "Gestionar clientes",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "medio",
   "vacantes": 774,
   "pureza": 0.83,
@@ -3530,16 +3530,16 @@
  {
   "_id": "c0325",
   "nombre": "Atender requerimientos de clientes",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
-  "vacantes": 761,
-  "pureza": 0.6,
-  "peso": 456.6
+  "vacantes": 759,
+  "pureza": 0.4,
+  "peso": 303.6
  },
  {
   "_id": "c0512",
   "nombre": "Gestionar y autorizar citas y servicios médicos",
-  "tema": "IA en servicios de salud",
+  "tema": "Administración de salud y cuentas médicas",
   "potencial_ia": "medio",
   "vacantes": 746,
   "pureza": 0.97,
@@ -3557,7 +3557,7 @@
  {
   "_id": "c0129",
   "nombre": "Actualizar información en sistemas y registros",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "medio",
   "vacantes": 704,
   "pureza": 1.0,
@@ -3566,7 +3566,7 @@
  {
   "_id": "c0894",
   "nombre": "Atender y asesorar clientes",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 698,
   "pureza": 1.0,
@@ -3575,7 +3575,7 @@
  {
   "_id": "c0574",
   "nombre": "Excel avanzado",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 683,
   "pureza": 1.0,
@@ -3593,7 +3593,7 @@
  {
   "_id": "c0495",
   "nombre": "Coordinar con otras áreas",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "",
   "potencial_ia": "medio",
   "vacantes": 667,
   "pureza": 0.9,
@@ -3602,7 +3602,7 @@
  {
   "_id": "c0486",
   "nombre": "Hacer rutas de entrega",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
   "vacantes": 658,
   "pureza": 0.87,
@@ -3611,7 +3611,7 @@
  {
   "_id": "c0451",
   "nombre": "Participar en la mejora continua",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Mejora de procesos",
   "potencial_ia": "medio",
   "vacantes": 649,
   "pureza": 0.97,
@@ -3629,16 +3629,16 @@
  {
   "_id": "c0460",
   "nombre": "Gestionar alertas e incidentes",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "",
   "potencial_ia": "medio",
-  "vacantes": 615,
-  "pureza": 0.83,
-  "peso": 512.5
+  "vacantes": 577,
+  "pureza": 0.9,
+  "peso": 519.3
  },
  {
   "_id": "c0604",
   "nombre": "Vender productos de tecnología",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 585,
   "pureza": 0.97,
@@ -3656,7 +3656,7 @@
  {
   "_id": "c1072",
   "nombre": "Optimizar procesos",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Mejora de procesos",
   "potencial_ia": "medio",
   "vacantes": 566,
   "pureza": 0.87,
@@ -3665,7 +3665,7 @@
  {
   "_id": "c0561",
   "nombre": "Manejar Microsoft Office",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 559,
   "pureza": 0.97,
@@ -3676,14 +3676,14 @@
   "nombre": "Hacer rondas y vigilar instalaciones",
   "tema": "",
   "potencial_ia": "bajo",
-  "vacantes": 551,
-  "pureza": 1.0,
-  "peso": 551.0
+  "vacantes": 548,
+  "pureza": 0.8,
+  "peso": 438.4
  },
  {
   "_id": "c1127",
   "nombre": "Atender clientes por teléfono",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 548,
   "pureza": 0.97,
@@ -3692,29 +3692,29 @@
  {
   "_id": "c0783",
   "nombre": "Conocer la regulación del campo",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Riesgos, fraude y cumplimiento",
   "potencial_ia": "medio",
-  "vacantes": 542,
+  "vacantes": 531,
   "pureza": 0.97,
-  "peso": 523.9
+  "peso": 513.3
  },
  {
   "_id": "c0997",
   "nombre": "Integrar, modelar y migrar datos",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Bases de datos e ingeniería de datos",
   "potencial_ia": "alto",
-  "vacantes": 521,
+  "vacantes": 518,
   "pureza": 0.5,
-  "peso": 260.5
+  "peso": 259.0
  },
  {
   "_id": "c0356",
   "nombre": "Controlar el acceso de personas y vehículos",
   "tema": "",
   "potencial_ia": "bajo",
-  "vacantes": 517,
-  "pureza": 0.97,
-  "peso": 499.8
+  "vacantes": 515,
+  "pureza": 0.87,
+  "peso": 446.3
  },
  {
   "_id": "c1180",
@@ -3746,7 +3746,7 @@
  {
   "_id": "c0562",
   "nombre": "Atender clientes de forma presencial o por varios canales",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 499,
   "pureza": 0.93,
@@ -3755,7 +3755,7 @@
  {
   "_id": "c0506",
   "nombre": "Verificar el cumplimiento de normas y procedimientos",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Riesgos, fraude y cumplimiento",
   "potencial_ia": "medio",
   "vacantes": 495,
   "pureza": 0.9,
@@ -3764,7 +3764,7 @@
  {
   "_id": "c0847",
   "nombre": "Analizar asuntos jurídicos y seguir procesos",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Derecho laboral, contratos y asuntos jurídicos",
   "potencial_ia": "alto",
   "vacantes": 491,
   "pureza": 0.9,
@@ -3782,7 +3782,7 @@
  {
   "_id": "c0476",
   "nombre": "Analizar y conciliar cuentas contables",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "alto",
   "vacantes": 483,
   "pureza": 0.83,
@@ -3800,7 +3800,7 @@
  {
   "_id": "c0025",
   "nombre": "Tener habilidades comerciales",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 472,
   "pureza": 1.0,
@@ -3818,7 +3818,7 @@
  {
   "_id": "c0750",
   "nombre": "Cumplir el presupuesto de ventas",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 460,
   "pureza": 0.93,
@@ -3827,7 +3827,7 @@
  {
   "_id": "c1068",
   "nombre": "Inspeccionar y verificar procesos productivos",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Planeación y control de la producción",
   "potencial_ia": "medio",
   "vacantes": 454,
   "pureza": 0.5,
@@ -3836,7 +3836,7 @@
  {
   "_id": "c1154",
   "nombre": "Conocer servicio al cliente",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 451,
   "pureza": 0.7,
@@ -3845,7 +3845,7 @@
  {
   "_id": "c0267",
   "nombre": "Manejar sistemas ERP",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "SAP y otros sistemas ERP",
   "potencial_ia": "medio",
   "vacantes": 447,
   "pureza": 1.0,
@@ -3854,11 +3854,11 @@
  {
   "_id": "c0546",
   "nombre": "Conocer la normatividad de seguridad y salud en el trabajo",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "medio",
-  "vacantes": 444,
-  "pureza": 0.43,
-  "peso": 192.4
+  "vacantes": 442,
+  "pureza": 0.4,
+  "peso": 176.8
  },
  {
   "_id": "c0208",
@@ -3881,7 +3881,7 @@
  {
   "_id": "c0082",
   "nombre": "Conocer la normatividad contable y tributaria",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 428,
   "pureza": 1.0,
@@ -3899,7 +3899,7 @@
  {
   "_id": "c0505",
   "nombre": "Analizar rentabilidad y cifras financieras",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "alto",
   "vacantes": 409,
   "pureza": 0.73,
@@ -3935,7 +3935,7 @@
  {
   "_id": "c0723",
   "nombre": "Manejar Word, Excel y PowerPoint",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 382,
   "pureza": 1.0,
@@ -3953,7 +3953,7 @@
  {
   "_id": "c0046",
   "nombre": "Gestionar agendas y el tiempo",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "medio",
   "vacantes": 374,
   "pureza": 0.9,
@@ -3962,7 +3962,7 @@
  {
   "_id": "c1178",
   "nombre": "Digitar y digitalizar información",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "medio",
   "vacantes": 372,
   "pureza": 0.97,
@@ -3980,7 +3980,7 @@
  {
   "_id": "c0560",
   "nombre": "Generar confianza y fidelizar clientes",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "medio",
   "vacantes": 360,
   "pureza": 0.9,
@@ -3989,7 +3989,7 @@
  {
   "_id": "c1190",
   "nombre": "Manejar portales bancarios",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "medio",
   "vacantes": 359,
   "pureza": 0.33,
@@ -3998,7 +3998,7 @@
  {
   "_id": "c0511",
   "nombre": "Manejar Excel y herramientas ofimáticas",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 355,
   "pureza": 1.0,
@@ -4007,7 +4007,7 @@
  {
   "_id": "c0881",
   "nombre": "Elaborar presupuestos y proyecciones",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "alto",
   "vacantes": 352,
   "pureza": 0.97,
@@ -4016,7 +4016,7 @@
  {
   "_id": "c0980",
   "nombre": "Hacer seguimiento a solicitudes y trámites",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "medio",
   "vacantes": 348,
   "pureza": 0.77,
@@ -4025,7 +4025,7 @@
  {
   "_id": "c0288",
   "nombre": "Conocer productos, precios y promociones",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 345,
   "pureza": 0.9,
@@ -4034,7 +4034,7 @@
  {
   "_id": "c0302",
   "nombre": "Hacer causaciones contables",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 339,
   "pureza": 1.0,
@@ -4043,7 +4043,7 @@
  {
   "_id": "c0146",
   "nombre": "Asegurar el abastecimiento",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Compras y proveedores",
   "potencial_ia": "medio",
   "vacantes": 336,
   "pureza": 0.77,
@@ -4052,7 +4052,7 @@
  {
   "_id": "c0711",
   "nombre": "Diligenciar formatos",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "medio",
   "vacantes": 329,
   "pureza": 0.8,
@@ -4061,7 +4061,7 @@
  {
   "_id": "c0117",
   "nombre": "Supervisar y seguir el avance de obra",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Construcción y obra civil",
   "potencial_ia": "medio",
   "vacantes": 313,
   "pureza": 0.97,
@@ -4070,7 +4070,7 @@
  {
   "_id": "c0868",
   "nombre": "Trabajar con comunidades y grupos de interés",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Trabajo con comunidades y grupos de interés",
   "potencial_ia": "medio",
   "vacantes": 310,
   "pureza": 0.57,
@@ -4079,7 +4079,7 @@
  {
   "_id": "c0782",
   "nombre": "Diseñar planes de tratamiento",
-  "tema": "IA en servicios de salud",
+  "tema": "Atención clínica y enfermería",
   "potencial_ia": "medio",
   "vacantes": 305,
   "pureza": 0.6,
@@ -4088,7 +4088,7 @@
  {
   "_id": "c0912",
   "nombre": "Diligenciar registros de producción y mantenimiento",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Planeación y control de la producción",
   "potencial_ia": "medio",
   "vacantes": 301,
   "pureza": 0.63,
@@ -4097,7 +4097,7 @@
  {
   "_id": "c0811",
   "nombre": "Conocer la normatividad farmacéutica",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Servicios farmacéuticos",
   "potencial_ia": "medio",
   "vacantes": 295,
   "pureza": 0.97,
@@ -4106,7 +4106,7 @@
  {
   "_id": "c0658",
   "nombre": "Mantener la exactitud del inventario",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 293,
   "pureza": 0.53,
@@ -4115,7 +4115,7 @@
  {
   "_id": "c1080",
   "nombre": "Atender y registrar requerimientos de mantenimiento",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Mantenimiento industrial",
   "potencial_ia": "medio",
   "vacantes": 289,
   "pureza": 1.0,
@@ -4133,7 +4133,7 @@
  {
   "_id": "c0335",
   "nombre": "Coordinar al equipo y los servicios de salud",
-  "tema": "IA en servicios de salud",
+  "tema": "Atención clínica y enfermería",
   "potencial_ia": "medio",
   "vacantes": 283,
   "pureza": 1.0,
@@ -4142,7 +4142,7 @@
  {
   "_id": "c0348",
   "nombre": "Gestionar proyectos tecnológicos",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Proyectos, metodologías ágiles y transformación digital",
   "potencial_ia": "medio",
   "vacantes": 272,
   "pureza": 0.7,
@@ -4151,7 +4151,7 @@
  {
   "_id": "c0006",
   "nombre": "Gestionar productos no conformes",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
   "vacantes": 265,
   "pureza": 0.87,
@@ -4160,7 +4160,7 @@
  {
   "_id": "c0916",
   "nombre": "Elaborar informes contables",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "alto",
   "vacantes": 247,
   "pureza": 0.57,
@@ -4169,7 +4169,7 @@
  {
   "_id": "c0856",
   "nombre": "Analizar información e indicadores de la operación",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Planeación e indicadores de gestión",
   "potencial_ia": "alto",
   "vacantes": 232,
   "pureza": 0.93,
@@ -4178,7 +4178,7 @@
  {
   "_id": "c0825",
   "nombre": "Seguir y cumplir indicadores de calidad",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
   "vacantes": 228,
   "pureza": 0.67,
@@ -4196,16 +4196,16 @@
  {
   "_id": "c0582",
   "nombre": "Detectar y prevenir fraude",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Riesgos, fraude y cumplimiento",
   "potencial_ia": "medio",
-  "vacantes": 209,
-  "pureza": 0.9,
-  "peso": 188.1
+  "vacantes": 208,
+  "pureza": 0.77,
+  "peso": 159.5
  },
  {
   "_id": "c0716",
   "nombre": "Organizar la logística de eventos y reuniones",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Organización de eventos",
   "potencial_ia": "medio",
   "vacantes": 204,
   "pureza": 1.0,
@@ -4214,7 +4214,7 @@
  {
   "_id": "c0820",
   "nombre": "Usar Excel avanzado",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 186,
   "pureza": 1.0,
@@ -4223,7 +4223,7 @@
  {
   "_id": "c0446",
   "nombre": "Controlar inventarios de medicamentos",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Servicios farmacéuticos",
   "potencial_ia": "medio",
   "vacantes": 177,
   "pureza": 0.93,
@@ -4232,7 +4232,7 @@
  {
   "_id": "c1151",
   "nombre": "Apoyar auditorías",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
   "vacantes": 164,
   "pureza": 0.87,
@@ -4241,7 +4241,7 @@
  {
   "_id": "c0991",
   "nombre": "Elaborar informes de cartera",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Cobranza y recuperación de cartera",
   "potencial_ia": "alto",
   "vacantes": 159,
   "pureza": 0.73,
@@ -4259,7 +4259,7 @@
  {
   "_id": "c0866",
   "nombre": "Gestionar bases de datos de clientes",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "medio",
   "vacantes": 142,
   "pureza": 0.97,
@@ -4268,7 +4268,7 @@
  {
   "_id": "c0641",
   "nombre": "Hacer análisis de causa raíz",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Mejora de procesos",
   "potencial_ia": "medio",
   "vacantes": 130,
   "pureza": 1.0,
@@ -4286,7 +4286,7 @@
  {
   "_id": "c0388",
   "nombre": "Controlar versiones con Git",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Desarrollo de software",
   "potencial_ia": "alto",
   "vacantes": 112,
   "pureza": 0.93,
@@ -4295,7 +4295,7 @@
  {
   "_id": "c0516",
   "nombre": "Zonificar y enrutar vehículos",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
   "vacantes": 54,
   "pureza": 1.0,
@@ -4304,7 +4304,7 @@
  {
   "_id": "c0064",
   "nombre": "Vender por teléfono",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 2026,
   "pureza": 0.67,
@@ -4313,7 +4313,7 @@
  {
   "_id": "c0489",
   "nombre": "Elaborar informes y reportes",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Redacción, informes y comunicación interna",
   "potencial_ia": "alto",
   "vacantes": 1417,
   "pureza": 0.97,
@@ -4331,7 +4331,7 @@
  {
   "_id": "c0164",
   "nombre": "Cerrar ventas",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 1205,
   "pureza": 0.87,
@@ -4340,7 +4340,7 @@
  {
   "_id": "c0404",
   "nombre": "Mantenimiento preventivo y correctivo",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Mantenimiento industrial",
   "potencial_ia": "medio",
   "vacantes": 1046,
   "pureza": 0.93,
@@ -4349,7 +4349,7 @@
  {
   "_id": "c0282",
   "nombre": "Vender intangibles",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 1018,
   "pureza": 0.9,
@@ -4358,16 +4358,16 @@
  {
   "_id": "c0020",
   "nombre": "Liderar equipos operativos",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
-  "vacantes": 996,
-  "pureza": 0.3,
-  "peso": 298.8
+  "vacantes": 993,
+  "pureza": 0.9,
+  "peso": 893.7
  },
  {
   "_id": "c1093",
   "nombre": "Diseñar y ejecutar estrategias comerciales",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Dirección comercial",
   "potencial_ia": "medio",
   "vacantes": 955,
   "pureza": 0.97,
@@ -4376,7 +4376,7 @@
  {
   "_id": "c0036",
   "nombre": "Asesorar al cliente en la compra",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 937,
   "pureza": 1.0,
@@ -4385,7 +4385,7 @@
  {
   "_id": "c0973",
   "nombre": "Brindar soporte técnico a usuarios",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Soporte técnico de TI",
   "potencial_ia": "medio",
   "vacantes": 892,
   "pureza": 0.6,
@@ -4394,7 +4394,7 @@
  {
   "_id": "c0466",
   "nombre": "Manejar SAP",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "SAP y otros sistemas ERP",
   "potencial_ia": "medio",
   "vacantes": 839,
   "pureza": 1.0,
@@ -4421,16 +4421,16 @@
  {
   "_id": "c0290",
   "nombre": "Implementar el SG-SST",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "medio",
-  "vacantes": 726,
-  "pureza": 0.63,
-  "peso": 459.8
+  "vacantes": 725,
+  "pureza": 0.83,
+  "peso": 604.2
  },
  {
   "_id": "c1025",
   "nombre": "Elaborar estados financieros",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "alto",
   "vacantes": 716,
   "pureza": 1.0,
@@ -4448,7 +4448,7 @@
  {
   "_id": "c1026",
   "nombre": "Negociar condiciones comerciales",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 673,
   "pureza": 1.0,
@@ -4457,7 +4457,7 @@
  {
   "_id": "c0822",
   "nombre": "Manejar inventarios",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 667,
   "pureza": 1.0,
@@ -4466,25 +4466,25 @@
  {
   "_id": "c0029",
   "nombre": "Diagnosticar y solucionar fallas",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Soporte técnico de TI",
   "potencial_ia": "medio",
-  "vacantes": 656,
-  "pureza": 1.0,
-  "peso": 656.0
+  "vacantes": 654,
+  "pureza": 0.97,
+  "peso": 632.2
  },
  {
   "_id": "c1100",
   "nombre": "Resolver problemas técnicos",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Soporte técnico de TI",
   "potencial_ia": "medio",
-  "vacantes": 627,
+  "vacantes": 626,
   "pureza": 1.0,
-  "peso": 627.0
+  "peso": 626.0
  },
  {
   "_id": "c0685",
   "nombre": "Analizar y tramitar solicitudes de crédito",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Productos financieros y crédito",
   "potencial_ia": "medio",
   "vacantes": 585,
   "pureza": 0.73,
@@ -4511,11 +4511,11 @@
  {
   "_id": "c1112",
   "nombre": "Diseñar estrategias de un área",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "",
   "potencial_ia": "medio",
-  "vacantes": 566,
-  "pureza": 0.6,
-  "peso": 339.6
+  "vacantes": 564,
+  "pureza": 0.87,
+  "peso": 488.8
  },
  {
   "_id": "c1085",
@@ -4529,7 +4529,7 @@
  {
   "_id": "c0570",
   "nombre": "Acompañar al equipo de auxiliares de enfermería",
-  "tema": "IA en servicios de salud",
+  "tema": "Atención clínica y enfermería",
   "potencial_ia": "medio",
   "vacantes": 546,
   "pureza": 0.4,
@@ -4547,7 +4547,7 @@
  {
   "_id": "c1128",
   "nombre": "Controlar inventarios de materias primas e insumos",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 534,
   "pureza": 0.77,
@@ -4574,7 +4574,7 @@
  {
   "_id": "c0012",
   "nombre": "Gestionar cuentas por pagar y por cobrar",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "alto",
   "vacantes": 498,
   "pureza": 1.0,
@@ -4610,7 +4610,7 @@
  {
   "_id": "c1011",
   "nombre": "Negociar y cerrar negocios",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 475,
   "pureza": 0.73,
@@ -4619,7 +4619,7 @@
  {
   "_id": "c0760",
   "nombre": "Hacer seguimiento a pagos y compromisos de pago",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Cobranza y recuperación de cartera",
   "potencial_ia": "medio",
   "vacantes": 471,
   "pureza": 0.83,
@@ -4664,7 +4664,7 @@
  {
   "_id": "c1141",
   "nombre": "Programar horarios y turnos del personal",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
   "vacantes": 435,
   "pureza": 0.37,
@@ -4673,7 +4673,7 @@
  {
   "_id": "c0387",
   "nombre": "Realizar labores administrativas",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "medio",
   "vacantes": 431,
   "pureza": 1.0,
@@ -4682,7 +4682,7 @@
  {
   "_id": "c0294",
   "nombre": "Elaborar facturas y comprobantes",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 428,
   "pureza": 0.87,
@@ -4691,7 +4691,7 @@
  {
   "_id": "c0255",
   "nombre": "Atender y resolver novedades operativas",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "",
   "potencial_ia": "medio",
   "vacantes": 424,
   "pureza": 0.93,
@@ -4700,7 +4700,7 @@
  {
   "_id": "c0128",
   "nombre": "Organizar y archivar documentos",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Gestión documental y archivo",
   "potencial_ia": "medio",
   "vacantes": 419,
   "pureza": 0.83,
@@ -4709,7 +4709,7 @@
  {
   "_id": "c1132",
   "nombre": "Atender clientes internos y externos",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 416,
   "pureza": 0.8,
@@ -4727,7 +4727,7 @@
  {
   "_id": "c0719",
   "nombre": "Conocer productos de tecnología",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 409,
   "pureza": 0.57,
@@ -4736,7 +4736,7 @@
  {
   "_id": "c0147",
   "nombre": "Identificar y gestionar oportunidades de venta",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 390,
   "pureza": 0.77,
@@ -4745,7 +4745,7 @@
  {
   "_id": "c0969",
   "nombre": "Apoyar procesos administrativos",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "medio",
   "vacantes": 389,
   "pureza": 1.0,
@@ -4754,7 +4754,7 @@
  {
   "_id": "c0433",
   "nombre": "Promocionar y vender servicios",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 387,
   "pureza": 0.83,
@@ -4790,11 +4790,11 @@
  {
   "_id": "c0720",
   "nombre": "Dar soporte técnico en campo y remoto",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Soporte técnico de TI",
   "potencial_ia": "medio",
-  "vacantes": 371,
-  "pureza": 0.6,
-  "peso": 222.6
+  "vacantes": 369,
+  "pureza": 0.57,
+  "peso": 209.1
  },
  {
   "_id": "c0970",
@@ -4808,7 +4808,7 @@
  {
   "_id": "c0532",
   "nombre": "Conocer referencia y contrarreferencia",
-  "tema": "IA en servicios de salud",
+  "tema": "Administración de salud y cuentas médicas",
   "potencial_ia": "medio",
   "vacantes": 355,
   "pureza": 1.0,
@@ -4817,7 +4817,7 @@
  {
   "_id": "c0885",
   "nombre": "Contactar clientes potenciales",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 352,
   "pureza": 0.83,
@@ -4835,7 +4835,7 @@
  {
   "_id": "c0376",
   "nombre": "Registrar y validar facturas de proveedores",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 344,
   "pureza": 1.0,
@@ -4862,7 +4862,7 @@
  {
   "_id": "c0260",
   "nombre": "Investigar accidentes de trabajo",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "medio",
   "vacantes": 330,
   "pureza": 0.6,
@@ -4871,16 +4871,16 @@
  {
   "_id": "c0998",
   "nombre": "Sistemas integrados de gestión",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
-  "vacantes": 326,
-  "pureza": 0.5,
-  "peso": 163.0
+  "vacantes": 320,
+  "pureza": 0.83,
+  "peso": 266.7
  },
  {
   "_id": "c0660",
   "nombre": "Gestionar novedades de personal",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Nómina y seguridad social",
   "potencial_ia": "medio",
   "vacantes": 321,
   "pureza": 0.67,
@@ -4889,7 +4889,7 @@
  {
   "_id": "c0813",
   "nombre": "Reaccionar ante emergencias",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "medio",
   "vacantes": 309,
   "pureza": 0.73,
@@ -4898,7 +4898,7 @@
  {
   "_id": "c0789",
   "nombre": "Negociar con clientes",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 304,
   "pureza": 0.9,
@@ -4907,38 +4907,29 @@
  {
   "_id": "c0955",
   "nombre": "Apoyar actividades comerciales y promocionales",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Mercadeo y marketing digital",
   "potencial_ia": "medio",
   "vacantes": 300,
   "pureza": 0.9,
   "peso": 270.0
  },
  {
-  "_id": "c0946",
-  "nombre": "Seguridad de la información",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
-  "potencial_ia": "medio",
-  "vacantes": 295,
-  "pureza": 0.97,
-  "peso": 285.2
- },
- {
   "_id": "c0415",
   "nombre": "Aplicar buenas prácticas de almacenamiento",
   "tema": "",
   "potencial_ia": "bajo",
-  "vacantes": 288,
-  "pureza": 0.73,
-  "peso": 211.2
+  "vacantes": 287,
+  "pureza": 0.67,
+  "peso": 191.3
  },
  {
   "_id": "c0279",
   "nombre": "Manejar herramientas de análisis de datos",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Análisis de datos y tableros",
   "potencial_ia": "alto",
-  "vacantes": 285,
-  "pureza": 0.77,
-  "peso": 218.5
+  "vacantes": 282,
+  "pureza": 0.87,
+  "peso": 244.4
  },
  {
   "_id": "c0447",
@@ -4961,7 +4952,7 @@
  {
   "_id": "c0086",
   "nombre": "Hacer visitas comerciales en campo",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 274,
   "pureza": 0.87,
@@ -4970,7 +4961,7 @@
  {
   "_id": "c0815",
   "nombre": "Atender por telemedicina y triage telefónico",
-  "tema": "IA en servicios de salud",
+  "tema": "Atención clínica y enfermería",
   "potencial_ia": "medio",
   "vacantes": 265,
   "pureza": 0.27,
@@ -4979,11 +4970,11 @@
  {
   "_id": "c0674",
   "nombre": "Conocer normas y marcos por sigla (NIIF, ITIL, Incoterms, Invima)",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "",
   "potencial_ia": "medio",
-  "vacantes": 260,
-  "pureza": 0.53,
-  "peso": 138.7
+  "vacantes": 257,
+  "pureza": 0.67,
+  "peso": 171.3
  },
  {
   "_id": "c0994",
@@ -5015,7 +5006,7 @@
  {
   "_id": "c1009",
   "nombre": "Gestionar relaciones laborales y asesorar en derecho laboral",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Derecho laboral, contratos y asuntos jurídicos",
   "potencial_ia": "medio",
   "vacantes": 234,
   "pureza": 0.97,
@@ -5024,7 +5015,7 @@
  {
   "_id": "c0611",
   "nombre": "Manejar AutoCAD",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Dibujo técnico, planos y CAD",
   "potencial_ia": "medio",
   "vacantes": 226,
   "pureza": 0.93,
@@ -5033,7 +5024,7 @@
  {
   "_id": "c0537",
   "nombre": "Conocer electricidad industrial",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Electricidad y electrónica",
   "potencial_ia": "medio",
   "vacantes": 222,
   "pureza": 0.6,
@@ -5042,7 +5033,7 @@
  {
   "_id": "c0407",
   "nombre": "Atender peticiones, quejas y reclamos",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "alto",
   "vacantes": 216,
   "pureza": 1.0,
@@ -5051,16 +5042,16 @@
  {
   "_id": "c0176",
   "nombre": "Articular áreas y actores",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "",
   "potencial_ia": "medio",
-  "vacantes": 203,
-  "pureza": 0.93,
-  "peso": 189.5
+  "vacantes": 202,
+  "pureza": 0.97,
+  "peso": 195.3
  },
  {
   "_id": "c0318",
   "nombre": "Hacer seguimiento a proyectos",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Proyectos, metodologías ágiles y transformación digital",
   "potencial_ia": "medio",
   "vacantes": 193,
   "pureza": 1.0,
@@ -5069,7 +5060,7 @@
  {
   "_id": "c1083",
   "nombre": "Liderar la transformación digital y gestionar el cambio",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Proyectos, metodologías ágiles y transformación digital",
   "potencial_ia": "medio",
   "vacantes": 185,
   "pureza": 0.9,
@@ -5078,7 +5069,7 @@
  {
   "_id": "c1075",
   "nombre": "Elaborar certificados de retención y otros",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Impuestos",
   "potencial_ia": "medio",
   "vacantes": 177,
   "pureza": 0.8,
@@ -5087,7 +5078,7 @@
  {
   "_id": "c0860",
   "nombre": "Manejar personal a cargo",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
   "vacantes": 171,
   "pureza": 0.77,
@@ -5096,7 +5087,7 @@
  {
   "_id": "c0461",
   "nombre": "Gestionar tickets de soporte",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Soporte técnico de TI",
   "potencial_ia": "alto",
   "vacantes": 163,
   "pureza": 0.9,
@@ -5114,7 +5105,7 @@
  {
   "_id": "c0352",
   "nombre": "Manejar Illustrator y Photoshop",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Diseño gráfico y producción audiovisual",
   "potencial_ia": "alto",
   "vacantes": 152,
   "pureza": 0.93,
@@ -5150,16 +5141,16 @@
  {
   "_id": "c0686",
   "nombre": "Definir la estrategia comercial",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Dirección comercial",
   "potencial_ia": "medio",
-  "vacantes": 103,
-  "pureza": 0.83,
-  "peso": 85.8
+  "vacantes": 102,
+  "pureza": 0.73,
+  "peso": 74.8
  },
  {
   "_id": "c0808",
   "nombre": "Administrar bases de datos Oracle",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Bases de datos e ingeniería de datos",
   "potencial_ia": "alto",
   "vacantes": 83,
   "pureza": 0.6,
@@ -5168,7 +5159,7 @@
  {
   "_id": "c0838",
   "nombre": "Elaborar cuadros comparativos de cotizaciones",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Compras y proveedores",
   "potencial_ia": "alto",
   "vacantes": 50,
   "pureza": 0.93,
@@ -5186,7 +5177,7 @@
  {
   "_id": "c0995",
   "nombre": "Atender clientes, también en inglés",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 2006,
   "pureza": 0.77,
@@ -5195,7 +5186,7 @@
  {
   "_id": "c0144",
   "nombre": "Buenas prácticas de manufactura (BPM)",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Buenas prácticas de manufactura e inocuidad",
   "potencial_ia": "medio",
   "vacantes": 1310,
   "pureza": 0.93,
@@ -5204,7 +5195,7 @@
  {
   "_id": "c0159",
   "nombre": "Gestionar documentación",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Gestión documental y archivo",
   "potencial_ia": "medio",
   "vacantes": 1148,
   "pureza": 0.93,
@@ -5213,7 +5204,7 @@
  {
   "_id": "c0360",
   "nombre": "Identificar necesidades del cliente",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 1044,
   "pureza": 0.93,
@@ -5222,7 +5213,7 @@
  {
   "_id": "c0521",
   "nombre": "Validar y verificar documentos",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Gestión documental y archivo",
   "potencial_ia": "alto",
   "vacantes": 901,
   "pureza": 0.87,
@@ -5249,7 +5240,7 @@
  {
   "_id": "c0652",
   "nombre": "Gestionar personal a cargo",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
   "vacantes": 817,
   "pureza": 1.0,
@@ -5276,7 +5267,7 @@
  {
   "_id": "c1107",
   "nombre": "Cumplir indicadores de desempeño",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "",
   "potencial_ia": "medio",
   "vacantes": 753,
   "pureza": 1.0,
@@ -5285,7 +5276,7 @@
  {
   "_id": "c0008",
   "nombre": "Fidelizar clientes",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "medio",
   "vacantes": 736,
   "pureza": 1.0,
@@ -5294,7 +5285,7 @@
  {
   "_id": "c0402",
   "nombre": "Resolver problemas del cliente",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 726,
   "pureza": 0.5,
@@ -5303,7 +5294,7 @@
  {
   "_id": "c0682",
   "nombre": "Agendar citas en sistemas",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "medio",
   "vacantes": 714,
   "pureza": 0.97,
@@ -5312,7 +5303,7 @@
  {
   "_id": "c0933",
   "nombre": "Vender seguros y pólizas",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Seguros",
   "potencial_ia": "medio",
   "vacantes": 704,
   "pureza": 0.73,
@@ -5339,7 +5330,7 @@
  {
   "_id": "c0366",
   "nombre": "Elaborar y revisar contratos",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Derecho laboral, contratos y asuntos jurídicos",
   "potencial_ia": "alto",
   "vacantes": 671,
   "pureza": 0.2,
@@ -5357,7 +5348,7 @@
  {
   "_id": "c0178",
   "nombre": "Normas y licencia de seguridad y salud en el trabajo",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "medio",
   "vacantes": 654,
   "pureza": 0.97,
@@ -5366,7 +5357,7 @@
  {
   "_id": "c0200",
   "nombre": "Organizar y atender eventos",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Organización de eventos",
   "potencial_ia": "medio",
   "vacantes": 648,
   "pureza": 0.8,
@@ -5375,7 +5366,7 @@
  {
   "_id": "c1105",
   "nombre": "Retener clientes que quieren cancelar",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "medio",
   "vacantes": 637,
   "pureza": 0.87,
@@ -5384,7 +5375,7 @@
  {
   "_id": "c0662",
   "nombre": "Seguimiento comercial hasta el cierre",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 626,
   "pureza": 1.0,
@@ -5393,7 +5384,7 @@
  {
   "_id": "c0812",
   "nombre": "Conocer el sector y los productos financieros",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Productos financieros y crédito",
   "potencial_ia": "medio",
   "vacantes": 600,
   "pureza": 1.0,
@@ -5402,7 +5393,7 @@
  {
   "_id": "c0550",
   "nombre": "Servicio al cliente",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 590,
   "pureza": 1.0,
@@ -5420,7 +5411,7 @@
  {
   "_id": "c0271",
   "nombre": "Optimizar recursos y costos",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "medio",
   "vacantes": 580,
   "pureza": 0.8,
@@ -5438,7 +5429,7 @@
  {
   "_id": "c0614",
   "nombre": "Registrar entradas y salidas",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 555,
   "pureza": 0.67,
@@ -5447,7 +5438,7 @@
  {
   "_id": "c0758",
   "nombre": "Elaborar cotizaciones",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "alto",
   "vacantes": 546,
   "pureza": 0.87,
@@ -5456,11 +5447,11 @@
  {
   "_id": "c0695",
   "nombre": "Gestionar proyectos",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Proyectos, metodologías ágiles y transformación digital",
   "potencial_ia": "medio",
-  "vacantes": 540,
-  "pureza": 0.73,
-  "peso": 396.0
+  "vacantes": 539,
+  "pureza": 0.8,
+  "peso": 431.2
  },
  {
   "_id": "c0508",
@@ -5474,16 +5465,16 @@
  {
   "_id": "c0087",
   "nombre": "Gestionar devoluciones, cambios y garantías",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
-  "vacantes": 519,
+  "vacantes": 505,
   "pureza": 0.5,
-  "peso": 259.5
+  "peso": 252.5
  },
  {
   "_id": "c0280",
   "nombre": "Redactar documentos jurídicos y papeles de trabajo",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Derecho laboral, contratos y asuntos jurídicos",
   "potencial_ia": "alto",
   "vacantes": 515,
   "pureza": 0.37,
@@ -5492,7 +5483,7 @@
  {
   "_id": "c0405",
   "nombre": "Trabajar con equipos multidisciplinarios",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
   "vacantes": 505,
   "pureza": 0.97,
@@ -5501,16 +5492,16 @@
  {
   "_id": "c1130",
   "nombre": "Coordinar personal operativo",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
-  "vacantes": 503,
+  "vacantes": 502,
   "pureza": 0.53,
-  "peso": 268.3
+  "peso": 267.7
  },
  {
   "_id": "c0494",
   "nombre": "Seguir, escalar y cerrar casos",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 498,
   "pureza": 0.67,
@@ -5519,7 +5510,7 @@
  {
   "_id": "c0038",
   "nombre": "Controlar entradas y salidas de mercancía",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 493,
   "pureza": 0.57,
@@ -5528,16 +5519,16 @@
  {
   "_id": "c0106",
   "nombre": "Abrir nuevos negocios",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
-  "vacantes": 479,
-  "pureza": 0.9,
-  "peso": 431.1
+  "vacantes": 478,
+  "pureza": 0.97,
+  "peso": 462.1
  },
  {
   "_id": "c0153",
   "nombre": "Procesos de reclutamiento y selección",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "medio",
   "vacantes": 474,
   "pureza": 1.0,
@@ -5555,7 +5546,7 @@
  {
   "_id": "c0229",
   "nombre": "Elaborar y seguir órdenes de compra",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Compras y proveedores",
   "potencial_ia": "medio",
   "vacantes": 466,
   "pureza": 0.87,
@@ -5564,7 +5555,7 @@
  {
   "_id": "c0575",
   "nombre": "Seguimiento a pedidos y entregas",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
   "vacantes": 463,
   "pureza": 0.87,
@@ -5573,16 +5564,16 @@
  {
   "_id": "c0529",
   "nombre": "Prevenir y gestionar riesgos",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "medio",
-  "vacantes": 459,
-  "pureza": 0.9,
-  "peso": 413.1
+  "vacantes": 454,
+  "pureza": 0.87,
+  "peso": 393.5
  },
  {
   "_id": "c0237",
   "nombre": "Desarrollar campañas",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Mercadeo y marketing digital",
   "potencial_ia": "medio",
   "vacantes": 453,
   "pureza": 0.7,
@@ -5591,7 +5582,7 @@
  {
   "_id": "c0883",
   "nombre": "Elaborar informes e indicadores",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Redacción, informes y comunicación interna",
   "potencial_ia": "alto",
   "vacantes": 447,
   "pureza": 1.0,
@@ -5600,7 +5591,7 @@
  {
   "_id": "c0589",
   "nombre": "Conocer la regulación y la administración en salud",
-  "tema": "IA en servicios de salud",
+  "tema": "Administración de salud y cuentas médicas",
   "potencial_ia": "medio",
   "vacantes": 444,
   "pureza": 0.63,
@@ -5609,7 +5600,7 @@
  {
   "_id": "c0413",
   "nombre": "Controlar costos y presupuestos",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "medio",
   "vacantes": 431,
   "pureza": 0.93,
@@ -5618,7 +5609,7 @@
  {
   "_id": "c1013",
   "nombre": "Conocer sistemas mecánicos, hidráulicos y neumáticos",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Mantenimiento industrial",
   "potencial_ia": "medio",
   "vacantes": 428,
   "pureza": 0.9,
@@ -5627,7 +5618,7 @@
  {
   "_id": "c0442",
   "nombre": "Elaborar informes de auditoría y de evaluación",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "alto",
   "vacantes": 419,
   "pureza": 0.17,
@@ -5645,7 +5636,7 @@
  {
   "_id": "c0084",
   "nombre": "Coordinar la producción",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Planeación y control de la producción",
   "potencial_ia": "medio",
   "vacantes": 399,
   "pureza": 0.63,
@@ -5654,7 +5645,7 @@
  {
   "_id": "c0701",
   "nombre": "Conocer el sector automotor y vender vehículos",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 395,
   "pureza": 1.0,
@@ -5663,7 +5654,7 @@
  {
   "_id": "c0311",
   "nombre": "Atención personalizada",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 390,
   "pureza": 1.0,
@@ -5672,7 +5663,7 @@
  {
   "_id": "c0076",
   "nombre": "Planear contenidos y currículo",
-  "tema": "IA para enseñar y formar",
+  "tema": "Pedagogía y docencia",
   "potencial_ia": "alto",
   "vacantes": 388,
   "pureza": 1.0,
@@ -5690,7 +5681,7 @@
  {
   "_id": "c0065",
   "nombre": "Hacer seguimiento a procesos",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "",
   "potencial_ia": "medio",
   "vacantes": 373,
   "pureza": 1.0,
@@ -5699,7 +5690,7 @@
  {
   "_id": "c0966",
   "nombre": "Programar y ejecutar pagos",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "medio",
   "vacantes": 371,
   "pureza": 0.7,
@@ -5717,7 +5708,7 @@
  {
   "_id": "c1108",
   "nombre": "Elaborar y presentar propuestas",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "alto",
   "vacantes": 360,
   "pureza": 0.8,
@@ -5735,7 +5726,7 @@
  {
   "_id": "c0327",
   "nombre": "Mantenimiento de maquinaria industrial",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Mantenimiento industrial",
   "potencial_ia": "medio",
   "vacantes": 351,
   "pureza": 0.87,
@@ -5744,7 +5735,7 @@
  {
   "_id": "c1000",
   "nombre": "Reclutar y contratar personal, a veces masivo",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "medio",
   "vacantes": 338,
   "pureza": 0.77,
@@ -5753,7 +5744,7 @@
  {
   "_id": "c0920",
   "nombre": "Programar en Python, Java y otros lenguajes",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Desarrollo de software",
   "potencial_ia": "alto",
   "vacantes": 336,
   "pureza": 1.0,
@@ -5771,7 +5762,7 @@
  {
   "_id": "c0851",
   "nombre": "Normas NIIF",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 328,
   "pureza": 1.0,
@@ -5780,16 +5771,16 @@
  {
   "_id": "c0515",
   "nombre": "Normas ISO",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
-  "vacantes": 325,
-  "pureza": 0.97,
-  "peso": 314.2
+  "vacantes": 255,
+  "pureza": 1.0,
+  "peso": 255.0
  },
  {
   "_id": "c0985",
   "nombre": "Enseñar en primaria y bachillerato",
-  "tema": "IA para enseñar y formar",
+  "tema": "Pedagogía y docencia",
   "potencial_ia": "medio",
   "vacantes": 321,
   "pureza": 0.77,
@@ -5807,7 +5798,7 @@
  {
   "_id": "c0240",
   "nombre": "Estudios de tiempos y análisis del trabajo",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Mejora de procesos",
   "potencial_ia": "medio",
   "vacantes": 294,
   "pureza": 0.37,
@@ -5816,7 +5807,7 @@
  {
   "_id": "c1116",
   "nombre": "Programar turnos del personal",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
   "vacantes": 292,
   "pureza": 0.73,
@@ -5825,7 +5816,7 @@
  {
   "_id": "c1181",
   "nombre": "Abordar clientes en frío",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 288,
   "pureza": 1.0,
@@ -5870,7 +5861,7 @@
  {
   "_id": "c0492",
   "nombre": "Manejar el flujo de caja",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "alto",
   "vacantes": 259,
   "pureza": 1.0,
@@ -5888,7 +5879,7 @@
  {
   "_id": "c0345",
   "nombre": "Calcular cantidades de obra y materiales",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Construcción y obra civil",
   "potencial_ia": "medio",
   "vacantes": 246,
   "pureza": 0.47,
@@ -5897,7 +5888,7 @@
  {
   "_id": "c0471",
   "nombre": "Atender consulta externa",
-  "tema": "IA en servicios de salud",
+  "tema": "Atención clínica y enfermería",
   "potencial_ia": "medio",
   "vacantes": 233,
   "pureza": 0.83,
@@ -5906,7 +5897,7 @@
  {
   "_id": "c0130",
   "nombre": "Controlar inventarios de farmacia",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Servicios farmacéuticos",
   "potencial_ia": "medio",
   "vacantes": 231,
   "pureza": 0.53,
@@ -5915,7 +5906,7 @@
  {
   "_id": "c0206",
   "nombre": "Llevar procesos disciplinarios laborales",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Derecho laboral, contratos y asuntos jurídicos",
   "potencial_ia": "medio",
   "vacantes": 225,
   "pureza": 1.0,
@@ -5924,11 +5915,11 @@
  {
   "_id": "c0702",
   "nombre": "Diseñar e integrar APIs y microservicios",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Desarrollo de software",
   "potencial_ia": "alto",
   "vacantes": 216,
-  "pureza": 0.93,
-  "peso": 201.6
+  "pureza": 0.9,
+  "peso": 194.4
  },
  {
   "_id": "c0482",
@@ -5942,7 +5933,7 @@
  {
   "_id": "c0922",
   "nombre": "Supervisar puntos de venta",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Administración de tiendas y puntos de venta",
   "potencial_ia": "medio",
   "vacantes": 192,
   "pureza": 0.93,
@@ -5951,7 +5942,7 @@
  {
   "_id": "c1074",
   "nombre": "Planificar y optimizar rutas",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
   "vacantes": 190,
   "pureza": 0.97,
@@ -5960,7 +5951,7 @@
  {
   "_id": "c0513",
   "nombre": "Procesos de nómina",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Nómina y seguridad social",
   "potencial_ia": "medio",
   "vacantes": 184,
   "pureza": 1.0,
@@ -5969,7 +5960,7 @@
  {
   "_id": "c0953",
   "nombre": "Editar video y contenido audiovisual",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Diseño gráfico y producción audiovisual",
   "potencial_ia": "alto",
   "vacantes": 170,
   "pureza": 0.8,
@@ -5987,7 +5978,7 @@
  {
   "_id": "c0950",
   "nombre": "Manejar personal",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
   "vacantes": 145,
   "pureza": 1.0,
@@ -5996,7 +5987,7 @@
  {
   "_id": "c0307",
   "nombre": "Mantener al día el conocimiento del producto",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 138,
   "pureza": 1.0,
@@ -6005,7 +5996,7 @@
  {
   "_id": "c1152",
   "nombre": "Sistemas de gestión HSEQ",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
   "vacantes": 120,
   "pureza": 1.0,
@@ -6014,7 +6005,7 @@
  {
   "_id": "c0317",
   "nombre": "Manejar portales y plataformas de reclutamiento",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "medio",
   "vacantes": 111,
   "pureza": 1.0,
@@ -6032,7 +6023,7 @@
  {
   "_id": "c0233",
   "nombre": "Construir modelos financieros",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Finanzas, presupuestos y tesorería",
   "potencial_ia": "alto",
   "vacantes": 97,
   "pureza": 0.57,
@@ -6041,7 +6032,7 @@
  {
   "_id": "c0308",
   "nombre": "Atender llamadas de clientes",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 1715,
   "pureza": 0.9,
@@ -6050,7 +6041,7 @@
  {
   "_id": "c0015",
   "nombre": "Resolver consultas e inquietudes de clientes",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 1358,
   "pureza": 0.83,
@@ -6059,7 +6050,7 @@
  {
   "_id": "c0646",
   "nombre": "Manejar indicadores de gestión",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Planeación e indicadores de gestión",
   "potencial_ia": "alto",
   "vacantes": 1200,
   "pureza": 0.9,
@@ -6068,7 +6059,7 @@
  {
   "_id": "c0058",
   "nombre": "Interpretar planos técnicos",
-  "tema": "IA para diagnóstico, mantenimiento y diseño técnico",
+  "tema": "Dibujo técnico, planos y CAD",
   "potencial_ia": "medio",
   "vacantes": 1136,
   "pureza": 0.9,
@@ -6086,7 +6077,7 @@
  {
   "_id": "c0552",
   "nombre": "Hacer venta cruzada",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 994,
   "pureza": 1.0,
@@ -6104,7 +6095,7 @@
  {
   "_id": "c0443",
   "nombre": "Coordinar operaciones logísticas",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Logística, transporte y flotas",
   "potencial_ia": "medio",
   "vacantes": 899,
   "pureza": 0.77,
@@ -6131,7 +6122,7 @@
  {
   "_id": "c0104",
   "nombre": "Leer, escribir y redactar con buena ortografía",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Redacción, informes y comunicación interna",
   "potencial_ia": "alto",
   "vacantes": 833,
   "pureza": 1.0,
@@ -6149,25 +6140,25 @@
  {
   "_id": "c0469",
   "nombre": "Gestionar peticiones, quejas y reclamos",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "alto",
-  "vacantes": 781,
-  "pureza": 0.67,
-  "peso": 520.7
+  "vacantes": 779,
+  "pureza": 0.9,
+  "peso": 701.1
  },
  {
   "_id": "c0275",
   "nombre": "Coordinar equipos de trabajo",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
-  "vacantes": 769,
+  "vacantes": 768,
   "pureza": 1.0,
-  "peso": 769.0
+  "peso": 768.0
  },
  {
   "_id": "c1163",
   "nombre": "Administrar y ordenar el punto de venta",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Administración de tiendas y puntos de venta",
   "potencial_ia": "medio",
   "vacantes": 753,
   "pureza": 0.7,
@@ -6185,7 +6176,7 @@
  {
   "_id": "c0211",
   "nombre": "Gestionar cartera y recaudo",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Cobranza y recuperación de cartera",
   "potencial_ia": "medio",
   "vacantes": 723,
   "pureza": 0.87,
@@ -6194,7 +6185,7 @@
  {
   "_id": "c0344",
   "nombre": "Registrar operaciones contables",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
   "vacantes": 703,
   "pureza": 1.0,
@@ -6203,7 +6194,7 @@
  {
   "_id": "c0896",
   "nombre": "Hacer inventarios y conteos",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 678,
   "pureza": 1.0,
@@ -6221,7 +6212,7 @@
  {
   "_id": "c0514",
   "nombre": "Garantizar el cumplimiento normativo",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Riesgos, fraude y cumplimiento",
   "potencial_ia": "medio",
   "vacantes": 653,
   "pureza": 0.93,
@@ -6230,7 +6221,7 @@
  {
   "_id": "c0859",
   "nombre": "Cerrar ventas",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 648,
   "pureza": 1.0,
@@ -6248,7 +6239,7 @@
  {
   "_id": "c0732",
   "nombre": "Ofrecer el portafolio",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 604,
   "pureza": 0.73,
@@ -6257,7 +6248,7 @@
  {
   "_id": "c0878",
   "nombre": "Atender por chat, WhatsApp y voz",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "alto",
   "vacantes": 600,
   "pureza": 0.93,
@@ -6284,7 +6275,7 @@
  {
   "_id": "c0787",
   "nombre": "Conciliar cuentas",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "alto",
   "vacantes": 533,
   "pureza": 0.9,
@@ -6311,7 +6302,7 @@
  {
   "_id": "c0478",
   "nombre": "Elaborar informes y documentación técnica",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Redacción, informes y comunicación interna",
   "potencial_ia": "alto",
   "vacantes": 515,
   "pureza": 0.8,
@@ -6320,7 +6311,7 @@
  {
   "_id": "c0988",
   "nombre": "Hacer visitas comerciales",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 505,
   "pureza": 0.73,
@@ -6329,7 +6320,7 @@
  {
   "_id": "c0855",
   "nombre": "Gestionar reservas y viajes",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Reservas, viajes y hospedaje",
   "potencial_ia": "medio",
   "vacantes": 498,
   "pureza": 1.0,
@@ -6347,7 +6338,7 @@
  {
   "_id": "c1124",
   "nombre": "Manejar Power BI",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Análisis de datos y tableros",
   "potencial_ia": "alto",
   "vacantes": 490,
   "pureza": 1.0,
@@ -6356,7 +6347,7 @@
  {
   "_id": "c0699",
   "nombre": "Manejar y acompañar grupos de estudiantes",
-  "tema": "IA para enseñar y formar",
+  "tema": "Pedagogía y docencia",
   "potencial_ia": "medio",
   "vacantes": 479,
   "pureza": 0.3,
@@ -6365,7 +6356,7 @@
  {
   "_id": "c0250",
   "nombre": "Gestionar llamadas entrantes y salientes",
-  "tema": "IA para atender y responder a clientes",
+  "tema": "Servicio al cliente, contact center y telemercadeo",
   "potencial_ia": "medio",
   "vacantes": 469,
   "pureza": 1.0,
@@ -6374,16 +6365,16 @@
  {
   "_id": "c0089",
   "nombre": "Brindar apoyo administrativo",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Asistencia administrativa y digitación",
   "potencial_ia": "medio",
-  "vacantes": 465,
-  "pureza": 0.8,
-  "peso": 372.0
+  "vacantes": 462,
+  "pureza": 1.0,
+  "peso": 462.0
  },
  {
   "_id": "c0756",
   "nombre": "Proponer acciones de mejora",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Mejora de procesos",
   "potencial_ia": "medio",
   "vacantes": 456,
   "pureza": 0.8,
@@ -6392,7 +6383,7 @@
  {
   "_id": "c0342",
   "nombre": "Manejar repuestos",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Mecánica automotriz",
   "potencial_ia": "medio",
   "vacantes": 449,
   "pureza": 0.9,
@@ -6401,16 +6392,16 @@
  {
   "_id": "c1028",
   "nombre": "Manejar Siigo y otros programas contables",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Contabilidad y facturación",
   "potencial_ia": "medio",
-  "vacantes": 447,
+  "vacantes": 446,
   "pureza": 1.0,
-  "peso": 447.0
+  "peso": 446.0
  },
  {
   "_id": "c1138",
   "nombre": "Dirigir proyectos y obras",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Construcción y obra civil",
   "potencial_ia": "medio",
   "vacantes": 444,
   "pureza": 0.83,
@@ -6419,7 +6410,7 @@
  {
   "_id": "c0934",
   "nombre": "Elaborar informes de resultados",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Redacción, informes y comunicación interna",
   "potencial_ia": "alto",
   "vacantes": 437,
   "pureza": 0.53,
@@ -6428,7 +6419,7 @@
  {
   "_id": "c0378",
   "nombre": "Vender de forma presencial, tienda a tienda y puerta a puerta",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 434,
   "pureza": 0.87,
@@ -6446,7 +6437,7 @@
  {
   "_id": "c0004",
   "nombre": "Programar PLC, CNC y lenguajes de software",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Automatización industrial, PLC y CNC",
   "potencial_ia": "alto",
   "vacantes": 427,
   "pureza": 0.73,
@@ -6464,7 +6455,7 @@
  {
   "_id": "c0431",
   "nombre": "Dominar el inglés",
-  "tema": "",
+  "tema": "Inglés",
   "potencial_ia": "medio",
   "vacantes": 411,
   "pureza": 0.73,
@@ -6473,7 +6464,7 @@
  {
   "_id": "c0026",
   "nombre": "Aplicar técnicas de venta",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 398,
   "pureza": 1.0,
@@ -6491,7 +6482,7 @@
  {
   "_id": "c0199",
   "nombre": "Cumplir calidad e inocuidad de alimentos",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Buenas prácticas de manufactura e inocuidad",
   "potencial_ia": "medio",
   "vacantes": 388,
   "pureza": 1.0,
@@ -6500,7 +6491,7 @@
  {
   "_id": "c0629",
   "nombre": "Gestionar novedades de nómina",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Nómina y seguridad social",
   "potencial_ia": "alto",
   "vacantes": 385,
   "pureza": 0.97,
@@ -6518,7 +6509,7 @@
  {
   "_id": "c0799",
   "nombre": "Abrir clientes y mercados nuevos",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Ventas y negociación",
   "potencial_ia": "medio",
   "vacantes": 370,
   "pureza": 1.0,
@@ -6536,7 +6527,7 @@
  {
   "_id": "c0346",
   "nombre": "Conocer sistemas de gestión de calidad",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
   "vacantes": 362,
   "pureza": 0.93,
@@ -6545,7 +6536,7 @@
  {
   "_id": "c0095",
   "nombre": "Hacer entrevistas por competencias",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "medio",
   "vacantes": 359,
   "pureza": 0.83,
@@ -6554,7 +6545,7 @@
  {
   "_id": "c1117",
   "nombre": "Construir relaciones con clientes estratégicos",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Fidelización de clientes y CRM",
   "potencial_ia": "medio",
   "vacantes": 358,
   "pureza": 0.77,
@@ -6563,7 +6554,7 @@
  {
   "_id": "c0606",
   "nombre": "Controlar inventarios de bodega",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 354,
   "pureza": 0.97,
@@ -6590,7 +6581,7 @@
  {
   "_id": "c0168",
   "nombre": "Elaborar informes comerciales",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Dirección comercial",
   "potencial_ia": "alto",
   "vacantes": 337,
   "pureza": 1.0,
@@ -6599,7 +6590,7 @@
  {
   "_id": "c0972",
   "nombre": "Liquidar nómina",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Nómina y seguridad social",
   "potencial_ia": "alto",
   "vacantes": 336,
   "pureza": 0.9,
@@ -6608,16 +6599,16 @@
  {
   "_id": "c0173",
   "nombre": "Buscar y citar candidatos",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "medio",
   "vacantes": 327,
-  "pureza": 0.47,
-  "peso": 152.6
+  "pureza": 0.7,
+  "peso": 228.9
  },
  {
   "_id": "c0122",
   "nombre": "Organizar archivo físico y digital",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Gestión documental y archivo",
   "potencial_ia": "medio",
   "vacantes": 324,
   "pureza": 0.9,
@@ -6626,7 +6617,7 @@
  {
   "_id": "c1067",
   "nombre": "Administrar infraestructura tecnológica",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Infraestructura de TI y nube",
   "potencial_ia": "medio",
   "vacantes": 321,
   "pureza": 0.6,
@@ -6644,7 +6635,7 @@
  {
   "_id": "c1170",
   "nombre": "Diseñar piezas gráficas",
-  "tema": "IA para vender, mercadear y crear contenido",
+  "tema": "Diseño gráfico y producción audiovisual",
   "potencial_ia": "alto",
   "vacantes": 309,
   "pureza": 0.63,
@@ -6653,7 +6644,7 @@
  {
   "_id": "c0136",
   "nombre": "Planear y programar la producción",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Planeación y control de la producción",
   "potencial_ia": "medio",
   "vacantes": 298,
   "pureza": 0.77,
@@ -6662,7 +6653,7 @@
  {
   "_id": "c0393",
   "nombre": "Cotizar y evaluar proveedores",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Compras y proveedores",
   "potencial_ia": "alto",
   "vacantes": 294,
   "pureza": 1.0,
@@ -6671,7 +6662,7 @@
  {
   "_id": "c1137",
   "nombre": "Conocer la normativa aduanera",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Comercio exterior y aduanas",
   "potencial_ia": "medio",
   "vacantes": 292,
   "pureza": 0.53,
@@ -6680,7 +6671,7 @@
  {
   "_id": "c0265",
   "nombre": "Hacer inventarios cíclicos",
-  "tema": "IA para logística, compras e inventarios",
+  "tema": "Inventarios y almacén",
   "potencial_ia": "medio",
   "vacantes": 287,
   "pureza": 0.97,
@@ -6698,7 +6689,7 @@
  {
   "_id": "c0336",
   "nombre": "Participar en licitaciones y contratación estatal",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Licitaciones y contratación estatal",
   "potencial_ia": "alto",
   "vacantes": 277,
   "pureza": 0.97,
@@ -6725,7 +6716,7 @@
  {
   "_id": "c0350",
   "nombre": "Manejar herramientas tecnológicas",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "medio",
   "vacantes": 246,
   "pureza": 0.93,
@@ -6743,7 +6734,7 @@
  {
   "_id": "c0714",
   "nombre": "Exámenes médicos y de optometría ocupacionales",
-  "tema": "IA en servicios de salud",
+  "tema": "Seguridad y salud en el trabajo",
   "potencial_ia": "medio",
   "vacantes": 233,
   "pureza": 0.77,
@@ -6761,7 +6752,7 @@
  {
   "_id": "c0059",
   "nombre": "Conocer seguridad social",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Nómina y seguridad social",
   "potencial_ia": "medio",
   "vacantes": 224,
   "pureza": 1.0,
@@ -6770,7 +6761,7 @@
  {
   "_id": "c0709",
   "nombre": "Gestionar y recobrar incapacidades",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Nómina y seguridad social",
   "potencial_ia": "medio",
   "vacantes": 216,
   "pureza": 0.9,
@@ -6779,7 +6770,7 @@
  {
   "_id": "c0915",
   "nombre": "Liderar el sistema de gestión de calidad",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
   "vacantes": 203,
   "pureza": 0.73,
@@ -6788,16 +6779,16 @@
  {
   "_id": "c0864",
   "nombre": "Administrar directorio activo y sitios web",
-  "tema": "IA para programar, automatizar y dar soporte técnico",
+  "tema": "Infraestructura de TI y nube",
   "potencial_ia": "medio",
   "vacantes": 199,
-  "pureza": 0.7,
-  "peso": 139.3
+  "pureza": 0.6,
+  "peso": 119.4
  },
  {
   "_id": "c0256",
   "nombre": "Gestionar equipos de trabajo",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Liderazgo y supervisión de equipos",
   "potencial_ia": "medio",
   "vacantes": 191,
   "pureza": 0.87,
@@ -6815,7 +6806,7 @@
  {
   "_id": "c1078",
   "nombre": "Elaborar actas e informes",
-  "tema": "IA para redactar, resumir y manejar documentos",
+  "tema": "Redacción, informes y comunicación interna",
   "potencial_ia": "alto",
   "vacantes": 145,
   "pureza": 0.97,
@@ -6824,7 +6815,7 @@
  {
   "_id": "c0696",
   "nombre": "Filtrar hojas de vida",
-  "tema": "IA para contabilidad, nómina y gestión de personal",
+  "tema": "Selección, bienestar y capacitación del personal",
   "potencial_ia": "alto",
   "vacantes": 138,
   "pureza": 1.0,
@@ -6833,7 +6824,7 @@
  {
   "_id": "c0262",
   "nombre": "Elaborar y seguir planes anuales",
-  "tema": "IA para planear, coordinar y hacer seguimiento",
+  "tema": "Planeación e indicadores de gestión",
   "potencial_ia": "medio",
   "vacantes": 119,
   "pureza": 0.77,
@@ -6851,7 +6842,7 @@
  {
   "_id": "c1167",
   "nombre": "Manejar Office avanzado",
-  "tema": "IA para hojas de cálculo, datos y reportes",
+  "tema": "Excel y herramientas de oficina",
   "potencial_ia": "alto",
   "vacantes": 96,
   "pureza": 0.97,
@@ -6860,10 +6851,181 @@
  {
   "_id": "c0225",
   "nombre": "Conocer las normas ISO 9001, 14001 y 45001",
-  "tema": "IA para normas, calidad y cumplimiento",
+  "tema": "Calidad, auditoría y sistemas HSEQ",
   "potencial_ia": "medio",
   "vacantes": 73,
   "pureza": 0.83,
   "peso": 60.8
+ },
+ {
+  "_id": "c1200",
+  "nombre": "Custodiar información confidencial",
+  "tema": "",
+  "potencial_ia": "bajo",
+  "vacantes": 207,
+  "pureza": 1.0,
+  "peso": 207.0
+ },
+ {
+  "_id": "c1201",
+  "nombre": "Aplicar fundamentos de seguridad informática",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "medio",
+  "vacantes": 179,
+  "pureza": 1.0,
+  "peso": 179.0
+ },
+ {
+  "_id": "c1202",
+  "nombre": "Cumplir políticas de seguridad de la información",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "medio",
+  "vacantes": 28,
+  "pureza": 1.0,
+  "peso": 28.0
+ },
+ {
+  "_id": "c1203",
+  "nombre": "Proteger datos personales",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "medio",
+  "vacantes": 60,
+  "pureza": 1.0,
+  "peso": 60.0
+ },
+ {
+  "_id": "c1204",
+  "nombre": "Implementar sistemas de gestión de seguridad de la información",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "medio",
+  "vacantes": 86,
+  "pureza": 1.0,
+  "peso": 86.0
+ },
+ {
+  "_id": "c1205",
+  "nombre": "Auditar la seguridad de la información",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "medio",
+  "vacantes": 32,
+  "pureza": 1.0,
+  "peso": 32.0
+ },
+ {
+  "_id": "c1206",
+  "nombre": "Dirigir la estrategia y los riesgos de seguridad digital",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "medio",
+  "vacantes": 60,
+  "pureza": 1.0,
+  "peso": 60.0
+ },
+ {
+  "_id": "c1207",
+  "nombre": "Administrar firewalls y seguridad perimetral",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "medio",
+  "vacantes": 78,
+  "pureza": 1.0,
+  "peso": 78.0
+ },
+ {
+  "_id": "c1208",
+  "nombre": "Proteger equipos con antivirus y EDR",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "medio",
+  "vacantes": 26,
+  "pureza": 0.82,
+  "peso": 21.4
+ },
+ {
+  "_id": "c1209",
+  "nombre": "Monitorear eventos y responder a incidentes de seguridad",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "medio",
+  "vacantes": 62,
+  "pureza": 1.0,
+  "peso": 62.0
+ },
+ {
+  "_id": "c1210",
+  "nombre": "Gestionar vulnerabilidades",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "medio",
+  "vacantes": 87,
+  "pureza": 1.0,
+  "peso": 87.0
+ },
+ {
+  "_id": "c1211",
+  "nombre": "Realizar pruebas de penetración",
+  "tema": "",
+  "potencial_ia": "bajo",
+  "vacantes": 12,
+  "pureza": 0.92,
+  "peso": 11.1
+ },
+ {
+  "_id": "c1212",
+  "nombre": "Desarrollar aplicaciones seguras",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "medio",
+  "vacantes": 9,
+  "pureza": 0.8,
+  "peso": 7.2
+ },
+ {
+  "_id": "c1213",
+  "nombre": "Asegurar la nube, los accesos y las llaves",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "medio",
+  "vacantes": 21,
+  "pureza": 1.0,
+  "peso": 21.0
+ },
+ {
+  "_id": "c1214",
+  "nombre": "Administrar copias de seguridad",
+  "tema": "Infraestructura de TI y nube",
+  "potencial_ia": "medio",
+  "vacantes": 35,
+  "pureza": 0.87,
+  "peso": 30.3
+ },
+ {
+  "_id": "c1215",
+  "nombre": "Implementar soluciones y controles de ciberseguridad",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "medio",
+  "vacantes": 64,
+  "pureza": 0.93,
+  "peso": 59.7
+ },
+ {
+  "_id": "c1216",
+  "nombre": "Proteger sistemas industriales",
+  "tema": "",
+  "potencial_ia": "bajo",
+  "vacantes": 3,
+  "pureza": 1.0,
+  "peso": 3.0
+ },
+ {
+  "_id": "c1217",
+  "nombre": "Vender soluciones de ciberseguridad",
+  "tema": "Ventas y negociación",
+  "potencial_ia": "alto",
+  "vacantes": 10,
+  "pureza": 0.67,
+  "peso": 6.7
+ },
+ {
+  "_id": "c1218",
+  "nombre": "Capacitar en ciberseguridad",
+  "tema": "Ciberseguridad y protección de datos",
+  "potencial_ia": "alto",
+  "vacantes": 4,
+  "pureza": 1.0,
+  "peso": 4.0
  }
 ]
