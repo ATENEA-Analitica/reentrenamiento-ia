@@ -8,9 +8,38 @@ from __future__ import annotations
 import json
 from base64 import b64encode
 
-from . import descriptivo
+from . import descriptivo, informe
 
 INFORMES = descriptivo.INFORMES
+
+
+def _agregar_puntajes(datos: dict) -> None:
+    """Asocia por ID los puntajes del inventario a las fichas, sin duplicar los contenidos."""
+    resumen = datos.get("pertinencia")
+    archivo = INFORMES.parent / "oferta/rea/pertinencia/cursos.json"
+    if not resumen or not datos.get("oferta") or not archivo.is_file():
+        return
+    catalogo = {r["id"]: r for r in datos["oferta"]["recursos"]}
+    temas = {t["tema"]: i for i, t in enumerate(resumen["temas"])}
+    for curso in json.loads(archivo.read_text(encoding="utf-8")):
+        recurso = catalogo.get(curso["_id"])
+        if recurso is None or curso["estado"] != "evaluado":
+            continue
+        recurso["habilidades_leidas"] = len(curso["habilidades"])
+        recurso["puntajes"] = {}
+        for p in curso["puntajes"]:
+            if p["tema"] not in temas:
+                continue
+            datos_tema = {k: p[k] for k in ("match", "cobertura", "pertinencia")}
+            if p["pertinencia"] >= resumen["min_pertinencia"] and len(curso["habilidades"]) >= resumen["min_lista"]:
+                pares = []
+                for habilidad in curso["habilidades"]:
+                    opciones = [c for c in habilidad["correspondencias"] if c["tema"] == p["tema"]]
+                    if opciones:
+                        mejor = max(opciones, key=lambda c: c["grado"])
+                        pares.append([habilidad["habilidad"], mejor["nombre"], mejor["grado"]])
+                datos_tema["parejas"] = sorted(pares, key=lambda v: -v[2])[:4]
+            recurso["puntajes"][temas[p["tema"]]] = datos_tema
 
 
 def construir():
@@ -22,6 +51,12 @@ def construir():
     datos["potencial"] = json.loads(pot.read_text(encoding="utf-8")) if pot.exists() else None
     if datos["descriptivo"] is None:
         datos["descriptivo"] = descriptivo.construir()
+    informe.preparar_textos(datos)
+    if oferta := datos.get("oferta"):
+        # El tablero usa los totales por área, sin las notas de trabajo de la búsqueda.
+        oferta["areas"] = [{k: a[k] for k in ("area", "incluidos")} for a in oferta["areas"]]
+        oferta.pop("excluidos", None)
+    _agregar_puntajes(datos)
     html = (INFORMES / "plantillas" / "tablero.html").read_text(encoding="utf-8")
     plantillas = INFORMES / "plantillas"
     html = html.replace("/*ESTILO*/", (plantillas / "atenea.css").read_text(encoding="utf-8"))
