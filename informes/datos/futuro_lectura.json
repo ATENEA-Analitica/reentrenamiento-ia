@@ -1,0 +1,17 @@
+{
+ "nota": "Lecturas candidatas del cruce entre las vacantes y el Future of Jobs Report 2027. Son propuestas para discutir, no decisiones ni pronósticos.",
+ "lecturas": [
+  ["Una de cada seis vacantes de hoy está en un cargo que los empleadores esperan reducir", "Son 16.156 vacantes (17,8 %) y más de un tercio de los puestos ofrecidos (35,9 %), porque los centros de contacto contratan por cientos. Solo con los cinco cargos en caída que el informe mide para Colombia ya son 9.779 vacantes."],
+  ["Los cargos que caen son justo donde la IA ya hace buena parte del trabajo", "En las familias de cargos que caen, el 41,2 % de las vacantes pide una habilidad con apoyo alto de la IA. En las que crecen, el 16,3 %. La misma tecnología que explica la caída es la que hay que aprender a usar para quedarse o moverse."],
+  ["El reentrenamiento tiene un público con nombre", "Servicio al cliente y centros de contacto (6.350 vacantes; en Colombia los empleadores esperan una caída neta de 24 %), ventas por teléfono, asistentes administrativos, auxiliares contables y cajeros. Son sobre todo cargos de educación media y técnica."],
+  ["Lo que crece en Bogotá es sobre todo presencial, no digital", "Enfermería, cocina, mantenimiento, conducción y construcción suman la mayor parte de las vacantes en familias que crecen. Los cargos digitales que más crecen en el mundo (IA, datos y seguridad informática) son 494 vacantes, el 0,5 %."],
+  ["Las habilidades que más van a crecer casi no se piden todavía", "La alfabetización en IA es la habilidad con mayor aumento esperado y solo el 0,6 % de los avisos la nombra. Ciberseguridad aparece en menos del 1 % y el pensamiento creativo no emergió como categoría. En cambio, manejar materiales y operar equipos se piden mucho y no se espera que crezcan."],
+  ["Empezar es rápido; aplicar toma más", "Según el informe, la alfabetización en IA de nivel inicial toma 7 horas y la aplicación de IA y datos, 136. Es compatible con una ruta de dos escalones: un curso corto para todos y uno aplicado al oficio."],
+  ["Hay un grupo que nadie va a formar", "De cada 100 trabajadores en Colombia, 64 necesitarán formación a 2032 y 12 no la recibirán. El informe además deja por fuera a las empresas pequeñas y al sector informal. Ese es el espacio natural de la oferta pública."]
+ ],
+ "rutas": [
+  ["Actualizarse en el cargo", "Para quien sigue en un cargo de oficina o de atención: aprender a hacer con IA las tareas que ya hace (reportes, hojas de cálculo, redacción, respuestas a clientes). Es la ruta que el informe prevé para 33 de cada 100 trabajadores en Colombia."],
+  ["Prepararse para moverse", "Para quien está en un cargo que se reduce: sumar a la IA aplicada las habilidades que los empleadores dicen que más van a pedir (pensamiento analítico, ciberseguridad básica, manejo de datos). El informe advierte que el 96 % de las rutas hacia cargos que crecen exige formación."],
+  ["Alfabetización para todos", "Siete horas de nivel inicial según el informe. Es el primer escalón y el de menor costo, y hay recursos abiertos de calidad para armarlo."]
+ ]
+}

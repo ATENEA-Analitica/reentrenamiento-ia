@@ -1,0 +1,439 @@
+{
+  "area": "Programación y sistemas",
+  "busquedas": [
+    "curso gratuito Python desde cero en español universidad curso abierto",
+    "curso gratis automatización de tareas Power Automate español Microsoft Learn ruta de aprendizaje",
+    "curso gratuito procesamiento de lenguaje natural en español modelos de lenguaje Python",
+    "curso gratuito asistentes de IA para programar GitHub Copilot en español",
+    "curso gratis ingeniería de prompts API modelos de lenguaje desarrolladores español",
+    "SENA curso virtual gratuito programación Python inteligencia artificial 2026",
+    "Talento Tech MinTIC programación inteligencia artificial bootcamp gratuito contenidos",
+    "Universidad de los Andes curso abierto introducción a la programación en Python gratuito",
+    "Fundación Telefónica Conecta Empleo curso gratuito Python programación",
+    "freeCodeCamp español curso completo Python principiantes automatización",
+    "IA generativa para principiantes Microsoft curso español lecciones crear aplicaciones modelos de lenguaje",
+    "curso gratis automatización sin código conectar aplicaciones flujos de trabajo español n8n Make Zapier IA",
+    "UNAM Tec de Monterrey curso gratuito programación Python automatizar tareas Excel macros",
+    "Hugging Face curso en español transformers agentes LLM gratuito",
+    "Microsoft Learn ruta de aprendizaje Python para principiantes español training/paths primeros pasos Python",
+    "Capacítate para el empleo Fundación Carlos Slim curso gratuito programador Python inteligencia artificial",
+    "Universidad Nacional de Colombia curso abierto gratuito programación Python MOOC inteligencia artificial",
+    "IBM SkillsBuild curso gratuito español Python inteligencia artificial generativa desarrolladores",
+    "Pontificia Universidad Católica de Chile Coursera introducción a la programación en Python gratis; Santander Open Academy Python curso gratuito",
+    "curso gratuito agentes de IA Copilot Studio automatización con IA generativa español ruta de aprendizaje oficina",
+    "BID curso abierto gratuito programación Python inteligencia artificial español América Latina MOOC 2025",
+    "Google curso gratuito español Gemini para desarrolladores Apps Script automatizar Hojas de cálculo Grow with Google programación IA",
+    "Universidad Javeriana OR Universidad de Antioquia OR Universidad del Rosario curso abierto gratuito Python programación en línea edX"
+  ],
+  "minutos": 45,
+  "incluidos": [
+    {
+      "URL": "https://www.coursera.org/learn/programacion-python",
+      "Título": "Programación en Python",
+      "Institución": "Universidad de los Andes (en Coursera)",
+      "País": "Colombia",
+      "Tipo_Recurso": "Curso en línea masivo y abierto (videos, ejercicios y pruebas)",
+      "Temas_Específicos": "Fundamentos de programación con Python: variables y tipos, decisiones, ciclos, estructuras de datos, matrices y librerías",
+      "Idioma": "Español",
+      "Fecha_Publicación": "N/D",
+      "Calidad": "A",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "Único curso colombiano de Python desde cero que se pudo validar. Cuatro módulos (12, 13, 17 y 18 horas estimadas), sin requisitos previos, con ejercicios en video y dos pruebas por módulo. La página no muestra fecha de publicación ni de actualización (reseñas visibles de 2022, sesiones vigentes en 2026). Gratuidad: las preguntas frecuentes de la Universidad dicen que sus MOOC son de libre acceso y que se puede auditar el contenido sin pagar; la ficha solo muestra el botón de inscripción y no nombra la auditoría para este curso en particular, por lo que conviene confirmarla con una cuenta. Requiere registro gratuito en Coursera. El certificado es de pago.",
+      "nivel": "inicial",
+      "horas": 60,
+      "certificado": false,
+      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
+      "competencia_unesco": "Gestión y ejecución digital",
+      "usa_ia": false
+    },
+    {
+      "URL": "https://www.freecodecamp.org/espanol/news/aprende-a-programar-en-python-desde-cero-curso-completo-gratis/",
+      "Título": "Aprende a programar en Python desde cero: curso completo gratis de más de 4,5 horas",
+      "Institución": "freeCodeCamp.org (freeCodeCamp en Español)",
+      "País": "Estados Unidos",
+      "Tipo_Recurso": "Curso en video con artículo guía",
+      "Temas_Específicos": "Instalación de Python e IDLE, variables, tipos de datos, cadenas, operadores, condicionales, listas, tuplas, diccionarios, ciclos, funciones, recursión, archivos, importaciones, excepciones y programación orientada a objetos",
+      "Idioma": "Español",
+      "Fecha_Publicación": "2021-01-30",
+      "Calidad": "B",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "Curso audiovisual completo para quien nunca ha programado, producido en español para freeCodeCamp por una instructora latinoamericana. 22 temas en orden progresivo. Sin registro. El artículo describe el temario y remite al canal de YouTube de freeCodeCamp en Español, donde está el video; el video en sí no se pudo abrir con la herramienta de verificación. Es de 2021 pero el contenido es básico y sigue vigente. La página no indica licencia abierta.",
+      "nivel": "inicial",
+      "horas": 4.5,
+      "certificado": false,
+      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
+      "competencia_unesco": "Gestión y ejecución digital",
+      "usa_ia": false
+    },
+    {
+      "URL": "https://docs.python.org/es/3/tutorial/index.html",
+      "Título": "El tutorial de Python (documentación oficial en español)",
+      "Institución": "Python Software Foundation (traducción del proyecto python-docs-es)",
+      "País": "Estados Unidos (traducción de la comunidad hispanohablante)",
+      "Tipo_Recurso": "Libro web con ejemplos de código",
+      "Temas_Específicos": "Intérprete, control de flujo, estructuras de datos, módulos, entrada y salida, errores y excepciones, clases, biblioteca estándar, entornos virtuales y paquetes",
+      "Idioma": "Español (traducción del inglés; algunos títulos de sección siguen en inglés)",
+      "Fecha_Publicación": "2026-12-14",
+      "Calidad": "B",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "Fuente primaria y siempre actualizada (versión 3.15, última actualización el día de la búsqueda). Sirve como texto de referencia y de consulta para acompañar un curso. El propio tutorial advierte que está pensado para quien ya programa en otro lenguaje, no para principiantes absolutos, y no tiene ejercicios evaluados. Sin registro. Licencia abierta de la Python Software Foundation (versión 2) y ejemplos bajo BSD sin cláusulas; no es Creative Commons.",
+      "nivel": "intermedio",
+      "horas": null,
+      "certificado": false,
+      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
+      "competencia_unesco": "Gestión y ejecución digital",
+      "usa_ia": false
+    },
+    {
+      "URL": "https://www.freecodecamp.org/espanol/news/como-automatizar-tareas-de-excel-con-python/",
+      "Título": "Cómo automatizar tareas de Excel con Python",
+      "Institución": "freeCodeCamp.org (freeCodeCamp en Español)",
+      "País": "Estados Unidos",
+      "Tipo_Recurso": "Tutorial web con código",
+      "Temas_Específicos": "Automatización de hojas de cálculo con pandas: unir libros, importar y exportar, limpiar y transformar datos, tablas dinámicas, gráficos con matplotlib y Plotly, reportes diarios y semanales, control de Excel con win32com, extracción de datos web y conexión a SQL Server",
+      "Idioma": "Español (traducción del inglés)",
+      "Fecha_Publicación": "2024-03-22",
+      "Calidad": "B",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "Cubre de forma directa la tarea de oficina más pedida: dejar de repetir a mano el trabajo en Excel. Cada sección trae un fragmento de código listo para adaptar. No incluye datos de ejemplo (usa nombres de archivo genéricos), así que el estudiante debe aportar sus propios libros. Requiere Python básico. Sin registro. Es un artículo traducido, no un curso con evaluación.",
+      "nivel": "intermedio",
+      "horas": null,
+      "certificado": false,
+      "tema_demanda": ["hojas de cálculo, datos y reportes", "programar, automatizar y dar soporte técnico"],
+      "competencia_unesco": "Gobernanza y uso de los datos",
+      "usa_ia": false
+    },
+    {
+      "URL": "https://learn.microsoft.com/es-es/training/paths/automate-process-power-automate/",
+      "Título": "Automatizar un proceso empresarial con Power Automate",
+      "Institución": "Microsoft (Microsoft Learn)",
+      "País": "Estados Unidos",
+      "Tipo_Recurso": "Ruta de aprendizaje interactiva (7 módulos con ejercicios)",
+      "Temas_Específicos": "Flujos en la nube sin código, desencadenantes y acciones, flujos de aprobación, gestión de información de usuarios, integración de varios orígenes de datos, administración de entornos, AI Builder y análisis de procesos",
+      "Idioma": "Español (traducción del inglés)",
+      "Fecha_Publicación": "2026-12-08",
+      "Calidad": "A",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "El recurso mejor alineado con la automatización de oficina sin programar: conectar correo, SharePoint, OneDrive y Excel, y crear aprobaciones. Nivel principiante; pide familiaridad con SharePoint, OneDrive y Excel. Incluye un módulo sobre AI Builder (IA dentro de los flujos). Gratuito y sin registro para leer; con cuenta gratuita se guarda el avance y se obtienen insignias. Los ejercicios necesitan un entorno de Power Automate (cuenta de trabajo o de prueba). Actualizado en diciembre de 2026.",
+      "nivel": "inicial",
+      "horas": null,
+      "certificado": false,
+      "tema_demanda": ["programar, automatizar y dar soporte técnico", "redactar, resumir y manejar documentos"],
+      "competencia_unesco": "Gestión y ejecución digital",
+      "usa_ia": true
+    },
+    {
+      "URL": "https://learn.microsoft.com/es-es/training/paths/pad-get-started/",
+      "Título": "Introducción a Power Automate aplicación de escritorio",
+      "Institución": "Microsoft (Microsoft Learn)",
+      "País": "Estados Unidos",
+      "Tipo_Recurso": "Ruta de aprendizaje interactiva (2 módulos)",
+      "Temas_Específicos": "Automatización de tareas repetitivas en el computador: consola y diseñador de flujos, acciones, variables, condicionales y bucles",
+      "Idioma": "Español (traducción del inglés)",
+      "Fecha_Publicación": "2026-10-29",
+      "Calidad": "B",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "Puerta de entrada a la automatización de escritorio (equivalente moderno de las macros) sin requisitos previos. Es corta, solo dos módulos, y sirve como primer contacto con la lógica de programación (variables, condiciones, ciclos) sin escribir código. Gratuita; la aplicación de escritorio se usa en Windows. Actualizada en octubre de 2026.",
+      "nivel": "inicial",
+      "horas": null,
+      "certificado": false,
+      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
+      "competencia_unesco": "Gestión y ejecución digital",
+      "usa_ia": false
+    },
+    {
+      "URL": "https://learn.microsoft.com/es-es/office/dev/scripts/tutorials/excel-tutorial",
+      "Título": "Tutorial: Creación y formato de una tabla de Excel con scripts de Office",
+      "Institución": "Microsoft (Microsoft Learn)",
+      "País": "Estados Unidos",
+      "Tipo_Recurso": "Tutorial web paso a paso con código",
+      "Temas_Específicos": "Grabación de acciones en Excel, edición del script generado, rangos, creación y ordenamiento de tablas, reutilización del script en otras hojas",
+      "Idioma": "Español (traducción del inglés; los comentarios del código están en inglés)",
+      "Fecha_Publicación": "2025-12-31",
+      "Calidad": "B",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "Enseña el método de grabar y luego editar, que es la forma más natural de pasar de las macros a la programación. Tutorial práctico con datos de ejemplo incluidos. Limitaciones: el propio tutorial se dirige a personas con nivel intermedio de JavaScript o TypeScript, y exige una versión de Excel con la pestaña Automatizar (Microsoft 365 de trabajo o estudio). Sin registro para leer.",
+      "nivel": "intermedio",
+      "horas": null,
+      "certificado": false,
+      "tema_demanda": ["hojas de cálculo, datos y reportes", "programar, automatizar y dar soporte técnico"],
+      "competencia_unesco": "Gestión y ejecución digital",
+      "usa_ia": false
+    },
+    {
+      "URL": "https://learn.microsoft.com/es-es/training/paths/copilot/",
+      "Título": "Aspectos básicos de GitHub Copilot, parte 1 de 2",
+      "Institución": "Microsoft y GitHub (Microsoft Learn)",
+      "País": "Estados Unidos",
+      "Tipo_Recurso": "Ruta de aprendizaje interactiva (9 módulos con ejercicios)",
+      "Temas_Específicos": "Asistentes de IA para programar: uso responsable, introducción a GitHub Copilot, ingeniería de prompts para código, funciones avanzadas con una aplicación de Python, uso en el editor, el chat y la línea de comandos, y pruebas unitarias asistidas",
+      "Idioma": "Español (traducción del inglés)",
+      "Fecha_Publicación": "2026-11-04",
+      "Calidad": "A",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "El único recurso gratuito, en español y de fuente primaria que se encontró sobre asistentes de IA para programar. Abre con un módulo de IA responsable y tiene ejercicios en Visual Studio Code. Requisito: conocimientos básicos de GitHub y, para practicar, una cuenta de GitHub con acceso a Copilot (existe un plan gratuito limitado). Dos de los nueve módulos tratan de administración empresarial y pueden omitirse. Actualizada en noviembre de 2026.",
+      "nivel": "intermedio",
+      "horas": null,
+      "certificado": false,
+      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
+      "competencia_unesco": "Gestión y ejecución digital",
+      "usa_ia": true
+    },
+    {
+      "URL": "https://learn.microsoft.com/es-es/training/paths/power-virtual-agents-workshop/",
+      "Título": "Crear agentes con Microsoft Copilot Studio: taller en línea",
+      "Institución": "Microsoft (Microsoft Learn)",
+      "País": "Estados Unidos",
+      "Tipo_Recurso": "Ruta de aprendizaje interactiva (5 módulos de taller práctico)",
+      "Temas_Específicos": "Agentes conversacionales sin código: planificación del agente, temas, nodos y variables, orígenes de conocimiento, orquestación con IA generativa y conexión con flujos de Power Automate",
+      "Idioma": "Español (traducción del inglés)",
+      "Fecha_Publicación": "2026-10-29",
+      "Calidad": "B",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "Lleva de la mano la construcción de un agente que responde preguntas con documentos propios y ejecuta flujos, útil para atención a clientes y soporte interno. Nivel principiante. Limitación importante: los ejercicios exigen un entorno con un usuario con licencia de Copilot Studio, lo que puede ser una barrera para personas sin cuenta de trabajo. La lectura es gratuita. Actualizada en octubre de 2026.",
+      "nivel": "inicial",
+      "horas": null,
+      "certificado": false,
+      "tema_demanda": ["atender y responder a clientes", "programar, automatizar y dar soporte técnico"],
+      "competencia_unesco": "Planificación y diseño digital",
+      "usa_ia": true
+    },
+    {
+      "URL": "https://learn.microsoft.com/es-es/training/paths/get-started-ai-apps-agents/",
+      "Título": "Introducción a las aplicaciones y agentes de inteligencia artificial en Azure",
+      "Institución": "Microsoft (Microsoft Learn)",
+      "País": "Estados Unidos",
+      "Tipo_Recurso": "Ruta de aprendizaje interactiva (8 módulos)",
+      "Temas_Específicos": "Uso de modelos de IA generativa y agentes desde código, análisis de texto con una aplicación cliente en Python, voz, visión, extracción de información de documentos y recuperación de conocimiento",
+      "Idioma": "Español (traducción del inglés)",
+      "Fecha_Publicación": "2026-11-15",
+      "Calidad": "B",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "Cubre el consumo de modelos de lenguaje y de servicios de procesamiento de lenguaje natural desde Python, con módulos prácticos. Requiere conocimientos básicos de Python y una suscripción de Azure para los laboratorios (el uso de los servicios puede generar costo fuera de la capa gratuita). Está atada a la plataforma de un solo proveedor. La lectura es gratuita. Actualizada en noviembre de 2026.",
+      "nivel": "intermedio",
+      "horas": null,
+      "certificado": false,
+      "tema_demanda": ["programar, automatizar y dar soporte técnico", "redactar, resumir y manejar documentos"],
+      "competencia_unesco": "Gestión y ejecución digital",
+      "usa_ia": true
+    },
+    {
+      "URL": "https://github.com/microsoft/generative-ai-for-beginners/blob/main/translations/es/README.md",
+      "Título": "IA generativa para principiantes (versión 3), traducción al español",
+      "Institución": "Microsoft (Cloud Advocates)",
+      "País": "Estados Unidos",
+      "Tipo_Recurso": "Curso abierto en repositorio (lecciones escritas, videos y código)",
+      "Temas_Específicos": "21 lecciones: fundamentos de IA generativa y modelos de lenguaje, ingeniería de prompts, uso responsable, aplicaciones de texto, chat, búsqueda e imágenes, aplicaciones de poco código, llamadas a funciones, seguridad, ciclo de vida, generación aumentada por recuperación, modelos abiertos, agentes y ajuste fino",
+      "Idioma": "Español (traducción automática del inglés mantenida con Co-op Translator)",
+      "Fecha_Publicación": "N/D",
+      "Calidad": "A",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "El curso gratuito más completo que se encontró para construir aplicaciones con modelos de lenguaje por API. Cada lección combina video introductorio, texto y ejemplos en Python y TypeScript. Licencia MIT (abierta, no Creative Commons), lo que permite adaptarlo. La página no muestra fecha; es la versión 3 y el repositorio sigue activo (2.835 confirmaciones). Limitaciones: la traducción es automática y los videos están en inglés; se recomienda saber Python o TypeScript; el código necesita acceso a un servicio de modelos (Azure OpenAI, la API de OpenAI o un modelo local con Foundry Local, esta última opción sin costo). Sin registro.",
+      "nivel": "intermedio",
+      "horas": null,
+      "certificado": false,
+      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
+      "competencia_unesco": "Gestión y ejecución digital",
+      "usa_ia": true
+    },
+    {
+      "URL": "https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/es/README.md",
+      "Título": "Agentes de IA para principiantes, traducción al español",
+      "Institución": "Microsoft (Cloud Advocates)",
+      "País": "Estados Unidos",
+      "Tipo_Recurso": "Curso abierto en repositorio (lecciones escritas, videos y cuadernos de código)",
+      "Temas_Específicos": "18 lecciones: qué es un agente, marcos de trabajo, patrones de diseño (uso de herramientas, planificación, multiagente), recuperación agéntica, agentes fiables, protocolos como MCP, ingeniería de contexto, memoria, implementación y seguridad",
+      "Idioma": "Español (traducción automática del inglés)",
+      "Fecha_Publicación": "N/D",
+      "Calidad": "B",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "Continuación natural del curso de IA generativa para quien quiere automatizar procesos con agentes. Incluye ejemplos en Python y .NET; las lecciones 1 a 13 tienen video (en inglés). Exige saber Python y contar con una suscripción de Azure y un proyecto de Microsoft Foundry para los ejemplos en la nube, por lo que es el recurso más exigente de la lista. La página no muestra fecha ni el tipo de licencia (solo enlaza al archivo de licencia, que no se abrió). Sin registro.",
+      "nivel": "avanzado",
+      "horas": null,
+      "certificado": false,
+      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
+      "competencia_unesco": "Planificación y diseño digital",
+      "usa_ia": true
+    },
+    {
+      "URL": "https://huggingface.co/learn/llm-course/es/chapter1/1",
+      "Título": "Curso de Hugging Face sobre procesamiento de lenguaje natural y modelos de lenguaje (versión en español)",
+      "Institución": "Hugging Face",
+      "País": "Estados Unidos y Francia",
+      "Tipo_Recurso": "Curso interactivo en web",
+      "Temas_Específicos": "Procesamiento de lenguaje natural con las librerías Transformers, Datasets, Tokenizers y Accelerate; uso de modelos preentrenados y ajuste fino con datos propios",
+      "Idioma": "Español (traducción comunitaria del inglés, parcial)",
+      "Fecha_Publicación": "N/D",
+      "Calidad": "B",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "Referencia técnica para procesamiento de lenguaje natural con herramientas abiertas; la página declara que es completamente gratuito y sin anuncios. Se abrieron los capítulos 1 y 3 y ambos están en español; no se pudo comprobar cuántos de los 12 capítulos están traducidos. Exige amplio conocimiento de Python y una base de aprendizaje profundo, así que es para perfiles técnicos, no para quien empieza. La página no muestra fecha ni licencia. Sin registro.",
+      "nivel": "avanzado",
+      "horas": null,
+      "certificado": false,
+      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
+      "competencia_unesco": "Gestión y ejecución digital",
+      "usa_ia": true
+    },
+    {
+      "URL": "https://learnprompting.org/es/docs/introduction",
+      "Título": "Guía de ingeniería de prompts de Learn Prompting (versión en español)",
+      "Institución": "Learn Prompting",
+      "País": "Estados Unidos",
+      "Tipo_Recurso": "Libro web con ejemplos",
+      "Temas_Específicos": "Ingeniería de prompts de nivel básico, intermedio y avanzado, aplicaciones y fiabilidad de las respuestas de los modelos de lenguaje",
+      "Idioma": "Español (traducción del inglés; partes del menú y de la interfaz siguen en inglés)",
+      "Fecha_Publicación": "2024-08-07",
+      "Calidad": "B",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "Base práctica para escribir instrucciones a un modelo antes de usarlo por API o con un asistente de programación. Marca la dificultad de cada página y parte de un nivel sin programación. La guía figura como gratuita en el sitio, sin registro. Reservas: el sitio promociona cursos de pago propios, la traducción no es completa y la página no declara licencia abierta. Última actualización de la página: 7 de agosto de 2024.",
+      "nivel": "inicial",
+      "horas": null,
+      "certificado": false,
+      "tema_demanda": ["general: alfabetización en IA", "redactar, resumir y manejar documentos"],
+      "competencia_unesco": "Planificación y diseño digital",
+      "usa_ia": true
+    },
+    {
+      "URL": "https://platform.claude.com/docs/es/get-started",
+      "Título": "Comienza con Claude: primera llamada a la API (documentación en español)",
+      "Institución": "Anthropic",
+      "País": "Estados Unidos",
+      "Tipo_Recurso": "Tutorial web paso a paso con código",
+      "Temas_Específicos": "Uso de un modelo de lenguaje por API: creación de cuenta y clave, instalación del SDK, primera solicitud con cURL, Python, TypeScript y otros lenguajes, lectura de la respuesta",
+      "Idioma": "Español (traducción del inglés; los textos de ejemplo dentro del código están en inglés)",
+      "Fecha_Publicación": "N/D",
+      "Calidad": "C",
+      "Fecha_Búsqueda": "2026-12-14",
+      "Observaciones": "Se incluye porque es de los pocos tutoriales de fuente primaria y en español que enseñan, paso a paso, a llamar un modelo de lenguaje desde código (tema sin oferta universitaria gratuita validada). Es documentación de producto, no un curso: no tiene ejercicios evaluados. La página no muestra fecha, aunque los ejemplos usan una versión de API de octubre de 2026. Leer es gratuito y sin registro; ejecutar los ejemplos requiere una cuenta y el uso de la API se cobra por consumo. Pide manejo básico de terminal y de Python. Queda a criterio del equipo si la documentación de un proveedor cuenta como fuente institucional.",
+      "nivel": "intermedio",
+      "horas": null,
+      "certificado": false,
+      "tema_demanda": ["programar, automatizar y dar soporte técnico"],
+      "competencia_unesco": "Gestión y ejecución digital",
+      "usa_ia": true
+    }
+  ],
+  "excluidos": [
+    {
+      "URL": "https://www.edx.org/es/learn/python/universitat-politecnica-de-valencia-python-aprender-a-programar",
+      "Título": "Python: aprender a programar (Universitat Politècnica de València, edX)",
+      "motivo": "Información contradictoria que no se pudo resolver: la descripción y el temario están en español, pero el campo de idioma y de transcripciones de la ficha dice inglés (se abrió en dos versiones de la página). No aparecen duración ni fechas y no se indica si la auditoría es gratuita. Candidato prometedor para revisión manual."
+    },
+    {
+      "URL": "https://edx.org/es/course/python-aprender-a-programar",
+      "Título": "Python: aprender a programar (dirección alterna en edX)",
+      "motivo": "La dirección devuelve error 404."
+    },
+    {
+      "URL": "https://www.edx.org/es/learn/computer-programming/universidad-del-rosario-fundamentos-en-programacion-de-computadores",
+      "Título": "Fundamentos en programación de computadores (Universidad del Rosario, edX)",
+      "motivo": "Curso colombiano, pero la ficha declara inglés como idioma del curso y de las transcripciones, no muestra fechas ni duración y no confirma que la auditoría sea gratuita. Candidato para revisión manual."
+    },
+    {
+      "URL": "https://www.coursera.org/learn/programacion-con-python-basico",
+      "Título": "Programación con Python, nivel básico (Universidad Nacional de Colombia, Coursera)",
+      "motivo": "No se pudo confirmar el acceso gratuito: la ficha solo dice que algunos cursos ofrecen la opción de curso completo sin certificado, sin afirmar que este la tenga. Sin fecha. Contenido sólido (6 módulos, 37 horas); candidato fuerte si el equipo confirma la gratuidad con una cuenta."
+    },
+    {
+      "URL": "https://www.coursera.org/learn/python-usuario",
+      "Título": "Python: de cero a usuario (UNAM, Coursera)",
+      "motivo": "La página indica que para acceder a los materiales hay que comprar la experiencia con certificado y no confirma una opción gratuita para este curso. Sin fecha de actualización."
+    },
+    {
+      "URL": "https://www.coursera.org/learn/aprendiendo-programar-python",
+      "Título": "Introducción a la programación en Python I (Pontificia Universidad Católica de Chile, Coursera)",
+      "motivo": "No se pudo confirmar el acceso gratuito ni la fecha de actualización."
+    },
+    {
+      "URL": "https://www.coursera.org/learn/introduccion-al-procesamiento-de-lenguaje-natural",
+      "Título": "Introducción al procesamiento de lenguaje natural (Universidad Austral, Coursera)",
+      "motivo": "Las preguntas frecuentes indican que para acceder a materiales y tareas hay que pagar la experiencia con certificado. Sin fecha."
+    },
+    {
+      "URL": "https://learn.microsoft.com/es-es/training/paths/beginner-python/",
+      "Título": "Python para principiantes (Microsoft Learn)",
+      "motivo": "La dirección en español ya no existe: redirige al catálogo general, lo que indica que la ruta fue retirada."
+    },
+    {
+      "URL": "https://learn.microsoft.com/es-es/training/modules/intro-to-python/",
+      "Título": "Introducción a Python (módulo de Microsoft Learn)",
+      "motivo": "Redirige al catálogo general; módulo retirado."
+    },
+    {
+      "URL": "https://www.freecodecamp.org/espanol/learn/",
+      "Título": "Plan de estudios de freeCodeCamp en español",
+      "motivo": "La página se arma con JavaScript y no devolvió contenido verificable; no se pudo confirmar que exista la certificación de Python en español que reporta la prensa."
+    },
+    {
+      "URL": "https://www.youtube.com/freecodecampespanol",
+      "Título": "Canal de YouTube de freeCodeCamp en Español",
+      "motivo": "No se pudo leer el listado de videos ni sus fechas con la herramienta de verificación."
+    },
+    {
+      "URL": "https://www.freecodecamp.org/news/learn-web-scraping-with-python-and-beautiful-soup-in-spanish-course-for-beginners/",
+      "Título": "Curso de web scraping con Python y Beautiful Soup en español (freeCodeCamp)",
+      "motivo": "El curso está en español (publicado el 15 de agosto de 2023), pero la página que se abrió es el artículo en inglés y no se localizó ni abrió la versión en español ni el video."
+    },
+    {
+      "URL": "https://www.promptingguide.ai/es",
+      "Título": "Guía de Ingeniería de Prompt (DAIR.AI)",
+      "motivo": "Sin fecha de actualización ni licencia visibles, la página promociona cursos de pago y el tema queda cubierto por la guía de Learn Prompting, que sí tiene fecha."
+    },
+    {
+      "URL": "https://aistudio.google.com/docs/get-started?hl=es-419",
+      "Título": "Inicio rápido de la API de Gemini (Google)",
+      "motivo": "Aunque se pidió la versión en español, la página se sirve en inglés."
+    },
+    {
+      "URL": "https://developers.google.com/apps-script/guides/sheets/macros?hl=es-419",
+      "Título": "Macros de Hojas de cálculo de Google con Apps Script",
+      "motivo": "El cuerpo de la página está en inglés pese al parámetro de idioma."
+    },
+    {
+      "URL": "https://developers.google.com/apps-script/overview?hl=es-419",
+      "Título": "Descripción general de Google Apps Script",
+      "motivo": "El cuerpo está en inglés y es una página de presentación, sin contenido didáctico paso a paso."
+    },
+    {
+      "URL": "https://www.skills.google/course_templates/1371?locale=es",
+      "Título": "AI Boost Bites: Automatiza tareas con Gemini y Apps Script (Google Skills)",
+      "motivo": "Está en español y es pertinente (generar código de Apps Script con Gemini), pero es un video de 10 minutos y la página no indica si es gratuito."
+    },
+    {
+      "URL": "https://www.skills.google/course_templates/536?locale=es",
+      "Título": "Introducción a la IA generativa (Google Skills)",
+      "motivo": "Contenido general de alfabetización de 45 minutos, fuera del área de programación, y la página no indica si es gratuito."
+    },
+    {
+      "URL": "https://www.netacad.com/es/courses/python-essentials-1",
+      "Título": "Fundamentos de Python 1 (Cisco Networking Academy)",
+      "motivo": "La página solo devolvió el título en dos intentos; no se pudieron verificar gratuidad, duración ni fecha. Candidato para revisión manual."
+    },
+    {
+      "URL": "https://talentotech.gov.co/",
+      "Título": "Talento Tech (MinTIC)",
+      "motivo": "La página no devolvió contenido verificable. Según los comunicados del MinTIC son bootcamps de 159 horas por convocatoria y cupos, no un recurso abierto de acceso permanente."
+    },
+    {
+      "URL": "https://capacitateparaelempleo.org/",
+      "Título": "Capacítate para el empleo (Fundación Carlos Slim)",
+      "motivo": "La página solo devolvió el título; no se pudo verificar ningún curso concreto de programación ni su fecha."
+    },
+    {
+      "URL": "https://mumuki.io/pydatos",
+      "Título": "Mumuki: Python (plataforma argentina de ejercicios)",
+      "motivo": "El servidor rechazó la conexión."
+    },
+    {
+      "URL": "https://www.santanderopenacademy.com/es/courses/python.html",
+      "Título": "Curso de Python (Santander Open Academy)",
+      "motivo": "La dirección devuelve una página de error 404."
+    },
+    {
+      "URL": "https://platzi.com/cursos/copilot-studio/",
+      "Título": "Curso gratis para crear agentes de IA con Copilot Studio (Platzi)",
+      "motivo": "Plataforma de origen colombiano y curso anunciado como gratis, pero la página no aclara si las 17 clases son gratuitas sin suscripción y no muestra fecha de publicación."
+    }
+  ],
+  "notas": "RESULTADO: 15 incluidos de 39 revisados, tasa de validación de 38 %, apenas por debajo del rango esperado (40 a 70 %) porque varias páginas no se dejaron leer por la herramienta y porque se aplicó con rigor el criterio de gratuidad en Coursera. 23 búsquedas. VACÍOS DE COBERTURA: (1) Colombia y América Latina: solo un recurso colombiano validado (Universidad de los Andes). SENA, Talento Tech y MinTIC ofrecen formación por convocatoria y cupos en plataformas cerradas, no recursos abiertos permanentes. Los cursos de la Universidad Nacional, la UNAM, la Católica de Chile y la Austral en Coursera quedaron fuera solo por no poder confirmar la gratuidad. (2) No se encontró ningún curso gratuito, en español y de universidad sobre uso de modelos de lenguaje por API ni sobre asistentes de IA para programar; esa parte la cubren únicamente proveedores (Microsoft, Anthropic, Hugging Face). (3) Automatización sin código fuera del ecosistema Microsoft (Make, Zapier, n8n, Apps Script de Google): no hay material gratuito en español de fuente primaria; lo que aparece es de pago, en inglés o de vendedores particulares. (4) Macros clásicas de Excel (VBA) y Python aplicado a tareas de oficina: solo un artículo traducido. (5) Procesamiento de lenguaje natural para principiantes: nada gratuito validado; el curso de Hugging Face es avanzado. CONCENTRACIÓN: 7 de los 15 incluidos son de Microsoft; la lista depende mucho de un proveedor y de traducciones del inglés (solo 2 recursos son originales en español). AMBIGÜEDADES DE LA GUÍA Y PREGUNTAS PARA EL EQUIPO: (a) ¿La auditoría de Coursera y edX cuenta como acceso libre? Coursera ya no la garantiza curso por curso y la ficha pública no lo dice; se necesita que alguien lo compruebe con una cuenta para la Nacional, la UNAM y la Católica de Chile, que serían inclusiones de calidad A. (b) ¿La documentación técnica de un proveedor (Anthropic, Microsoft, Python Software Foundation) cumple el criterio de fuente institucional verificable? Se incluyó marcando la reserva. (c) ¿Se aceptan recursos gratuitos de leer pero que necesitan licencias o consumo de pago para practicar (Copilot Studio, Azure, API de modelos)? Se incluyeron con la advertencia en Observaciones. (d) ¿Las traducciones automáticas (cursos de Microsoft en GitHub) son aceptables como contenido en español? (e) Para rutas de Microsoft Learn se registró como fecha la de última actualización que publica la página; en varias fichas de Coursera, GitHub y Hugging Face no hay fecha y quedó N/D, lo que choca con la regla de verificar siempre la fecha. (f) El campo certificado se marcó falso cuando el certificado es de pago o solo hay insignias; el campo horas quedó nulo cuando la página no declara duración. (g) La guía pide como entrega un CSV y un documento ejecutivo; aquí se entrega el JSON solicitado. PENDIENTES DE REVISIÓN MANUAL: curso de Python de la Politécnica de Valencia y de la Universidad del Rosario en edX (idioma de la ficha contradictorio), Fundamentos de Python 1 de Cisco Networking Academy, plan de estudios de Python de freeCodeCamp en español, Capacítate para el empleo, Mumuki y el curso de Copilot Studio de Platzi."
+}

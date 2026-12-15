@@ -52,3 +52,46 @@ colombia:
   en_aumento: ["Aplicación de IA, automatización y datos", Alfabetización en IA, Ciberseguridad y redes, Pensamiento creativo, Alfabetización tecnológica (sin IA)]
   roles_neto_pct: {Especialistas en IA y aprendizaje automático: 41, Abogados: -4, "Auxiliares de contabilidad y nómina": -16, Digitadores: -19, Asistentes administrativos: -20, Trabajadores de servicio al cliente: -24}
   formacion_por_cada_100: {sin_necesidad: 36, se_actualiza_en_su_cargo: 33, se_actualiza_y_reubica: 19, improbable_que_se_forme: 12}
+
+# Equivalencia entre las habilidades del informe y las categorías que salieron
+# de los avisos. Es una lectura candidata, hecha después de la codificación y
+# solo para el análisis de prospectiva: sirve para poner en un mismo plano lo
+# que se pide hoy (porcentaje de vacantes) y hacia dónde va (neto a 2032).
+# "especial" toma la cifra de otra medición: ia_nombrada (avisos que escriben
+# IA) o ia_amplia (IA, automatización o trabajo con datos, por palabra).
+# Sin categoría: el aviso no la pide con un nombre que se pueda contar.
+equivalencias:
+  Alfabetización en IA: {especial: ia_nombrada}
+  "Aplicación de IA, automatización y datos": {especial: ia_amplia}
+  "Agilidad, flexibilidad y resiliencia": {categoria: Cualidades personales dichas en fórmula, nota: se pide como adjetivo sin objeto}
+  Pensamiento analítico y sistémico: {categoria: Analizar información y hacer seguimiento}
+  Pensamiento creativo: {categoria: null, nota: no emergió como categoría en los avisos}
+  Liderazgo e influencia social: {categoria: "Mandar, planear y coordinar"}
+  Curiosidad y aprendizaje permanente: {categoria: Ganas de aprender y formación en el cargo}
+  Colaboración: {categoria: Cualidades personales dichas en fórmula, nota: "«trabajo en equipo», como adjetivo sin objeto"}
+  Alfabetización tecnológica (sin IA): {categoria: Usar y construir programas informáticos}
+  Servicio al cliente: {categoria: Atender y orientar al cliente}
+  Motivación y autoconocimiento: {categoria: Cualidades personales dichas en fórmula, nota: se pide como adjetivo sin objeto}
+  Escucha activa y empatía: {categoria: Vocación de servicio y trato humano}
+  Gestión del talento: {categoria: "Procesos contables, de nómina y de personal", nota: en los avisos es el trámite de personal más que la gestión del talento}
+  Ética y gobierno empresarial: {categoria: "Cumplir normas, protocolos y procedimientos"}
+  Comunicación oral y escrita: {categoria: "Leer, escribir y redactar con buena ortografía", nota: la comunicación oral se pide dentro de las cualidades en fórmula}
+  Ciberseguridad y redes: {categoria: Monitorear alertas y responder a incidentes, nota: equivalencia parcial}
+  Atención al detalle y confiabilidad: {categoria: Trabajo bien hecho y sin errores}
+  Gestión de calidad y riesgo: {categoria: Dominar la norma y administrar sistemas de gestión}
+  Gestión financiera y de operaciones: {categoria: "Procesos contables, de nómina y de personal"}
+  Alfabetización económica y financiera: {categoria: Manejar dinero y custodiar bienes, nota: equivalencia parcial}
+  Mentoría y enseñanza: {categoria: Enseñar y formar a otros}
+  Gestión sostenible de recursos: {categoria: "Trabajar con comunidades y gestión social y ambiental", nota: equivalencia parcial}
+  Pensamiento matemático y estadístico: {categoria: Habilidad numérica básica}
+  Multilingüismo: {categoria: Hablar y trabajar en otro idioma}
+  Diseño y experiencia de usuario: {categoria: null, nota: no emergió como categoría en los avisos}
+  Programación: {categoria: null, nota: "queda dentro de «Usar y construir programas informáticos», que es sobre todo Excel"}
+  Mercadeo y medios (*): {categoria: Leer el mercado y cuidar la marca}
+  Operar equipos y maquinaria: {categoria: Operar máquinas y conducir vehículos}
+  Sistemas autónomos: {categoria: null, nota: no emergió como categoría en los avisos}
+  Sistemas de energía y ambiente: {categoria: null, nota: no emergió como categoría en los avisos}
+  Asistir y cuidar (*): {categoria: Atender y cuidar pacientes}
+  Gestión de energía y servicios públicos: {categoria: null, nota: no emergió como categoría en los avisos}
+  Manejar y procesar materiales: {categoria: "Abastecer, mover y contar mercancía"}
+  Construir e instalar: {categoria: Oficios de manos y materiales}

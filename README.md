@@ -16,6 +16,17 @@ alinean mejor con la demanda laboral de Bogotá y Cundinamarca.
 El orden importa: los informes no entran en la codificación, para que no
 decidan de antemano lo que se va a encontrar.
 
+Sobre esas tres lecturas se montan dos piezas más:
+
+| Pieza | Qué hace | Dónde |
+|---|---|---|
+| Visión de futuro | Cruza las vacantes de hoy con el Future of Jobs Report 2027: qué cargos se espera que crezcan o se reduzcan a 2032 y qué habilidades van en aumento | `reia prospectiva`, [conf/prospectiva.yaml](conf/prospectiva.yaml), [conf/marco_wef.yaml](conf/marco_wef.yaml) |
+| Oferta | Aplica la guía de búsqueda de recursos educativos abiertos de Academia Atenea y pone cada recurso al lado de la demanda | `reia oferta`, [docs/guia_rea.md](docs/guia_rea.md), [oferta/rea/](oferta/rea/) |
+
+La visión de futuro es un contraste, no un pronóstico: la expectativa viene de
+una encuesta a grandes empleadores. La oferta es un primer paso: falta el
+catálogo de cursos propio para medir la brecha.
+
 El resultado se lee en [informes/tablero.html](informes/tablero.html), que se
 abre con doble clic y no necesita conexión.
 
@@ -43,10 +54,20 @@ reia integrar              # une conceptos y decisiones de los agentes lectores;
 reia clasificar   # contraste: herramientas y temáticas del borrador por palabras clave
 reia resumen      # contraste: tablas de demanda por temática
 reia alinear      # contraste: puntúa un catálogo de cursos
+reia prospectiva  # visión de futuro: vacantes frente al Future of Jobs Report 2027
+reia oferta       # une las búsquedas de recursos abiertos y las cruza con la demanda
+reia verificar    # comprueba los datos publicados y el CSV de recursos
 reia tablero      # arma informes/tablero.html
+reia informe      # escribe el informe en LaTeX y lo compila a PDF
 
 python -m pytest  # pruebas sobre vacantes sintéticas
 ```
+
+En cada push, la integración continua ([.github/workflows/ci.yml](.github/workflows/ci.yml))
+corre las pruebas en Python 3.10 y 3.12, verifica los datos publicados y
+comprueba que el tablero y el informe se arman desde `informes/datos/`. Los
+pasos que necesitan las vacantes (`data/`, que no se versiona) solo corren en
+local.
 
 Es pandas puro, sin base de datos, para que pueda llevarse a Databricks sin
 reescribirlo.

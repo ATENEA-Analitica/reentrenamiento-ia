@@ -1,0 +1,179 @@
+# Visión de futuro: Future of Jobs Report 2027 (Foro Económico Mundial,
+# diciembre de 2026). Encuesta a 1.568 grandes empleadores de 55 economías
+# sobre lo que esperan entre 2027 y 2032.
+#
+# SOLO PARA EL CONTRASTE. No entra en la codificación de las vacantes.
+#
+# neto_global: creación menos desplazamiento esperados a 2032, en % del empleo
+#   actual del rol (figura 2.2, p. 24). Las cifras no están impresas en el
+#   informe: se midieron sobre el gráfico, con precisión de medio punto.
+# neto_colombia: lo mismo para Colombia, solo en los seis roles que trae el
+#   perfil del país (p. 135).
+# direccion: cae (neto global de -5 o menos), crece (+10 o más), estable.
+# patron: se busca en el título y el cargo del aviso, ya normalizados (sin
+#   tildes ni mayúsculas). Gana la primera familia que coincide, por eso van
+#   primero las más específicas. Es una asignación gruesa, por revisar.
+#   Los auxiliares de bodega y logísticos no se asignan: en los avisos son
+#   sobre todo cargue y alistamiento, no el registro de existencias que el
+#   informe espera que caiga.
+fuente: "Foro Económico Mundial, Future of Jobs Report 2027 (diciembre de 2026)"
+horizonte: "2027 a 2032"
+
+familias:
+  - {familia: Especialistas en IA y aprendizaje automático, rol_informe: Especialistas en IA y aprendizaje automático, original: AI and machine learning specialists, neto_global: 37.8, neto_colombia: 41, direccion: crece,
+     patron: 'inteligencia artificial|machine learning|aprendizaje automatico|\bia\b|prompt'}
+  - {familia: Seguridad informática, rol_informe: Analistas de seguridad de la información, original: Information security analysts, neto_global: 33.4, direccion: crece,
+     patron: 'ciberseguridad|seguridad informatica|seguridad de la informacion'}
+  - {familia: Analistas e ingenieros de datos, rol_informe: Analistas y científicos de datos, original: Data analysts and scientists, neto_global: 25.0, direccion: crece,
+     patron: 'analista de datos|cientifico de datos|ingenier[oa] de datos|inteligencia de negocios|business intelligence|power bi|analista bi\b|data (analyst|engineer|scientist)'}
+  - {familia: Desarrollo web y pruebas de software, rol_informe: Desarrolladores web, original: Web developers, neto_global: -21.8, direccion: cae,
+     patron: 'desarrollador(a)? web|front ?end|tester|analista de pruebas|\bqa\b'}
+  - {familia: Desarrollo de software, rol_informe: Desarrolladores de software y aplicaciones, original: Software and applications developers, neto_global: 7.6, direccion: estable,
+     patron: 'desarrollador|programador|full ?stack|back ?end|ingenier[oa] de software'}
+  - {familia: Soporte técnico de sistemas, rol_informe: Técnicos de operación y soporte a usuarios, original: ICT operations and user support technicians, neto_global: 7.7, direccion: estable,
+     patron: 'soporte tecnico|mesa de ayuda|help ?desk|tecnico (de|en) sistemas|auxiliar de sistemas'}
+  - {familia: Ventas por teléfono y telemercadeo, rol_informe: Telemercaderistas, original: Telemarketers, neto_global: -14.2, direccion: cae,
+     patron: 'telemercad|televent|(venta|comercial).{0,30}(call ?center|contact ?center)|(call ?center|contact ?center).{0,30}(venta|comercial)'}
+  - {familia: Servicio al cliente y centros de contacto, rol_informe: Trabajadores de servicio al cliente, original: Customer service workers, neto_global: -15.8, neto_colombia: -24, direccion: cae,
+     patron: 'call ?center|contact ?center|servicio al cliente|atencion al cliente|asesor(a)? de servicio|agente de servicio|teleoperador|agente bilingue'}
+  - {familia: Digitadores, rol_informe: Digitadores, original: Data entry clerks, neto_global: -25.5, neto_colombia: -19, direccion: cae,
+     patron: 'digitador|digitacion'}
+  - {familia: "Auxiliares contables, de nómina, cartera y facturación", rol_informe: Auxiliares de contabilidad y nómina, original: "Accounting, bookkeeping and payroll clerks", neto_global: -20.9, neto_colombia: -16, direccion: cae,
+     patron: 'auxiliar contable|auxiliar de contabilidad|asistente contable|auxiliar de nomina|analista de nomina|auxiliar de cartera|auxiliar de facturacion|facturador|auxiliar de tesoreria'}
+  - {familia: Contadores y auditores, rol_informe: Contadores y auditores, original: Accountants and auditors, neto_global: -9.7, direccion: cae,
+     patron: 'contador|auditor|revisor fiscal'}
+  - {familia: "Asistentes administrativos, secretarias y recepción", rol_informe: Asistentes administrativos, original: Administrative assistants, neto_global: -21.6, neto_colombia: -20, direccion: cae,
+     patron: 'auxiliar administrativ|asistente administrativ|secretari[oa]|recepcionista|auxiliar de oficina|asistente de gerencia'}
+  - {familia: Cajeros, rol_informe: Cajeros, original: Cashiers, neto_global: -15.5, direccion: cae,
+     patron: 'cajer[oa]'}
+  - {familia: Almacenistas y auxiliares de inventario, rol_informe: Auxiliares de registro de materiales y existencias, original: Material-recording and stock-keeping clerks, neto_global: -24.6, direccion: cae,
+     patron: 'almacenista|auxiliar de almacen|auxiliar de inventario|control de inventario|analista de inventario'}
+  - {familia: Reclutamiento y selección, rol_informe: Reclutadores, original: Recruiters, neto_global: -9.7, direccion: cae,
+     patron: 'reclutador|seleccion de personal|analista de seleccion|psicolog[oa] de seleccion'}
+  - {familia: Diseño gráfico, rol_informe: Diseñadores gráficos, original: Graphic designers, neto_global: -10.5, direccion: cae,
+     patron: 'disenador(a)? grafic'}
+  - {familia: Ventas puerta a puerta y en calle, rol_informe: Vendedores de calle y puerta a puerta, original: Street and door-to-door sales workers, neto_global: -13.7, direccion: cae,
+     patron: 'puerta a puerta|ventas? en calle|\btat\b|tienda a tienda'}
+  - {familia: Mercadeo digital, rol_informe: Especialistas en mercadeo y estrategia digital, original: Digital marketing and strategy specialists, neto_global: 17.5, direccion: crece,
+     patron: 'marketing digital|mercadeo digital|community manager|redes sociales|trafficker|\bseo\b'}
+  - {familia: Ejecutivos de cuenta y representantes de ventas, rol_informe: "Gerentes de ventas, cuentas y relaciones", original: "Sales, account, and relationship managers", neto_global: 14.5, direccion: crece,
+     patron: 'ejecutiv[oa] comercial|ejecutiv[oa] de cuenta|key account|\bkam\b|representante de ventas|gerente comercial|coordinador(a)? comercial'}
+  - {familia: Vendedores y asesores comerciales, rol_informe: Vendedores de tienda, original: Shop salespersons, neto_global: -1.9, direccion: estable,
+     patron: 'asesor(a)? comercial|vendedor|asesor(a)? de ventas|mercaderista|impulsador'}
+  - {familia: Enfermería, rol_informe: Enfermeros, original: Nurses, neto_global: 32.8, direccion: crece,
+     patron: 'enfermer'}
+  - {familia: Técnicos y auxiliares de salud, rol_informe: Tecnólogos y técnicos de salud, original: Health technologists and technicians, neto_global: 17.3, direccion: crece,
+     patron: 'auxiliar de farmacia|regente de farmacia|auxiliar de laboratorio|radiolog|higienista|auxiliar de odontologia|instrumentador|terapeuta|fisioterapeuta'}
+  - {familia: Cuidado de personas, rol_informe: Trabajadores de cuidado personal, original: Personal care workers, neto_global: 16.8, direccion: crece,
+     patron: 'cuidador|ninera|auxiliar de cuidado'}
+  - {familia: Médicos, rol_informe: Médicos generales, original: Generalist medical practitioners, neto_global: 12.6, direccion: crece,
+     patron: '\bmedic[oa]\b'}
+  - {familia: Trabajo social, rol_informe: Profesionales de trabajo social y consejería, original: Social work and counselling professionals, neto_global: 20.3, direccion: crece,
+     patron: 'trabajador(a)? social'}
+  - {familia: Psicología, rol_informe: Psicólogos, original: Psychologists and psychiatrists, neto_global: 10.2, direccion: crece,
+     patron: 'psicolog'}
+  - {familia: Cocina, rol_informe: Chefs y cocineros, original: Chefs and cooks, neto_global: 17.3, direccion: crece,
+     patron: 'cociner|\bchef\b|parriller|auxiliar de cocina|pizzer'}
+  - {familia: Meseros y baristas, rol_informe: Trabajadores de servicio de comidas y bebidas, original: Food and beverage serving workers, neto_global: 7.5, direccion: estable,
+     patron: 'meser|barista|bartender'}
+  - {familia: Construcción, rol_informe: Obreros de construcción, original: Construction laborers, neto_global: 14.9, direccion: crece,
+     patron: 'ayudante de obra|oficial de obra|maestro de obra|albanil|ayudante de construccion|obrero|pintor|plomero'}
+  - {familia: Ingenieros, rol_informe: Ingenieros industriales y civiles, original: Industrial engineers; Civil engineers, neto_global: 18.3, direccion: crece,
+     patron: 'ingenier[oa] (civil|industrial|electric|mecanic|ambiental|quimic|electronic)'}
+  - {familia: Mecánicos y técnicos de mantenimiento, rol_informe: Mecánicos, original: Mechanics, neto_global: 10.4, direccion: crece,
+     patron: 'mecanic|tecnico de mantenimiento|electromecanic|auxiliar de mantenimiento'}
+  - {familia: Gestión de proyectos, rol_informe: Gerentes de proyecto, original: Project managers, neto_global: 13.7, direccion: crece,
+     patron: 'project manager|gerente de proyecto|lider de proyecto|coordinador(a)? de proyecto|director(a)? de proyecto'}
+  - {familia: Especialistas de logística y cadena de suministro, rol_informe: Especialistas en cadena de suministro y logística, original: Supply chain and logistics specialists, neto_global: 13.7, direccion: crece,
+     patron: 'coordinador(a)? logistic|analista logistic|jefe de bodega|jefe de logistica|supply chain|cadena de suministro|planeador'}
+  - {familia: Conductores de carga y reparto, rol_informe: Conductores de camión liviano y reparto, original: Light truck or delivery services drivers, neto_global: 10.6, direccion: crece,
+     patron: 'conductor'}
+  - {familia: Domiciliarios y mensajeros, rol_informe: "Conductores de carro, van y moto", original: "Car, van and motorcycle drivers", neto_global: 4.7, direccion: estable,
+     patron: 'domiciliari|mensajer|motorizad'}
+  - {familia: Recursos humanos, rol_informe: Profesionales de recursos humanos, original: Human resources professionals, neto_global: 2.5, direccion: estable,
+     patron: 'recursos humanos|talento humano|gestion humana'}
+  - {familia: Abogados, rol_informe: Abogados, original: Lawyers, neto_global: 0.6, neto_colombia: -4, direccion: estable,
+     patron: 'abogad'}
+  - {familia: Docentes, rol_informe: Docentes de secundaria, original: Secondary education teachers, neto_global: 6.7, direccion: estable,
+     patron: 'docente|profesor|instructor|tutor'}
+  - {familia: Operarios de producción, rol_informe: Trabajadores de ensamble y fábrica, original: Assembly and factory workers, neto_global: 2.6, direccion: estable,
+     patron: 'operari[oa]'}
+  - {familia: Vigilancia, rol_informe: Guardas de seguridad, original: Security guards, neto_global: 5.0, direccion: estable,
+     patron: 'vigilante|guarda de seguridad|guarda'}
+  - {familia: Aseo y servicios generales, rol_informe: Aseadores de edificios, original: Janitors and other building cleaners, neto_global: 6.1, direccion: estable,
+     patron: 'servicios generales|aseo|aseador|limpieza'}
+
+cabecera:
+  empleo:
+    creados_millones: 217
+    desplazados_millones: 128
+    neto_millones: 89
+    creados_pct: 15
+    desplazados_pct: 9
+    rotacion_pct: 23
+    base: "1.480 millones de empleos formales, 48 % del empleo mundial"
+    pagina: 27
+  ia_tendencia_pct: {global: 60, colombia: 61, pagina: "13 y 135"}
+  ia_empleo: {creados_millones: 19, desplazados_millones: 18, neto_millones: 0.4, pagina: 29}
+  habilidades_que_cambian_pct: {global: 40, colombia: 45, pagina: "7 y 135"}
+  despliegue_ia_roles:
+    pagina: "95 y 96"
+    todos: {aumenta: 40, automatiza: 38}
+    en_crecimiento: {aumenta: 44, automatiza: 35}
+    estables: {aumenta: 49, automatiza: 32}
+    en_declive: {aumenta: 27, automatiza: 48}
+  transiciones:
+    pagina: "7, 73 y 77"
+    roles_afines_que_tambien_caen_pct: 44
+    rutas_que_exigen_formacion_pct: 96
+
+colombia:
+  pagina: "135 y 136"
+  habilidades_que_cambian_pct: 45
+  rotacion_pct: 21
+  capital_humano_restriccion_pct: 74
+  roles:
+    - [Especialistas en IA y aprendizaje automático, 41, 38]
+    - [Abogados, -4, 1]
+    - [Auxiliares de contabilidad y nómina, -16, -21]
+    - [Digitadores, -19, -25]
+    - [Asistentes administrativos, -20, -22]
+    - [Trabajadores de servicio al cliente, -24, -16]
+  habilidades_base:
+    - ["Aplicación de IA, automatización y datos", 63, 52]
+    - [Pensamiento analítico y sistémico, 59, 45]
+    - ["Agilidad, flexibilidad y resiliencia", 55, 46]
+    - [Liderazgo e influencia social, 50, 39]
+    - [Servicio al cliente, 47, 31]
+  habilidades_en_aumento:
+    - ["Aplicación de IA, automatización y datos", 85, 80]
+    - [Alfabetización en IA, 83, 82]
+    - [Ciberseguridad y redes, 71, 68]
+    - [Pensamiento creativo, 70, 62]
+    - [Alfabetización tecnológica (sin IA), 68, 64]
+
+formacion:
+  pagina: "58 y 136"
+  colombia: {no_necesita: 36, se_actualiza_en_su_cargo: 33, se_actualiza_y_se_reubica: 19, no_la_recibira: 12}
+  global: {no_necesita: 36, se_actualiza_en_su_cargo: 31, se_actualiza_y_se_reubica: 19, no_la_recibira: 14}
+
+horas:
+  # Recuadro 3.2, p. 38, con datos de Coursera. El informe no dice si las
+  # horas se acumulan entre niveles.
+  - {habilidad: Alfabetización en IA, inicial: 7, avanzado: 20}
+  - {habilidad: "Aplicación de IA, automatización y datos", inicial: 136, intermedio: 270, avanzado: 143}
+
+citas:
+  - {es: "Los empleadores prevén transformación de la fuerza laboral, más que expansión o reducción de plantilla.", pagina: 7}
+  - {es: "Una comprensión amplia de la IA puede construirse rápido y a escala.", pagina: 38}
+  - {es: "Los empleadores ofrecen menos formación justo en los roles donde más puede necesitarse.", pagina: 60}
+  - {es: "Los cajeros, el rol que más cae en número, no tienen ningún rol afín que esté creciendo.", pagina: 73}
+  - {es: "El acceso a herramientas de IA no generará, por sí solo, mejoras sostenidas de productividad.", pagina: 98}
+
+limites:
+  - "Es una encuesta de expectativas a mediados de 2026, no una medición ni un pronóstico. Responden directivos de empresas de 500 empleados o más."
+  - "El informe deja por fuera, de forma expresa, a las empresas pequeñas y al sector informal, que en Bogotá son la mayor parte del empleo."
+  - "Los resultados de Colombia son de grandes empresas con operación en el país, muchas multinacionales. El informe no dice cuántas respondieron; el mínimo para publicar un país es 20."
+  - "El perfil de Colombia solo trae seis cargos. Para los demás se usa la expectativa global."
+  - "Las cifras por cargo no están impresas en el informe: se midieron sobre el gráfico."
+  - "Los cargos de los avisos se asignaron a los del informe por palabras del título. Es una equivalencia gruesa."

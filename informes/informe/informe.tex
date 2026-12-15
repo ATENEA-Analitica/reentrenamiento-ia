@@ -70,11 +70,15 @@
 
 \item \textbf{La brecha por nivel de estudios.} Piden una de estas habilidades el 54,2\,\% de las vacantes para universitarios y el 42,8\,\% de las de técnicos y tecnólogos, frente al 12,5\,\% de las de educación media.
 
-\item \textbf{Lo que falta.} Este informe responde la mitad de la pregunta. Dice qué pide el mercado; no dice si los cursos actuales lo cubren. Esa segunda tarea necesita información de la oferta que todavía no se tiene.
+\item \textbf{Hacia dónde va.} El 17,8\,\% de las vacantes de hoy, y el 35,9\,\% de los puestos, está en cargos que los grandes empleadores esperan reducir a 2032. Son justo los cargos donde la IA ya hace buena parte del trabajo: el 41,2\,\% de esas vacantes pide una tarea con apoyo alto de la IA, frente al 16,3\,\% en los cargos que crecen.
+
+\item \textbf{La oferta abierta.} Con la guía de Academia Atenea se validaron 68 recursos educativos abiertos de 217 revisados. Cubren bien lo técnico y mal lo que más se pide: para contabilidad, ventas y atención al cliente casi no hay recursos que enseñen la tarea con IA sin pagar una herramienta.
+
+\item \textbf{Lo que falta.} El catálogo de cursos de Academia Atenea. Sin él se sabe qué pide el mercado y qué existe abierto, pero no qué cubre la oferta propia.
 
 \end{itemize}
 
-\textit{Dos advertencias. Lo que la IA puede mejorar es una estimación de lectura, no una medición. Y las lecturas para la oferta que aparecen al final son propuestas para discutir, no decisiones.}
+\textit{Tres advertencias. Lo que la IA puede mejorar es una estimación de lectura, no una medición. La mirada a 2032 es la expectativa de grandes empleadores, no un pronóstico. Y las lecturas para la oferta son propuestas para discutir, no decisiones.}
 
 \newpage\tableofcontents\newpage
 
@@ -91,8 +95,8 @@ El trabajo completo tiene dos tareas. Este documento avanza en la primera y deja
 \textbf{Tarea 1. Levantar la información de afuera} & \textbf{Tarea 2. Entender los cursos} \\
 \midrule
 Qué pide el mercado laboral y hacia dónde va. & Qué enseña hoy la oferta y cuánto de esa demanda cubre. \\[3pt]
-\textit{Estado: avanzada en esta prueba de concepto.} & \textit{Estado: por hacer; aún no hay datos de la oferta.} \\[3pt]
-Vacantes del Servicio Público de Empleo leídas completas, informes de prospectiva resumidos y comparación con otras mediciones del país. & Reunir el catálogo de cursos y sus contenidos, leerlos con la misma pregunta que los avisos y cruzar oferta con demanda. \\
+\textit{Estado: avanzada en esta prueba de concepto.} & \textit{Estado: empezada con recursos abiertos; falta el catálogo propio.} \\[3pt]
+Vacantes del Servicio Público de Empleo leídas completas, cruce con el Future of Jobs Report 2027 para la mirada a 2032 y comparación con otras mediciones del país. & Búsqueda de recursos educativos abiertos con la guía de Academia Atenea, ya cruzada con la demanda. Falta reunir el catálogo de cursos y leerlo con la misma pregunta que los avisos. \\
 \bottomrule
 \end{tabularx}\end{center}
 
@@ -420,6 +424,141 @@ Controlar presupuestos & 711 & Pedirle al asistente de la hoja de cálculo que a
 
 \bottomrule\caption{Las quince habilidades con apoyo alto de IA que aparecen en más vacantes.}\end{longtable}}
 
+\section{Hacia dónde va: los cargos y las habilidades a 2032}
+
+La objeción más fuerte a la primera versión de este trabajo fue que no tenía visión de futuro. La objeción es correcta: las vacantes son una foto de dos meses y una foto no dice hacia dónde se mueve nada. Lo que no se sigue de ahí es que haya que cambiar de fuente. Lo que hace falta es poner la foto al lado de una expectativa, y ver qué parte de lo que hoy se pide está en el camino de lo que viene.
+
+La expectativa sale del \textit{Future of Jobs Report 2027} del Foro Económico Mundial, que pregunta a 1.568 grandes empleadores de 55 economías qué esperan entre 2027 y 2032. Para cada cargo, el informe da el cambio neto esperado: el empleo que se crea menos el que se desplaza. Aquí se asignó cada vacante a una familia de cargos por las palabras de su título y se cruzó con esa cifra.
+
+\recuadro{\textbf{Los cargos que más se van a reducir son los que más se benefician hoy de la IA.} En las familias de cargos que caen, el 41,2\,\% de las vacantes pide una tarea con apoyo alto de la IA. En las que crecen, el 16,3\,\%.}
+
+\par\medskip\noindent \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}17,8\,\%}\\[2pt]{\footnotesize de las vacantes de hoy está en cargos que se espera reducir}}\hfill \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}35,9\,\%}\\[2pt]{\footnotesize de los puestos ofrecidos está en esos cargos}}\hfill \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}16,7\,\%}\\[2pt]{\footnotesize de las vacantes está en cargos que se espera que crezcan}}\hfill \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}45\,\%}\\[2pt]{\footnotesize de las habilidades base cambiará en Colombia a 2032}}\par\medskip
+
+\subsection{Los cargos de hoy frente a lo que se espera de ellos}
+
+La figura ordena las familias de cargos por el cambio neto esperado. Se usa la cifra de Colombia en los seis cargos que el informe mide para el país y la global en los demás. Al lado de cada barra está el número de vacantes abiertas hoy.
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, bar shift=0pt, width=0.42\textwidth, height=20.4cm, bar width=5.6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37}, yticklabels={{Especialistas en IA y aprendizaje automático (Col.)},{Seguridad informática},{Enfermería},{Analistas e ingenieros de datos},{Ingenieros},{Mercadeo digital},{Técnicos y auxiliares de salud},{Cocina},{Construcción},{Ejecutivos de cuenta y representantes de ventas},{Gestión de proyectos},{Especialistas de logística y cadena de suministro},{Médicos},{Conductores de carga y reparto},{Mecánicos y técnicos de mantenimiento},{Psicología},{Soporte técnico de sistemas},{Desarrollo de software},{Meseros y baristas},{Docentes},{Aseo y servicios generales},{Vigilancia},{Domiciliarios y mensajeros},{Operarios de producción},{Recursos humanos},{Vendedores y asesores comerciales},{Abogados (Col.)},{Contadores y auditores},{Reclutamiento y selección},{Ventas puerta a puerta y en calle},{Ventas por teléfono y telemercadeo},{Cajeros},{Auxiliares contables, de nómina, cartera y facturación (Col.)},{Asistentes administrativos, secretarias y recepción (Col.)},{Desarrollo web y pruebas de software},{Servicio al cliente y centros de contacto (Col.)},{Almacenistas y auxiliares de inventario}}, yticklabel style={font=\footnotesize, align=right, text width=9.4cm},
+xmin=-32, xmax=62, axis x line=none, axis y line*=left, y axis line style={draw=none}, tick style={draw=none},
+enlarge y limits={abs=0.55}, extra x ticks={0}, extra x tick labels={}, extra x tick style={grid=major, major grid style={draw=black!35}},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70}]
+\addplot[fill=atnaranja, draw=none, nodes near coords style={anchor=west}] coordinates {(-9.7,28) [] (-9.7,29) [] (-13.7,30) [] (-14.2,31) [] (-15.5,32) [] (-16.0,33) [] (-20.0,34) [] (-21.8,35) [] (-24.0,36) [] (-24.6,37) []};
+\addplot[draw=none, fill=none, nodes near coords style={anchor=west}] coordinates {(0,28) [$-$9,7\,\% · 914 vac.] (0,29) [$-$9,7\,\% · 238 vac.] (0,30) [$-$13,7\,\% · 872 vac.] (0,31) [$-$14,2\,\% · 2.642 vac.] (0,32) [$-$15,5\,\% · 1.014 vac.] (0,33) [$-$16\,\% · 1.506 vac.] (0,34) [$-$20\,\% · 1.575 vac.] (0,35) [$-$21,8\,\% · 118 vac.] (0,36) [$-$24\,\% · 6.350 vac.] (0,37) [$-$24,6\,\% · 770 vac.]};
+\addplot[fill=black!30, draw=none, nodes near coords style={anchor=west}] coordinates {(7.7,17) [$+$7,7\,\% · 387 vac.] (7.6,18) [$+$7,6\,\% · 449 vac.] (7.5,19) [$+$7,5\,\% · 695 vac.] (6.7,20) [$+$6,7\,\% · 731 vac.] (6.1,21) [$+$6,1\,\% · 1.300 vac.] (5.0,22) [$+$5\,\% · 729 vac.] (4.7,23) [$+$4,7\,\% · 1.004 vac.] (2.6,24) [$+$2,6\,\% · 4.485 vac.] (2.5,25) [$+$2,5\,\% · 668 vac.]};
+\addplot[fill=black!30, draw=none, nodes near coords style={anchor=west}] coordinates {(-1.9,26) [] (-4.0,27) []};
+\addplot[draw=none, fill=none, nodes near coords style={anchor=west}] coordinates {(0,26) [$-$1,9\,\% · 6.505 vac.] (0,27) [$-$4\,\% · 275 vac.]};
+\addplot[fill=atazul, draw=none, nodes near coords style={anchor=west}] coordinates {(41.0,1) [$+$41\,\% · 103 vac.] (33.4,2) [$+$33,4\,\% · 140 vac.] (32.8,3) [$+$32,8\,\% · 2.145 vac.] (25.0,4) [$+$25\,\% · 251 vac.] (18.3,5) [$+$18,3\,\% · 286 vac.] (17.5,6) [$+$17,5\,\% · 161 vac.] (17.3,7) [$+$17,3\,\% · 1.307 vac.] (17.3,8) [$+$17,3\,\% · 1.222 vac.] (14.9,9) [$+$14,9\,\% · 752 vac.] (14.5,10) [$+$14,5\,\% · 1.453 vac.] (13.7,11) [$+$13,7\,\% · 141 vac.] (13.7,12) [$+$13,7\,\% · 208 vac.] (12.6,13) [$+$12,6\,\% · 731 vac.] (10.6,14) [$+$10,6\,\% · 3.125 vac.] (10.4,15) [$+$10,4\,\% · 2.753 vac.] (10.2,16) [$+$10,2\,\% · 314 vac.]};
+\end{axis}
+\end{tikzpicture}
+\caption{Cambio neto esperado del empleo a 2032 por familia de cargos, y vacantes abiertas hoy en Bogotá y Cundinamarca. Naranja: cargos que se reducen. Azul: cargos que crecen. Gris: estables. Fuente del cambio neto: Future of Jobs Report 2027, figura 2.2 y perfil de Colombia.}\end{figure}
+
+El dato no es que haya cargos que caen: eso lo dice el informe para todo el mundo. El dato es cuánto pesan en Bogotá. Son 16.156 vacantes, y como los centros de contacto contratan por cientos, concentran más de un tercio de los puestos ofrecidos. Lo que crece, en cambio, es sobre todo presencial: enfermería, cocina, mantenimiento, conducción. Los cargos digitales que encabezan el crecimiento en el mundo casi no aparecen todavía.
+
+\subsection{Dónde coinciden la caída y la IA}
+
+La tabla muestra, para las familias que se reducen, cuántas vacantes piden una habilidad con apoyo alto de la IA y qué nivel de estudios exigen. Ahí está el público del reentrenamiento.
+
+\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.32\textwidth} R{0.08\textwidth} R{0.09\textwidth} R{0.09\textwidth} R{0.11\textwidth} >{\raggedright\arraybackslash}X@{}}\toprule
+
+\textbf{Familia de cargos} & \textbf{Neto 2032} & \textbf{Vacantes} & \textbf{Puestos} & \textbf{Con apoyo alto de IA} & \textbf{Nivel más pedido} \\ \midrule
+
+Servicio al cliente y centros de contacto & $-$24\,\% & 6.350 & 254.572 & 38,3\,\% & media \\[2pt]
+
+Ventas por teléfono y telemercadeo & $-$14,2\,\% & 2.642 & 137.488 & 16,7\,\% & media \\[2pt]
+
+Asistentes administrativos, secretarias y recepción & $-$20\,\% & 1.575 & 19.641 & 60,8\,\% & técnico o tecnólogo \\[2pt]
+
+Auxiliares contables, de nómina, cartera y facturación & $-$16\,\% & 1.506 & 4.179 & 85,1\,\% & técnico o tecnólogo \\[2pt]
+
+Cajeros & $-$15,5\,\% & 1.014 & 13.654 & 14,3\,\% & media \\[2pt]
+
+Contadores y auditores & $-$9,7\,\% & 914 & 2.481 & 67,0\,\% & universitario \\[2pt]
+
+Ventas puerta a puerta y en calle & $-$13,7\,\% & 872 & 10.354 & 22,6\,\% & media \\[2pt]
+
+Almacenistas y auxiliares de inventario & $-$24,6\,\% & 770 & 4.528 & 33,6\,\% & media \\[2pt]
+
+Reclutamiento y selección & $-$9,7\,\% & 238 & 658 & 51,3\,\% & universitario \\[2pt]
+
+\bottomrule\end{tabularx}\end{center}
+
+\subsection{Colombia frente al mundo}
+
+El perfil de Colombia trae seis cargos. En cinco se espera caída, y en servicio al cliente la caída esperada es mayor que en el mundo. Es también una de las cinco habilidades base que los empleadores del país declaran hoy: se pide la habilidad y se espera reducir el cargo.
+
+\begin{center}\small\begin{tabularx}{0.78\textwidth}{@{}X R{0.14\textwidth} R{0.14\textwidth}@{}}\toprule
+
+\textbf{Cargo} & \textbf{Colombia} & \textbf{Mundo} \\ \midrule
+
+Especialistas en IA y aprendizaje automático & $+$41\,\% & $+$38\,\% \\
+
+Abogados & $-$4\,\% & $+$1\,\% \\
+
+Auxiliares de contabilidad y nómina & $-$16\,\% & $-$21\,\% \\
+
+Digitadores & $-$19\,\% & $-$25\,\% \\
+
+Asistentes administrativos & $-$20\,\% & $-$22\,\% \\
+
+Trabajadores de servicio al cliente & $-$24\,\% & $-$16\,\% \\
+
+\bottomrule\end{tabularx}\end{center}
+
+De cada 100 trabajadores en Colombia, según los empleadores, 36 no necesitarán formación a 2032, 33 se actualizarán en su cargo, 19 se actualizarán para cambiar de cargo y 12 la necesitarán y no la recibirán.
+
+\subsection{Las habilidades: lo que se pide hoy y lo que viene}
+
+Para las habilidades se hizo la misma operación. El informe dice qué proporción de empleadores espera que cada habilidad aumente, menos los que esperan que disminuya. Las vacantes dicen en qué porcentaje de los avisos aparece hoy. La distancia entre las dos columnas es la agenda de formación.
+
+\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.36\textwidth} R{0.12\textwidth} R{0.13\textwidth} X@{}}\toprule
+
+\textbf{Habilidad del informe} & \textbf{Aumento neto a 2032} & \textbf{Vacantes que la piden hoy} & \textbf{Cómo se midió en los avisos} \\ \midrule
+
+Alfabetización en IA & $+$77 & 0,6\,\% & avisos que escriben «inteligencia artificial» \\[2pt]
+
+Aplicación de IA, automatización y datos & $+$75 & 2,7\,\% & avisos que nombran IA, automatización o trabajo con datos \\[2pt]
+
+Ciberseguridad y redes & $+$63 & 0,9\,\% & Monitorear alertas y responder a incidentes \\[2pt]
+
+Alfabetización tecnológica (sin IA) & $+$58 & 19,5\,\% & Usar y construir programas informáticos \\[2pt]
+
+Agilidad, flexibilidad y resiliencia & $+$57 & 28,9\,\% & Cualidades personales dichas en fórmula \\[2pt]
+
+Pensamiento analítico y sistémico & $+$53 & 13,0\,\% & Analizar información y hacer seguimiento \\[2pt]
+
+Curiosidad y aprendizaje permanente & $+$50 & 4,1\,\% & Ganas de aprender y formación en el cargo \\[2pt]
+
+Liderazgo e influencia social & $+$49 & 16,1\,\% & Mandar, planear y coordinar \\[2pt]
+
+Colaboración & $+$44 & 28,9\,\% & Cualidades personales dichas en fórmula \\[2pt]
+
+\midrule\multicolumn{4}{@{}l}{\textit{Se piden mucho hoy y no se espera que crezcan}} \\[2pt]
+
+Manejar y procesar materiales & 0 & 23,9\,\% & Abastecer, mover y contar mercancía \\[2pt]
+
+Construir e instalar & 0 & 13,5\,\% & Oficios de manos y materiales \\[2pt]
+
+Operar equipos y maquinaria & $+$3 & 12,1\,\% & Operar máquinas y conducir vehículos \\[2pt]
+
+\bottomrule\end{tabularx}\end{center}
+
+No emergieron como categoría en los avisos: pensamiento creativo ($+$55), sistemas autónomos ($+$39), diseño y experiencia de usuario ($+$29), sistemas de energía y ambiente ($+$28), gestión de energía y servicios públicos ($+$17), programación ($+$12).
+
+\subsection{Qué se desprende}
+
+\begin{enumerate}\item \textbf{Una de cada seis vacantes de hoy está en un cargo que los empleadores esperan reducir.} Son 16.156 vacantes (17,8 \%) y más de un tercio de los puestos ofrecidos (35,9 \%), porque los centros de contacto contratan por cientos. Solo con los cinco cargos en caída que el informe mide para Colombia ya son 9.779 vacantes.\item \textbf{Los cargos que caen son justo donde la IA ya hace buena parte del trabajo.} En las familias de cargos que caen, el 41,2 \% de las vacantes pide una habilidad con apoyo alto de la IA. En las que crecen, el 16,3 \%. La misma tecnología que explica la caída es la que hay que aprender a usar para quedarse o moverse.\item \textbf{El reentrenamiento tiene un público con nombre.} Servicio al cliente y centros de contacto (6.350 vacantes; en Colombia los empleadores esperan una caída neta de 24 \%), ventas por teléfono, asistentes administrativos, auxiliares contables y cajeros. Son sobre todo cargos de educación media y técnica.\item \textbf{Lo que crece en Bogotá es sobre todo presencial, no digital.} Enfermería, cocina, mantenimiento, conducción y construcción suman la mayor parte de las vacantes en familias que crecen. Los cargos digitales que más crecen en el mundo (IA, datos y seguridad informática) son 494 vacantes, el 0,5 \%.\item \textbf{Las habilidades que más van a crecer casi no se piden todavía.} La alfabetización en IA es la habilidad con mayor aumento esperado y solo el 0,6 \% de los avisos la nombra. Ciberseguridad aparece en menos del 1 \% y el pensamiento creativo no emergió como categoría. En cambio, manejar materiales y operar equipos se piden mucho y no se espera que crezcan.\item \textbf{Empezar es rápido; aplicar toma más.} Según el informe, la alfabetización en IA de nivel inicial toma 7 horas y la aplicación de IA y datos, 136. Es compatible con una ruta de dos escalones: un curso corto para todos y uno aplicado al oficio.\item \textbf{Hay un grupo que nadie va a formar.} De cada 100 trabajadores en Colombia, 64 necesitarán formación a 2032 y 12 no la recibirán. El informe además deja por fuera a las empresas pequeñas y al sector informal. Ese es el espacio natural de la oferta pública.\end{enumerate}
+
+De ahí salen tres rutas de formación. Se proponen para la discusión, no como decisiones.
+
+\begin{itemize}\item \textbf{Actualizarse en el cargo.} Para quien sigue en un cargo de oficina o de atención: aprender a hacer con IA las tareas que ya hace (reportes, hojas de cálculo, redacción, respuestas a clientes). Es la ruta que el informe prevé para 33 de cada 100 trabajadores en Colombia.\item \textbf{Prepararse para moverse.} Para quien está en un cargo que se reduce: sumar a la IA aplicada las habilidades que los empleadores dicen que más van a pedir (pensamiento analítico, ciberseguridad básica, manejo de datos). El informe advierte que el 96 \% de las rutas hacia cargos que crecen exige formación.\item \textbf{Alfabetización para todos.} Siete horas de nivel inicial según el informe. Es el primer escalón y el de menor costo, y hay recursos abiertos de calidad para armarlo.\end{itemize}
+
+\subsection*{Qué no dice este cruce}
+
+\begin{itemize}\item Es una encuesta de expectativas a mediados de 2026, no una medición ni un pronóstico. Responden directivos de empresas de 500 empleados o más.\item El informe deja por fuera, de forma expresa, a las empresas pequeñas y al sector informal, que en Bogotá son la mayor parte del empleo.\item Los resultados de Colombia son de grandes empresas con operación en el país, muchas multinacionales. El informe no dice cuántas respondieron; el mínimo para publicar un país es 20.\item El perfil de Colombia solo trae seis cargos. Para los demás se usa la expectativa global.\item Las cifras por cargo no están impresas en el informe: se midieron sobre el gráfico.\item Los cargos de los avisos se asignaron a los del informe por palabras del título. Es una equivalencia gruesa.\end{itemize}
+
 \section{Los avisos que ya nombran la IA}
 
 La demanda explícita es pequeña, pero no es inútil: muestra cómo empieza a pedirse la IA cuando el empleador ya sabe nombrarla. 518 vacantes (0,6\,\%) piden algo que nombra la inteligencia artificial. Si se suman las que piden automatización (894) y trabajo con datos como Power BI, SQL o Python (1.476), son 2.449 vacantes, el 2,7\,\%.
@@ -697,39 +836,101 @@ De los resultados se desprenden las siguientes lecturas. Se proponen como punto 
 
 \begin{enumerate}\item La demanda de formación en IA no está en los avisos que la nombran (0,6\%), sino en las habilidades de oficina que ya se piden: 3 de cada 10 vacantes exigen al menos una tarea en la que la IA de uso general hace hoy buena parte del trabajo.\item El primer candidato a curso es IA para hojas de cálculo, datos y reportes: 15\% de las vacantes piden Excel, informes, indicadores o manejo de bases de datos. Lo piden sobre todo cargos de auxiliar y analista contable y administrativo, de nivel técnico y universitario.\item El segundo es IA para redactar, resumir y manejar documentos (8,5\%): ofimática, validación de documentos, contratos y respuestas escritas. Tiene el público más técnico y tecnólogo.\item Siguen tres temas aplicados a un oficio: contabilidad y nómina (4,6\%), ventas y contenido (4,0\%) y atención por canales escritos (3,6\%). En estos dos últimos el público es sobre todo de educación media, la población más numerosa del mercado.\item La brecha por nivel es grande: la mitad de las vacantes para universitarios y 43\% de las de técnicos y tecnólogos piden una habilidad con apoyo alto de IA, frente a 12,5\% de las de educación media. Un curso de entrada para media tendría que partir de la atención al cliente y la venta, no de Excel.\item En temas como planeación, logística, normas, mantenimiento y salud la IA ayuda a preparar o consultar, pero el núcleo del trabajo es presencial o de responsabilidad propia. Sirven más como módulos dentro de otra formación que como cursos aparte.\item Estas cifras son una estimación de lectura: los lectores juzgaron cada grupo de habilidades por lo que la IA de uso general hace hoy. Conviene que alguien que conozca los oficios revise la clasificación antes de usarla para decidir la oferta.\end{enumerate}
 
-\section{Lo que sigue: saber si los cursos cubren esta demanda}
+\section{La oferta: qué existe ya y qué falta}
 
-Hasta aquí se levantó la información de afuera. Con ella se puede decir qué pide el mercado, pero no si Academia Atenea ya lo ofrece. Para eso hay que mirar hacia adentro: qué enseñan hoy los cursos y cuánto de esta demanda atienden. De eso todavía no hay datos, y sin ellos cualquier afirmación sobre brechas sería una suposición.
+Hasta aquí se levantó la información de afuera. Con ella se puede decir qué pide el mercado, pero no si la oferta lo atiende. Esa segunda tarea ya empezó por donde se podía: se aplicó la guía de búsqueda y evaluación de recursos educativos abiertos de Academia Atenea y cada recurso encontrado se puso al lado de la demanda.
 
-\textbf{Qué información se necesita, por cada curso de la oferta:}
+La búsqueda no reemplaza el catálogo de cursos propio, que sigue sin levantarse. Responde una pregunta previa: para cada tema que el mercado pide, ¿existe ya algo abierto, en español y de fuente verificable, con lo que se pueda enseñar?
 
-\begin{itemize}\item nombre, contenidos y resultados de aprendizaje;\item a quién va dirigido y qué nivel de estudios supone;\item duración y modalidad;\item cupos, inscritos y personas que terminan;\item quién lo dicta y desde cuándo.\end{itemize}
+\par\medskip\noindent \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}68}\\[2pt]{\footnotesize recursos abiertos validados, de 217 revisados}}\hfill \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}138}\\[2pt]{\footnotesize búsquedas en cinco áreas}}\hfill \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}43}\\[2pt]{\footnotesize enseñan a usar o construir IA}}\hfill \parbox[t]{0.220\textwidth}{\raggedright{\fontsize{21}{23}\selectfont\bfseries\color{atazul}10}\\[2pt]{\footnotesize son colombianos}}\par\medskip
 
-\textbf{Qué se haría con ella:} leer cada curso con la misma pregunta abierta (¿qué enseña a hacer?), ponerlo al lado de los temas de demanda, y marcar qué demanda tiene curso, cuál no, y qué cursos no tienen demanda visible. También ver si el nivel del curso coincide con el nivel de quienes piden la habilidad.
+\subsection{Cómo se buscó}
 
-El resultado tendría esta forma. La mitad de la tabla ya existe; la otra mitad es la segunda tarea.
+Se siguió la guía: contenido en español, fuente institucional verificable, acceso libre, publicación reciente y contenido didáctico; sin redes sociales, blogs personales, artículos de investigación ni recursos de pago. Cada recurso incluido se abrió para comprobar la dirección, el idioma, la gratuidad, la institución y la fecha. Se buscó en las cuatro áreas temáticas de la guía y en una quinta, IA de uso general aplicada al trabajo de oficina y a los oficios, que la guía no tiene y que se añadió porque ahí está la demanda de las vacantes.
 
-\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.33\textwidth} R{0.13\textwidth} X L{0.14\textwidth} L{0.12\textwidth}@{}}\toprule
+\begin{center}\small\begin{tabularx}{0.9\textwidth}{@{}X R{0.13\textwidth} R{0.13\textwidth} R{0.13\textwidth}@{}}\toprule
 
-\textbf{Tema de formación} & \textbf{Vacantes que lo piden} & \textbf{Quién lo necesita} & \textbf{Cursos que lo cubren} & \textbf{Brecha} \\ \midrule
+\textbf{Área de búsqueda} & \textbf{Búsquedas} & \textbf{Revisados} & \textbf{Incluidos} \\ \midrule
 
-Hojas de cálculo, datos y reportes & 15,0\,\% & universitario y técnico o tecnólogo & \textit{\color{atgris}por levantar} & \textit{\color{atgris}por calcular} \\[2pt]
+Ciencia y análisis de datos & 26 & 43 & 14 \\
 
-Redactar, resumir y manejar documentos & 8,5\,\% & técnico o tecnólogo y universitario & \textit{\color{atgris}por levantar} & \textit{\color{atgris}por calcular} \\[2pt]
+Machine learning y modelado & 28 & 39 & 14 \\
 
-Contabilidad, nómina y gestión de personal & 4,6\,\% & técnico o tecnólogo y universitario & \textit{\color{atgris}por levantar} & \textit{\color{atgris}por calcular} \\[2pt]
+Programación y sistemas & 23 & 38 & 14 \\
 
-Vender, mercadear y crear contenido & 4,0\,\% & media y técnico o tecnólogo & \textit{\color{atgris}por levantar} & \textit{\color{atgris}por calcular} \\[2pt]
+Ciberseguridad y privacidad & 26 & 41 & 13 \\
 
-Atender y responder a clientes & 3,6\,\% & media y técnico o tecnólogo & \textit{\color{atgris}por levantar} & \textit{\color{atgris}por calcular} \\[2pt]
+IA aplicada al trabajo de oficina y a los oficios (ampliación en prueba) & 35 & 56 & 13 \\
 
-Programar, automatizar y dar soporte técnico & 2,7\,\% & universitario y técnico o tecnólogo & \textit{\color{atgris}por levantar} & \textit{\color{atgris}por calcular} \\[2pt]
+\midrule \textbf{Total} & 138 & 217 & 68 \\ \bottomrule\end{tabularx}\end{center}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.55\textwidth, height=5.1cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3,4,5,6,7}, yticklabels={{Ruta o módulo interactivo},{Curso en línea},{Guía o material descargable},{Tutorial o ejercicios con código},{Video},{Libro web},{Simulador}}, yticklabel style={font=\footnotesize, align=right, text width=5.6cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atazul, draw=none] coordinates {(28.00,1) [28] (18.00,2) [18] (8.00,3) [8] (5.00,4) [5] (5.00,5) [5] (3.00,6) [3] (1.00,7) [1]};
+\end{axis}
+\end{tikzpicture}
+\caption{Recursos incluidos por tipo.}\end{figure}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[xbar, width=0.55\textwidth, height=2.9cm, bar width=6pt, y dir=reverse,
+ytick={1,2,3}, yticklabels={{Planificación y diseño digital},{Gobernanza y uso de los datos},{Gestión y ejecución digital}}, yticklabel style={font=\footnotesize, align=right, text width=5.6cm},
+xmin=0, axis x line=none, axis y line*=left, y axis line style={draw=black!35}, tick style={draw=none},
+enlarge x limits={upper, value=0.16}, enlarge y limits={abs=0.55},
+nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70, anchor=west},
+reverse legend, legend style={at={(0.5,1.02)}, anchor=south, legend columns=-1, draw=none, font=\footnotesize, /tikz/every even column/.append style={column sep=8pt}},
+legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.1cm);}]
+\addplot[fill=atazul, draw=none] coordinates {(16.00,1) [16] (26.00,2) [26] (26.00,3) [26]};
+\end{axis}
+\end{tikzpicture}
+\caption{Recursos incluidos por área de competencia del marco de Unesco que usa Academia Atenea.}\end{figure}
+
+\subsection{La demanda frente a lo que ya existe abierto}
+
+La tabla es la que la versión anterior de este informe dejaba vacía. Para cada tema de formación muestra cuántos recursos abiertos enseñan a hacer esa tarea con IA y cuántos se pueden practicar sin pagar una herramienta. La columna de los cursos propios sigue por levantar.
+
+\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.29\textwidth} R{0.10\textwidth} R{0.10\textwidth} R{0.11\textwidth} >{\raggedright\arraybackslash}X L{0.12\textwidth}@{}}\toprule
+
+\textbf{Tema de formación} & \textbf{Vacantes que lo piden} & \textbf{Recursos con IA} & \textbf{Sin herramienta de pago} & \textbf{Cobertura abierta} & \textbf{Cursos propios} \\ \midrule
+
+Hojas de cálculo, datos y reportes & 15,0\,\% & 12 & 9 & con cobertura & \textit{\color{atgris}por levantar} \\[2pt]
+
+Redactar, resumir y manejar documentos & 8,5\,\% & 7 & 7 & con cobertura & \textit{\color{atgris}por levantar} \\[2pt]
+
+Contabilidad, nómina y gestión de personal & 4,6\,\% & 2 & 0 & solo con herramienta de pago & \textit{\color{atgris}por levantar} \\[2pt]
+
+Vender, mercadear y crear contenido & 4,0\,\% & 4 & 2 & cobertura escasa & \textit{\color{atgris}por levantar} \\[2pt]
+
+Atender y responder a clientes & 3,6\,\% & 3 & 1 & cobertura escasa & \textit{\color{atgris}por levantar} \\[2pt]
+
+Programar, automatizar y dar soporte técnico & 2,7\,\% & 13 & 11 & con cobertura & \textit{\color{atgris}por levantar} \\[2pt]
 
 \bottomrule\end{tabularx}\end{center}
 
-\textbf{Preguntas que esta segunda tarea permitiría responder:}
+\subsection{Qué deja ver esta primera búsqueda}
 
-\begin{itemize}\item ¿Qué parte de la demanda de habilidades con apoyo de IA ya tiene un curso que la atienda?\item ¿Qué temas con demanda grande no tienen ningún curso?\item ¿Hay cursos de IA pensados para universitarios cuando una parte grande de la demanda es de técnicos, tecnólogos y educación media?\item ¿Conviene crear cursos nuevos o agregar un módulo de IA a cursos que ya existen, como los de Excel, contabilidad o servicio al cliente?\item ¿Qué cursos enseñan IA en abstracto, sin conectarla con una tarea que el mercado pida?\end{itemize}
+Las siguientes lecturas se proponen para discutir con el equipo pedagógico. No son decisiones.
+
+\begin{enumerate}\item \textbf{La guía busca donde hay menos demanda.} Las cuatro áreas temáticas de la guía son técnicas: datos, aprendizaje automático, programación y ciberseguridad. Ahí aparecieron 55 de los 68 recursos. Pero las vacantes piden sobre todo tareas de oficina: programar y dar soporte técnico pesa 2,7 \% de las vacantes, frente a 15 \% de hojas de cálculo y reportes y 8,5 \% de redacción y documentos.\item \textbf{Lo que el mercado más pide tiene la oferta abierta más débil.} Para contabilidad, nómina y personal solo hay dos recursos que enseñan a usar IA, y los dos exigen una herramienta de pago para practicar. Para atender clientes por escrito y para vender hay muy poco que sirva sin pagar. Ninguno trata la norma colombiana.\item \textbf{Casi todo lo aplicado al oficio es de un proveedor.} Una de cada tres inclusiones es de Microsoft (23 de 68). Se puede leer gratis, pero una parte pide una licencia de pago para hacer los ejercicios. Depender de eso ata la formación a una herramienta que el estudiante quizá no tiene.\item \textbf{Colombia casi no tiene recursos abiertos permanentes.} Solo 10 de 68 son colombianos. El SENA, el Ministerio TIC y la Cámara de Comercio de Bogotá forman por convocatorias con fecha de cierre, así que no sirven como recurso estable. Ahí hay un espacio propio para Academia Atenea.\item \textbf{Vacíos que nadie cubre en español.} Uso seguro de asistentes de IA en el trabajo (qué datos no se deben pegar); hojas de cálculo con asistentes gratuitos; responder a clientes por chat o WhatsApp con IA; IA para docentes y para pequeñas empresas; logística e inventarios.\item \textbf{Hay con qué empezar la alfabetización general.} Para entender qué es la IA y cómo pedirle cosas sí hay recursos abiertos de calidad y de nivel inicial. Es el primer escalón y se puede armar con lo que ya existe.\item \textbf{La búsqueda necesita una segunda pasada con personas.} Se incluyó el 31 \% de lo revisado, por debajo del 40 a 70 \% que espera la guía. Buena parte de los descartes fueron páginas que no abrieron con las herramientas automáticas (BID, Cisco, SENA, Fundación Carlos Slim, Fundación Telefónica). Conviene revisarlas a mano antes de darlas por descartadas.\end{enumerate}
+
+\textbf{Preguntas que la guía deja abiertas y que cambian el resultado:}
+
+\begin{itemize}\item ¿Se acepta un recurso que se lee gratis pero pide una herramienta de pago para practicar?\item ¿Los fabricantes de los asistentes (Microsoft, Google, OpenAI) cuentan como fuente institucional?\item ¿El acceso como oyente en Coursera o edX, con certificado de pago, cuenta como acceso libre?\item ¿Una convocatoria con fecha de cierre es un recurso abierto, o va en una lista aparte que se revise cada trimestre?\item ¿La ventana de fechas es 2020 a 2025, como dice la guía, o los últimos cinco años contados desde hoy?\item ¿Se añade a la guía una quinta área de IA aplicada al trabajo de oficina y a los oficios?\end{itemize}
+
+\subsection{Lo que sigue faltando: el catálogo propio}
+
+Que exista un recurso abierto no significa que Academia Atenea ya lo ofrezca. Para medir la brecha hace falta, por cada curso de la oferta propia:
+
+\begin{itemize}\item nombre, contenidos y resultados de aprendizaje;\item a quién va dirigido y qué nivel de estudios supone;\item duración y modalidad;\item cupos, inscritos y personas que terminan;\item quién lo dicta y desde cuándo.\end{itemize}
+
+Con eso se leería cada curso con la misma pregunta abierta (¿qué enseña a hacer?), se pondría al lado de los temas de demanda y de los recursos abiertos, y se marcaría qué demanda tiene curso, cuál se puede cubrir con un recurso que ya existe y cuál hay que producir.
 
 \section{Qué no dicen estos datos}
 

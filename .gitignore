@@ -29,3 +29,9 @@ build/
 venv/
 .venv/
 .ipynb_checkpoints/
+
+# Auxiliares de LaTeX
+informes/informe/*.aux
+informes/informe/*.log
+informes/informe/*.out
+informes/informe/*.toc

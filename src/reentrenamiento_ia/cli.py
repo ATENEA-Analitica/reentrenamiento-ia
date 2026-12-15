@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse
 import sys
 
-from . import informe, clasificar, config, consolidar, correos, cualitativo, ia, cursos, descriptivo, extraer, lotes_api, potencial, resumen, tablero, vacantes
+from . import informe, clasificar, config, consolidar, correos, cualitativo, ia, cursos, descriptivo, extraer, lotes_api, potencial, prospectiva, rea, resumen, tablero, vacantes
 
 
 def _insumos(_):
@@ -98,6 +98,24 @@ def _tablero(_):
     print(tablero.construir())
 
 
+def _prospectiva(_):
+    r = prospectiva.construir()
+    print(f"prospectiva: {len(r['roles'])} familias de cargos cruzadas con el Future of Jobs Report 2027")
+
+
+def _oferta(_):
+    s = rea.construir()
+    print(f"oferta: {s['total']} recursos de {s['revisados']} revisados ({s['tasa_validacion']} %)")
+
+
+def _verificar(_):
+    errores = rea.verificar()
+    for e in errores:
+        print("ERROR", e)
+    print("datos publicados: sin errores" if not errores else f"{len(errores)} errores")
+    return 1 if errores else 0
+
+
 def _todo(a):
     for paso in (_insumos, _vacantes, _clasificar, _resumen):
         paso(a)
@@ -122,6 +140,9 @@ PASOS = {
     "conceptos": (_conceptos, "agrupa los codigos de la extraccion masiva en conceptos y arma los tramos de lectura"),
     "informe": (_informe, "escribe el informe en LaTeX y lo compila a PDF en informes/compartir"),
     "integrar": (_integrar, "une conceptos y decisiones de los agentes; escribe data/salida/habilidades.json"),
+    "prospectiva": (_prospectiva, "cruza las vacantes con el Future of Jobs Report 2027: que crece y que cae a 2032"),
+    "oferta": (_oferta, "une las busquedas de recursos educativos abiertos y las cruza con la demanda"),
+    "verificar": (_verificar, "comprueba que los datos publicados se leen y que el CSV de recursos cumple la guia"),
     "tablero": (_tablero, "arma informes/tablero.html"),
     "todo": (_todo, "corre la cadena completa"),
 }

@@ -1,0 +1,20 @@
+{
+ "nota": "Lecturas candidatas de la primera búsqueda de recursos abiertos. Son propuestas para discutir con el equipo pedagógico, no decisiones.",
+ "lecturas": [
+  ["La guía busca donde hay menos demanda", "Las cuatro áreas temáticas de la guía son técnicas: datos, aprendizaje automático, programación y ciberseguridad. Ahí aparecieron 55 de los 68 recursos. Pero las vacantes piden sobre todo tareas de oficina: programar y dar soporte técnico pesa 2,7 % de las vacantes, frente a 15 % de hojas de cálculo y reportes y 8,5 % de redacción y documentos."],
+  ["Lo que el mercado más pide tiene la oferta abierta más débil", "Para contabilidad, nómina y personal solo hay dos recursos que enseñan a usar IA, y los dos exigen una herramienta de pago para practicar. Para atender clientes por escrito y para vender hay muy poco que sirva sin pagar. Ninguno trata la norma colombiana."],
+  ["Casi todo lo aplicado al oficio es de un proveedor", "Una de cada tres inclusiones es de Microsoft (23 de 68). Se puede leer gratis, pero una parte pide una licencia de pago para hacer los ejercicios. Depender de eso ata la formación a una herramienta que el estudiante quizá no tiene."],
+  ["Colombia casi no tiene recursos abiertos permanentes", "Solo 10 de 68 son colombianos. El SENA, el Ministerio TIC y la Cámara de Comercio de Bogotá forman por convocatorias con fecha de cierre, así que no sirven como recurso estable. Ahí hay un espacio propio para Academia Atenea."],
+  ["Vacíos que nadie cubre en español", "Uso seguro de asistentes de IA en el trabajo (qué datos no se deben pegar); hojas de cálculo con asistentes gratuitos; responder a clientes por chat o WhatsApp con IA; IA para docentes y para pequeñas empresas; logística e inventarios."],
+  ["Hay con qué empezar la alfabetización general", "Para entender qué es la IA y cómo pedirle cosas sí hay recursos abiertos de calidad y de nivel inicial. Es el primer escalón y se puede armar con lo que ya existe."],
+  ["La búsqueda necesita una segunda pasada con personas", "Se incluyó el 31 % de lo revisado, por debajo del 40 a 70 % que espera la guía. Buena parte de los descartes fueron páginas que no abrieron con las herramientas automáticas (BID, Cisco, SENA, Fundación Carlos Slim, Fundación Telefónica). Conviene revisarlas a mano antes de darlas por descartadas."]
+ ],
+ "preguntas": [
+  "¿Se acepta un recurso que se lee gratis pero pide una herramienta de pago para practicar?",
+  "¿Los fabricantes de los asistentes (Microsoft, Google, OpenAI) cuentan como fuente institucional?",
+  "¿El acceso como oyente en Coursera o edX, con certificado de pago, cuenta como acceso libre?",
+  "¿Una convocatoria con fecha de cierre es un recurso abierto, o va en una lista aparte que se revise cada trimestre?",
+  "¿La ventana de fechas es 2020 a 2025, como dice la guía, o los últimos cinco años contados desde hoy?",
+  "¿Se añade a la guía una quinta área de IA aplicada al trabajo de oficina y a los oficios?"
+ ]
+}

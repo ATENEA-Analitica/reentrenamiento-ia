@@ -1,0 +1,466 @@
+{
+ "area": "Machine learning y modelado",
+ "busquedas": [
+  "curso gratuito aprendizaje automático en español introducción machine learning",
+  "curso gratis fundamentos de inteligencia artificial sin programación español certificado",
+  "cómo funcionan los modelos de lenguaje grandes curso gratuito español",
+  "entrenamiento validación y evaluación de modelos aprendizaje supervisado curso abierto universidad español",
+  "SENA curso virtual gratuito inteligencia artificial machine learning 2025",
+  "MinTIC curso gratis inteligencia artificial aprendizaje automático Colombia",
+  "Elements of AI en español curso gratuito Universidad de Helsinki",
+  "Universidad de los Andes Universidad Nacional de Colombia curso abierto gratuito machine learning aprendizaje de máquina MOOC",
+  "UNAM Tec de Monterrey curso gratuito aprendizaje automático redes neuronales en español",
+  "IBM SkillsBuild fundamentos de inteligencia artificial español gratis aprendizaje automático",
+  "Microsoft Learn aprendizaje automático módulo español conceptos fundamentales introducción",
+  "Fundación Telefónica Conecta Empleo curso gratis machine learning inteligencia artificial",
+  "libro web abierto aprendizaje automático español Creative Commons universidad latinoamericana curso redes neuronales videos",
+  "BID UNESCO curso abierto gratuito inteligencia artificial fundamentos español MOOC",
+  "coursera curso en español aprendizaje automático Pontificia Universidad Católica de Chile, Universidad Austral, UNAM, Universidad Nacional de Colombia",
+  "LearningML, Teachable Machine, Machine Learning for Kids español herramienta entrenar modelo sin programar guía didáctica",
+  "Hugging Face curso LLM español capítulo 1 cómo funcionan los Transformers",
+  "Microsoft ML para principiantes currículo 12 semanas español GitHub",
+  "curso abierto aprendizaje profundo UNAM IIMAS videos notebooks español gratuito 2024",
+  "Conecta Empleo Fundación Telefónica Introducción al Machine Learning curso en línea gratuito",
+  "moocs.uniandes.edu.co inteligencia artificial aprendizaje automático curso gratuito",
+  "Universidad Javeriana, Universidad de Antioquia, EAFIT, Universidad del Rosario curso abierto gratuito inteligencia artificial machine learning MOOC español",
+  "Capacítate para el empleo Fundación Carlos Slim curso aprendizaje automático inteligencia artificial gratuito",
+  "Ceibal, Fundación Sadosky, educ.ar, Universidad de Chile curso abierto gratuito inteligencia artificial aprendizaje automático",
+  "Cisco Networking Academy inteligencia artificial curso gratuito español; Santander Open Academy curso gratis machine learning",
+  "canal YouTube universidad curso completo aprendizaje automático clases grabadas español lista de reproducción",
+  "ocw.uc3m.es Aprendizaje Automático curso OpenCourseWare material de clase evaluación de modelos",
+  "capacitateparaelempleo.org Fundamentos de Machine Learning OR Fundamentos de inteligencia artificial curso"
+ ],
+ "minutos": 50,
+ "incluidos": [
+  {
+   "URL": "https://rramosp.github.io/ai4eng.v1/",
+   "Título": "Inteligencia Artificial para las Ciencias e Ingenierías (curso abierto)",
+   "Institución": "Universidad de Antioquia, Facultad de Ingeniería (grupo IN2LAB)",
+   "País": "Colombia",
+   "Tipo_Recurso": "Curso abierto con videos y cuadernos interactivos (Jupyter/Colab)",
+   "Temas_Específicos": "Introducción al aprendizaje automático; Python; generación de modelos; gestión de datos; gestión y evaluación de modelos; métodos no supervisados; diseño de algoritmos",
+   "Idioma": "Español",
+   "Fecha_Publicación": "2026",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Recurso colombiano que cubre de forma directa entrenamiento, prueba y validación de modelos. Siete módulos con videos, cuadernos de contenido y laboratorios con calificación automática. Materiales consultables sin registro; para evaluaciones y certificado (emitido por el grupo IN2LAB) se solicita invitación por formulario. Incluye módulo de Python desde cero; dedicación estimada de 40 a 60 horas. Edición vigente 2026.2. Repositorio de código con licencia BSD de 3 cláusulas; no declara Creative Commons. Alojado en GitHub Pages del profesor, con respaldo institucional explícito en la página.",
+   "nivel": "intermedio",
+   "horas": 60,
+   "certificado": true,
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true
+  },
+  {
+   "URL": "https://www.coursera.org/learn/modelos-predictivos-con-aprendizaje-automatico",
+   "Título": "Modelos predictivos con aprendizaje automático",
+   "Institución": "Universidad de los Andes (en Coursera)",
+   "País": "Colombia",
+   "Tipo_Recurso": "Curso en línea masivo (videos, lecturas, cuadernos, cuestionarios)",
+   "Temas_Específicos": "Fundamentos y tipos de aprendizaje; regresión lineal simple y múltiple; métricas; complejidad y generalización; regularización Ridge y Lasso; ajuste de hiperparámetros; árboles de decisión; evaluación de clasificadores; aspectos éticos",
+   "Idioma": "Español",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Curso de universidad colombiana centrado en construir y validar modelos con Python y scikit-learn. Nivel principiante, cerca de 20 horas en 4 módulos. La página ofrece «Inscríbete gratis» y la descripción indica acceso gratuito como oyente; el certificado es de pago. ADVERTENCIA: Coursera ha venido restringiendo el modo oyente; conviene reconfirmar la gratuidad al momento de publicar. La página no muestra fecha de actualización (reseñas recientes de 2025). Requiere registro e instalar Anaconda/Jupyter.",
+   "nivel": "intermedio",
+   "horas": 20,
+   "certificado": false,
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true
+  },
+  {
+   "URL": "https://developers.google.com/machine-learning/crash-course?hl=es-419",
+   "Título": "Curso intensivo de aprendizaje automático",
+   "Institución": "Google for Developers",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "Curso interactivo (videos animados, visualizaciones interactivas, ejercicios de programación y cuestionarios)",
+   "Temas_Específicos": "Regresión lineal y logística; clasificación; datos numéricos y categóricos; conjuntos de datos, generalización y sobreajuste; división entrenamiento, validación y prueba; redes neuronales; incrustaciones; modelos de lenguaje grandes; sistemas de AA en producción; AutoML; equidad",
+   "Idioma": "Español (traducción automática del inglés, variante Latinoamérica)",
+   "Fecha_Publicación": "2025",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Cubre completo el eje del área (algoritmos, entrenamiento, validación, sobreajuste) con simuladores y ejercicios. Acceso libre sin registro. Módulos independientes con duración indicada (por ejemplo, 105 minutos el de sobreajuste). Fecha tomada de la página del módulo de sobreajuste (última actualización 2025-07-27). La traducción es automática y algunos videos y ejercicios de programación permanecen en inglés. Requiere bases de álgebra y, para los ejercicios, Python. Horas totales no indicadas en la página.",
+   "nivel": "intermedio",
+   "horas": null,
+   "certificado": false,
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true
+  },
+  {
+   "URL": "https://developers.google.com/machine-learning/intro-to-ml?hl=es-419",
+   "Título": "Introducción al aprendizaje automático",
+   "Institución": "Google for Developers",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "Curso corto interactivo (texto con preguntas de comprobación)",
+   "Temas_Específicos": "Qué es el aprendizaje automático; aprendizaje supervisado, no supervisado, por refuerzo e IA generativa; modelo, entrenamiento, evaluación e inferencia",
+   "Idioma": "Español (traducción automática del inglés, variante Latinoamérica)",
+   "Fecha_Publicación": "2026",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Puerta de entrada sin programación ni matemáticas, de unos 20 minutos, con tres bloques de preguntas de comprobación. Acceso libre sin registro. Última actualización 2026-01-27. Útil como paso previo al curso intensivo. Traducción automática.",
+   "nivel": "inicial",
+   "horas": 0.5,
+   "certificado": false,
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true
+  },
+  {
+   "URL": "https://www.elementsofai.com/es/",
+   "Título": "Elementos de la IA: Introducción a la IA",
+   "Institución": "Universidad de Helsinki y MinnaLearn (versión en español a cargo de la UNED)",
+   "País": "Finlandia",
+   "Tipo_Recurso": "Curso en línea masivo interactivo (texto, ejercicios y revisión entre pares)",
+   "Temas_Específicos": "Qué es la IA; resolución de problemas; probabilidad y Bayes; aprendizaje automático (vecino más cercano, regresión); redes neuronales; implicaciones sociales",
+   "Idioma": "Español (traducción del inglés hecha por la UNED)",
+   "Fecha_Publicación": "2021",
+   "Calidad": "A",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Clásico de alfabetización en IA, sin requisitos de programación ni matemáticas avanzadas; explica cómo aprenden los modelos con ejercicios. Gratuito con registro; ofrece certificado al aprobar. Unas 30 horas según nota de la UNED. La versión en español se lanzó en 2021; la página no muestra fecha de actualización (contenido clásico mantenido). Contenido con todos los derechos reservados (no es Creative Commons). El texto del curso se carga con JavaScript; se verificó la página de entrada y las preguntas frecuentes.",
+   "nivel": "inicial",
+   "horas": 30,
+   "certificado": true,
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true
+  },
+  {
+   "URL": "https://learn.microsoft.com/es-es/training/modules/fundamentals-machine-learning/",
+   "Título": "Introducción a los conceptos de aprendizaje automático",
+   "Institución": "Microsoft Learn",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "Módulo interactivo (lecturas, ejercicio práctico y evaluación)",
+   "Temas_Específicos": "Modelos de aprendizaje automático; tipos; regresión; clasificación binaria y multiclase; agrupación en clústeres; aprendizaje profundo; entrenamiento y evaluación de modelos",
+   "Idioma": "Español (traducción del inglés)",
+   "Fecha_Publicación": "2026",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Módulo de 11 unidades para principiantes que explica entrenamiento y métricas de evaluación con ejemplos numéricos resueltos; incluye ejercicio y evaluación. Solo pide matemáticas básicas. Acceso libre; el registro es opcional para guardar el progreso. Actualizado el 2026-10-29. El ejercicio usa servicios de Azure, que pueden pedir cuenta.",
+   "nivel": "inicial",
+   "horas": null,
+   "certificado": false,
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true
+  },
+  {
+   "URL": "https://www.skills.google/course_templates/539?locale=es",
+   "Título": "Introducción a los modelos de lenguaje grandes",
+   "Institución": "Google Cloud (Google Skills)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "Microcurso (video y cuestionario)",
+   "Temas_Específicos": "Qué son los modelos de lenguaje grandes; casos de uso; ajuste de instrucciones; herramientas de Google para IA generativa",
+   "Idioma": "Español (interfaz y subtítulos traducidos del inglés)",
+   "Fecha_Publicación": "2026",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Explica en 30 minutos cómo funcionan los modelos de lenguaje, nivel introductorio. La página indica actualización hace unos dos meses (aprox. octubre de 2026). Requiere registro; ofrece insignia. La página no declara de forma expresa la gratuidad: verificar al inscribirse que no pida créditos. El video está en inglés con subtítulos.",
+   "nivel": "inicial",
+   "horas": 0.5,
+   "certificado": true,
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "redactar, resumir y manejar documentos"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true
+  },
+  {
+   "URL": "https://huggingface.co/learn/llm-course/es/chapter1/1",
+   "Título": "Curso de modelos de lenguaje (LLM Course), versión en español",
+   "Institución": "Hugging Face",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "Curso interactivo (texto, videos, cuadernos y cuestionarios)",
+   "Temas_Específicos": "Procesamiento de lenguaje natural; qué pueden hacer y cómo funcionan los Transformadores; codificadores y decodificadores; sesgos y limitaciones; uso de la biblioteca Transformers; ajuste fino de un modelo preentrenado; conjuntos de datos y tokenizadores",
+   "Idioma": "Español (traducción comunitaria parcial del inglés)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "El capítulo 1 explica sin código cómo funcionan los Transformadores y cierra con cuestionario; los capítulos 2 y 3 enseñan a usar y ajustar modelos. La página declara que el curso es completamente gratuito y sin anuncios; no exige registro. En español están los capítulos 1, 2, 3, 5, 6 y 8; el resto solo en inglés. Los videos están en inglés. A partir del capítulo 2 requiere Python. Fecha no visible en la página.",
+   "nivel": "intermedio",
+   "horas": null,
+   "certificado": false,
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true
+  },
+  {
+   "URL": "https://learningml.org/",
+   "Título": "LearningML",
+   "Institución": "LearningML (proyecto de Juan David Rodríguez García, vinculado a la Fundación Cruzando)",
+   "País": "España",
+   "Tipo_Recurso": "Simulador en línea con manual",
+   "Temas_Específicos": "Aprendizaje supervisado; recopilación de datos de entrenamiento; entrenamiento y prueba de un clasificador de textos e imágenes; uso del modelo en Scratch",
+   "Idioma": "Español",
+   "Fecha_Publicación": "2026",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Simulador que permite entrenar y probar un modelo propio sin programar, ideal para entender en la práctica datos de entrenamiento, clases y evaluación. Gratuito, en el navegador; incluye minitutorial y manual en español (https://learningml.org/lml-doc/). Premio All Digital 2024. Sitio con licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0. Pie de página con año 2026. Pensado para educación, pero aplicable a adultos principiantes. El respaldo institucional es menor que en los demás recursos: validar con el equipo.",
+   "nivel": "inicial",
+   "horas": null,
+   "certificado": false,
+   "tema_demanda": [
+    "general: alfabetización en IA",
+    "enseñar y formar"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true
+  },
+  {
+   "URL": "https://github.com/microsoft/ML-For-Beginners/blob/main/translations/es/README.md",
+   "Título": "Aprendizaje automático para principiantes: un currículo (ML for Beginners), versión en español",
+   "Institución": "Microsoft",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "Curso abierto en repositorio (lecciones, cuadernos, cuestionarios y videos)",
+   "Temas_Específicos": "Introducción e historia del aprendizaje automático; equidad; técnicas; regresión; clasificación; agrupamiento; procesamiento de lenguaje natural; series temporales; aprendizaje por refuerzo; aplicaciones reales",
+   "Idioma": "Español (traducción automática del inglés)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "B",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Currículo de 12 semanas y 26 lecciones de aprendizaje automático clásico con scikit-learn, por proyectos, con tareas y soluciones. Acceso libre sin registro; repositorio con licencia abierta (tipo no verificado en la página). La traducción es automática (Co-op Translator) y puede tener errores; cuestionarios y videos están en inglés. Requiere Python básico. Fecha de actualización no visible.",
+   "nivel": "intermedio",
+   "horas": null,
+   "certificado": false,
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico",
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true
+  },
+  {
+   "URL": "https://github.com/gibranfp/CursoAprendizajeProfundo",
+   "Título": "Curso de aprendizaje profundo (PCIC-UNAM)",
+   "Institución": "Universidad Nacional Autónoma de México, Posgrado en Ciencia e Ingeniería de la Computación",
+   "País": "México",
+   "Tipo_Recurso": "Material de curso universitario (diapositivas, cuadernos y tareas)",
+   "Temas_Específicos": "Redes densas; redes convolucionales; redes recurrentes; redes basadas en atención; modelos generativos",
+   "Idioma": "Español",
+   "Fecha_Publicación": "2026",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Material latinoamericano vigente (rama del semestre 2027-1) con diapositivas, cuadernos ejecutables en Colab y tareas. Acceso libre sin registro. Nivel de posgrado: exige Python, álgebra lineal y cálculo. No se observan videos ni licencia declarada, y está alojado en el repositorio personal del profesor, aunque identifica el programa de la UNAM. Se incluye como opción avanzada; validar con el equipo si cumple el criterio de fuente institucional.",
+   "nivel": "avanzado",
+   "horas": null,
+   "certificado": false,
+   "tema_demanda": [
+    "programar, automatizar y dar soporte técnico"
+   ],
+   "competencia_unesco": "Gestión y ejecución digital",
+   "usa_ia": true
+  },
+  {
+   "URL": "https://trailhead.salesforce.com/es/content/learn/modules/large-language-models/learn-the-basics-of-large-language-models",
+   "Título": "Aprender los aspectos básicos sobre los modelos de lenguaje grandes",
+   "Institución": "Salesforce (Trailhead)",
+   "País": "Estados Unidos",
+   "Tipo_Recurso": "Módulo interactivo (lectura y reto con cuestionario)",
+   "Temas_Específicos": "Qué es un modelo de lenguaje grande; cómo funciona; entrenamiento; ajuste fino; versiones de modelos",
+   "Idioma": "Español (traducción del inglés)",
+   "Fecha_Publicación": "N/D",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Unidad breve (unos 10 minutos) y clara sobre cómo se entrenan y ajustan los modelos de lenguaje, sin requisitos técnicos. Lectura libre; el reto y los puntos requieren registro gratuito. La página no declara fecha (menciona cambios de octubre de 2025) ni de forma expresa la gratuidad, aunque Trailhead es de acceso libre. Contenido de proveedor, con algunas referencias a sus productos.",
+   "nivel": "inicial",
+   "horas": 0.2,
+   "certificado": false,
+   "tema_demanda": [
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true
+  },
+  {
+   "URL": "https://libros.catedu.es/books/la-ia-en-educacion-una-aproximacion-practica",
+   "Título": "La IA en educación. Una aproximación práctica (módulo 2: fundamentos)",
+   "Institución": "CATEDU, Centro Aragonés de Tecnologías para la Educación (Gobierno de Aragón)",
+   "País": "España",
+   "Tipo_Recurso": "Libro web de un curso institucional",
+   "Temas_Específicos": "Concepto de IA; aprendizaje automático; tipos de aprendizaje; redes neuronales; IA generativa; instrucciones para modelos; aplicaciones educativas; ética",
+   "Idioma": "Español",
+   "Fecha_Publicación": "2023",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Libro web de un curso de formación docente de una entidad pública educativa; el módulo 2 explica con lenguaje llano y ejemplos qué es el aprendizaje automático, sus tipos y las redes neuronales. Acceso libre sin registro, exportable a PDF y HTML. Creado en 2023, con actualizaciones posteriores. Sin ejercicios ni videos en las páginas revisadas (más expositivo que práctico). Licencia no visible en las páginas revisadas.",
+   "nivel": "inicial",
+   "horas": null,
+   "certificado": false,
+   "tema_demanda": [
+    "enseñar y formar",
+    "general: alfabetización en IA"
+   ],
+   "competencia_unesco": "Planificación y diseño digital",
+   "usa_ia": true
+  },
+  {
+   "URL": "https://datos.gob.es/es/blog/como-se-si-mi-modelo-de-prediccion-es-realmente-bueno",
+   "Título": "¿Cómo sé si mi modelo de predicción es realmente bueno?",
+   "Institución": "datos.gob.es (Gobierno de España, Red.es)",
+   "País": "España",
+   "Tipo_Recurso": "Artículo didáctico con ejemplos resueltos",
+   "Temas_Específicos": "Métricas de clasificación (matriz de confusión, exactitud, sensibilidad, precisión, F1); métricas de regresión (error absoluto medio, error cuadrático medio, RMSE, R²)",
+   "Idioma": "Español",
+   "Fecha_Publicación": "2021",
+   "Calidad": "C",
+   "Fecha_Búsqueda": "2026-12-14",
+   "Observaciones": "Uno de los pocos recursos en español, de fuente gubernamental, dedicado a la evaluación de modelos; desarrolla dos ejemplos con tablas y cálculos paso a paso. Publicado el 2021-01-26. Acceso libre sin registro. No trata validación cruzada ni sobreajuste, no trae código ni material descargable. Es un artículo de portal institucional, no un curso.",
+   "nivel": "intermedio",
+   "horas": 0.5,
+   "certificado": false,
+   "tema_demanda": [
+    "hojas de cálculo, datos y reportes"
+   ],
+   "competencia_unesco": "Gobernanza y uso de los datos",
+   "usa_ia": true
+  }
+ ],
+ "excluidos": [
+  {
+   "URL": "https://www.edx.org/es/learn/machine-learning/universidad-del-rosario-introduccion-a-machine-learning",
+   "Título": "Introducción a Machine Learning (Universidad del Rosario, edX)",
+   "motivo": "La ficha de edX declara idioma y transcripciones en inglés, lo que contradice el título; no se pudo confirmar que el contenido esté en español. Además exige álgebra lineal. Recurso colombiano prometedor: conviene que el equipo lo revise con una cuenta."
+  },
+  {
+   "URL": "https://www.coursera.org/learn/introduccion-a-la-inteligencia-artificial-contemporanea",
+   "Título": "Introducción a la inteligencia artificial contemporánea (Universidad de los Andes, Coursera)",
+   "motivo": "No se pudo confirmar acceso gratuito al contenido: la página remite a comprar la experiencia con certificado o a Coursera Plus. Prometedor (Colombia, español, principiante)."
+  },
+  {
+   "URL": "https://www.coursera.org/learn/introduccion-al-deep-learning-contemporaneo",
+   "Título": "Introducción al deep learning contemporáneo (Universidad de los Andes, Coursera)",
+   "motivo": "Gratuidad no confirmada, igual que el anterior."
+  },
+  {
+   "URL": "https://www.coursera.org/learn/introduccion-al-aprendizaje-profundo",
+   "Título": "Introducción al Aprendizaje Profundo (Universidad Austral, Coursera)",
+   "motivo": "Gratuidad no confirmada: la página indica que el acceso a materiales requiere compra."
+  },
+  {
+   "URL": "https://www.coursera.org/learn/ai-for-everyone-es",
+   "Título": "IA para todos (DeepLearning.AI, Coursera)",
+   "motivo": "Gratuidad no confirmada; además trata estrategia de IA en la empresa más que modelado."
+  },
+  {
+   "URL": "https://www.coursera.org/learn/google-machine-learning-es",
+   "Título": "How Google does Machine Learning en Español (Google Cloud, Coursera)",
+   "motivo": "La URL devuelve error 404."
+  },
+  {
+   "URL": "https://edx.org/es/course/inteligencia-artificial-para-todos-domina-los-fundamentos",
+   "Título": "Inteligencia Artificial para todos: domina los fundamentos (IBM, edX)",
+   "motivo": "La URL devuelve error 404."
+  },
+  {
+   "URL": "https://edx.org/es/course/aprendizaje-automatico-con-python-una-introduccion-practica",
+   "Título": "Aprendizaje automático con Python: una introducción práctica (IBM, edX)",
+   "motivo": "La URL devuelve error 404."
+  },
+  {
+   "URL": "https://fagonzalezo.github.io/ml-2025-1",
+   "Título": "Machine Learning 2025-I (Universidad Nacional de Colombia)",
+   "motivo": "Página y materiales mayoritariamente en inglés; sin licencia declarada; nivel de posgrado."
+  },
+  {
+   "URL": "https://ocw.uc3m.es/pluginfile.php/3002/mod_page/content/20/metodologia_entrenamiento.pdf",
+   "Título": "Aprendizaje Automático para el análisis de datos (OCW Universidad Carlos III de Madrid)",
+   "motivo": "No se pudo abrir: el servidor presenta un certificado de seguridad inválido. Además hay indicios de que el material es de 2017-2018, fuera del rango."
+  },
+  {
+   "URL": "https://centroia.uva.es/files/2025/04/CursoIntroduccionAlMachineLearning-UVaIA2425.pdf",
+   "Título": "Curso Introducción al Machine Learning (Universidad de Valladolid)",
+   "motivo": "Es el folleto de una convocatoria con inscripción de 2025, no un recurso abierto con materiales."
+  },
+  {
+   "URL": "https://www.uned.es/universidad/inicio/unidad/IUED/formacion/plan-de-formacion-pdi/Machine-Learning-para-todos.html",
+   "Título": "Machine Learning para todos (UNED)",
+   "motivo": "Curso interno para personal docente de la UNED, con matrícula cerrada (abril de 2024)."
+  },
+  {
+   "URL": "https://zajuna.sena.edu.co/",
+   "Título": "Cursos cortos de IA y Python (SENA, Zajuna)",
+   "motivo": "El portal exige ingreso con documento; no fue posible abrir ni verificar un curso concreto de aprendizaje automático. La oferta depende de convocatorias."
+  },
+  {
+   "URL": "https://www.avanzatec.gov.co/",
+   "Título": "AvanzaTEC (MinTIC)",
+   "motivo": "El portal no muestra contenido sin JavaScript y las convocatorias encontradas (mayo de 2026) están cerradas; no hay un recurso de modelado verificable."
+  },
+  {
+   "URL": "https://capacitateparaelempleo.org/",
+   "Título": "Fundamentos de Machine Learning / Fundamentos de inteligencia artificial (Fundación Carlos Slim)",
+   "motivo": "El sitio carga todo con JavaScript y no se pudo abrir ni verificar la ficha del curso. Prometedor (México, gratuito con certificado según prensa): revisar manualmente."
+  },
+  {
+   "URL": "https://www.netacad.com/es/courses/introduction-to-modern-ai",
+   "Título": "Introducción a la IA moderna (Cisco Networking Academy)",
+   "motivo": "La ficha carga con JavaScript; no se pudo verificar idioma, duración ni gratuidad. Revisar manualmente."
+  },
+  {
+   "URL": "https://conectaempleo-formacion.fundaciontelefonica.com/",
+   "Título": "Introducción al Machine Learning (Fundación Telefónica, Conecta Empleo)",
+   "motivo": "La dirección redirige a la portada de Fundación Telefónica España; no se encontró el curso vigente."
+  },
+  {
+   "URL": "https://skillsbuild.org/es/students/course-catalog/artificial-intelligence",
+   "Título": "Catálogo de IA de IBM SkillsBuild",
+   "motivo": "La dirección redirige a una página general; no se pudo abrir un curso concreto de aprendizaje automático en español (el catálogo exige registro)."
+  },
+  {
+   "URL": "https://www.datacamp.com/es/courses/understanding-machine-learning",
+   "Título": "Understanding Machine Learning (DataCamp)",
+   "motivo": "Plataforma de suscripción; solo el primer capítulo es gratuito. Visto solo en resultados de búsqueda, no abierto."
+  },
+  {
+   "URL": "https://platzi.com/cursos/intro-ia/",
+   "Título": "Curso gratis de Introducción a la Inteligencia Artificial (Platzi)",
+   "motivo": "La URL probada devuelve error 404; plataforma de suscripción."
+  },
+  {
+   "URL": "https://teachablemachine.withgoogle.com/",
+   "Título": "Teachable Machine (Google)",
+   "motivo": "No se pudo leer el contenido de la página para verificar idioma español ni materiales de apoyo."
+  },
+  {
+   "URL": "https://code.org/es/ai",
+   "Título": "Recursos de IA de Code.org en español",
+   "motivo": "La URL devuelve error 404; el convenio con MinTIC es de 2023 y no se halló el recurso vigente."
+  },
+  {
+   "URL": "https://www.macti-meia.unam.mx/",
+   "Título": "MeIA, Macroentrenamiento en Inteligencia Artificial (UNAM)",
+   "motivo": "El servidor no respondió."
+  },
+  {
+   "URL": "https://www.educ.ar/recursos/buscar?q=inteligencia+artificial",
+   "Título": "Cursos autoasistidos de IA y aprendizaje automático (Educ.ar, Argentina)",
+   "motivo": "El servidor no respondió; no se pudo verificar el curso. Prometedor: revisar manualmente."
+  },
+  {
+   "URL": "https://course.elementsofai.com/es/",
+   "Título": "Elementos de la IA (dirección del aula del curso)",
+   "motivo": "Duplicado del recurso incluido; esta dirección no muestra texto sin JavaScript, por eso se registró la página de entrada."
+  }
+ ],
+ "notas": "Tasa de validación: 14 incluidos de 39 revisados (36 %), algo por debajo del rango de 40 a 70 % porque muchos portales prometedores no se pudieron abrir o no permiten confirmar la gratuidad. VACÍOS: (1) Casi no hay oferta colombiana abierta y permanente; solo se validaron la Universidad de Antioquia y un curso de los Andes en Coursera. SENA y MinTIC funcionan por convocatorias con ingreso y no dejan verificar un curso estable. No se halló nada verificable de la Nacional, la Javeriana, el BID ni la UNESCO sobre modelado (lo de UNESCO es ética y docencia). (2) Faltan recursos audiovisuales nativos en español de fuente institucional: los canales de video fuertes son de creadores individuales, que la guía excluye. (3) Validación de modelos (validación cruzada, sobreajuste) explicada para no programadores está poco cubierta en español; lo mejor está dentro de los cursos de Google y de la Universidad de Antioquia. (4) Varios recursos de proveedor son traducciones automáticas con videos en inglés. AMBIGÜEDADES Y PREGUNTAS: (a) ¿Cuenta como gratuito un curso de Coursera o edX cuyo acceso como oyente no está garantizado y cambia con el tiempo? Se incluyó solo el de los Andes cuya página lo sugiere, con advertencia; otros tres de los Andes y la Austral quedaron excluidos por eso. (b) ¿Se aceptan cursos universitarios alojados en repositorios personales de profesores cuando la página identifica a la universidad (Antioquia, UNAM)? Se incluyeron con la salvedad anotada. (c) ¿Se aceptan traducciones automáticas (Google, Microsoft)? Se incluyeron indicándolo en Idioma. (d) ¿LearningML cumple el criterio de fuente institucional? (e) Elementos de la IA no muestra fecha de actualización y se lanzó en español en 2021; se trató como clásico mantenido. (f) Fechas: cuando la página solo muestra el año del pie, se usó ese año y se anotó; si no había nada, N/D. (g) El campo horas quedó nulo cuando la página no lo indica. PENDIENTES DE REVISIÓN MANUAL (no abrieron con las herramientas): Capacítate para el empleo (Fundación Carlos Slim), Cisco Networking Academy, Educ.ar, MeIA de la UNAM, Teachable Machine, OCW de la Carlos III, y el curso de la Universidad del Rosario en edX (idioma por confirmar). Limitación del método: las páginas que cargan con JavaScript no se pudieron leer completas; en Elementos de la IA se verificó la página de entrada y no cada capítulo."
+}

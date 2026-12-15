@@ -1,0 +1,2449 @@
+{
+ "nota": "Contraste entre lo que se pide hoy en Bogotá y Cundinamarca y lo que los grandes empleadores esperan a 2032. No es un pronóstico propio: la expectativa viene de una encuesta y las vacantes son la foto de dos meses. La asignación de cargos y la equivalencia de habilidades son lecturas por revisar.",
+ "fuente": "Foro Económico Mundial, Future of Jobs Report 2027 (diciembre de 2026)",
+ "horizonte": "2027 a 2032",
+ "cabecera": {
+  "empleo": {
+   "creados_millones": 217,
+   "desplazados_millones": 128,
+   "neto_millones": 89,
+   "creados_pct": 15,
+   "desplazados_pct": 9,
+   "rotacion_pct": 23,
+   "base": "1.480 millones de empleos formales, 48 % del empleo mundial",
+   "pagina": 27
+  },
+  "ia_tendencia_pct": {
+   "global": 60,
+   "colombia": 61,
+   "pagina": "13 y 135"
+  },
+  "ia_empleo": {
+   "creados_millones": 19,
+   "desplazados_millones": 18,
+   "neto_millones": 0.4,
+   "pagina": 29
+  },
+  "habilidades_que_cambian_pct": {
+   "global": 40,
+   "colombia": 45,
+   "pagina": "7 y 135"
+  },
+  "despliegue_ia_roles": {
+   "pagina": "95 y 96",
+   "todos": {
+    "aumenta": 40,
+    "automatiza": 38
+   },
+   "en_crecimiento": {
+    "aumenta": 44,
+    "automatiza": 35
+   },
+   "estables": {
+    "aumenta": 49,
+    "automatiza": 32
+   },
+   "en_declive": {
+    "aumenta": 27,
+    "automatiza": 48
+   }
+  },
+  "transiciones": {
+   "pagina": "7, 73 y 77",
+   "roles_afines_que_tambien_caen_pct": 44,
+   "rutas_que_exigen_formacion_pct": 96
+  }
+ },
+ "colombia": {
+  "pagina": "135 y 136",
+  "habilidades_que_cambian_pct": 45,
+  "rotacion_pct": 21,
+  "capital_humano_restriccion_pct": 74,
+  "roles": [
+   [
+    "Especialistas en IA y aprendizaje automático",
+    41,
+    38
+   ],
+   [
+    "Abogados",
+    -4,
+    1
+   ],
+   [
+    "Auxiliares de contabilidad y nómina",
+    -16,
+    -21
+   ],
+   [
+    "Digitadores",
+    -19,
+    -25
+   ],
+   [
+    "Asistentes administrativos",
+    -20,
+    -22
+   ],
+   [
+    "Trabajadores de servicio al cliente",
+    -24,
+    -16
+   ]
+  ],
+  "habilidades_base": [
+   [
+    "Aplicación de IA, automatización y datos",
+    63,
+    52
+   ],
+   [
+    "Pensamiento analítico y sistémico",
+    59,
+    45
+   ],
+   [
+    "Agilidad, flexibilidad y resiliencia",
+    55,
+    46
+   ],
+   [
+    "Liderazgo e influencia social",
+    50,
+    39
+   ],
+   [
+    "Servicio al cliente",
+    47,
+    31
+   ]
+  ],
+  "habilidades_en_aumento": [
+   [
+    "Aplicación de IA, automatización y datos",
+    85,
+    80
+   ],
+   [
+    "Alfabetización en IA",
+    83,
+    82
+   ],
+   [
+    "Ciberseguridad y redes",
+    71,
+    68
+   ],
+   [
+    "Pensamiento creativo",
+    70,
+    62
+   ],
+   [
+    "Alfabetización tecnológica (sin IA)",
+    68,
+    64
+   ]
+  ]
+ },
+ "formacion": {
+  "pagina": "58 y 136",
+  "colombia": {
+   "no_necesita": 36,
+   "se_actualiza_en_su_cargo": 33,
+   "se_actualiza_y_se_reubica": 19,
+   "no_la_recibira": 12
+  },
+  "global": {
+   "no_necesita": 36,
+   "se_actualiza_en_su_cargo": 31,
+   "se_actualiza_y_se_reubica": 19,
+   "no_la_recibira": 14
+  }
+ },
+ "horas": [
+  {
+   "habilidad": "Alfabetización en IA",
+   "inicial": 7,
+   "avanzado": 20
+  },
+  {
+   "habilidad": "Aplicación de IA, automatización y datos",
+   "inicial": 136,
+   "intermedio": 270,
+   "avanzado": 143
+  }
+ ],
+ "macrotendencias": [],
+ "citas": [
+  {
+   "es": "Los empleadores prevén transformación de la fuerza laboral, más que expansión o reducción de plantilla.",
+   "pagina": 7
+  },
+  {
+   "es": "Una comprensión amplia de la IA puede construirse rápido y a escala.",
+   "pagina": 38
+  },
+  {
+   "es": "Los empleadores ofrecen menos formación justo en los roles donde más puede necesitarse.",
+   "pagina": 60
+  },
+  {
+   "es": "Los cajeros, el rol que más cae en número, no tienen ningún rol afín que esté creciendo.",
+   "pagina": 73
+  },
+  {
+   "es": "El acceso a herramientas de IA no generará, por sí solo, mejoras sostenidas de productividad.",
+   "pagina": 98
+  }
+ ],
+ "limites": [
+  "Es una encuesta de expectativas a mediados de 2026, no una medición ni un pronóstico. Responden directivos de empresas de 500 empleados o más.",
+  "El informe deja por fuera, de forma expresa, a las empresas pequeñas y al sector informal, que en Bogotá son la mayor parte del empleo.",
+  "Los resultados de Colombia son de grandes empresas con operación en el país, muchas multinacionales. El informe no dice cuántas respondieron; el mínimo para publicar un país es 20.",
+  "El perfil de Colombia solo trae seis cargos. Para los demás se usa la expectativa global.",
+  "Las cifras por cargo no están impresas en el informe: se midieron sobre el gráfico.",
+  "Los cargos de los avisos se asignaron a los del informe por palabras del título. Es una equivalencia gruesa."
+ ],
+ "resumen": {
+  "total_vacantes": 90563,
+  "total_puestos": 1250255,
+  "cae": {
+   "vacantes": 16156,
+   "pct_vacantes": 17.8,
+   "puestos": 448968,
+   "pct_puestos": 35.9,
+   "pct_alto": 41.2
+  },
+  "crece": {
+   "vacantes": 15159,
+   "pct_vacantes": 16.7,
+   "puestos": 140477,
+   "pct_puestos": 11.2,
+   "pct_alto": 16.3
+  },
+  "estable": {
+   "vacantes": 17228,
+   "pct_vacantes": 19.0,
+   "puestos": 257808,
+   "pct_puestos": 20.6,
+   "pct_alto": 16.9
+  },
+  "sin_familia": {
+   "vacantes": 42020,
+   "pct_vacantes": 46.4,
+   "pct_alto": 37.3
+  },
+  "pct_alto_total": 30.6
+ },
+ "roles": [
+  {
+   "familia": "Especialistas en IA y aprendizaje automático",
+   "rol_informe": "Especialistas en IA y aprendizaje automático",
+   "original": "AI and machine learning specialists",
+   "neto_colombia": 41,
+   "neto_global": 37.8,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 103,
+   "pct_vacantes": 0.1,
+   "puestos": 329,
+   "pct_puestos": 0.0,
+   "pct_alto": 94.2,
+   "vacantes_alto": 97,
+   "nivel": {
+    "universitario": 0.544,
+    "técnico o tecnólogo": 0.214,
+    "posgrado": 0.204,
+    "media": 0.019,
+    "hasta secundaria": 0.01,
+    "otro": 0.01
+   },
+   "cargos": [
+    {
+     "cargo": "Ingeniero de inteligencia artificial",
+     "avisos": 4
+    },
+    {
+     "cargo": "Arquitecto cloud gcp y soluciones ia",
+     "avisos": 2
+    },
+    {
+     "cargo": "Desarrollador junior de inteligencia artificial (python y agentes ia)",
+     "avisos": 2
+    },
+    {
+     "cargo": "Docente de inteligencia artificial",
+     "avisos": 2
+    },
+    {
+     "cargo": "Docente de inteligencia artificial (ia)",
+     "avisos": 2
+    }
+   ]
+  },
+  {
+   "familia": "Seguridad informática",
+   "rol_informe": "Analistas de seguridad de la información",
+   "original": "Information security analysts",
+   "neto_colombia": null,
+   "neto_global": 33.4,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 140,
+   "pct_vacantes": 0.2,
+   "puestos": 393,
+   "pct_puestos": 0.0,
+   "pct_alto": 54.3,
+   "vacantes_alto": 76,
+   "nivel": {
+    "universitario": 0.693,
+    "posgrado": 0.25,
+    "técnico o tecnólogo": 0.05,
+    "hasta secundaria": 0.007
+   },
+   "cargos": [
+    {
+     "cargo": "Ingeniero de ciberseguridad",
+     "avisos": 4
+    },
+    {
+     "cargo": "Oficial de seguridad de la información",
+     "avisos": 4
+    },
+    {
+     "cargo": "Analista de ciberseguridad",
+     "avisos": 3
+    },
+    {
+     "cargo": "Administrador de seguridad de la informacion",
+     "avisos": 2
+    },
+    {
+     "cargo": "Profesional de seguridad de la información y riesgos tecnológicos",
+     "avisos": 2
+    }
+   ]
+  },
+  {
+   "familia": "Analistas e ingenieros de datos",
+   "rol_informe": "Analistas y científicos de datos",
+   "original": "Data analysts and scientists",
+   "neto_colombia": null,
+   "neto_global": 25.0,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 251,
+   "pct_vacantes": 0.3,
+   "puestos": 536,
+   "pct_puestos": 0.0,
+   "pct_alto": 97.2,
+   "vacantes_alto": 244,
+   "nivel": {
+    "universitario": 0.717,
+    "técnico o tecnólogo": 0.183,
+    "posgrado": 0.072,
+    "media": 0.024,
+    "hasta secundaria": 0.004
+   },
+   "cargos": [
+    {
+     "cargo": "Analista de datos",
+     "avisos": 37
+    },
+    {
+     "cargo": "Ingeniero de datos",
+     "avisos": 6
+    },
+    {
+     "cargo": "Analista bi",
+     "avisos": 6
+    },
+    {
+     "cargo": "Analista de datos junior",
+     "avisos": 3
+    },
+    {
+     "cargo": "Analista de datos y auditor forense de ti",
+     "avisos": 3
+    }
+   ]
+  },
+  {
+   "familia": "Desarrollo web y pruebas de software",
+   "rol_informe": "Desarrolladores web",
+   "original": "Web developers",
+   "neto_colombia": null,
+   "neto_global": -21.8,
+   "direccion": "cae",
+   "fuente": null,
+   "vacantes": 118,
+   "pct_vacantes": 0.1,
+   "puestos": 260,
+   "pct_puestos": 0.0,
+   "pct_alto": 75.4,
+   "vacantes_alto": 89,
+   "nivel": {
+    "universitario": 0.754,
+    "técnico o tecnólogo": 0.195,
+    "posgrado": 0.025,
+    "media": 0.017,
+    "otro": 0.008
+   },
+   "cargos": [
+    {
+     "cargo": "Analista qa",
+     "avisos": 9
+    },
+    {
+     "cargo": "Ingeniero de sistemas e informatica",
+     "avisos": 2
+    },
+    {
+     "cargo": "¡estamos buscando un/a analista qa semi senior!",
+     "avisos": 2
+    },
+    {
+     "cargo": "Desarrollador frontend glomo cells",
+     "avisos": 2
+    },
+    {
+     "cargo": "Director control de calidad",
+     "avisos": 1
+    }
+   ]
+  },
+  {
+   "familia": "Desarrollo de software",
+   "rol_informe": "Desarrolladores de software y aplicaciones",
+   "original": "Software and applications developers",
+   "neto_colombia": null,
+   "neto_global": 7.6,
+   "direccion": "estable",
+   "fuente": null,
+   "vacantes": 449,
+   "pct_vacantes": 0.5,
+   "puestos": 1294,
+   "pct_puestos": 0.1,
+   "pct_alto": 75.7,
+   "vacantes_alto": 340,
+   "nivel": {
+    "universitario": 0.566,
+    "técnico o tecnólogo": 0.292,
+    "media": 0.098,
+    "posgrado": 0.027,
+    "otro": 0.011,
+    "hasta secundaria": 0.007
+   },
+   "cargos": [
+    {
+     "cargo": "Desarrollador full stack",
+     "avisos": 9
+    },
+    {
+     "cargo": "Desarrollador fullstack",
+     "avisos": 5
+    },
+    {
+     "cargo": "Desarrollador",
+     "avisos": 4
+    },
+    {
+     "cargo": "Desarrollador junior",
+     "avisos": 4
+    },
+    {
+     "cargo": "Programador cnc",
+     "avisos": 4
+    }
+   ]
+  },
+  {
+   "familia": "Soporte técnico de sistemas",
+   "rol_informe": "Técnicos de operación y soporte a usuarios",
+   "original": "ICT operations and user support technicians",
+   "neto_colombia": null,
+   "neto_global": 7.7,
+   "direccion": "estable",
+   "fuente": null,
+   "vacantes": 387,
+   "pct_vacantes": 0.4,
+   "puestos": 7625,
+   "pct_puestos": 0.6,
+   "pct_alto": 39.5,
+   "vacantes_alto": 153,
+   "nivel": {
+    "técnico o tecnólogo": 0.623,
+    "media": 0.245,
+    "universitario": 0.121,
+    "otro": 0.005,
+    "posgrado": 0.005
+   },
+   "cargos": [
+    {
+     "cargo": "Auxiliar de sistemas",
+     "avisos": 8
+    },
+    {
+     "cargo": "Técnico en sistemas",
+     "avisos": 7
+    },
+    {
+     "cargo": "Analista mesa de ayuda",
+     "avisos": 4
+    },
+    {
+     "cargo": "Atencion al cliente digitadores soporte técnico primer nivel",
+     "avisos": 3
+    },
+    {
+     "cargo": "Agente mesa de ayuda",
+     "avisos": 3
+    }
+   ]
+  },
+  {
+   "familia": "Ventas por teléfono y telemercadeo",
+   "rol_informe": "Telemercaderistas",
+   "original": "Telemarketers",
+   "neto_colombia": null,
+   "neto_global": -14.2,
+   "direccion": "cae",
+   "fuente": null,
+   "vacantes": 2642,
+   "pct_vacantes": 2.9,
+   "puestos": 137488,
+   "pct_puestos": 11.0,
+   "pct_alto": 16.7,
+   "vacantes_alto": 440,
+   "nivel": {
+    "media": 0.759,
+    "técnico o tecnólogo": 0.118,
+    "hasta secundaria": 0.106,
+    "universitario": 0.014,
+    "posgrado": 0.002,
+    "otro": 0.001
+   },
+   "cargos": [
+    {
+     "cargo": "Asesor comercial call center",
+     "avisos": 45
+    },
+    {
+     "cargo": "Asesor call center",
+     "avisos": 13
+    },
+    {
+     "cargo": "Telemercaderista",
+     "avisos": 7
+    },
+    {
+     "cargo": "Asesores comerciales call center, lunes a viernes 2 sábados off, !posibilidad de trabajo en casa!",
+     "avisos": 7
+    },
+    {
+     "cargo": "Agente call center comercial",
+     "avisos": 6
+    }
+   ]
+  },
+  {
+   "familia": "Servicio al cliente y centros de contacto",
+   "rol_informe": "Trabajadores de servicio al cliente",
+   "original": "Customer service workers",
+   "neto_colombia": -24,
+   "neto_global": -15.8,
+   "direccion": "cae",
+   "fuente": null,
+   "vacantes": 6350,
+   "pct_vacantes": 7.0,
+   "puestos": 254572,
+   "pct_puestos": 20.4,
+   "pct_alto": 38.3,
+   "vacantes_alto": 2429,
+   "nivel": {
+    "media": 0.53,
+    "técnico o tecnólogo": 0.33,
+    "hasta secundaria": 0.069,
+    "universitario": 0.065,
+    "posgrado": 0.004,
+    "otro": 0.003
+   },
+   "cargos": [
+    {
+     "cargo": "Asesor call center",
+     "avisos": 86
+    },
+    {
+     "cargo": "Auxiliar de servicio al cliente",
+     "avisos": 42
+    },
+    {
+     "cargo": "Agente call center",
+     "avisos": 25
+    },
+    {
+     "cargo": "Asesor de servicio al cliente",
+     "avisos": 18
+    },
+    {
+     "cargo": "Analista de servicio al cliente",
+     "avisos": 18
+    }
+   ]
+  },
+  {
+   "familia": "Digitadores",
+   "rol_informe": "Digitadores",
+   "original": "Data entry clerks",
+   "neto_colombia": -19,
+   "neto_global": -25.5,
+   "direccion": "cae",
+   "fuente": null,
+   "vacantes": 73,
+   "pct_vacantes": 0.1,
+   "puestos": 975,
+   "pct_puestos": 0.1,
+   "pct_alto": 71.2,
+   "vacantes_alto": 52,
+   "nivel": {
+    "técnico o tecnólogo": 0.534,
+    "media": 0.397,
+    "universitario": 0.041,
+    "hasta secundaria": 0.027
+   },
+   "cargos": [
+    {
+     "cargo": "Digitador/a",
+     "avisos": 7
+    },
+    {
+     "cargo": "Digitador",
+     "avisos": 5
+    },
+    {
+     "cargo": "Digitador con experiencia en plantas de producción",
+     "avisos": 2
+    },
+    {
+     "cargo": "Digitador de almacen /bogota/contratacion inmediata",
+     "avisos": 1
+    },
+    {
+     "cargo": "Auxiliar de operaciones (digitador) en sector transporte",
+     "avisos": 1
+    }
+   ]
+  },
+  {
+   "familia": "Auxiliares contables, de nómina, cartera y facturación",
+   "rol_informe": "Auxiliares de contabilidad y nómina",
+   "original": "Accounting, bookkeeping and payroll clerks",
+   "neto_colombia": -16,
+   "neto_global": -20.9,
+   "direccion": "cae",
+   "fuente": null,
+   "vacantes": 1506,
+   "pct_vacantes": 1.7,
+   "puestos": 4179,
+   "pct_puestos": 0.3,
+   "pct_alto": 85.1,
+   "vacantes_alto": 1282,
+   "nivel": {
+    "técnico o tecnólogo": 0.776,
+    "universitario": 0.179,
+    "media": 0.031,
+    "hasta secundaria": 0.006,
+    "posgrado": 0.005,
+    "otro": 0.003
+   },
+   "cargos": [
+    {
+     "cargo": "Auxiliar contable",
+     "avisos": 348
+    },
+    {
+     "cargo": "Asistente contable",
+     "avisos": 90
+    },
+    {
+     "cargo": "Analista de nomina",
+     "avisos": 55
+    },
+    {
+     "cargo": "Auxiliar de cartera",
+     "avisos": 51
+    },
+    {
+     "cargo": "Auxiliar contable y administrativo",
+     "avisos": 46
+    }
+   ]
+  },
+  {
+   "familia": "Contadores y auditores",
+   "rol_informe": "Contadores y auditores",
+   "original": "Accountants and auditors",
+   "neto_colombia": null,
+   "neto_global": -9.7,
+   "direccion": "cae",
+   "fuente": null,
+   "vacantes": 914,
+   "pct_vacantes": 1.0,
+   "puestos": 2481,
+   "pct_puestos": 0.2,
+   "pct_alto": 67.0,
+   "vacantes_alto": 612,
+   "nivel": {
+    "universitario": 0.65,
+    "posgrado": 0.184,
+    "técnico o tecnólogo": 0.14,
+    "media": 0.016,
+    "hasta secundaria": 0.007,
+    "otro": 0.003
+   },
+   "cargos": [
+    {
+     "cargo": "Contador",
+     "avisos": 46
+    },
+    {
+     "cargo": "Contador/a",
+     "avisos": 23
+    },
+    {
+     "cargo": "Contador publico",
+     "avisos": 18
+    },
+    {
+     "cargo": "Auditor junior",
+     "avisos": 12
+    },
+    {
+     "cargo": "Contador junior",
+     "avisos": 11
+    }
+   ]
+  },
+  {
+   "familia": "Asistentes administrativos, secretarias y recepción",
+   "rol_informe": "Asistentes administrativos",
+   "original": "Administrative assistants",
+   "neto_colombia": -20,
+   "neto_global": -21.6,
+   "direccion": "cae",
+   "fuente": null,
+   "vacantes": 1575,
+   "pct_vacantes": 1.7,
+   "puestos": 19641,
+   "pct_puestos": 1.6,
+   "pct_alto": 60.8,
+   "vacantes_alto": 957,
+   "nivel": {
+    "técnico o tecnólogo": 0.608,
+    "media": 0.255,
+    "universitario": 0.084,
+    "hasta secundaria": 0.042,
+    "otro": 0.008,
+    "posgrado": 0.003
+   },
+   "cargos": [
+    {
+     "cargo": "Auxiliar administrativo",
+     "avisos": 116
+    },
+    {
+     "cargo": "Asistente administrativo",
+     "avisos": 58
+    },
+    {
+     "cargo": "Auxiliar administrativo/a",
+     "avisos": 55
+    },
+    {
+     "cargo": "Recepcionista",
+     "avisos": 48
+    },
+    {
+     "cargo": "Asistente de gerencia",
+     "avisos": 29
+    }
+   ]
+  },
+  {
+   "familia": "Cajeros",
+   "rol_informe": "Cajeros",
+   "original": "Cashiers",
+   "neto_colombia": null,
+   "neto_global": -15.5,
+   "direccion": "cae",
+   "fuente": null,
+   "vacantes": 1014,
+   "pct_vacantes": 1.1,
+   "puestos": 13654,
+   "pct_puestos": 1.1,
+   "pct_alto": 14.3,
+   "vacantes_alto": 145,
+   "nivel": {
+    "media": 0.655,
+    "técnico o tecnólogo": 0.181,
+    "hasta secundaria": 0.094,
+    "universitario": 0.065,
+    "otro": 0.004,
+    "posgrado": 0.001
+   },
+   "cargos": [
+    {
+     "cargo": "Cajero/a",
+     "avisos": 30
+    },
+    {
+     "cargo": "Cajero",
+     "avisos": 19
+    },
+    {
+     "cargo": "Cajera",
+     "avisos": 17
+    },
+    {
+     "cargo": "Cajero vendedor",
+     "avisos": 11
+    },
+    {
+     "cargo": "Cajero supernumerario / experiencia sector financiero",
+     "avisos": 10
+    }
+   ]
+  },
+  {
+   "familia": "Almacenistas y auxiliares de inventario",
+   "rol_informe": "Auxiliares de registro de materiales y existencias",
+   "original": "Material-recording and stock-keeping clerks",
+   "neto_colombia": null,
+   "neto_global": -24.6,
+   "direccion": "cae",
+   "fuente": null,
+   "vacantes": 770,
+   "pct_vacantes": 0.9,
+   "puestos": 4528,
+   "pct_puestos": 0.4,
+   "pct_alto": 33.6,
+   "vacantes_alto": 259,
+   "nivel": {
+    "media": 0.444,
+    "técnico o tecnólogo": 0.375,
+    "universitario": 0.087,
+    "hasta secundaria": 0.082,
+    "otro": 0.01,
+    "posgrado": 0.001
+   },
+   "cargos": [
+    {
+     "cargo": "Almacenista",
+     "avisos": 77
+    },
+    {
+     "cargo": "Auxiliar de almacén",
+     "avisos": 58
+    },
+    {
+     "cargo": "Auxiliar de inventarios",
+     "avisos": 38
+    },
+    {
+     "cargo": "Analista de inventarios",
+     "avisos": 34
+    },
+    {
+     "cargo": "Auxiliar de almacen",
+     "avisos": 29
+    }
+   ]
+  },
+  {
+   "familia": "Reclutamiento y selección",
+   "rol_informe": "Reclutadores",
+   "original": "Recruiters",
+   "neto_colombia": null,
+   "neto_global": -9.7,
+   "direccion": "cae",
+   "fuente": null,
+   "vacantes": 238,
+   "pct_vacantes": 0.3,
+   "puestos": 658,
+   "pct_puestos": 0.1,
+   "pct_alto": 51.3,
+   "vacantes_alto": 122,
+   "nivel": {
+    "universitario": 0.605,
+    "técnico o tecnólogo": 0.315,
+    "media": 0.071,
+    "hasta secundaria": 0.008
+   },
+   "cargos": [
+    {
+     "cargo": "Analista de selección",
+     "avisos": 34
+    },
+    {
+     "cargo": "Reclutador",
+     "avisos": 11
+    },
+    {
+     "cargo": "Psicólogo de selección",
+     "avisos": 8
+    },
+    {
+     "cargo": "Reclutador/a",
+     "avisos": 8
+    },
+    {
+     "cargo": "Analista de seleccion",
+     "avisos": 7
+    }
+   ]
+  },
+  {
+   "familia": "Diseño gráfico",
+   "rol_informe": "Diseñadores gráficos",
+   "original": "Graphic designers",
+   "neto_colombia": null,
+   "neto_global": -10.5,
+   "direccion": "cae",
+   "fuente": null,
+   "vacantes": 84,
+   "pct_vacantes": 0.1,
+   "puestos": 178,
+   "pct_puestos": 0.0,
+   "pct_alto": 94.0,
+   "vacantes_alto": 79,
+   "nivel": {
+    "universitario": 0.536,
+    "técnico o tecnólogo": 0.417,
+    "media": 0.036,
+    "hasta secundaria": 0.012
+   },
+   "cargos": [
+    {
+     "cargo": "Disenador grafico",
+     "avisos": 27
+    },
+    {
+     "cargo": "Disenador gráfico",
+     "avisos": 8
+    },
+    {
+     "cargo": "Diseñador grafico",
+     "avisos": 2
+    },
+    {
+     "cargo": "Diseñador gráfico bilingüe",
+     "avisos": 2
+    },
+    {
+     "cargo": "Web master // disenador grafico",
+     "avisos": 1
+    }
+   ]
+  },
+  {
+   "familia": "Ventas puerta a puerta y en calle",
+   "rol_informe": "Vendedores de calle y puerta a puerta",
+   "original": "Street and door-to-door sales workers",
+   "neto_colombia": null,
+   "neto_global": -13.7,
+   "direccion": "cae",
+   "fuente": null,
+   "vacantes": 872,
+   "pct_vacantes": 1.0,
+   "puestos": 10354,
+   "pct_puestos": 0.8,
+   "pct_alto": 22.6,
+   "vacantes_alto": 197,
+   "nivel": {
+    "media": 0.631,
+    "técnico o tecnólogo": 0.243,
+    "universitario": 0.085,
+    "hasta secundaria": 0.033,
+    "otro": 0.006,
+    "posgrado": 0.002
+   },
+   "cargos": [
+    {
+     "cargo": "Vendedor tat",
+     "avisos": 36
+    },
+    {
+     "cargo": "Asesor comercial tat",
+     "avisos": 25
+    },
+    {
+     "cargo": "Vendedor tienda a tienda",
+     "avisos": 10
+    },
+    {
+     "cargo": "Vendedor tat con moto",
+     "avisos": 8
+    },
+    {
+     "cargo": "Conductor tat",
+     "avisos": 7
+    }
+   ]
+  },
+  {
+   "familia": "Mercadeo digital",
+   "rol_informe": "Especialistas en mercadeo y estrategia digital",
+   "original": "Digital marketing and strategy specialists",
+   "neto_colombia": null,
+   "neto_global": 17.5,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 161,
+   "pct_vacantes": 0.2,
+   "puestos": 880,
+   "pct_puestos": 0.1,
+   "pct_alto": 96.3,
+   "vacantes_alto": 155,
+   "nivel": {
+    "universitario": 0.578,
+    "técnico o tecnólogo": 0.267,
+    "media": 0.112,
+    "posgrado": 0.031,
+    "otro": 0.012
+   },
+   "cargos": [
+    {
+     "cargo": "Community manager",
+     "avisos": 22
+    },
+    {
+     "cargo": "Community manager de eventos y experiencias",
+     "avisos": 3
+    },
+    {
+     "cargo": "Trafficker digital",
+     "avisos": 3
+    },
+    {
+     "cargo": "Coordinador de marketing digital",
+     "avisos": 2
+    },
+    {
+     "cargo": "Marketing digital",
+     "avisos": 2
+    }
+   ]
+  },
+  {
+   "familia": "Ejecutivos de cuenta y representantes de ventas",
+   "rol_informe": "Gerentes de ventas, cuentas y relaciones",
+   "original": "Sales, account, and relationship managers",
+   "neto_colombia": null,
+   "neto_global": 14.5,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 1453,
+   "pct_vacantes": 1.6,
+   "puestos": 8568,
+   "pct_puestos": 0.7,
+   "pct_alto": 40.6,
+   "vacantes_alto": 590,
+   "nivel": {
+    "universitario": 0.34,
+    "técnico o tecnólogo": 0.338,
+    "media": 0.251,
+    "posgrado": 0.035,
+    "hasta secundaria": 0.03,
+    "otro": 0.006
+   },
+   "cargos": [
+    {
+     "cargo": "Ejecutivo comercial",
+     "avisos": 88
+    },
+    {
+     "cargo": "Coordinador comercial",
+     "avisos": 33
+    },
+    {
+     "cargo": "Ejecutivo comercial b2b",
+     "avisos": 19
+    },
+    {
+     "cargo": "Ejecutivo comercial externo",
+     "avisos": 19
+    },
+    {
+     "cargo": "Ejecutivo de cuenta",
+     "avisos": 14
+    }
+   ]
+  },
+  {
+   "familia": "Vendedores y asesores comerciales",
+   "rol_informe": "Vendedores de tienda",
+   "original": "Shop salespersons",
+   "neto_colombia": null,
+   "neto_global": -1.9,
+   "direccion": "estable",
+   "fuente": null,
+   "vacantes": 6505,
+   "pct_vacantes": 7.2,
+   "puestos": 112205,
+   "pct_puestos": 9.0,
+   "pct_alto": 16.8,
+   "vacantes_alto": 1092,
+   "nivel": {
+    "media": 0.666,
+    "técnico o tecnólogo": 0.183,
+    "universitario": 0.073,
+    "hasta secundaria": 0.069,
+    "otro": 0.007,
+    "posgrado": 0.002
+   },
+   "cargos": [
+    {
+     "cargo": "Asesor comercial",
+     "avisos": 464
+    },
+    {
+     "cargo": "Mercaderista",
+     "avisos": 85
+    },
+    {
+     "cargo": "Asesor comercial externo",
+     "avisos": 36
+    },
+    {
+     "cargo": "Asesor comercial con o sin experiencia",
+     "avisos": 20
+    },
+    {
+     "cargo": "Asesor de ventas",
+     "avisos": 18
+    }
+   ]
+  },
+  {
+   "familia": "Enfermería",
+   "rol_informe": "Enfermeros",
+   "original": "Nurses",
+   "neto_colombia": null,
+   "neto_global": 32.8,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 2145,
+   "pct_vacantes": 2.4,
+   "puestos": 20514,
+   "pct_puestos": 1.6,
+   "pct_alto": 9.6,
+   "vacantes_alto": 205,
+   "nivel": {
+    "técnico o tecnólogo": 0.605,
+    "universitario": 0.341,
+    "posgrado": 0.036,
+    "media": 0.01,
+    "hasta secundaria": 0.006,
+    "otro": 0.003
+   },
+   "cargos": [
+    {
+     "cargo": "Auxiliar de enfermería",
+     "avisos": 108
+    },
+    {
+     "cargo": "Auxiliar enfermeria",
+     "avisos": 41
+    },
+    {
+     "cargo": "Auxiliar de enfermeria",
+     "avisos": 35
+    },
+    {
+     "cargo": "Enfermera",
+     "avisos": 13
+    },
+    {
+     "cargo": "Jefe de enfermeria",
+     "avisos": 13
+    }
+   ]
+  },
+  {
+   "familia": "Técnicos y auxiliares de salud",
+   "rol_informe": "Tecnólogos y técnicos de salud",
+   "original": "Health technologists and technicians",
+   "neto_colombia": null,
+   "neto_global": 17.3,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 1307,
+   "pct_vacantes": 1.4,
+   "puestos": 13695,
+   "pct_puestos": 1.1,
+   "pct_alto": 14.8,
+   "vacantes_alto": 193,
+   "nivel": {
+    "técnico o tecnólogo": 0.727,
+    "universitario": 0.221,
+    "media": 0.026,
+    "posgrado": 0.02,
+    "hasta secundaria": 0.003,
+    "otro": 0.003
+   },
+   "cargos": [
+    {
+     "cargo": "Auxiliar de farmacia",
+     "avisos": 132
+    },
+    {
+     "cargo": "Regente de farmacia",
+     "avisos": 53
+    },
+    {
+     "cargo": "Fisioterapeuta",
+     "avisos": 31
+    },
+    {
+     "cargo": "Terapeuta ocupacional",
+     "avisos": 23
+    },
+    {
+     "cargo": "Auxiliar de laboratorio",
+     "avisos": 21
+    }
+   ]
+  },
+  {
+   "familia": "Cuidado de personas",
+   "rol_informe": "Trabajadores de cuidado personal",
+   "original": "Personal care workers",
+   "neto_colombia": null,
+   "neto_global": 16.8,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 44,
+   "pct_vacantes": 0.0,
+   "puestos": 359,
+   "pct_puestos": 0.0,
+   "pct_alto": 9.1,
+   "vacantes_alto": 4,
+   "nivel": {
+    "técnico o tecnólogo": 0.432,
+    "media": 0.409,
+    "hasta secundaria": 0.136,
+    "universitario": 0.023
+   },
+   "cargos": [
+    {
+     "cargo": "Cuidador(a) de adulto mayor / bogotá",
+     "avisos": 3
+    },
+    {
+     "cargo": "Cuidador domiciliario",
+     "avisos": 2
+    },
+    {
+     "cargo": "Cuidador",
+     "avisos": 2
+    },
+    {
+     "cargo": "Cuidadora de adulto mayor",
+     "avisos": 2
+    },
+    {
+     "cargo": "Ninera fin de semana / experiencia en manejo de ninos",
+     "avisos": 2
+    }
+   ]
+  },
+  {
+   "familia": "Médicos",
+   "rol_informe": "Médicos generales",
+   "original": "Generalist medical practitioners",
+   "neto_colombia": null,
+   "neto_global": 12.6,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 731,
+   "pct_vacantes": 0.8,
+   "puestos": 2734,
+   "pct_puestos": 0.2,
+   "pct_alto": 10.1,
+   "vacantes_alto": 74,
+   "nivel": {
+    "universitario": 0.658,
+    "posgrado": 0.268,
+    "técnico o tecnólogo": 0.067,
+    "media": 0.005,
+    "otro": 0.001
+   },
+   "cargos": [
+    {
+     "cargo": "Medico general",
+     "avisos": 33
+    },
+    {
+     "cargo": "Médico general",
+     "avisos": 16
+    },
+    {
+     "cargo": "Medico domiciliario",
+     "avisos": 15
+    },
+    {
+     "cargo": "Medico veterinario",
+     "avisos": 9
+    },
+    {
+     "cargo": "Medico general consulta externa",
+     "avisos": 7
+    }
+   ]
+  },
+  {
+   "familia": "Trabajo social",
+   "rol_informe": "Profesionales de trabajo social y consejería",
+   "original": "Social work and counselling professionals",
+   "neto_colombia": null,
+   "neto_global": 20.3,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 23,
+   "pct_vacantes": 0.0,
+   "puestos": 159,
+   "pct_puestos": 0.0,
+   "pct_alto": 43.5,
+   "vacantes_alto": 10,
+   "nivel": {
+    "universitario": 0.783,
+    "técnico o tecnólogo": 0.174,
+    "posgrado": 0.043
+   },
+   "cargos": [
+    {
+     "cargo": "Trabajador social",
+     "avisos": 10
+    },
+    {
+     "cargo": "Trabajador social/chinauta cundinamarca",
+     "avisos": 1
+    },
+    {
+     "cargo": "Trabajador social con experiencia en sector salud en atención al usuario",
+     "avisos": 1
+    },
+    {
+     "cargo": "Trabajador social area organización bienestar social corporativo",
+     "avisos": 1
+    },
+    {
+     "cargo": "Trabajador social sector construcción - sur de bogotá",
+     "avisos": 1
+    }
+   ]
+  },
+  {
+   "familia": "Psicología",
+   "rol_informe": "Psicólogos",
+   "original": "Psychologists and psychiatrists",
+   "neto_colombia": null,
+   "neto_global": 10.2,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 314,
+   "pct_vacantes": 0.3,
+   "puestos": 686,
+   "pct_puestos": 0.1,
+   "pct_alto": 34.1,
+   "vacantes_alto": 107,
+   "nivel": {
+    "universitario": 0.697,
+    "posgrado": 0.127,
+    "técnico o tecnólogo": 0.111,
+    "media": 0.041,
+    "otro": 0.013,
+    "hasta secundaria": 0.01
+   },
+   "cargos": [
+    {
+     "cargo": "Practicante de psicología",
+     "avisos": 22
+    },
+    {
+     "cargo": "Psicologo",
+     "avisos": 7
+    },
+    {
+     "cargo": "Practicante psicología",
+     "avisos": 7
+    },
+    {
+     "cargo": "Practicante de psicología organizacional",
+     "avisos": 6
+    },
+    {
+     "cargo": "4419",
+     "avisos": 5
+    }
+   ]
+  },
+  {
+   "familia": "Cocina",
+   "rol_informe": "Chefs y cocineros",
+   "original": "Chefs and cooks",
+   "neto_colombia": null,
+   "neto_global": 17.3,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 1222,
+   "pct_vacantes": 1.3,
+   "puestos": 18257,
+   "pct_puestos": 1.5,
+   "pct_alto": 2.1,
+   "vacantes_alto": 26,
+   "nivel": {
+    "media": 0.514,
+    "técnico o tecnólogo": 0.222,
+    "hasta secundaria": 0.196,
+    "universitario": 0.046,
+    "otro": 0.022
+   },
+   "cargos": [
+    {
+     "cargo": "Auxiliar de cocina",
+     "avisos": 303
+    },
+    {
+     "cargo": "Cocinero",
+     "avisos": 26
+    },
+    {
+     "cargo": "Cocinero/a",
+     "avisos": 25
+    },
+    {
+     "cargo": "Parrillero",
+     "avisos": 12
+    },
+    {
+     "cargo": "Chef",
+     "avisos": 12
+    }
+   ]
+  },
+  {
+   "familia": "Meseros y baristas",
+   "rol_informe": "Trabajadores de servicio de comidas y bebidas",
+   "original": "Food and beverage serving workers",
+   "neto_colombia": null,
+   "neto_global": 7.5,
+   "direccion": "estable",
+   "fuente": null,
+   "vacantes": 695,
+   "pct_vacantes": 0.8,
+   "puestos": 16638,
+   "pct_puestos": 1.3,
+   "pct_alto": 0.7,
+   "vacantes_alto": 5,
+   "nivel": {
+    "media": 0.649,
+    "hasta secundaria": 0.16,
+    "técnico o tecnólogo": 0.145,
+    "universitario": 0.039,
+    "otro": 0.007
+   },
+   "cargos": [
+    {
+     "cargo": "Mesero",
+     "avisos": 55
+    },
+    {
+     "cargo": "Mesero/a",
+     "avisos": 46
+    },
+    {
+     "cargo": "Meseros",
+     "avisos": 18
+    },
+    {
+     "cargo": "Barista",
+     "avisos": 16
+    },
+    {
+     "cargo": "Bartender",
+     "avisos": 15
+    }
+   ]
+  },
+  {
+   "familia": "Construcción",
+   "rol_informe": "Obreros de construcción",
+   "original": "Construction laborers",
+   "neto_colombia": null,
+   "neto_global": 14.9,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 752,
+   "pct_vacantes": 0.8,
+   "puestos": 13696,
+   "pct_puestos": 1.1,
+   "pct_alto": 2.1,
+   "vacantes_alto": 16,
+   "nivel": {
+    "media": 0.4,
+    "hasta secundaria": 0.338,
+    "otro": 0.112,
+    "técnico o tecnólogo": 0.101,
+    "universitario": 0.049
+   },
+   "cargos": [
+    {
+     "cargo": "Ayudante de obra",
+     "avisos": 107
+    },
+    {
+     "cargo": "Oficial de obra",
+     "avisos": 33
+    },
+    {
+     "cargo": "Maestro de obra",
+     "avisos": 22
+    },
+    {
+     "cargo": "Pintor automotriz",
+     "avisos": 17
+    },
+    {
+     "cargo": "Pintor",
+     "avisos": 14
+    }
+   ]
+  },
+  {
+   "familia": "Ingenieros",
+   "rol_informe": "Ingenieros industriales y civiles",
+   "original": "Industrial engineers; Civil engineers",
+   "neto_colombia": null,
+   "neto_global": 18.3,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 286,
+   "pct_vacantes": 0.3,
+   "puestos": 543,
+   "pct_puestos": 0.0,
+   "pct_alto": 52.4,
+   "vacantes_alto": 150,
+   "nivel": {
+    "universitario": 0.696,
+    "técnico o tecnólogo": 0.168,
+    "posgrado": 0.066,
+    "otro": 0.052,
+    "media": 0.014,
+    "hasta secundaria": 0.003
+   },
+   "cargos": [
+    {
+     "cargo": "Ingeniero civil",
+     "avisos": 21
+    },
+    {
+     "cargo": "Ingeniero mecanico",
+     "avisos": 18
+    },
+    {
+     "cargo": "Ingeniero industrial",
+     "avisos": 18
+    },
+    {
+     "cargo": "Ingeniero electricista",
+     "avisos": 9
+    },
+    {
+     "cargo": "Ingeniero mecánico",
+     "avisos": 8
+    }
+   ]
+  },
+  {
+   "familia": "Mecánicos y técnicos de mantenimiento",
+   "rol_informe": "Mecánicos",
+   "original": "Mechanics",
+   "neto_colombia": null,
+   "neto_global": 10.4,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 2753,
+   "pct_vacantes": 3.0,
+   "puestos": 12003,
+   "pct_puestos": 1.0,
+   "pct_alto": 9.5,
+   "vacantes_alto": 261,
+   "nivel": {
+    "técnico o tecnólogo": 0.575,
+    "media": 0.264,
+    "hasta secundaria": 0.082,
+    "universitario": 0.071,
+    "posgrado": 0.005,
+    "otro": 0.004
+   },
+   "cargos": [
+    {
+     "cargo": "Auxiliar de mantenimiento",
+     "avisos": 111
+    },
+    {
+     "cargo": "Técnico de mantenimiento",
+     "avisos": 58
+    },
+    {
+     "cargo": "Técnico electromecánico",
+     "avisos": 48
+    },
+    {
+     "cargo": "Técnico de mantenimiento industrial",
+     "avisos": 42
+    },
+    {
+     "cargo": "Auxiliar de mantenimiento locativo",
+     "avisos": 40
+    }
+   ]
+  },
+  {
+   "familia": "Gestión de proyectos",
+   "rol_informe": "Gerentes de proyecto",
+   "original": "Project managers",
+   "neto_colombia": null,
+   "neto_global": 13.7,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 141,
+   "pct_vacantes": 0.2,
+   "puestos": 185,
+   "pct_puestos": 0.0,
+   "pct_alto": 49.6,
+   "vacantes_alto": 70,
+   "nivel": {
+    "universitario": 0.596,
+    "posgrado": 0.34,
+    "técnico o tecnólogo": 0.057,
+    "media": 0.007
+   },
+   "cargos": [
+    {
+     "cargo": "Coordinador de proyectos",
+     "avisos": 13
+    },
+    {
+     "cargo": "Director de proyectos",
+     "avisos": 5
+    },
+    {
+     "cargo": "Director de proyecto",
+     "avisos": 4
+    },
+    {
+     "cargo": "Project manager",
+     "avisos": 3
+    },
+    {
+     "cargo": "Lider de proyectos",
+     "avisos": 2
+    }
+   ]
+  },
+  {
+   "familia": "Especialistas de logística y cadena de suministro",
+   "rol_informe": "Especialistas en cadena de suministro y logística",
+   "original": "Supply chain and logistics specialists",
+   "neto_colombia": null,
+   "neto_global": 13.7,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 208,
+   "pct_vacantes": 0.2,
+   "puestos": 578,
+   "pct_puestos": 0.0,
+   "pct_alto": 68.8,
+   "vacantes_alto": 143,
+   "nivel": {
+    "universitario": 0.471,
+    "técnico o tecnólogo": 0.433,
+    "media": 0.062,
+    "posgrado": 0.034
+   },
+   "cargos": [
+    {
+     "cargo": "Coordinador logístico",
+     "avisos": 13
+    },
+    {
+     "cargo": "Jefe de bodega",
+     "avisos": 11
+    },
+    {
+     "cargo": "Analista logistico",
+     "avisos": 7
+    },
+    {
+     "cargo": "Coordinador logistico",
+     "avisos": 6
+    },
+    {
+     "cargo": "Jefe de logística",
+     "avisos": 5
+    }
+   ]
+  },
+  {
+   "familia": "Conductores de carga y reparto",
+   "rol_informe": "Conductores de camión liviano y reparto",
+   "original": "Light truck or delivery services drivers",
+   "neto_colombia": null,
+   "neto_global": 10.6,
+   "direccion": "crece",
+   "fuente": null,
+   "vacantes": 3125,
+   "pct_vacantes": 3.5,
+   "puestos": 46362,
+   "pct_puestos": 3.7,
+   "pct_alto": 1.8,
+   "vacantes_alto": 56,
+   "nivel": {
+    "media": 0.589,
+    "hasta secundaria": 0.333,
+    "universitario": 0.033,
+    "técnico o tecnólogo": 0.026,
+    "otro": 0.019,
+    "posgrado": 0.0
+   },
+   "cargos": [
+    {
+     "cargo": "Conductor",
+     "avisos": 109
+    },
+    {
+     "cargo": "Conductor c2",
+     "avisos": 81
+    },
+    {
+     "cargo": "Conductor/a",
+     "avisos": 48
+    },
+    {
+     "cargo": "Conductor licencia c2",
+     "avisos": 33
+    },
+    {
+     "cargo": "Conductor de camion",
+     "avisos": 18
+    }
+   ]
+  },
+  {
+   "familia": "Domiciliarios y mensajeros",
+   "rol_informe": "Conductores de carro, van y moto",
+   "original": "Car, van and motorcycle drivers",
+   "neto_colombia": null,
+   "neto_global": 4.7,
+   "direccion": "estable",
+   "fuente": null,
+   "vacantes": 1004,
+   "pct_vacantes": 1.1,
+   "puestos": 19427,
+   "pct_puestos": 1.6,
+   "pct_alto": 7.9,
+   "vacantes_alto": 79,
+   "nivel": {
+    "media": 0.571,
+    "hasta secundaria": 0.269,
+    "técnico o tecnólogo": 0.112,
+    "universitario": 0.044,
+    "posgrado": 0.004,
+    "otro": 0.001
+   },
+   "cargos": [
+    {
+     "cargo": "Mensajero motorizado",
+     "avisos": 40
+    },
+    {
+     "cargo": "Mensajero",
+     "avisos": 23
+    },
+    {
+     "cargo": "Domiciliario",
+     "avisos": 11
+    },
+    {
+     "cargo": "Supervisor motorizado",
+     "avisos": 10
+    },
+    {
+     "cargo": "Domiciliario con moto",
+     "avisos": 8
+    }
+   ]
+  },
+  {
+   "familia": "Recursos humanos",
+   "rol_informe": "Profesionales de recursos humanos",
+   "original": "Human resources professionals",
+   "neto_colombia": null,
+   "neto_global": 2.5,
+   "direccion": "estable",
+   "fuente": null,
+   "vacantes": 668,
+   "pct_vacantes": 0.7,
+   "puestos": 1253,
+   "pct_puestos": 0.1,
+   "pct_alto": 67.8,
+   "vacantes_alto": 453,
+   "nivel": {
+    "técnico o tecnólogo": 0.433,
+    "universitario": 0.421,
+    "posgrado": 0.085,
+    "media": 0.051,
+    "hasta secundaria": 0.007,
+    "otro": 0.003
+   },
+   "cargos": [
+    {
+     "cargo": "Analista de recursos humanos",
+     "avisos": 16
+    },
+    {
+     "cargo": "Analista de talento humano",
+     "avisos": 14
+    },
+    {
+     "cargo": "Auxiliar de talento humano",
+     "avisos": 14
+    },
+    {
+     "cargo": "Auxiliar de recursos humanos",
+     "avisos": 14
+    },
+    {
+     "cargo": "Auxiliar de gestión humana",
+     "avisos": 14
+    }
+   ]
+  },
+  {
+   "familia": "Abogados",
+   "rol_informe": "Abogados",
+   "original": "Lawyers",
+   "neto_colombia": -4,
+   "neto_global": 0.6,
+   "direccion": "estable",
+   "fuente": null,
+   "vacantes": 275,
+   "pct_vacantes": 0.3,
+   "puestos": 749,
+   "pct_puestos": 0.1,
+   "pct_alto": 90.2,
+   "vacantes_alto": 248,
+   "nivel": {
+    "universitario": 0.738,
+    "posgrado": 0.218,
+    "técnico o tecnólogo": 0.018,
+    "media": 0.011,
+    "otro": 0.007,
+    "hasta secundaria": 0.007
+   },
+   "cargos": [
+    {
+     "cargo": "Abogado",
+     "avisos": 26
+    },
+    {
+     "cargo": "Abogado/a",
+     "avisos": 11
+    },
+    {
+     "cargo": "Abogado junior",
+     "avisos": 7
+    },
+    {
+     "cargo": "Abogado senior",
+     "avisos": 6
+    },
+    {
+     "cargo": "Abogado(a) laboral – litigios y representación judicial",
+     "avisos": 2
+    }
+   ]
+  },
+  {
+   "familia": "Docentes",
+   "rol_informe": "Docentes de secundaria",
+   "original": "Secondary education teachers",
+   "neto_colombia": null,
+   "neto_global": 6.7,
+   "direccion": "estable",
+   "fuente": null,
+   "vacantes": 731,
+   "pct_vacantes": 0.8,
+   "puestos": 2583,
+   "pct_puestos": 0.2,
+   "pct_alto": 39.7,
+   "vacantes_alto": 290,
+   "nivel": {
+    "universitario": 0.61,
+    "posgrado": 0.291,
+    "técnico o tecnólogo": 0.079,
+    "media": 0.01,
+    "otro": 0.008,
+    "hasta secundaria": 0.001
+   },
+   "cargos": [
+    {
+     "cargo": "Docente",
+     "avisos": 25
+    },
+    {
+     "cargo": "Docente de inglés",
+     "avisos": 13
+    },
+    {
+     "cargo": "Docente de matemáticas",
+     "avisos": 11
+    },
+    {
+     "cargo": "Docente de educacion basica secundaria",
+     "avisos": 7
+    },
+    {
+     "cargo": "Docente de preescolar",
+     "avisos": 6
+    }
+   ]
+  },
+  {
+   "familia": "Operarios de producción",
+   "rol_informe": "Trabajadores de ensamble y fábrica",
+   "original": "Assembly and factory workers",
+   "neto_colombia": null,
+   "neto_global": 2.6,
+   "direccion": "estable",
+   "fuente": null,
+   "vacantes": 4485,
+   "pct_vacantes": 5.0,
+   "puestos": 68862,
+   "pct_puestos": 5.5,
+   "pct_alto": 2.7,
+   "vacantes_alto": 121,
+   "nivel": {
+    "media": 0.634,
+    "hasta secundaria": 0.234,
+    "universitario": 0.052,
+    "técnico o tecnólogo": 0.051,
+    "otro": 0.029
+   },
+   "cargos": [
+    {
+     "cargo": "Operario de producción",
+     "avisos": 167
+    },
+    {
+     "cargo": "Operario de produccion",
+     "avisos": 56
+    },
+    {
+     "cargo": "Auxiliar de produccion",
+     "avisos": 49
+    },
+    {
+     "cargo": "Operarios de producción",
+     "avisos": 30
+    },
+    {
+     "cargo": "Operario de empaque",
+     "avisos": 28
+    }
+   ]
+  },
+  {
+   "familia": "Vigilancia",
+   "rol_informe": "Guardas de seguridad",
+   "original": "Security guards",
+   "neto_colombia": null,
+   "neto_global": 5.0,
+   "direccion": "estable",
+   "fuente": null,
+   "vacantes": 729,
+   "pct_vacantes": 0.8,
+   "puestos": 12075,
+   "pct_puestos": 1.0,
+   "pct_alto": 7.5,
+   "vacantes_alto": 55,
+   "nivel": {
+    "media": 0.782,
+    "hasta secundaria": 0.15,
+    "técnico o tecnólogo": 0.052,
+    "otro": 0.008,
+    "universitario": 0.004,
+    "posgrado": 0.004
+   },
+   "cargos": [
+    {
+     "cargo": "Vigilante",
+     "avisos": 54
+    },
+    {
+     "cargo": "Guarda de seguridad",
+     "avisos": 53
+    },
+    {
+     "cargo": "Vigilante guardia de seguridad",
+     "avisos": 8
+    },
+    {
+     "cargo": "Guardia de seguridad",
+     "avisos": 7
+    },
+    {
+     "cargo": "Guardas de seguridad tiendas comerciales",
+     "avisos": 4
+    }
+   ]
+  },
+  {
+   "familia": "Aseo y servicios generales",
+   "rol_informe": "Aseadores de edificios",
+   "original": "Janitors and other building cleaners",
+   "neto_colombia": null,
+   "neto_global": 6.1,
+   "direccion": "estable",
+   "fuente": null,
+   "vacantes": 1300,
+   "pct_vacantes": 1.4,
+   "puestos": 15097,
+   "pct_puestos": 1.2,
+   "pct_alto": 5.5,
+   "vacantes_alto": 72,
+   "nivel": {
+    "media": 0.498,
+    "hasta secundaria": 0.333,
+    "técnico o tecnólogo": 0.067,
+    "universitario": 0.065,
+    "otro": 0.036,
+    "posgrado": 0.002
+   },
+   "cargos": [
+    {
+     "cargo": "Auxiliar de servicios generales",
+     "avisos": 201
+    },
+    {
+     "cargo": "Auxiliar servicios generales",
+     "avisos": 78
+    },
+    {
+     "cargo": "Servicios generales",
+     "avisos": 39
+    },
+    {
+     "cargo": "Auxiliar aseo",
+     "avisos": 22
+    },
+    {
+     "cargo": "Auxiliar de aseo",
+     "avisos": 20
+    }
+   ]
+  }
+ ],
+ "habilidades": [
+  {
+   "habilidad": "Alfabetización en IA",
+   "grupo": "Tecnología",
+   "base_2027": 53,
+   "neto_2032": 77,
+   "dificil": 33,
+   "hoy_pct": 0.57,
+   "se_mide_con": "avisos que escriben «inteligencia artificial»",
+   "nota": null
+  },
+  {
+   "habilidad": "Aplicación de IA, automatización y datos",
+   "grupo": "Tecnología",
+   "base_2027": 52,
+   "neto_2032": 75,
+   "dificil": 33,
+   "hoy_pct": 2.7,
+   "se_mide_con": "avisos que nombran IA, automatización o trabajo con datos",
+   "nota": null
+  },
+  {
+   "habilidad": "Agilidad, flexibilidad y resiliencia",
+   "grupo": "Centradas en lo humano",
+   "base_2027": 46,
+   "neto_2032": 57,
+   "dificil": 18,
+   "hoy_pct": 28.9,
+   "se_mide_con": "Cualidades personales dichas en fórmula",
+   "nota": "se pide como adjetivo sin objeto"
+  },
+  {
+   "habilidad": "Pensamiento analítico y sistémico",
+   "grupo": "Centradas en lo humano",
+   "base_2027": 45,
+   "neto_2032": 53,
+   "dificil": 21,
+   "hoy_pct": 13.0,
+   "se_mide_con": "Analizar información y hacer seguimiento",
+   "nota": null
+  },
+  {
+   "habilidad": "Pensamiento creativo",
+   "grupo": "Centradas en lo humano",
+   "base_2027": 42,
+   "neto_2032": 55,
+   "dificil": 23,
+   "hoy_pct": null,
+   "se_mide_con": null,
+   "nota": "no emergió como categoría en los avisos"
+  },
+  {
+   "habilidad": "Liderazgo e influencia social",
+   "grupo": "Centradas en lo humano",
+   "base_2027": 39,
+   "neto_2032": 49,
+   "dificil": 21,
+   "hoy_pct": 16.1,
+   "se_mide_con": "Mandar, planear y coordinar",
+   "nota": null
+  },
+  {
+   "habilidad": "Curiosidad y aprendizaje permanente",
+   "grupo": "Centradas en lo humano",
+   "base_2027": 39,
+   "neto_2032": 50,
+   "dificil": 15,
+   "hoy_pct": 4.1,
+   "se_mide_con": "Ganas de aprender y formación en el cargo",
+   "nota": null
+  },
+  {
+   "habilidad": "Colaboración",
+   "grupo": "Centradas en lo humano",
+   "base_2027": 39,
+   "neto_2032": 44,
+   "dificil": 8,
+   "hoy_pct": 28.9,
+   "se_mide_con": "Cualidades personales dichas en fórmula",
+   "nota": "«trabajo en equipo», como adjetivo sin objeto"
+  },
+  {
+   "habilidad": "Alfabetización tecnológica (sin IA)",
+   "grupo": "Tecnología",
+   "base_2027": 33,
+   "neto_2032": 58,
+   "dificil": 16,
+   "hoy_pct": 19.5,
+   "se_mide_con": "Usar y construir programas informáticos",
+   "nota": null
+  },
+  {
+   "habilidad": "Servicio al cliente",
+   "grupo": "Negocio y gestión",
+   "base_2027": 31,
+   "neto_2032": 35,
+   "dificil": 6,
+   "hoy_pct": 27.4,
+   "se_mide_con": "Atender y orientar al cliente",
+   "nota": null
+  },
+  {
+   "habilidad": "Motivación y autoconocimiento",
+   "grupo": "Centradas en lo humano",
+   "base_2027": 30,
+   "neto_2032": 40,
+   "dificil": 12,
+   "hoy_pct": 28.9,
+   "se_mide_con": "Cualidades personales dichas en fórmula",
+   "nota": "se pide como adjetivo sin objeto"
+  },
+  {
+   "habilidad": "Escucha activa y empatía",
+   "grupo": "Centradas en lo humano",
+   "base_2027": 30,
+   "neto_2032": 38,
+   "dificil": 11,
+   "hoy_pct": 10.5,
+   "se_mide_con": "Vocación de servicio y trato humano",
+   "nota": null
+  },
+  {
+   "habilidad": "Gestión del talento",
+   "grupo": "Negocio y gestión",
+   "base_2027": 29,
+   "neto_2032": 42,
+   "dificil": 12,
+   "hoy_pct": 14.5,
+   "se_mide_con": "Procesos contables, de nómina y de personal",
+   "nota": "en los avisos es el trámite de personal más que la gestión del talento"
+  },
+  {
+   "habilidad": "Ética y gobierno empresarial",
+   "grupo": "Negocio y gestión",
+   "base_2027": 29,
+   "neto_2032": 38,
+   "dificil": 7,
+   "hoy_pct": 15.5,
+   "se_mide_con": "Cumplir normas, protocolos y procedimientos",
+   "nota": null
+  },
+  {
+   "habilidad": "Comunicación oral y escrita",
+   "grupo": "Centradas en lo humano",
+   "base_2027": 28,
+   "neto_2032": 20,
+   "dificil": 7,
+   "hoy_pct": 0.9,
+   "se_mide_con": "Leer, escribir y redactar con buena ortografía",
+   "nota": "la comunicación oral se pide dentro de las cualidades en fórmula"
+  },
+  {
+   "habilidad": "Ciberseguridad y redes",
+   "grupo": "Tecnología",
+   "base_2027": 27,
+   "neto_2032": 63,
+   "dificil": 22,
+   "hoy_pct": 0.9,
+   "se_mide_con": "Monitorear alertas y responder a incidentes",
+   "nota": "equivalencia parcial"
+  },
+  {
+   "habilidad": "Atención al detalle y confiabilidad",
+   "grupo": "Centradas en lo humano",
+   "base_2027": 26,
+   "neto_2032": 29,
+   "dificil": 8,
+   "hoy_pct": 6.5,
+   "se_mide_con": "Trabajo bien hecho y sin errores",
+   "nota": null
+  },
+  {
+   "habilidad": "Gestión de calidad y riesgo",
+   "grupo": "Negocio y gestión",
+   "base_2027": 26,
+   "neto_2032": 41,
+   "dificil": 10,
+   "hoy_pct": 12.6,
+   "se_mide_con": "Dominar la norma y administrar sistemas de gestión",
+   "nota": null
+  },
+  {
+   "habilidad": "Gestión financiera y de operaciones",
+   "grupo": "Negocio y gestión",
+   "base_2027": 20,
+   "neto_2032": 23,
+   "dificil": 5,
+   "hoy_pct": 14.5,
+   "se_mide_con": "Procesos contables, de nómina y de personal",
+   "nota": null
+  },
+  {
+   "habilidad": "Alfabetización económica y financiera",
+   "grupo": "Negocio y gestión",
+   "base_2027": 20,
+   "neto_2032": 27,
+   "dificil": 4,
+   "hoy_pct": 6.0,
+   "se_mide_con": "Manejar dinero y custodiar bienes",
+   "nota": "equivalencia parcial"
+  },
+  {
+   "habilidad": "Mentoría y enseñanza",
+   "grupo": "Centradas en lo humano",
+   "base_2027": 18,
+   "neto_2032": 29,
+   "dificil": 6,
+   "hoy_pct": 2.3,
+   "se_mide_con": "Enseñar y formar a otros",
+   "nota": null
+  },
+  {
+   "habilidad": "Gestión sostenible de recursos",
+   "grupo": "Transición energética",
+   "base_2027": 17,
+   "neto_2032": 38,
+   "dificil": 8,
+   "hoy_pct": 0.6,
+   "se_mide_con": "Trabajar con comunidades y gestión social y ambiental",
+   "nota": "equivalencia parcial"
+  },
+  {
+   "habilidad": "Pensamiento matemático y estadístico",
+   "grupo": "Centradas en lo humano",
+   "base_2027": 16,
+   "neto_2032": 28,
+   "dificil": 11,
+   "hoy_pct": 0.2,
+   "se_mide_con": "Habilidad numérica básica",
+   "nota": null
+  },
+  {
+   "habilidad": "Multilingüismo",
+   "grupo": "Centradas en lo humano",
+   "base_2027": 15,
+   "neto_2032": 11,
+   "dificil": 11,
+   "hoy_pct": 3.9,
+   "se_mide_con": "Hablar y trabajar en otro idioma",
+   "nota": null
+  },
+  {
+   "habilidad": "Diseño y experiencia de usuario",
+   "grupo": "Tecnología",
+   "base_2027": 14,
+   "neto_2032": 29,
+   "dificil": 6,
+   "hoy_pct": null,
+   "se_mide_con": null,
+   "nota": "no emergió como categoría en los avisos"
+  },
+  {
+   "habilidad": "Programación",
+   "grupo": "Tecnología",
+   "base_2027": 13,
+   "neto_2032": 12,
+   "dificil": 11,
+   "hoy_pct": null,
+   "se_mide_con": null,
+   "nota": "queda dentro de «Usar y construir programas informáticos», que es sobre todo Excel"
+  },
+  {
+   "habilidad": "Mercadeo y medios",
+   "grupo": "Negocio y gestión",
+   "base_2027": 12,
+   "neto_2032": 17,
+   "dificil": 4,
+   "hoy_pct": 5.5,
+   "se_mide_con": "Leer el mercado y cuidar la marca",
+   "nota": null
+  },
+  {
+   "habilidad": "Operar equipos y maquinaria",
+   "grupo": "Oficios y producción",
+   "base_2027": 11,
+   "neto_2032": 3,
+   "dificil": 5,
+   "hoy_pct": 12.1,
+   "se_mide_con": "Operar máquinas y conducir vehículos",
+   "nota": null
+  },
+  {
+   "habilidad": "Sistemas autónomos",
+   "grupo": "Tecnología",
+   "base_2027": 11,
+   "neto_2032": 39,
+   "dificil": 13,
+   "hoy_pct": null,
+   "se_mide_con": null,
+   "nota": "no emergió como categoría en los avisos"
+  },
+  {
+   "habilidad": "Sistemas de energía y ambiente",
+   "grupo": "Transición energética",
+   "base_2027": 11,
+   "neto_2032": 28,
+   "dificil": 7,
+   "hoy_pct": null,
+   "se_mide_con": null,
+   "nota": "no emergió como categoría en los avisos"
+  },
+  {
+   "habilidad": "Asistir y cuidar",
+   "grupo": "Negocio y gestión",
+   "base_2027": 9,
+   "neto_2032": 11,
+   "dificil": 4,
+   "hoy_pct": 6.5,
+   "se_mide_con": "Atender y cuidar pacientes",
+   "nota": null
+  },
+  {
+   "habilidad": "Gestión de energía y servicios públicos",
+   "grupo": "Transición energética",
+   "base_2027": 7,
+   "neto_2032": 17,
+   "dificil": 6,
+   "hoy_pct": null,
+   "se_mide_con": null,
+   "nota": "no emergió como categoría en los avisos"
+  },
+  {
+   "habilidad": "Manejar y procesar materiales",
+   "grupo": "Oficios y producción",
+   "base_2027": 6,
+   "neto_2032": 0,
+   "dificil": 3,
+   "hoy_pct": 23.9,
+   "se_mide_con": "Abastecer, mover y contar mercancía",
+   "nota": null
+  },
+  {
+   "habilidad": "Construir e instalar",
+   "grupo": "Oficios y producción",
+   "base_2027": 6,
+   "neto_2032": 0,
+   "dificil": 4,
+   "hoy_pct": 13.5,
+   "se_mide_con": "Oficios de manos y materiales",
+   "nota": null
+  }
+ ],
+ "lectura": {
+  "nota": "Lecturas candidatas del cruce entre las vacantes y el Future of Jobs Report 2027. Son propuestas para discutir, no decisiones ni pronósticos.",
+  "lecturas": [
+   [
+    "Una de cada seis vacantes de hoy está en un cargo que los empleadores esperan reducir",
+    "Son 16.156 vacantes (17,8 %) y más de un tercio de los puestos ofrecidos (35,9 %), porque los centros de contacto contratan por cientos. Solo con los cinco cargos en caída que el informe mide para Colombia ya son 9.779 vacantes."
+   ],
+   [
+    "Los cargos que caen son justo donde la IA ya hace buena parte del trabajo",
+    "En las familias de cargos que caen, el 41,2 % de las vacantes pide una habilidad con apoyo alto de la IA. En las que crecen, el 16,3 %. La misma tecnología que explica la caída es la que hay que aprender a usar para quedarse o moverse."
+   ],
+   [
+    "El reentrenamiento tiene un público con nombre",
+    "Servicio al cliente y centros de contacto (6.350 vacantes; en Colombia los empleadores esperan una caída neta de 24 %), ventas por teléfono, asistentes administrativos, auxiliares contables y cajeros. Son sobre todo cargos de educación media y técnica."
+   ],
+   [
+    "Lo que crece en Bogotá es sobre todo presencial, no digital",
+    "Enfermería, cocina, mantenimiento, conducción y construcción suman la mayor parte de las vacantes en familias que crecen. Los cargos digitales que más crecen en el mundo (IA, datos y seguridad informática) son 494 vacantes, el 0,5 %."
+   ],
+   [
+    "Las habilidades que más van a crecer casi no se piden todavía",
+    "La alfabetización en IA es la habilidad con mayor aumento esperado y solo el 0,6 % de los avisos la nombra. Ciberseguridad aparece en menos del 1 % y el pensamiento creativo no emergió como categoría. En cambio, manejar materiales y operar equipos se piden mucho y no se espera que crezcan."
+   ],
+   [
+    "Empezar es rápido; aplicar toma más",
+    "Según el informe, la alfabetización en IA de nivel inicial toma 7 horas y la aplicación de IA y datos, 136. Es compatible con una ruta de dos escalones: un curso corto para todos y uno aplicado al oficio."
+   ],
+   [
+    "Hay un grupo que nadie va a formar",
+    "De cada 100 trabajadores en Colombia, 64 necesitarán formación a 2032 y 12 no la recibirán. El informe además deja por fuera a las empresas pequeñas y al sector informal. Ese es el espacio natural de la oferta pública."
+   ]
+  ],
+  "rutas": [
+   [
+    "Actualizarse en el cargo",
+    "Para quien sigue en un cargo de oficina o de atención: aprender a hacer con IA las tareas que ya hace (reportes, hojas de cálculo, redacción, respuestas a clientes). Es la ruta que el informe prevé para 33 de cada 100 trabajadores en Colombia."
+   ],
+   [
+    "Prepararse para moverse",
+    "Para quien está en un cargo que se reduce: sumar a la IA aplicada las habilidades que los empleadores dicen que más van a pedir (pensamiento analítico, ciberseguridad básica, manejo de datos). El informe advierte que el 96 % de las rutas hacia cargos que crecen exige formación."
+   ],
+   [
+    "Alfabetización para todos",
+    "Siete horas de nivel inicial según el informe. Es el primer escalón y el de menor costo, y hay recursos abiertos de calidad para armarlo."
+   ]
+  ]
+ }
+}

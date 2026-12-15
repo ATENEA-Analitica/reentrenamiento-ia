@@ -22,7 +22,41 @@ def _datos() -> dict:
     for b, archivo in (("descriptivo", "descriptivo"), ("ia", "ia"), ("masivo", "masivo"),
                        ("prospectiva", "prospectiva"), ("potencial", "potencial_ia")):
         d[b] = json.loads((INFORMES / "datos" / f"{archivo}.json").read_text(encoding="utf-8"))
+    for b in ("futuro", "oferta"):  # bloques que pueden no existir todavia
+        ruta = INFORMES / "datos" / f"{b}.json"
+        d[b] = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else None
     return d
+
+
+def signo(v) -> str:
+    """Cambio neto con signo: +41, -24 (con el menos tipografico de LaTeX)."""
+    s = ("%.1f" % v).rstrip("0").rstrip(".").replace(".", ",") if isinstance(v, float) else str(v)
+    return ("$+$" if v > 0 else "$-$" if v < 0 else "") + s.lstrip("-")
+
+
+def divergentes(filas, ancho="0.42\\textwidth", texto="9.4cm") -> str:
+    """Barras horizontales con valores negativos y positivos. filas = [(etiqueta, valor, direccion, nota)]."""
+    k = len(filas)
+    color = {"cae": NARANJA, "crece": AZUL, "estable": "black!30"}
+    out = [r"\begin{tikzpicture}", r"\begin{axis}[xbar, bar shift=0pt, width=%s, height=%.1fcm, bar width=5.6pt, y dir=reverse," % (ancho, 1.2 + k * 0.52),
+           r"ytick={%s}, yticklabels={%s}, yticklabel style={font=\footnotesize, align=right, text width=%s}," % (
+               ",".join(str(i + 1) for i in range(k)), ",".join("{" + tex(f[0]) + "}" for f in filas), texto),
+           r"xmin=-32, xmax=62, axis x line=none, axis y line*=left, y axis line style={draw=none}, tick style={draw=none},",
+           r"enlarge y limits={abs=0.55}, extra x ticks={0}, extra x tick labels={}, extra x tick style={grid=major, major grid style={draw=black!35}},",
+           r"nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=black!70}]"]
+    for d in ("cae", "estable", "crece"):
+        pts = [(i + 1, f) for i, f in enumerate(filas) if f[2] == d]
+        for lado, sel in (("west", [x for x in pts if x[1][1] >= 0]), ("west", [x for x in pts if x[1][1] < 0])):
+            if not sel:
+                continue
+            neg = sel[0][1][1] < 0
+            coords = " ".join("(%.1f,%d) [%s]" % (f[1], i, "" if neg else signo(f[1]) + r"\,\% · " + f[3]) for i, f in sel)
+            out.append(r"\addplot[fill=%s, draw=none, nodes near coords style={anchor=west}] coordinates {%s};" % (color[d], coords))
+            if neg:  # la etiqueta de las barras negativas va a la derecha del cero, para que no pise el nombre
+                out.append(r"\addplot[draw=none, fill=none, nodes near coords style={anchor=west}] coordinates {%s};" % " ".join(
+                    "(0,%d) [%s]" % (i, signo(f[1]) + r"\,\% · " + f[3]) for i, f in sel))
+    out += [r"\end{axis}", r"\end{tikzpicture}"]
+    return "\n".join(out)
 
 
 def tex(s) -> str:
@@ -223,9 +257,15 @@ def construir(compilar: bool = True):
     w(r"\item \textbf{La demanda que no la nombra es grande.} %s vacantes (%s\,\%%) piden al menos una habilidad en la que la IA de uso general hace hoy buena parte del trabajo. Por cada aviso que dice «IA» hay %s que piden una tarea que la IA ya hace bien." % (n(r["alto"]["vacantes"]), p(r["alto"]["pct_vacantes"]), n(r["razon"])))
     w(r"\item \textbf{Los temas con más mercado.} %s." % "; ".join("%s (%s\\,\\%%)" % (tex(corto(t["tema"])).lower() if i else tex(corto(t["tema"])), p(t["pct_alto"])) for i, t in enumerate(fuertes[:5])))
     w(r"\item \textbf{La brecha por nivel de estudios.} Piden una de estas habilidades el %s\,\%% de las vacantes para universitarios y el %s\,\%% de las de técnicos y tecnólogos, frente al %s\,\%% de las de educación media." % (p(niv["universitario"]["pct_alto"]), p(niv["técnico o tecnólogo"]["pct_alto"]), p(niv["media"]["pct_alto"])))
-    w(r"\item \textbf{Lo que falta.} Este informe responde la mitad de la pregunta. Dice qué pide el mercado; no dice si los cursos actuales lo cubren. Esa segunda tarea necesita información de la oferta que todavía no se tiene.")
+    if D["futuro"]:
+        fr_ = D["futuro"]["resumen"]
+        w(r"\item \textbf{Hacia dónde va.} El %s\,\%% de las vacantes de hoy, y el %s\,\%% de los puestos, está en cargos que los grandes empleadores esperan reducir a 2032. Son justo los cargos donde la IA ya hace buena parte del trabajo: el %s\,\%% de esas vacantes pide una tarea con apoyo alto de la IA, frente al %s\,\%% en los cargos que crecen." % (
+            p(fr_["cae"]["pct_vacantes"]), p(fr_["cae"]["pct_puestos"]), p(fr_["cae"]["pct_alto"]), p(fr_["crece"]["pct_alto"])))
+    if D["oferta"]:
+        w(r"\item \textbf{La oferta abierta.} Con la guía de Academia Atenea se validaron %s recursos educativos abiertos de %s revisados. Cubren bien lo técnico y mal lo que más se pide: para contabilidad, ventas y atención al cliente casi no hay recursos que enseñen la tarea con IA sin pagar una herramienta." % (n(D["oferta"]["total"]), n(D["oferta"]["revisados"])))
+    w(r"\item \textbf{Lo que falta.} El catálogo de cursos de Academia Atenea. Sin él se sabe qué pide el mercado y qué existe abierto, pero no qué cubre la oferta propia.")
     w(r"\end{itemize}")
-    w(r"\textit{Dos advertencias. Lo que la IA puede mejorar es una estimación de lectura, no una medición. Y las lecturas para la oferta que aparecen al final son propuestas para discutir, no decisiones.}")
+    w(r"\textit{Tres advertencias. Lo que la IA puede mejorar es una estimación de lectura, no una medición. La mirada a 2032 es la expectativa de grandes empleadores, no un pronóstico. Y las lecturas para la oferta son propuestas para discutir, no decisiones.}")
     w(r"\newpage\tableofcontents\newpage")
 
     # ---------- 1 ----------
@@ -238,8 +278,8 @@ def construir(compilar: bool = True):
 \textbf{Tarea 1. Levantar la información de afuera} & \textbf{Tarea 2. Entender los cursos} \\
 \midrule
 Qué pide el mercado laboral y hacia dónde va. & Qué enseña hoy la oferta y cuánto de esa demanda cubre. \\[3pt]
-\textit{Estado: avanzada en esta prueba de concepto.} & \textit{Estado: por hacer; aún no hay datos de la oferta.} \\[3pt]
-Vacantes del Servicio Público de Empleo leídas completas, informes de prospectiva resumidos y comparación con otras mediciones del país. & Reunir el catálogo de cursos y sus contenidos, leerlos con la misma pregunta que los avisos y cruzar oferta con demanda. \\
+\textit{Estado: avanzada en esta prueba de concepto.} & \textit{Estado: empezada con recursos abiertos; falta el catálogo propio.} \\[3pt]
+Vacantes del Servicio Público de Empleo leídas completas, cruce con el Future of Jobs Report 2027 para la mirada a 2032 y comparación con otras mediciones del país. & Búsqueda de recursos educativos abiertos con la guía de Academia Atenea, ya cruzada con la demanda. Falta reunir el catálogo de cursos y leerlo con la misma pregunta que los avisos. \\
 \bottomrule
 \end{tabularx}\end{center}""")
     w("La primera tarea se apoya en una sola fuente, leída completa: las %s vacantes vigentes al %s, que ofrecen %s puestos. La sección siguiente la describe." % (n(k["ofertas"]), corte, n(k["puestos"])))
@@ -356,6 +396,66 @@ Vacantes del Servicio Público de Empleo leídas completas, informes de prospect
         w(r"%s & %s & %s & %s \\[2pt]" % (tex(h["concepto"]), n(h["vacantes"]), tex(uso[0].upper() + uso[1:]), tex(corto(h["tema"]))))
     w(r"\bottomrule\caption{Las quince habilidades con apoyo alto de IA que aparecen en más vacantes.}\end{longtable}}")
 
+    # ---------- vision de futuro ----------
+    F = D["futuro"]
+    if F:
+        fr, cab, col = F["resumen"], F["cabecera"], F["colombia"]
+        w(r"\section{Hacia dónde va: los cargos y las habilidades a 2032}")
+        w("La objeción más fuerte a la primera versión de este trabajo fue que no tenía visión de futuro. La objeción es correcta: las vacantes son una foto de dos meses y una foto no dice hacia dónde se mueve nada. Lo que no se sigue de ahí es que haya que cambiar de fuente. Lo que hace falta es poner la foto al lado de una expectativa, y ver qué parte de lo que hoy se pide está en el camino de lo que viene.")
+        w(r"La expectativa sale del \textit{Future of Jobs Report 2027} del Foro Económico Mundial, que pregunta a 1.568 grandes empleadores de 55 economías qué esperan entre 2027 y 2032. Para cada cargo, el informe da el cambio neto esperado: el empleo que se crea menos el que se desplaza. Aquí se asignó cada vacante a una familia de cargos por las palabras de su título y se cruzó con esa cifra.")
+        w(r"\recuadro{\textbf{Los cargos que más se van a reducir son los que más se benefician hoy de la IA.} En las familias de cargos que caen, el %s\,\%% de las vacantes pide una tarea con apoyo alto de la IA. En las que crecen, el %s\,\%%.}" % (p(fr["cae"]["pct_alto"]), p(fr["crece"]["pct_alto"])))
+        w(cifras([(p(fr["cae"]["pct_vacantes"]) + r"\,\%", "de las vacantes de hoy está en cargos que se espera reducir"),
+                  (p(fr["cae"]["pct_puestos"]) + r"\,\%", "de los puestos ofrecidos está en esos cargos"),
+                  (p(fr["crece"]["pct_vacantes"]) + r"\,\%", "de las vacantes está en cargos que se espera que crezcan"),
+                  (str(col["habilidades_que_cambian_pct"]) + r"\,\%", "de las habilidades base cambiará en Colombia a 2032")]))
+        w(r"\subsection{Los cargos de hoy frente a lo que se espera de ellos}")
+        w("La figura ordena las familias de cargos por el cambio neto esperado. Se usa la cifra de Colombia en los seis cargos que el informe mide para el país y la global en los demás. Al lado de cada barra está el número de vacantes abiertas hoy.")
+        net = lambda x: x["neto_colombia"] if x["neto_colombia"] is not None else x["neto_global"]
+        R = sorted([x for x in F["roles"] if x["vacantes"] >= 100], key=lambda x: -net(x))
+        w(fig(divergentes([(x["familia"] + (" (Col.)" if x["neto_colombia"] is not None else ""), float(net(x)), x["direccion"], n(x["vacantes"]) + " vac.") for x in R]),
+              "Cambio neto esperado del empleo a 2032 por familia de cargos, y vacantes abiertas hoy en Bogotá y Cundinamarca. Naranja: cargos que se reducen. Azul: cargos que crecen. Gris: estables. Fuente del cambio neto: Future of Jobs Report 2027, figura 2.2 y perfil de Colombia."))
+        w("El dato no es que haya cargos que caen: eso lo dice el informe para todo el mundo. El dato es cuánto pesan en Bogotá. Son %s vacantes, y como los centros de contacto contratan por cientos, concentran más de un tercio de los puestos ofrecidos. Lo que crece, en cambio, es sobre todo presencial: enfermería, cocina, mantenimiento, conducción. Los cargos digitales que encabezan el crecimiento en el mundo casi no aparecen todavía." % n(fr["cae"]["vacantes"]))
+        w(r"\subsection{Dónde coinciden la caída y la IA}")
+        w("La tabla muestra, para las familias que se reducen, cuántas vacantes piden una habilidad con apoyo alto de la IA y qué nivel de estudios exigen. Ahí está el público del reentrenamiento.")
+        w(r"\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.32\textwidth} R{0.08\textwidth} R{0.09\textwidth} R{0.09\textwidth} R{0.11\textwidth} >{\raggedright\arraybackslash}X@{}}\toprule")
+        w(r"\textbf{Familia de cargos} & \textbf{Neto 2032} & \textbf{Vacantes} & \textbf{Puestos} & \textbf{Con apoyo alto de IA} & \textbf{Nivel más pedido} \\ \midrule")
+        for x in sorted([x for x in F["roles"] if x["direccion"] == "cae" and x["vacantes"] >= 200], key=lambda x: -x["vacantes"]):
+            w(r"%s & %s\,\%% & %s & %s & %s\,\%% & %s \\[2pt]" % (tex(x["familia"]), signo(net(x)), n(x["vacantes"]), n(x["puestos"]), p(x["pct_alto"]),
+                                                                  tex(max(x["nivel"].items(), key=lambda q: q[1])[0])))
+        w(r"\bottomrule\end{tabularx}\end{center}")
+        w(r"\subsection{Colombia frente al mundo}")
+        w("El perfil de Colombia trae seis cargos. En cinco se espera caída, y en servicio al cliente la caída esperada es mayor que en el mundo. Es también una de las cinco habilidades base que los empleadores del país declaran hoy: se pide la habilidad y se espera reducir el cargo.")
+        w(r"\begin{center}\small\begin{tabularx}{0.78\textwidth}{@{}X R{0.14\textwidth} R{0.14\textwidth}@{}}\toprule")
+        w(r"\textbf{Cargo} & \textbf{Colombia} & \textbf{Mundo} \\ \midrule")
+        for nombre, c_, g_ in col["roles"]:
+            w(r"%s & %s\,\%% & %s\,\%% \\" % (tex(nombre), signo(c_), signo(g_)))
+        w(r"\bottomrule\end{tabularx}\end{center}")
+        fo = F["formacion"]["colombia"]
+        w("De cada 100 trabajadores en Colombia, según los empleadores, %d no necesitarán formación a 2032, %d se actualizarán en su cargo, %d se actualizarán para cambiar de cargo y %d la necesitarán y no la recibirán." % (
+            fo["no_necesita"], fo["se_actualiza_en_su_cargo"], fo["se_actualiza_y_se_reubica"], fo["no_la_recibira"]))
+        w(r"\subsection{Las habilidades: lo que se pide hoy y lo que viene}")
+        w("Para las habilidades se hizo la misma operación. El informe dice qué proporción de empleadores espera que cada habilidad aumente, menos los que esperan que disminuya. Las vacantes dicen en qué porcentaje de los avisos aparece hoy. La distancia entre las dos columnas es la agenda de formación.")
+        H = F["habilidades"]
+        arriba = sorted([h for h in H if h["hoy_pct"] is not None], key=lambda h: -h["neto_2032"])[:9]
+        abajo = sorted([h for h in H if h["hoy_pct"] is not None and h["hoy_pct"] >= 10 and h["neto_2032"] <= 5], key=lambda h: h["neto_2032"])
+        w(r"\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.36\textwidth} R{0.12\textwidth} R{0.13\textwidth} X@{}}\toprule")
+        w(r"\textbf{Habilidad del informe} & \textbf{Aumento neto a 2032} & \textbf{Vacantes que la piden hoy} & \textbf{Cómo se midió en los avisos} \\ \midrule")
+        for h in arriba:
+            w(r"%s & %s & %s\,\%% & %s \\[2pt]" % (tex(h["habilidad"]), signo(h["neto_2032"]), p(h["hoy_pct"]), tex(h["se_mide_con"])))
+        w(r"\midrule\multicolumn{4}{@{}l}{\textit{Se piden mucho hoy y no se espera que crezcan}} \\[2pt]")
+        for h in abajo:
+            w(r"%s & %s & %s\,\%% & %s \\[2pt]" % (tex(h["habilidad"]), signo(h["neto_2032"]) if h["neto_2032"] else "0", p(h["hoy_pct"]), tex(h["se_mide_con"])))
+        w(r"\bottomrule\end{tabularx}\end{center}")
+        sin = sorted([h for h in H if h["hoy_pct"] is None], key=lambda h: -h["neto_2032"])
+        w("No emergieron como categoría en los avisos: " + ", ".join("%s (%s)" % (tex(h["habilidad"].lower()), signo(h["neto_2032"])) for h in sin) + ".")
+        w(r"\subsection{Qué se desprende}")
+        if F.get("lectura"):
+            w(r"\begin{enumerate}" + "".join(r"\item \textbf{%s.} %s" % (tex(a), tex(b)) for a, b in F["lectura"]["lecturas"]) + r"\end{enumerate}")
+            w("De ahí salen tres rutas de formación. Se proponen para la discusión, no como decisiones.")
+            w(r"\begin{itemize}" + "".join(r"\item \textbf{%s.} %s" % (tex(a), tex(b)) for a, b in F["lectura"]["rutas"]) + r"\end{itemize}")
+        w(r"\subsection*{Qué no dice este cruce}")
+        w(r"\begin{itemize}" + "".join(r"\item %s" % tex(x) for x in F["limites"]) + r"\end{itemize}")
+
     # ---------- 4 ----------
     w(r"\section{Los avisos que ya nombran la IA}")
     w("La demanda explícita es pequeña, pero no es inútil: muestra cómo empieza a pedirse la IA cuando el empleador ya sabe nombrarla. %s vacantes (%s\\,\\%%) piden algo que nombra la inteligencia artificial. Si se suman las que piden automatización (%s) y trabajo con datos como Power BI, SQL o Python (%s), son %s vacantes, el %s\\,\\%%." % (
@@ -433,21 +533,50 @@ Vacantes del Servicio Público de Empleo leídas completas, informes de prospect
     w("De los resultados se desprenden las siguientes lecturas. Se proponen como punto de partida para la discusión, no como decisiones: la decisión sobre la oferta necesita la segunda tarea.")
     w(r"\begin{enumerate}" + "".join(r"\item %s" % tex(t) for t in P.get("lectura", [])) + r"\end{enumerate}")
 
-    # ---------- 8 ----------
-    w(r"\section{Lo que sigue: saber si los cursos cubren esta demanda}")
-    w("Hasta aquí se levantó la información de afuera. Con ella se puede decir qué pide el mercado, pero no si Academia Atenea ya lo ofrece. Para eso hay que mirar hacia adentro: qué enseñan hoy los cursos y cuánto de esta demanda atienden. De eso todavía no hay datos, y sin ellos cualquier afirmación sobre brechas sería una suposición.")
-    w(r"\textbf{Qué información se necesita, por cada curso de la oferta:}")
+    # ---------- oferta ----------
+    O = D["oferta"]
+    w(r"\section{La oferta: qué existe ya y qué falta}")
+    if O:
+        w("Hasta aquí se levantó la información de afuera. Con ella se puede decir qué pide el mercado, pero no si la oferta lo atiende. Esa segunda tarea ya empezó por donde se podía: se aplicó la guía de búsqueda y evaluación de recursos educativos abiertos de Academia Atenea y cada recurso encontrado se puso al lado de la demanda.")
+        w("La búsqueda no reemplaza el catálogo de cursos propio, que sigue sin levantarse. Responde una pregunta previa: para cada tema que el mercado pide, ¿existe ya algo abierto, en español y de fuente verificable, con lo que se pueda enseñar?")
+        col_n = dict(O["por_region"]).get("Colombia", 0)
+        w(cifras([(n(O["total"]), "recursos abiertos validados, de %s revisados" % n(O["revisados"])),
+                  (n(O["busquedas"]), "búsquedas en cinco áreas"),
+                  (n(O["usa_ia"]), "enseñan a usar o construir IA"),
+                  (n(col_n), "son colombianos")]))
+        w(r"\subsection{Cómo se buscó}")
+        w("Se siguió la guía: contenido en español, fuente institucional verificable, acceso libre, publicación reciente y contenido didáctico; sin redes sociales, blogs personales, artículos de investigación ni recursos de pago. Cada recurso incluido se abrió para comprobar la dirección, el idioma, la gratuidad, la institución y la fecha. Se buscó en las cuatro áreas temáticas de la guía y en una quinta, IA de uso general aplicada al trabajo de oficina y a los oficios, que la guía no tiene y que se añadió porque ahí está la demanda de las vacantes.")
+        w(r"\begin{center}\small\begin{tabularx}{0.9\textwidth}{@{}X R{0.13\textwidth} R{0.13\textwidth} R{0.13\textwidth}@{}}\toprule")
+        w(r"\textbf{Área de búsqueda} & \textbf{Búsquedas} & \textbf{Revisados} & \textbf{Incluidos} \\ \midrule")
+        for a in O["areas"]:
+            w(r"%s & %s & %s & %s \\" % (tex(a["area"]), n(a["busquedas"]), n(a["revisados"]), n(a["incluidos"])))
+        w(r"\midrule \textbf{Total} & %s & %s & %s \\ \bottomrule\end{tabularx}\end{center}" % (n(O["busquedas"]), n(O["revisados"]), n(O["total"])))
+        w(fig(barras([x[0] for x in O["por_tipo"]], [("", AZUL, [x[1] for x in O["por_tipo"]])], fmt=n, sufijo="", texto="5.6cm", ancho="0.55\\textwidth"),
+              "Recursos incluidos por tipo."))
+        w(fig(barras([x[0] for x in O["por_competencia"]], [("", AZUL, [x[1] for x in O["por_competencia"]])], fmt=n, sufijo="", texto="5.6cm", ancho="0.55\\textwidth"),
+              "Recursos incluidos por área de competencia del marco de Unesco que usa Academia Atenea."))
+        w(r"\subsection{La demanda frente a lo que ya existe abierto}")
+        w("La tabla es la que la versión anterior de este informe dejaba vacía. Para cada tema de formación muestra cuántos recursos abiertos enseñan a hacer esa tarea con IA y cuántos se pueden practicar sin pagar una herramienta. La columna de los cursos propios sigue por levantar.")
+        cz = {c["tema"]: c for c in O["cruce"]}
+        w(r"\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.29\textwidth} R{0.10\textwidth} R{0.10\textwidth} R{0.11\textwidth} >{\raggedright\arraybackslash}X L{0.12\textwidth}@{}}\toprule")
+        w(r"\textbf{Tema de formación} & \textbf{Vacantes que lo piden} & \textbf{Recursos con IA} & \textbf{Sin herramienta de pago} & \textbf{Cobertura abierta} & \textbf{Cursos propios} \\ \midrule")
+        for t in fuertes:
+            c = cz.get(t["tema"])
+            if c:
+                w(r"%s & %s\,\%% & %s & %s & %s & \textit{\color{atgris}por levantar} \\[2pt]" % (tex(corto(t["tema"])), p(t["pct_alto"]), c["con_ia"], c["con_ia_sin_pago"], tex(c["estado"])))
+        w(r"\bottomrule\end{tabularx}\end{center}")
+        if O.get("lectura"):
+            w(r"\subsection{Qué deja ver esta primera búsqueda}")
+            w("Las siguientes lecturas se proponen para discutir con el equipo pedagógico. No son decisiones.")
+            w(r"\begin{enumerate}" + "".join(r"\item \textbf{%s.} %s" % (tex(a), tex(b)) for a, b in O["lectura"]["lecturas"]) + r"\end{enumerate}")
+            w(r"\textbf{Preguntas que la guía deja abiertas y que cambian el resultado:}")
+            w(r"\begin{itemize}" + "".join(r"\item %s" % tex(q) for q in O["lectura"]["preguntas"]) + r"\end{itemize}")
+        w(r"\subsection{Lo que sigue faltando: el catálogo propio}")
+        w("Que exista un recurso abierto no significa que Academia Atenea ya lo ofrezca. Para medir la brecha hace falta, por cada curso de la oferta propia:")
+    else:
+        w("Hasta aquí se levantó la información de afuera. Con ella se puede decir qué pide el mercado, pero no si Academia Atenea ya lo ofrece. De eso todavía no hay datos. Por cada curso de la oferta se necesita:")
     w(r"\begin{itemize}\item nombre, contenidos y resultados de aprendizaje;\item a quién va dirigido y qué nivel de estudios supone;\item duración y modalidad;\item cupos, inscritos y personas que terminan;\item quién lo dicta y desde cuándo.\end{itemize}")
-    w(r"\textbf{Qué se haría con ella:} leer cada curso con la misma pregunta abierta (¿qué enseña a hacer?), ponerlo al lado de los temas de demanda, y marcar qué demanda tiene curso, cuál no, y qué cursos no tienen demanda visible. También ver si el nivel del curso coincide con el nivel de quienes piden la habilidad.")
-    w("El resultado tendría esta forma. La mitad de la tabla ya existe; la otra mitad es la segunda tarea.")
-    w(r"\begin{center}\small\begin{tabularx}{\textwidth}{@{}L{0.33\textwidth} R{0.13\textwidth} X L{0.14\textwidth} L{0.12\textwidth}@{}}\toprule")
-    w(r"\textbf{Tema de formación} & \textbf{Vacantes que lo piden} & \textbf{Quién lo necesita} & \textbf{Cursos que lo cubren} & \textbf{Brecha} \\ \midrule")
-    for t in fuertes:
-        nv = " y ".join(x[0] for x in sorted(t["nivel"].items(), key=lambda x: -x[1])[:2])
-        w(r"%s & %s\,\%% & %s & \textit{\color{atgris}por levantar} & \textit{\color{atgris}por calcular} \\[2pt]" % (tex(corto(t["tema"])), p(t["pct_alto"]), tex(nv)))
-    w(r"\bottomrule\end{tabularx}\end{center}")
-    w(r"\textbf{Preguntas que esta segunda tarea permitiría responder:}")
-    w(r"\begin{itemize}\item ¿Qué parte de la demanda de habilidades con apoyo de IA ya tiene un curso que la atienda?\item ¿Qué temas con demanda grande no tienen ningún curso?\item ¿Hay cursos de IA pensados para universitarios cuando una parte grande de la demanda es de técnicos, tecnólogos y educación media?\item ¿Conviene crear cursos nuevos o agregar un módulo de IA a cursos que ya existen, como los de Excel, contabilidad o servicio al cliente?\item ¿Qué cursos enseñan IA en abstracto, sin conectarla con una tarea que el mercado pida?\end{itemize}")
+    w("Con eso se leería cada curso con la misma pregunta abierta (¿qué enseña a hacer?), se pondría al lado de los temas de demanda y de los recursos abiertos, y se marcaría qué demanda tiene curso, cuál se puede cubrir con un recurso que ya existe y cuál hay que producir.")
 
     # ---------- 9 ----------
     w(r"\section{Qué no dicen estos datos}")
